@@ -1,0 +1,14 @@
+{
+  "name": "luminia-content-engine",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "verificar": "node scripts/verificar-conexiones.mjs",
+    "graficos": "node scripts/render-graficos.mjs",
+    "test": "npm --prefix worker test"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  }
+}

@@ -1,0 +1,28 @@
+# 0001 · Fase 1: redes, avisos y bot
+
+Fecha: 12 de diciembre de 2026.
+
+## Comprobado en la documentación vigente
+
+- **Graph API v26.0** es la versión actual que usan los ejemplos de Meta. Se fija en `worker/wrangler.toml` (`GRAPH_VERSION`) y en `scripts/lib/env.mjs`.
+- **Instagram con inicio de sesión de Instagram** usa `graph.instagram.com` y tokens de usuario de Instagram. Los webhooks de este tipo de app se configuran en el panel de la app, no con `subscribed_fields`. El campo `messages` necesita `instagram_business_basic` e `instagram_business_manage_messages`.
+- **Firma de webhooks:** cabecera `X-Hub-Signature-256` (`sha256=` + HMAC-SHA256 del cuerpo crudo). Las apps de Instagram con inicio de sesión de Instagram tienen su propia clave secreta, distinta de la de la app de Meta. El Worker acepta cualquiera de las dos.
+- **Páginas de Facebook:** suscripción con `POST /{page-id}/subscribed_apps` y `subscribed_fields=messages,feed,...`; necesita `pages_messaging` y `pages_manage_metadata`. Si los webhooks fallan durante mucho tiempo, Meta da de baja la suscripción: el control diario de la fase 8 debe comprobarla.
+- **Problema conocido:** hay desarrolladores con acceso estándar que no reciben el webhook `messages` de mensajes reales aunque la API de conversaciones sí los ve. Por eso el Worker sondea la API de conversaciones cada 5 minutos.
+- **Buffer:** API GraphQL en `https://api.buffer.com` con clave personal (`Authorization: Bearer`). Canales con `channels(input: { organizationId })`. Las peticiones que cambian algo (crear publicaciones) se harán en la fase 6.
+
+## Decisiones
+
+1. **Un solo disparador cron (`*/5 * * * *`)** en el Worker. La cuenta gratuita admite 5; se reservan para más adelante. El Worker reparte el trabajo internamente (sondeo, renovación del token y, en la fase 6, disparo de Instagram a la hora exacta).
+2. **Escrituras en KV acotadas:** una escritura por mensaje avisado, la marca de sondeo como mucho una vez por hora y red (48 al día), y las alertas de error como mucho una cada 6 horas. Muy por debajo de 1.000 al día.
+3. **Sin duplicados entre webhook y sondeo:** ambos usan el identificador del mensaje (`mid`) como clave `visto:` con 7 días de vida. El sondeo deja un minuto de margen para que el webhook llegue primero.
+4. **El Worker renueva el token de Instagram** cada 7 días y guarda el nuevo en KV. Pendiente para la fase 6: cómo obtiene GitHub Actions el token vigente para publicar. Como la publicación de Instagram la lanzará el propio Worker, la opción preferida es que el Worker publique en Instagram directamente o que el flujo de GitHub pida el token al Worker por un endpoint autenticado.
+5. **Claves solo en `.env` local** (ignorado por git) y, de ahí, a GitHub Secrets y a los secretos del Worker con `scripts/subir-secretos.sh`. Nunca en el chat ni en el código.
+6. **Comandos `/cola`, `/vetar` e `/informe`** responden que estarán disponibles en las fases 6 y 7. `/pausa` y `/reanudar` ya guardan el estado en KV.
+7. **Precio en perfiles:** «desde 600 € + IVA», igual que la web. En la web, 600 € es el precio de partida de una landing page.
+
+## Pendiente de confirmar con Luminia
+
+- Usuario exacto de cada red y si ya existen las cuentas y la página de Facebook.
+- Si se muestra la dirección (Calle Arapiles, 20, Zamora) en los perfiles o solo «Zamora».
+- Que trabajáis con negocios de toda España por videollamada (respuesta automática «¿Trabajáis fuera de Zamora?»).

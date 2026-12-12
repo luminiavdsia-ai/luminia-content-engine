@@ -1,0 +1,18 @@
+# Secretos: nunca al repositorio
+.env
+.env.*
+!.env.ejemplo
+.dev.vars
+worker/.dev.vars
+
+# Dependencias y compilados
+node_modules/
+.wrangler/
+dist/
+out/
+
+# Vídeos y temporales (los MP4 van a artefactos y Releases, no a git)
+*.mp4
+*.mov
+tmp/
+.DS_Store

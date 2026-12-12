@@ -1,0 +1,27 @@
+# Cloudflare Worker de Luminia: webhooks de Meta, sondeo de respaldo, bot de Telegram y reloj.
+name = "luminia-avisos"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Un solo disparador cada 5 minutos (la cuenta gratuita admite 5). El propio Worker
+# reparte el trabajo: sondeo de mensajes, renovación del token y, en la fase 6,
+# el disparo de las publicaciones de Instagram a su hora exacta.
+[triggers]
+crons = ["*/5 * * * *"]
+
+# Estado: mensajes ya notificados, marcas de sondeo, pausa y token renovado.
+# El id lo rellena scripts/crear-kv.sh al crear el espacio de nombres.
+[[kv_namespaces]]
+binding = "ESTADO"
+id = "PENDIENTE_CREAR_KV"
+
+[vars]
+GRAPH_VERSION = "v26.0"
+# Palabras que convierten un comentario en aviso
+PALABRAS_INTENCION = "precio,presupuesto,info,cuánto,cuanto,web"
+
+# Secretos (wrangler secret put / scripts/subir-secretos.sh):
+# META_APP_SECRET, INSTAGRAM_APP_SECRET, META_VERIFY_TOKEN,
+# INSTAGRAM_TOKEN, INSTAGRAM_USER_ID, FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN,
+# TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_WEBHOOK_SECRET
