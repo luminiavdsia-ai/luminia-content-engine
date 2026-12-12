@@ -28,3 +28,9 @@ Fecha: 12 de diciembre de 2026.
 - Trabajan con negocios de toda España por videollamada.
 - Tiene cuenta de GitHub. Buffer y Cloudflare: hay que crearlas.
 - TikTok se queda como cuenta personal: TikTok pide un identificador fiscal de empresa para cambiarla. Buffer afirma en buffer.com/TikTok que admite cuentas personales (su centro de ayuda aún dice que solo de empresa); se comprueba al conectar. Sin enlace en la biografía hasta los 1.000 seguidores.
+
+## Despliegue (12 de diciembre de 2026)
+
+- Worker en `https://luminia-avisos.luminiavdsia.workers.dev`, con cron cada 5 minutos y KV `ESTADO`.
+- TikTok personal conectado a Buffer sin problemas.
+- Desde la red de Luminia, `*.workers.dev` no responde (también otros Workers ajenos), aunque el DNS resuelve. Es casi seguro el bloqueo de IP de Cloudflare que aplican operadores españoles durante los partidos de LaLiga. No afecta al sistema (Meta y Telegram llaman desde fuera de España), pero las pruebas locales del Worker deben hacerse fuera de esos horarios o comprobando `getWebhookInfo` de Telegram.
