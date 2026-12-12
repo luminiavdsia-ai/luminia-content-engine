@@ -141,7 +141,7 @@ describe('Worker', () => {
     const { f, enviados } = fetchSimulado();
     vi.stubGlobal('fetch', f);
     const cuerpo = JSON.stringify({ object: 'instagram', entry: [{ messaging: [{ sender: { id: '999' }, timestamp: 1, message: { mid: 'mX', text: 'WEB' } }] }] });
-    const firma = `sha256=${await hmacHex('si', cuerpo)}`;
+    const firma = `sha256=${await hmacHex('sm', cuerpo)}`;
     for (let i = 0; i < 2; i++) {
       const ctx = ctxFalso();
       const r = await worker.fetch(new Request('https://w/meta/webhook', { method: 'POST', body: cuerpo, headers: { 'x-hub-signature-256': firma } }), env, ctx);
