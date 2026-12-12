@@ -21,8 +21,9 @@ Fecha: 12 de diciembre de 2026.
 6. **Comandos `/cola`, `/vetar` e `/informe`** responden que estarán disponibles en las fases 6 y 7. `/pausa` y `/reanudar` ya guardan el estado en KV.
 7. **Precio en perfiles:** «desde 600 € + IVA», igual que la web. En la web, 600 € es el precio de partida de una landing page.
 
-## Pendiente de confirmar con Luminia
+## Confirmado por Luminia (12 de diciembre de 2026)
 
-- Usuario exacto de cada red y si ya existen las cuentas y la página de Facebook.
-- Si se muestra la dirección (Calle Arapiles, 20, Zamora) en los perfiles o solo «Zamora».
-- Que trabajáis con negocios de toda España por videollamada (respuesta automática «¿Trabajáis fuera de Zamora?»).
+- Usuarios: Instagram @luminia_design, TikTok @luminiadesign, página de Facebook «Luminia» (URL por confirmar).
+- No se muestra dirección en ningún perfil: Luminia trabaja en remoto, sin atención presencial. Si una plataforma lo exige, solo «Zamora».
+- Trabajan con negocios de toda España por videollamada.
+- Tiene cuenta de GitHub. Buffer y Cloudflare: hay que crearlas.

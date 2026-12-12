@@ -2,6 +2,7 @@
 
 ## Datos de la página
 
+- **Página actual:** probablemente «Luminia» (misma foto de perfil que Instagram y TikTok). Confirmar la URL.
 - **Nombre de la página:** `Luminia · Diseño web a medida`
 - **Categorías:** Diseñador de sitios web; Servicio de diseño gráfico (opcional).
 - **Presentación** (92 caracteres):
@@ -24,8 +25,8 @@ Escríbenos por aquí o a info@luminiadesign.com. Respondemos en menos de 24 hor
 
 - **Sitio web:** `https://www.luminiadesign.com/?utm_source=facebook&utm_medium=social&utm_campaign=pagina`
 - **Email:** info@luminiadesign.com
-- **Ubicación:** Zamora, España. Mostrar la calle es opcional.
-- **Horario:** «Siempre abierto» no; mejor «Solo con cita» o lunes a viernes en horario laboral, según prefiera Luminia.
+- **Ubicación:** no se muestra dirección. Si Facebook obliga a indicar zona, solo «Zamora, España» y la opción de no mostrar dirección (negocio sin local para clientes).
+- **Horario:** sin horario o «Solo con cita» (trabajo en remoto).
 - **Botón de acción:** `Enviar mensaje` (los mensajes activan la respuesta automática y el aviso por Telegram).
 - **Foto de perfil:** `graficos/foto-perfil.png`
 - **Portada:** `graficos/portada-facebook.png` (1640 × 624; el contenido importante queda en la zona central que Facebook no recorta en el móvil).

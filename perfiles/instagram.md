@@ -2,6 +2,7 @@
 
 ## Datos del perfil
 
+- **Usuario:** @luminia_design
 - **Tipo de cuenta:** profesional, empresa.
 - **Categoría:** Diseñador de sitios web.
 - **Nombre** (aparece en las búsquedas): `Luminia · Diseño web a medida`
@@ -20,7 +21,7 @@ Escribe «WEB» y te contamos 👇
 ## Botones de contacto
 
 - **Email:** info@luminiadesign.com (obligatorio).
-- **Dirección:** opcional. Si se muestra, «Zamora, España» sin calle basta para generar confianza local.
+- **Dirección:** no se muestra (Luminia trabaja en remoto, sin atención presencial).
 - **WhatsApp Business:** opcional, solo si Luminia quiere atender por ahí.
 - Opción de acción: ninguna de pago. Sin Meta Verified.
 

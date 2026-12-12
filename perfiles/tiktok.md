@@ -2,6 +2,7 @@
 
 ## Datos del perfil
 
+- **Usuario:** @luminiadesign
 - **Tipo de cuenta:** cuenta de empresa (TikTok Business).
 - **Categoría:** Servicios profesionales (o la más cercana a diseño web que ofrezca la app).
 - **Nombre:** `Luminia · Diseño web`
