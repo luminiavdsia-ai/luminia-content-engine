@@ -30,6 +30,8 @@ Carga solo estas skills, en este orden, leyendo su `SKILL.md` (y las referencias
 
 Además, lee todas las skills que haya en `.claude/skills/propias/revisor-final/` (cada subcarpeta con su `SKILL.md`). Son de Luminia y mandan sobre las anteriores si se contradicen, salvo en las reglas de honestidad y licencias del prompt maestro.
 
+Las skills de terceros están en inglés y son genéricas. Si chocan con `luminia-marca`, `cta-luminia`, `copy-es` o con este prompt, mandan estas. Escribe siempre en español de España. No hagas preguntas: si una skill pide contexto, está en `.agents/product-marketing.md` y en el brief.
+
 No uses ninguna otra skill del repositorio.
 
 ## Normas comunes

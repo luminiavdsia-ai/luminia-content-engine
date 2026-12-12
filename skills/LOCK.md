@@ -13,6 +13,13 @@ Cada skill se leyó entera antes de activarla (SKILL.md, referencias y scripts).
 | remotion-captions | `.claude/skills/remotion-captions` | remotion-dev/skills | igual | 4.0.549 | igual | 2026-12-12 | Subtítulos palabra a palabra |
 | remotion-multimedia | `.claude/skills/remotion-multimedia` | remotion-dev/skills | igual | 4.0.549 | igual | 2026-12-12 | Audio y vídeo con Mediabunny |
 | remotion-elements | `.claude/skills/remotion-elements` | remotion-dev/skills | igual | 4.0.549 | igual | 2026-12-12 | Componentes reutilizables (títulos, fondos, estilos de subtítulos) |
+| viral-hooks | `.claude/skills/viral-hooks` | vyralcontent/content-skills | `349e495d97029a3e6303a7510e3f39c73f36d8fe` | 0.1.0 | MIT | 2026-12-12 | Ganchos en tres capas (visual, voz y texto) para `guionista`. **Modificada:** se quitó la sección que promociona Vyral |
+| viral-captions-and-ctas | `.claude/skills/viral-captions-and-ctas` | vyralcontent/content-skills | igual | 0.1.0 | MIT | 2026-12-12 | Pies, texto en pantalla, hashtags y llamadas sin cebos de interacción para `guionista`. **Modificada:** igual |
+| viral-short-form-ideas | `.claude/skills/viral-short-form-ideas` | vyralcontent/content-skills | igual | 0.1.0 | MIT | 2026-12-12 | Pilares, matrices de contenido y ángulos para `estratega`. **Modificada:** igual |
+| social | `.claude/skills/social` | coreyhaines31/marketingskills | `64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1` | 2.7.1 | MIT | 2026-12-12 | Estrategia orgánica por red (Instagram, TikTok y Facebook) para `estratega`. Lee `.agents/product-marketing.md` |
+| motion-design | `.claude/skills/motion-design` | LottieFiles/motion-design-skill | `d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb` | 1.0.0 | MIT | 2026-12-12 | Tiempos, curvas, coreografía y principios de Disney para `director-video`. **Modificada:** se quitó la derivación al servicio de exportación de LottieFiles |
+| web-design-guidelines | `.claude/skills/web-design-guidelines` | vercel-labs/agent-skills | `18e8440f8e9eebe072fe1617bf19af957e942a97` | 1.1.0 | Sin archivo de licencia (Vercel la publica para agentes) | 2026-12-12 | Reglas de interfaz (accesibilidad, foco, formularios, rendimiento) sobre el código de la web, para `critico-diseno`. Reglas incluidas en la skill, sin descargas |
+| accessibility-review | `.claude/skills/accessibility-review` | anthropics/knowledge-work-plugins (`design/skills`) | `ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25` | — | Apache-2.0 | 2026-12-12 | Auditoría WCAG 2.1 AA para `critico-diseno`. **Modificada:** se quitaron referencias a conectores que no existen aquí |
 
 ## Referencias (no son skills)
 

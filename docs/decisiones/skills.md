@@ -8,14 +8,23 @@ Claude Code admite un campo `skills:` en el frontmatter de los subagentes, que p
 
 | Agente | Modelo | Skills |
 | --- | --- | --- |
-| `estratega` | sonnet | luminia-marca, formatos-y-ganchos, cta-luminia |
+| `estratega` | sonnet | luminia-marca, formatos-y-ganchos, cta-luminia, social, viral-short-form-ideas |
 | `disenador-web` | opus | luminia-marca, registro-variedad, impeccable, design-taste-frontend, frontend-design, copy-es |
-| `critico-diseno` | opus | luminia-marca, impeccable |
-| `director-video` | sonnet | luminia-marca, sistema-movimiento-luminia, remotion-best-practices, remotion-create, remotion-captions, remotion-elements |
-| `guionista` | sonnet | luminia-marca, voz-elevenlabs, copy-es, cta-luminia |
+| `critico-diseno` | opus | luminia-marca, impeccable, web-design-guidelines, accessibility-review |
+| `director-video` | sonnet | luminia-marca, sistema-movimiento-luminia, remotion-best-practices, remotion-create, remotion-captions, remotion-elements, motion-design |
+| `guionista` | sonnet | luminia-marca, voz-elevenlabs, copy-es, cta-luminia, viral-hooks, viral-captions-and-ctas |
 | `revisor-final` | sonnet | checklist-publicacion |
 
 Se añadió `copy-es` al `disenador-web` (no estaba en el prompt) porque escribe todos los textos de las webs y deben seguir las mismas normas de español. `remotion-render` y `remotion-multimedia` no se asignan a ningún agente: los usan los scripts de render y audio, que se escriben con ellas en la fase 5.
+
+## Segunda búsqueda (12 de diciembre de 2026)
+
+A petición de Luminia se buscaron más skills de terceros para cada agente en skills.sh, GitHub y catálogos de skills. Se leyeron enteras y se adoptaron siete (ver `skills/LOCK.md`). Hallazgos que cambian el sistema:
+
+- **Cebos de interacción:** `viral-captions-and-ctas` documenta que pedir «comenta SÍ», «dale like» o varias acciones a la vez resta alcance. Se añadió esa regla a `cta-luminia`. La palabra clave por mensaje se mantiene porque la respuesta automática entrega lo prometido.
+- **Enviar a alguien** es la señal más fuerte en Instagram (según Mosseri, citado por la skill). Se probará en la fase 7 una variante «envíaselo a alguien con un negocio» en el pie, sin romper la regla de una sola petición en la voz.
+- Las skills de Vyral y LottieFiles incluían secciones para promocionar sus productos de pago; se eliminaron (licencia MIT) para que los agentes no las mencionen en el contenido.
+- Las skills de marketing de terceros piden contexto antes de trabajar; `.agents/product-marketing.md` y `.agents/brand.md` las remiten a la ficha de marca para que no pregunten.
 
 ## Descartadas
 
@@ -27,6 +36,10 @@ Se añadió `copy-es` al `disenador-web` (no estaba en el prompt) porque escribe
 | `remotion-license` | Puede abrir el pago de licencias; Luminia usa la licencia gratuita |
 | Fotos y búsqueda en Wikimedia de `design-taste-frontend` | El prompt exige imágenes de Pixabay o Pexels con licencia registrada |
 | `vercel-react-best-practices` | Las webs son HTML estático, no React |
+| `design-critique` (Anthropic) | Genérica; Impeccable `critique` ya cubre la crítica con rúbrica |
+| `copywriting`, `content-strategy` (marketingskills) | Orientadas a páginas de venta y blogs con SEO, no a vídeo corto |
+| `viral-instagram-reels`, `viral-tiktok-content` (Vyral) | Solapan con `social` y `viral-hooks`; se valorarán si los datos de la fase 7 lo piden |
+| `short-form-script` (pm-claude-skills), `ReelClaw` | La primera solapa con Vyral; la segunda está marcada como sospechosa en ClawHub |
 
 ## Candidatas a probar con un caso real
 
@@ -36,10 +49,11 @@ Se prueban en la fase 4 (webs) o 5 (vídeo) contra una versión sin la skill, y 
 | --- | --- | --- | --- |
 | hyperframes, hyperframes-cli, media-use | heygen-com/hyperframes | Motor alternativo de vídeo | 5 (comparativa) |
 | motion-doctrine, captions-overlay | heygen-com/hyperframes (`.claude/skills`) | Doctrina de movimiento y subtítulos superpuestos; útiles incluso con Remotion | 5 |
-| copywriting | coreyhaines31/marketingskills | Copy de conversión para guiones y pies | 5 |
+| design-motion-principles | kylezantos/design-motion-principles | Microinteracciones de las webs (técnicas de Emil Kowalski y otros) para `disenador-web` | 4 |
 | top-design | catálogo de skills.sh | Diseño web de gama alta | 4 |
 
 ## Fuentes
 
 - [Subagentes de Claude Code](https://code.claude.com/docs/en/subagents.md) · [Informe sobre la precarga de skills](https://claudeissues.com/issue/67251-bug-agent-skills-frontmatter-field-does-not-inject-skill-content-at-startup)
+- [Vyral content-skills](https://github.com/vyralcontent/content-skills) · [marketingskills](https://github.com/coreyhaines31/marketingskills) · [LottieFiles motion-design](https://github.com/lottiefiles/motion-design-skill) · [Vercel agent-skills](https://github.com/vercel-labs/agent-skills) · [Anthropic knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
 - [skills.sh](https://www.skills.sh/101-skills/skills) · [Lista de skills de agentes](https://raw.githubusercontent.com/heilcheng/awesome-agent-skills/main/README.md)

@@ -17,7 +17,8 @@ Todos los vídeos terminan invitando a visitar la web de Luminia y a trabajar ju
    - Instagram y TikTok: los enlaces del pie no son clicables. Di «escríbenos WEB» o «enlace en el perfil». En TikTok no hay enlace en el perfil hasta los 1.000 seguidores: usa siempre «escríbenos WEB» y la URL en pantalla.
    - Facebook: pon la URL clicable en el pie: `https://www.luminiadesign.com/?utm_source=facebook&utm_medium=social&utm_campaign=video&utm_content=<id-video>`.
 6. **Precio** «desde 600 € + IVA» en uno de cada tres vídeos.
-7. **Rotación:** no repitas la misma variante en 3 días seguidos. Registra el `id` de la variante en el plan para medir su rendimiento.
+7. **Nada de cebos de interacción:** «comenta SÍ», «dale like», «sígueme para más», «etiqueta a un amigo» o pedir varias cosas a la vez restan alcance en Instagram y TikTok. Una sola petición por vídeo. Lo que promete la palabra «WEB» lo entrega la respuesta automática, sin trampas.
+8. **Rotación:** no repitas la misma variante en 3 días seguidos. Registra el `id` de la variante en el plan para medir su rendimiento.
 
 ## Banco de variantes (voz · pantalla)
 
