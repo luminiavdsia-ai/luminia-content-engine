@@ -11,7 +11,8 @@
 Estudio de diseño web en Zamora. Webs a medida, rápidas y con movimiento, desde 600 € + IVA.
 ```
 
-- **Descripción larga** (sección Información):
+- **Presentación actual (se mantiene):** «Diseño de páginas web a medida, sin plantillas. Desde 600 € + IVA.»
+- **Descripción larga** (sección Información, publicada por API el 12 de diciembre de 2026):
 
 ```text
 Somos Luminia, un estudio de diseño y desarrollo web en Zamora. Creamos webs a medida, rápidas y con movimiento, que convierten visitas en clientes. Nada de plantillas: cada web se diseña desde cero para tu marca y tu sector.

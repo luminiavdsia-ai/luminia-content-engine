@@ -46,3 +46,10 @@ Meta ya no deja configurar «Instagram API with Instagram Login» en apps nuevas
 - Con acceso estándar basta para cuentas con rol en la app (Luminia como Instagram Tester).
 
 Fuente: https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-instagram-login/migration-guide
+
+## Perfiles y respuestas automáticas (12 de diciembre de 2026)
+
+- Biografía de Instagram publicada (sin ubicación, como pidió Luminia). El enlace solo se edita desde el móvil; se mantiene luminiadesign.com.
+- Facebook: descripción larga publicada por API; la presentación corta ya incluía el precio y se mantiene.
+- Imágenes de perfil: no se cambian; Luminia ya usa el mismo logotipo en las tres redes. Los gráficos de `perfiles/graficos/` quedan como opción.
+- **Respuestas automáticas de Meta Business Suite: bloqueadas por un error del servidor de Meta** (`biz_inbox_automation_rule_mutation` → `field_exception`, código 1675030), incluso con el texto de ejemplo y solo con Instagram. Reintentar más tarde o desde la app móvil de Meta Business Suite. Alternativa: que el Worker responda por API, pero con acceso estándar solo puede escribir a cuentas con rol en la app; para clientes reales haría falta acceso avanzado (revisión de Meta).

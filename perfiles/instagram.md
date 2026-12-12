@@ -6,10 +6,10 @@
 - **Tipo de cuenta:** profesional, empresa.
 - **Categoría:** Diseñador de sitios web.
 - **Nombre** (aparece en las búsquedas): `Luminia · Diseño web a medida`
-- **Biografía** (148 de 150 caracteres):
+- **Biografía** (148 de 150 caracteres, publicada el 12 de diciembre de 2026):
 
 ```text
-Diseño web a medida · Zamora, España
+Diseño web a medida para tu negocio
 Webs que convierten visitas en clientes
 Desde 600 € + IVA · Llamada gratis 30 min
 Escribe «WEB» y te contamos 👇
