@@ -1,0 +1,84 @@
+{
+  "descripcion": "Conceptos de demostración de luminiadesign.com. Ninguna web de los vídeos puede coincidir en 3 o más ejes de huella con ellos. Observados el 2026-12-12.",
+  "ejes": {
+    "sector": "sector del negocio ficticio",
+    "estructura": "editorial | pantalla-partida | bento | foto-a-sangre | tipografica | rejilla-asimetrica | tarjetas | otra",
+    "paleta": "familia de color dominante + modo (claro | oscuro)",
+    "tipografias": "pareja titulos/texto",
+    "imagen": "foto | ilustracion | 3d | textura | degradado | ninguna",
+    "hero": "forma del hero",
+    "movimiento": "baja | media | alta"
+  },
+  "conceptos": [
+    {
+      "id": "brasa",
+      "nombre": "Brasa",
+      "dominio": "brasabilbao.es",
+      "sector": "restauracion-asador",
+      "ciudad": "Bilbao",
+      "funcion": "reservas online y carta digital",
+      "estructura": "tipografica",
+      "paleta": { "familia": "brasa-naranja-marron", "modo": "oscuro", "colores": ["#1E0D07", "#4A1906", "#FFB067", "#F6E7D8"] },
+      "tipografias": { "titulos": "Big Shoulders", "texto": "Host Grotesk" },
+      "imagen": "degradado",
+      "hero": "nombre gigante condensado sobre resplandor de fuego, con horario y carta en lista",
+      "movimiento": "media"
+    },
+    {
+      "id": "olea",
+      "nombre": "Olea",
+      "dominio": "olea.es",
+      "sector": "alimentacion-aceite-tienda",
+      "ciudad": "Jaén",
+      "funcion": "tienda online y suscripciones",
+      "estructura": "pantalla-partida",
+      "paleta": { "familia": "verde-oliva-crema", "modo": "claro", "colores": ["#ECEFE1", "#1F2A12", "#43522F"] },
+      "tipografias": { "titulos": "Young Serif", "texto": "Host Grotesk" },
+      "imagen": "ilustracion",
+      "hero": "titular serif con producto destacado, precio y botón de cesta",
+      "movimiento": "baja"
+    },
+    {
+      "id": "vertice",
+      "nombre": "Vértice Arquitectura",
+      "dominio": "verticearquitectura.es",
+      "sector": "arquitectura",
+      "ciudad": "Madrid",
+      "funcion": "portfolio y animación 3D",
+      "estructura": "editorial",
+      "paleta": { "familia": "gris-piedra-monocromo", "modo": "claro", "colores": ["#D8D8D2", "#121212", "#3D3D3A"] },
+      "tipografias": { "titulos": "Host Grotesk", "texto": "Host Grotesk" },
+      "imagen": "3d",
+      "hero": "frase tipo plano con proyecto destacado y etiquetas de servicio",
+      "movimiento": "alta"
+    },
+    {
+      "id": "marea",
+      "nombre": "Marea",
+      "dominio": "mareasurf.es",
+      "sector": "turismo-activo-surf",
+      "ciudad": "Somo (Cantabria)",
+      "funcion": "reservas y parte de olas",
+      "estructura": "foto-a-sangre",
+      "paleta": { "familia": "atardecer-melocoton-petroleo", "modo": "claro", "colores": ["#FFE5CB", "#FFC6A2", "#FF9B7B", "#0A2F38"] },
+      "tipografias": { "titulos": "Cabinet Grotesk", "texto": "Host Grotesk" },
+      "imagen": "degradado",
+      "hero": "cielo de atardecer con sol, nombre grande y widget de olas y agua",
+      "movimiento": "media"
+    },
+    {
+      "id": "alba",
+      "nombre": "Alba",
+      "dominio": "clinicaalba.es",
+      "sector": "salud-fisioterapia",
+      "ciudad": "Valencia",
+      "funcion": "cita online",
+      "estructura": "tarjetas",
+      "paleta": { "familia": "menta-azul-claro", "modo": "claro", "colores": ["#E9EDF4", "#8FE3C0", "#060E22"] },
+      "tipografias": { "titulos": "Cabinet Grotesk", "texto": "Host Grotesk" },
+      "imagen": "ninguna",
+      "hero": "titular de beneficio con selector de día y hora para pedir cita",
+      "movimiento": "media"
+    }
+  ]
+}
