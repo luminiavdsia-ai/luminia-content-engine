@@ -35,7 +35,7 @@ export const GRAPH = 'v26.0';
 export async function json(url, init) {
   const r = await fetch(url, init);
   const d = await r.json().catch(() => ({}));
-  if (!r.ok || d.error || d.ok === false || d.errors) {
+  if (!r.ok || d.error || d.ok === false || d.errors?.length) {
     const msg = d.error?.message ?? d.description ?? d.errors?.[0]?.message ?? `HTTP ${r.status}`;
     throw new Error(msg);
   }

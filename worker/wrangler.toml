@@ -14,7 +14,7 @@ crons = ["*/5 * * * *"]
 # El id lo rellena scripts/crear-kv.sh al crear el espacio de nombres.
 [[kv_namespaces]]
 binding = "ESTADO"
-id = "PENDIENTE_CREAR_KV"
+id = "a896d7e63afc4fea8902a853e6256f88"
 
 [vars]
 GRAPH_VERSION = "v26.0"
