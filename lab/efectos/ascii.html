@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animación ASCII</title>
+<style>html,body{margin:0;height:100%;background:#050505;overflow:hidden}canvas{display:block}
+.et{position:fixed;left:24px;bottom:22px;color:#d8ffe6;font:13px system-ui,sans-serif;opacity:.7}</style>
+</head><body><canvas id="c"></canvas><div class="et">Animación ASCII · la foto se vuelve texto vivo y se revela con un barrido</div>
+<script type="module">
+import { reloj, cargarImagen } from './comun.js';
+const t = reloj();
+const img = await cargarImagen('img/pixabay-3112405.jpg');
+const cv = document.getElementById('c'), x = cv.getContext('2d');
+const dpr = Math.min(devicePixelRatio, 2);
+const fuente = document.createElement('canvas'), fx = fuente.getContext('2d', { willReadFrequently: true });
+const rampa = ' .,:;-=+*cxoO#%@';
+let W, H, cols, filas, cw, ch;
+function ajustar() {
+  W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + 'px'; cv.style.height = H + 'px';
+  ch = Math.max(10, Math.round(H / 58)); cw = ch * 0.6; cols = Math.ceil(W / cw); filas = Math.ceil(H / ch);
+  fuente.width = cols; fuente.height = filas;
+}
+ajustar(); addEventListener('resize', ajustar);
+function dibujarFuente(s, ctx, w, h) {
+  const z = 1.12 + Math.sin(s * 0.25) * 0.08, ri = img.width / img.height, rs = w / h;
+  let dw = rs > ri ? w : h * ri, dh = rs > ri ? w / ri : h; dw *= z; dh *= z;
+  ctx.drawImage(img, (w - dw) / 2 + Math.sin(s * 0.2) * w * 0.03, (h - dh) / 2, dw, dh);
+}
+const ciclo = 8;
+function frame() {
+  const s = t(), k = s % ciclo;
+  dibujarFuente(s, fx, cols, filas);
+  const d = fx.getImageData(0, 0, cols, filas).data;
+  // Barrido de revelado: de 4,5 s a 6,5 s se descubre la foto real; después vuelve el ASCII
+  const rev = k < 4.5 ? 0 : k < 5.7 ? (k - 4.5) / 1.2 : k < 6.6 ? 1 : k < 7.6 ? 1 - (k - 6.6) : 0;
+  x.setTransform(1, 0, 0, 1, 0, 0); x.fillStyle = '#050505'; x.fillRect(0, 0, cv.width, cv.height);
+  x.save(); x.scale(dpr, dpr);
+  if (rev > 0) { x.save(); x.beginPath(); x.rect(0, 0, W * rev, H); x.clip(); dibujarFuente(s, x, W, H); x.restore(); }
+  x.font = `600 ${ch}px ui-monospace, Menlo, monospace`; x.textBaseline = 'top';
+  const ola = (s * 0.6) % 1.6 - 0.3;
+  for (let j = 0; j < filas; j++) for (let i = 0; i < cols; i++) {
+    const px = i * cw; if (px < W * rev - cw) continue;
+    const o = (j * cols + i) * 4, r = d[o], g = d[o + 1], b = d[o + 2];
+    let l = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+    const dist = Math.abs(i / cols - ola); l = Math.min(1, l + Math.max(0, 0.18 - dist) * 2.5);
+    const ch2 = rampa[Math.min(rampa.length - 1, Math.floor(l * rampa.length))];
+    if (ch2 === ' ') continue;
+    const verde = Math.max(0, 0.18 - dist) * 5;
+    x.fillStyle = `rgb(${Math.round(r * (1 - verde * .5) + 80 * verde)},${Math.round(g + 120 * verde)},${Math.round(b * (1 - verde * .5) + 90 * verde)})`;
+    x.fillText(ch2, px, j * ch);
+  }
+  if (rev > 0 && rev < 1) { x.fillStyle = 'rgba(200,255,220,.9)'; x.fillRect(W * rev - 1, 0, 2, H); }
+  x.restore(); requestAnimationFrame(frame);
+}
+frame();
+</script></body></html>

@@ -21,6 +21,11 @@ Cada skill se leyó entera antes de activarla (SKILL.md, referencias y scripts).
 | web-design-guidelines | `.claude/skills/web-design-guidelines` | vercel-labs/agent-skills | `18e8440f8e9eebe072fe1617bf19af957e942a97` | 1.1.0 | Sin archivo de licencia (Vercel la publica para agentes) | 2026-12-12 | Reglas de interfaz (accesibilidad, foco, formularios, rendimiento) sobre el código de la web, para `critico-diseno`. Reglas incluidas en la skill, sin descargas |
 | accessibility-review | `.claude/skills/accessibility-review` | anthropics/knowledge-work-plugins (`design/skills`) | `ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25` | — | Apache-2.0 | 2026-12-12 | Auditoría WCAG 2.1 AA para `critico-diseno`. **Modificada:** se quitaron referencias a conectores que no existen aquí |
 
+| ui-ux-pro-max | `.claude/skills/ui-ux-pro-max` | nextlevelbuilder/ui-ux-pro-max-skill | `a1f412b42178` | — | MIT | 2026-12-12 | Base de estilos, 194 paletas por tipo de negocio, 74 parejas tipográficas y presets de GSAP para variar cada web (`disenador-web`, según el caso). Scripts de búsqueda en Python sin red; se quitaron sus pruebas |
+| unslop | `.claude/skills/unslop` | heydamir/unslop | `896748a3220f` | — | CC-BY-4.0 (se mantiene el crédito a Damir Sokolovsky) | 2026-12-12 | Pasada final contra el aspecto de web hecha con IA (`disenador-web`) y auditoría (`critico-diseno`). Su script `snapshot.mjs` solo usa Playwright en local |
+| humanizer | `.claude/skills/humanizer` | blader/humanizer | `a32f24407364` | 4.0.0 | MIT | 2026-12-12 | Quitar rastros de texto escrito por IA en guiones y pies (`guionista`). Se quitaron archivos de otros agentes (OpenAI, paquete) |
+| copywriting | `.claude/skills/copywriting` | coreyhaines31/marketingskills | `64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1` | — | MIT | 2026-12-12 | Titulares y textos de venta de las webs ficticias (`disenador-web`, según el caso) |
+
 ## Referencias (no son skills)
 
 | Recurso | Carpeta | Repositorio | Commit | Licencia | Uso |
@@ -32,6 +37,8 @@ Cada skill se leyó entera antes de activarla (SKILL.md, referencias y scripts).
 | Skill | Repositorio | Commit revisado | Cuándo |
 | --- | --- | --- | --- |
 | hyperframes (+ hyperframes-cli, media-use) | heygen-com/hyperframes | `529233546147571119dc28a5a8d733bc97ec0278` | Se instala solo si HyperFrames gana la comparativa de la fase 5 |
+| brag (+ brag-slim) | latent-spaces/brag | `06379432a924` | Convierte una web en un vídeo de lanzamiento con HyperFrames: es casi nuestro caso de uso. Se prueba en la comparativa de la fase 5 |
+| diagram-design | cathrynlavery/diagram-design | `bf8074d0449c` | Diagramas editoriales para escenas del formato «el detalle que vende» (por ejemplo, el proceso en 5 pasos). Fase 5 si hace falta |
 
 ## Notas de seguridad de la revisión
 

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galería en espiral</title>
+<style>
+html,body{margin:0;height:100%;background:#efeae1;overflow:hidden;font-family:Georgia,serif}
+.escena{position:fixed;inset:0;perspective:1600px;perspective-origin:50% 45%}
+.helice{position:absolute;left:50%;top:50%;transform-style:preserve-3d}
+.f{position:absolute;width:250px;height:320px;margin:-160px 0 0 -125px;border-radius:6px;overflow:hidden;backface-visibility:hidden;box-shadow:0 30px 60px -20px rgba(40,30,20,.45)}
+.f img{width:100%;height:100%;object-fit:cover;display:block}
+.t{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;color:#1d1a16;pointer-events:none;z-index:5}
+.t h1{margin:0;font:400 clamp(48px,9vw,150px)/.85 Georgia,serif;letter-spacing:-.04em}
+.t p{margin:18px 0 0;font:500 14px/1.4 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#6d6457}
+.et{position:fixed;left:24px;bottom:22px;color:#1d1a16;font:13px system-ui,sans-serif;opacity:.6}
+</style></head><body>
+<div class="escena"><div class="helice" id="h"></div></div>
+<div class="t"><h1>Estudio<br>Alba</h1><p>Interiorismo · Valencia</p></div>
+<div class="et">Galería en espiral · 3D con CSS, gira sola y con la rueda del ratón</div>
+<script type="module">
+import { reloj } from './comun.js';
+const t = reloj();
+const fotos = ['283448', '3112405', '1171462', '2181960', '5433432', '2181994', '7427386', '5426581', '6218882', '9450866', '9491336', '3547078'].map((id) => `img/pixabay-${id}.jpg`);
+const N = 36, R = 540, paso = 360 / 10, alturaPaso = 44;
+const h = document.getElementById('h'), cartas = [];
+for (let i = 0; i < N; i++) { const d = document.createElement('div'); d.className = 'f'; d.innerHTML = `<img src="${fotos[i % fotos.length]}" alt="">`; h.appendChild(d); cartas.push(d); }
+let extra = 0, vel = 0;
+addEventListener('wheel', (e) => { vel += e.deltaY * 0.02; }, { passive: true });
+function frame() {
+  const s = t(); extra += vel; vel *= 0.92;
+  const giro = s * 14 + extra * 6;
+  const desplaza = ((s * 14 + extra * 6) / paso) * alturaPaso;
+  cartas.forEach((c, i) => {
+    const ang = i * paso - giro;
+    const y = i * alturaPaso - desplaza % (N * alturaPaso) - N * alturaPaso / 2;
+    const yy = ((y % (N * alturaPaso)) + N * alturaPaso * 1.5) % (N * alturaPaso) - N * alturaPaso / 2;
+    const frente = Math.cos(ang * Math.PI / 180);
+    c.style.transform = `rotateY(${ang}deg) translateZ(${R}px) translateY(${yy}px) rotateY(0deg)`;
+    c.style.opacity = (0.15 + 0.85 * Math.max(0, frente)).toFixed(3);
+    c.style.filter = `blur(${(Math.max(0, 1 - frente) * 2.5).toFixed(2)}px) saturate(${(0.6 + 0.4 * Math.max(0, frente)).toFixed(2)})`;
+  });
+  h.style.transform = `rotateX(-8deg) rotateZ(${Math.sin(s * 0.3) * 2}deg)`;
+  requestAnimationFrame(frame);
+}
+frame();
+</script></body></html>

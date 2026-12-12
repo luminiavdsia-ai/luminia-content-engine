@@ -8,7 +8,7 @@ const base = {
   id: 'prueba', sector: 'taller-mecanico', estructura: 'bento',
   paleta: { familia: 'amarillo-grafito', modo: 'oscuro' },
   tipografias: { titulos: 'Space Grotesk', texto: 'Inter' },
-  imagen: 'foto', hero: 'foto del taller a sangre con titular', movimiento: 'baja',
+  imagen: 'foto', hero: 'foto del taller a sangre con titular', movimiento: 'baja', efecto: 'vista-explotada',
 };
 
 test('una huella distinta pasa', () => {
@@ -16,7 +16,7 @@ test('una huella distinta pasa', () => {
 });
 
 test('rechaza una huella que repite 3 ejes con una web reciente', () => {
-  const reciente = { ...base, id: 'w1', sector: 'peluqueria', paleta: { familia: 'rosa', modo: 'claro' }, tipografias: { titulos: 'A', texto: 'B' }, hero: 'titular gigante' };
+  const reciente = { ...base, id: 'w1', sector: 'peluqueria', paleta: { familia: 'rosa', modo: 'claro' }, tipografias: { titulos: 'A', texto: 'B' }, hero: 'titular gigante', efecto: 'ascii' };
   const r = comprobar(base, [reciente], conceptos);
   assert.equal(r.ok, false);
   assert.deepEqual(r.choques[0].ejes, ['estructura', 'imagen', 'movimiento']);
@@ -31,7 +31,7 @@ test('rechaza una huella parecida a un concepto de Luminia', () => {
 
 test('solo mira las 30 últimas', () => {
   const vieja = { ...base, id: 'vieja' };
-  const relleno = Array.from({ length: 30 }, (_, i) => ({ id: `r${i}`, sector: `s${i}`, estructura: 'otra', paleta: { familia: `p${i}`, modo: 'claro' }, tipografias: { titulos: `t${i}`, texto: 'x' }, imagen: 'ninguna', hero: 'collage', movimiento: 'alta' }));
+  const relleno = Array.from({ length: 30 }, (_, i) => ({ id: `r${i}`, sector: `s${i}`, estructura: 'otra', paleta: { familia: `p${i}`, modo: 'claro' }, tipografias: { titulos: `t${i}`, texto: 'x' }, imagen: 'ninguna', hero: 'collage', movimiento: 'alta', efecto: `e${i}` }));
   assert.equal(comprobar(base, [vieja, ...relleno], conceptos).ok, true);
 });
 
@@ -43,4 +43,11 @@ test('la forma del hero se compara por palabras clave', () => {
 test('valida huellas incompletas', () => {
   assert.ok(validarHuella({ id: 'a' }).length > 0);
   assert.deepEqual(validarHuella(base), []);
+});
+
+test('rechaza repetir el efecto protagonista en las 5 últimas webs', () => {
+  const otra = { id: 'w9', sector: 'bodega', estructura: 'editorial', paleta: { familia: 'granate', modo: 'oscuro' }, tipografias: { titulos: 'X', texto: 'Y' }, imagen: 'ilustracion', hero: 'collage', movimiento: 'alta', efecto: 'vista-explotada' };
+  const r = comprobar(base, [otra], conceptos);
+  assert.equal(r.ok, false);
+  assert.match(r.choques[0].ejes[0], /efecto/);
 });

@@ -9,6 +9,7 @@ skills:
   - impeccable
   - web-design-guidelines
   - accessibility-review
+  - unslop
 ---
 
 Eres el crítico de diseño. Eres exigente y concreto: tu trabajo es que solo salgan webs que un dueño de negocio querría para el suyo.
@@ -36,6 +37,7 @@ Carga solo estas skills, en este orden, leyendo su `SKILL.md` (y las referencias
 2. `impeccable`: `.claude/skills/impeccable/SKILL.md`
 3. `web-design-guidelines`: `.claude/skills/web-design-guidelines/SKILL.md`
 4. `accessibility-review`: `.claude/skills/accessibility-review/SKILL.md`
+5. `unslop`: `.claude/skills/unslop/SKILL.md`
 
 Además, lee todas las skills que haya en `.claude/skills/propias/critico-diseno/` (cada subcarpeta con su `SKILL.md`). Son de Luminia y mandan sobre las anteriores si se contradicen, salvo en las reglas de honestidad y licencias del prompt maestro.
 

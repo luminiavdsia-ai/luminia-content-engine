@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Distorsión líquida</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:system-ui,sans-serif}canvas{display:block}
+.h{position:fixed;left:6vw;bottom:10vh;color:#fff;mix-blend-mode:difference;font:600 clamp(40px,8vw,120px)/.9 Georgia,serif;letter-spacing:-.03em}
+.et{position:fixed;left:24px;bottom:22px;color:#fff;font-size:13px;opacity:.7}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head><body><div class="h" id="h">Interiores<br>con calma</div><div class="et">Distorsión líquida · transición por ruido con aberración cromática y onda al pasar el ratón</div>
+<script type="module">
+import * as THREE from 'three';
+import { reloj } from './comun.js';
+const t = reloj();
+const fotos = ['img/pixabay-283448.jpg', 'img/pixabay-3112405.jpg', 'img/pixabay-1171462.jpg', 'img/pixabay-2181960.jpg'];
+const titulos = ['Interiores<br>con calma', 'Luz que<br>se queda', 'Espacios<br>que respiran', 'Hecho<br>a medida'];
+const loader = new THREE.TextureLoader();
+const tex = await Promise.all(fotos.map((f) => loader.loadAsync(f)));
+tex.forEach((x) => { x.colorSpace = THREE.SRGBColorSpace; x.minFilter = THREE.LinearFilter; });
+const renderer = new THREE.WebGLRenderer({ preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(), camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+const u = { t0: { value: tex[0] }, t1: { value: tex[1] }, uP: { value: 0 }, uT: { value: 0 }, uRes: { value: new THREE.Vector2(innerWidth, innerHeight) },
+  uI0: { value: new THREE.Vector2(1, 1) }, uI1: { value: new THREE.Vector2(1, 1) }, uM: { value: new THREE.Vector2(.5, .5) }, uMS: { value: 0 } };
+const tam = (x) => new THREE.Vector2(x.image.width, x.image.height);
+const mat = new THREE.ShaderMaterial({ uniforms: u,
+  vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy,0.,1.); }`,
+  fragmentShader: `
+    precision highp float; varying vec2 vUv;
+    uniform sampler2D t0, t1; uniform float uP, uT, uMS; uniform vec2 uRes, uI0, uI1, uM;
+    vec2 cover(vec2 uv, vec2 img){ float rs = uRes.x/uRes.y, ri = img.x/img.y;
+      vec2 s = rs > ri ? vec2(1., ri/rs) : vec2(rs/ri, 1.); return (uv-.5)*s+.5; }
+    float h(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
+    float noise(vec2 p){ vec2 i=floor(p), f=fract(p); vec2 w=f*f*(3.-2.*f);
+      return mix(mix(h(i),h(i+vec2(1,0)),w.x), mix(h(i+vec2(0,1)),h(i+vec2(1,1)),w.x), w.y); }
+    float fbm(vec2 p){ float v=0., a=.5; for(int i=0;i<5;i++){ v+=a*noise(p); p*=2.03; a*=.5; } return v; }
+    void main(){
+      vec2 uv = vUv;
+      vec2 asp = vec2(uRes.x/uRes.y, 1.);
+      float dm = distance(uv*asp, uM*asp);
+      uv += normalize(uv-uM+1e-4) * sin(dm*38. - uT*6.) * 0.012 * exp(-dm*5.) * uMS;
+      float n = fbm(uv*vec2(2.4,3.2) + vec2(uT*.05, -uT*.03));
+      float edge = smoothstep(0., 1., uP*1.6 - n*0.6 - (1.-uv.y)*0.2);
+      vec2 off = vec2(n-.5, fbm(uv*3.1+7.)-.5) * 0.2;
+      float w = edge*(1.-edge)*4.;
+      vec2 ua = cover(uv + off*edge*0.6, uI0), ub = cover(uv - off*(1.-edge)*0.6, uI1);
+      float ab = 0.0035*w;
+      vec3 a = vec3(texture2D(t0, ua+vec2(ab,0)).r, texture2D(t0, ua).g, texture2D(t0, ua-vec2(ab,0)).b);
+      vec3 b = vec3(texture2D(t1, ub+vec2(ab,0)).r, texture2D(t1, ub).g, texture2D(t1, ub-vec2(ab,0)).b);
+      vec3 col = mix(a, b, edge) + w*0.025;
+      gl_FragColor = vec4(col, 1.);
+    }` });
+scene.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), mat));
+let mx = .5, my = .5, ms = 0;
+addEventListener('pointermove', (e) => { mx = e.clientX / innerWidth; my = 1 - e.clientY / innerHeight; ms = 1; });
+addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); u.uRes.value.set(innerWidth, innerHeight); });
+const dur = 4.5, h = document.getElementById('h');
+let ultimo = -1;
+function frame() {
+  const s = t(), i = Math.floor(s / dur) % fotos.length, k = (s % dur) / dur;
+  u.t0.value = tex[i]; u.t1.value = tex[(i + 1) % fotos.length]; u.uI0.value = tam(tex[i]); u.uI1.value = tam(tex[(i + 1) % fotos.length]);
+  const p = Math.min(1, Math.max(0, (k - 0.55) / 0.45)); u.uP.value = p * p * (3 - 2 * p); u.uT.value = s;
+  u.uM.value.lerp(new THREE.Vector2(mx, my), 0.08); ms *= 0.97; u.uMS.value = ms;
+  const ti = p > .5 ? (i + 1) % fotos.length : i; if (ti !== ultimo) { h.innerHTML = titulos[ti]; ultimo = ti; }
+  renderer.render(scene, camera); requestAnimationFrame(frame);
+}
+frame();
+</script></body></html>

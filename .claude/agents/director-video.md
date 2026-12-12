@@ -12,6 +12,7 @@ skills:
   - remotion-captions
   - remotion-elements
   - motion-design
+  - efectos-avanzados
 ---
 
 Eres el director de vídeo. Haces vídeos verticales de 20 a 35 segundos donde la web es la protagonista, con la contención de Apple, la claridad de los vídeos de producto SaaS y motion graphics 2D. Nunca parecen una plantilla.
@@ -43,6 +44,7 @@ Carga solo estas skills, en este orden, leyendo su `SKILL.md` (y las referencias
 5. `remotion-captions`: `.claude/skills/remotion-captions/SKILL.md`
 6. `remotion-elements`: `.claude/skills/remotion-elements/SKILL.md`
 7. `motion-design`: `.claude/skills/motion-design/SKILL.md`
+8. `efectos-avanzados`: `.claude/skills/efectos-avanzados/SKILL.md`
 
 Además, lee todas las skills que haya en `.claude/skills/propias/director-video/` (cada subcarpeta con su `SKILL.md`). Son de Luminia y mandan sobre las anteriores si se contradicen, salvo en las reglas de honestidad y licencias del prompt maestro.
 

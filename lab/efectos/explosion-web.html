@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vista explotada de una web</title>
+<style>
+html,body{margin:0;height:100%;background:radial-gradient(120% 90% at 50% 40%,#1b2433 0%,#0b0f16 70%);overflow:hidden;font-family:system-ui,sans-serif}
+.escena{position:fixed;inset:0;perspective:2200px;perspective-origin:50% 40%}
+.pila{position:absolute;left:50%;top:50%;width:880px;height:560px;margin:-280px 0 0 -440px;transform-style:preserve-3d}
+.capa{position:absolute;left:0;top:0;width:100%;height:100%;transform-style:preserve-3d;border-radius:14px}
+.capa .tag{position:absolute;left:-190px;top:20px;width:160px;text-align:right;color:#cfe3ff;font:600 13px/1.3 system-ui;letter-spacing:.06em;text-transform:uppercase;opacity:0}
+.capa .tag::after{content:"";position:absolute;right:-26px;top:8px;width:18px;height:1px;background:#cfe3ff}
+.fondo{background:#f4efe6;box-shadow:0 60px 120px -30px rgba(0,0,0,.6)}
+.foto{left:420px;top:70px;width:410px;height:420px;border-radius:12px;overflow:hidden}
+.foto img{width:100%;height:100%;object-fit:cover}
+.texto{left:52px;top:120px;width:360px;height:260px}
+.texto h2{margin:0;font:400 64px/.95 Georgia,serif;letter-spacing:-.03em;color:#1f1b16}
+.texto p{margin:22px 0 0;font:15px/1.55 system-ui;color:#5d554a;max-width:300px}
+.nav{top:0;height:58px;width:100%;box-sizing:border-box;display:flex;align-items:center;gap:26px;padding:0 40px;font:600 13px system-ui;color:#1f1b16}
+.nav b{font:700 18px Georgia,serif;margin-right:auto}
+.cta{left:52px;top:430px;width:200px;height:54px;border-radius:999px;background:#1f1b16;color:#f4efe6;display:grid;place-items:center;font:600 14px system-ui;box-shadow:0 18px 30px -12px rgba(0,0,0,.45)}
+.tarjetas{left:52px;top:500px;width:360px;height:40px;display:flex;gap:10px}
+.tarjetas span{flex:1;border-radius:10px;background:#e7dfd2;font:600 11px/40px system-ui;text-align:center;color:#6d6457}
+.plano{position:absolute;left:-14px;top:-14px;right:-14px;bottom:-14px;border:1px solid rgba(207,227,255,.45);border-radius:16px;background:rgba(160,190,255,.06);opacity:0;pointer-events:none}
+.et{position:fixed;left:24px;bottom:22px;color:#cfe3ff;font-size:13px;opacity:.7}
+</style>
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+</head><body>
+<div class="escena"><div class="pila" id="pila">
+  <div class="capa fondo"><div class="tag">Base y color</div></div>
+  <div class="capa foto"><i class="plano"></i><img src="img/pixabay-1171462.jpg" alt=""><div class="tag">Imagen</div></div>
+  <div class="capa texto"><i class="plano"></i><h2>Casas con<br>luz propia</h2><p>Reformas integrales en Sevilla. Proyecto, obra y llaves en mano.</p><div class="tag">Tipografía</div></div>
+  <div class="capa tarjetas"><i class="plano"></i><span>Cocinas</span><span>Baños</span><span>Integrales</span><div class="tag">Componentes</div></div>
+  <div class="capa cta"><i class="plano"></i>Pide tu visita<div class="tag">Llamada a la acción</div></div>
+  <div class="capa nav"><i class="plano"></i><b>Casa Norte</b><span>Proyectos</span><span>Estudio</span><span>Contacto</span><div class="tag">Navegación</div></div>
+</div></div>
+<div class="et">Vista explotada · la web se separa en sus capas de diseño y vuelve a montarse</div>
+<script type="module">
+import { reloj } from './comun.js';
+const t = reloj();
+const pila = document.getElementById('pila');
+const escala = Math.min(1, (innerWidth * 0.86) / 880, (innerHeight * 0.8) / 560);
+gsap.set(pila, { scale: escala });
+const capas0 = null, capas = [...pila.children], tags = capas.map((c) => c.querySelector('.tag'));
+const planos = [...document.querySelectorAll('.plano')];
+const tl = gsap.timeline({ paused: true });
+tl.to(pila, { rotateX: 58, rotateZ: -32, scale: escala * 0.82, y: 40, duration: 1.4, ease: 'expo.inOut' }, 0.4)
+  .to(capas, { z: (i) => i * 110, duration: 1.4, ease: 'expo.inOut', stagger: 0.06 }, 0.6)
+  .to(planos, { opacity: 1, duration: 0.6, stagger: 0.06 }, 1.2)
+  .to(['.texto h2', '.texto p', '.nav'], { color: '#eef3ff', duration: 0.6 }, 1.2)
+  .to(tags, { opacity: 1, x: 0, duration: 0.5, stagger: 0.08, ease: 'power2.out' }, 1.8)
+  .to({}, { duration: 1.6 })
+  .to(pila, { rotateZ: -12, rotateX: 50, duration: 1.4, ease: 'sine.inOut' }, 2.6)
+  .to(tags, { opacity: 0, duration: 0.3 }, 4.4)
+  .to(planos, { opacity: 0, duration: 0.5 }, 4.6)
+  .to('.texto h2', { color: '#1f1b16', duration: 0.6 }, 4.8)
+  .to('.texto p', { color: '#5d554a', duration: 0.6 }, 4.8)
+  .to('.nav', { color: '#1f1b16', duration: 0.6 }, 4.8)
+  .to(capas, { z: 0, duration: 1.2, ease: 'expo.inOut', stagger: { each: 0.05, from: 'end' } }, 4.5)
+  .to(pila, { rotateX: 0, rotateZ: 0, scale: escala, y: 0, duration: 1.3, ease: 'expo.inOut' }, 4.7)
+  .to({}, { duration: 1.2 });
+gsap.set(tags, { x: -12 });
+const dur = tl.duration();
+function frame() { tl.seek(t() % dur); requestAnimationFrame(frame); }
+frame();
+</script></body></html>

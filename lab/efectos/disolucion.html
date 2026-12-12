@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desintegración</title>
+<style>html,body{margin:0;height:100%;background:#0b0907;overflow:hidden;font-family:system-ui,sans-serif}canvas{display:block}
+.et{position:fixed;left:24px;bottom:22px;color:#efe7dc;font-size:13px;opacity:.7}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head><body><div class="et">Desintegración · la imagen se deshace en polvo con borde incandescente y vuelve a formarse</div>
+<script type="module">
+import * as THREE from 'three';
+import { reloj, cargarImagen } from './comun.js';
+const t = reloj();
+const img = await cargarImagen('img/pixabay-3547078.jpg');
+const renderer = new THREE.WebGLRenderer({ preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(innerWidth, innerHeight);
+document.body.appendChild(renderer.domElement);
+const W = innerWidth, H = innerHeight;
+const scene = new THREE.Scene(), camera = new THREE.OrthographicCamera(-W / 2, W / 2, H / 2, -H / 2, -1000, 1000);
+// Imagen a 70 % del alto de la pantalla
+let alto = H * 0.72, ancho = alto * img.width / img.height;
+if (ancho > W * 0.82) { ancho = W * 0.82; alto = ancho * img.height / img.width; }
+const COL = 300, FIL = Math.round(COL * img.height / img.width), celda = ancho / COL;
+const c = document.createElement('canvas'); c.width = COL; c.height = FIL;
+const cx = c.getContext('2d'); cx.drawImage(img, 0, 0, COL, FIL);
+const px = cx.getImageData(0, 0, COL, FIL).data, n = COL * FIL;
+const pos = new Float32Array(n * 3), col = new Float32Array(n * 3), thr = new Float32Array(n), rnd = new Float32Array(n * 3);
+const hash = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); };
+const vnoise = (x, y) => { const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+  return (hash(xi, yi) * (1 - u) + hash(xi + 1, yi) * u) * (1 - v) + (hash(xi, yi + 1) * (1 - u) + hash(xi + 1, yi + 1) * u) * v; };
+for (let i = 0; i < n; i++) {
+  const x = i % COL, y = Math.floor(i / COL);
+  pos.set([(x - COL / 2) * celda, (FIL / 2 - y) * celda, 0], i * 3);
+  col.set([px[i * 4] / 255, px[i * 4 + 1] / 255, px[i * 4 + 2] / 255], i * 3);
+  const nn = vnoise(x / 22, y / 22) * 0.6 + vnoise(x / 7, y / 7) * 0.4;
+  thr[i] = (x / COL) * 0.7 + nn * 0.3;
+  rnd.set([Math.random(), Math.random(), Math.random()], i * 3);
+}
+const geo = new THREE.BufferGeometry();
+geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+geo.setAttribute('aC', new THREE.BufferAttribute(col, 3));
+geo.setAttribute('aTh', new THREE.BufferAttribute(thr, 1));
+geo.setAttribute('aR', new THREE.BufferAttribute(rnd, 3));
+const mat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false,
+  uniforms: { uP: { value: 0 }, uT: { value: 0 }, uCelda: { value: celda }, uH: { value: H } },
+  vertexShader: `
+    attribute vec3 aC; attribute float aTh; attribute vec3 aR;
+    uniform float uP, uT, uCelda, uH; varying vec3 vC; varying float vA;
+    void main(){
+      float k = clamp((uP*1.35 - aTh)*4.0, 0., 1.);
+      vec3 p = position;
+      vec3 drift = vec3(0.35 + aR.x*0.9, 0.15 + aR.y*0.7, aR.z - .5) * uH * 0.55;
+      p += drift * k*k;
+      p.x += sin(k*7. + aR.y*30. + uT)*20.*k;
+      p.y += cos(k*5. + aR.x*25.)*14.*k;
+      gl_Position = projectionMatrix*modelViewMatrix*vec4(p,1.);
+      gl_PointSize = uCelda*1.6 * (1. - k*0.55);
+      float g = smoothstep(0.0, 0.06, k) * (1. - smoothstep(0.06, 0.35, k));
+      vC = mix(aC, vec3(1.0, 0.62, 0.28), g*0.9) + g*0.25;
+      vA = 1. - smoothstep(0.35, 1.0, k);
+    }`,
+  fragmentShader: `varying vec3 vC; varying float vA; void main(){ if(vA<0.01) discard; gl_FragColor = vec4(vC, vA); }` });
+scene.add(new THREE.Points(geo, mat));
+const ciclo = 9;
+function frame() {
+  const s = t(), k = s % ciclo;
+  const p = k < 1.2 ? 0 : k < 4.6 ? (k - 1.2) / 3.4 : k < 5.4 ? 1 : k < 8.4 ? 1 - (k - 5.4) / 3 : 0;
+  mat.uniforms.uP.value = p; mat.uniforms.uT.value = s;
+  renderer.render(scene, camera); requestAnimationFrame(frame);
+}
+frame();
+</script></body></html>

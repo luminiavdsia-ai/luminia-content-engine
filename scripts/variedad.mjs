@@ -12,6 +12,7 @@ const REGISTRO = join(RAIZ, 'data', 'registro-diseños.json');
 const CONCEPTOS = join(RAIZ, 'data', 'conceptos-web-luminia.json');
 export const UMBRAL = 3;
 export const VENTANA = 30;
+export const VENTANA_EFECTO = 5;
 
 const norm = (s) => String(s ?? '').toLocaleLowerCase('es').normalize('NFD').replace(/\p{Diacritic}/gu, '').trim();
 
@@ -48,12 +49,13 @@ export function ejesComunes(a, b) {
     if ([...fa].some((f) => fb.has(f))) ejes.push('hero');
   }
   if (a.movimiento && norm(a.movimiento) === norm(b.movimiento)) ejes.push('movimiento');
+  if (a.efecto && b.efecto && norm(a.efecto) === norm(b.efecto)) ejes.push('efecto');
   return ejes;
 }
 
 export function validarHuella(h) {
   const errores = [];
-  for (const campo of ['id', 'sector', 'estructura', 'imagen', 'hero', 'movimiento']) if (!h?.[campo]) errores.push(`falta ${campo}`);
+  for (const campo of ['id', 'sector', 'estructura', 'imagen', 'hero', 'movimiento', 'efecto']) if (!h?.[campo]) errores.push(`falta ${campo}`);
   if (!h?.paleta?.familia || !h?.paleta?.modo) errores.push('falta paleta.familia o paleta.modo');
   if (!h?.tipografias?.titulos || !h?.tipografias?.texto) errores.push('falta tipografias.titulos o tipografias.texto');
   if (h?.paleta?.modo && !['claro', 'oscuro'].includes(norm(h.paleta.modo))) errores.push('paleta.modo debe ser claro u oscuro');
@@ -73,6 +75,12 @@ export function comprobar(huella, registro, conceptos) {
     .map((c) => ({ id: c.id, origen: c.origen, ejes: ejesComunes(huella, c) }))
     .filter((c) => c.ejes.length >= UMBRAL)
     .sort((x, y) => y.ejes.length - x.ejes.length);
+  // El efecto protagonista no se repite en las 5 webs anteriores.
+  for (const r of registro.slice(-VENTANA_EFECTO)) {
+    if (r.id !== huella.id && r.efecto && norm(r.efecto) === norm(huella.efecto) && !choques.find((c) => c.id === r.id)) {
+      choques.push({ id: r.id, origen: 'registro', ejes: ['efecto (repetido en las 5 últimas)'] });
+    }
+  }
   return { ok: choques.length === 0, errores: [], choques };
 }
 

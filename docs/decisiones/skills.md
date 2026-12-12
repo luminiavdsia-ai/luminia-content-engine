@@ -9,10 +9,10 @@ Claude Code admite un campo `skills:` en el frontmatter de los subagentes, que p
 | Agente | Modelo | Skills |
 | --- | --- | --- |
 | `estratega` | sonnet | luminia-marca, formatos-y-ganchos, cta-luminia, social, viral-short-form-ideas |
-| `disenador-web` | opus | luminia-marca, registro-variedad, impeccable, design-taste-frontend, frontend-design, copy-es |
-| `critico-diseno` | opus | luminia-marca, impeccable, web-design-guidelines, accessibility-review |
-| `director-video` | sonnet | luminia-marca, sistema-movimiento-luminia, remotion-best-practices, remotion-create, remotion-captions, remotion-elements, motion-design |
-| `guionista` | sonnet | luminia-marca, voz-elevenlabs, copy-es, cta-luminia, viral-hooks, viral-captions-and-ctas |
+| `disenador-web` | opus | Siempre: luminia-marca, registro-variedad, efectos-avanzados, impeccable. Según el caso: design-taste-frontend, ui-ux-pro-max, frontend-design, copywriting, copy-es y unslop (pasada final obligatoria) |
+| `critico-diseno` | opus | luminia-marca, impeccable, web-design-guidelines, accessibility-review, unslop |
+| `director-video` | sonnet | luminia-marca, sistema-movimiento-luminia, remotion-best-practices, remotion-create, remotion-captions, remotion-elements, motion-design, efectos-avanzados |
+| `guionista` | sonnet | luminia-marca, voz-elevenlabs, copy-es, cta-luminia, viral-hooks, viral-captions-and-ctas, humanizer |
 | `revisor-final` | sonnet | checklist-publicacion |
 
 Se añadió `copy-es` al `disenador-web` (no estaba en el prompt) porque escribe todos los textos de las webs y deben seguir las mismas normas de español. `remotion-render` y `remotion-multimedia` no se asignan a ningún agente: los usan los scripts de render y audio, que se escriben con ellas en la fase 5.
@@ -25,6 +25,36 @@ A petición de Luminia se buscaron más skills de terceros para cada agente en s
 - **Enviar a alguien** es la señal más fuerte en Instagram (según Mosseri, citado por la skill). Se probará en la fase 7 una variante «envíaselo a alguien con un negocio» en el pie, sin romper la regla de una sola petición en la voz.
 - Las skills de Vyral y LottieFiles incluían secciones para promocionar sus productos de pago; se eliminaron (licencia MIT) para que los agentes no las mencionen en el contenido.
 - Las skills de marketing de terceros piden contexto antes de trabajar; `.agents/product-marketing.md` y `.agents/brand.md` las remiten a la ficha de marca para que no pregunten.
+
+## Skills que pidió Luminia (12 de diciembre de 2026)
+
+Luminia propuso una lista de skills que le gustan. No se usan todas en cada vídeo: cada agente carga las suyas y el `disenador-web` elige «según el caso».
+
+| Skill | Qué hace | Decisión |
+| --- | --- | --- |
+| UI UX Pro Max | Base de estilos, paletas, tipografías, reglas de UX y presets de GSAP | **Instalada** para `disenador-web` (según el caso) |
+| Taste (design-taste-frontend) | Criterio anti-plantilla para webs de empresa | Ya estaba instalada |
+| Impeccable | Diseño, crítica y auditoría | Ya estaba instalada |
+| unslop (heydamir) | Convierte una interfaz con aspecto de IA en una diseñada | **Instalada**: pasada final del `disenador-web` y auditoría del `critico-diseno` |
+| Humanizer (blader) | Quita rastros de escritura de IA | **Instalada** para `guionista` |
+| Copywriting (Marketing Skills) | Titulares y textos de venta de páginas | **Instalada** para `disenador-web` |
+| Marketing Skills | Colección de 50 skills de marketing | Se usan `social` y `copywriting`; el resto (SEO, anuncios, correos) no encaja |
+| Remotion | Motor de vídeo | Ya estaba instalada (6 skills) |
+| HyperFrames | Motor de vídeo en HTML | Candidata para la comparativa de la fase 5 |
+| Brag | Convierte una web en un vídeo de lanzamiento con HyperFrames | Candidata para la fase 5: es casi nuestro caso de uso |
+| Diagram Design | Diagramas editoriales en HTML y SVG | Candidata para escenas del formato «el detalle que vende» |
+| OpenMontage | Sistema completo de producción de vídeo con 700 skills | **No se instala**: licencia AGPL-3.0 y es un sistema entero que se solaparía con el nuestro. Se puede estudiar como inspiración |
+| PPT Master | Presentaciones de PowerPoint | No encaja con vídeos ni webs |
+| Archify, Understand Anything, Graphify | Entender código y arquitectura con diagramas y grafos | No encajan con los vídeos; son útiles para programadores, no para estos agentes |
+| Agent Reach | Leer y buscar en Twitter, Reddit, YouTube y otras redes | No por ahora: necesita sesiones en redes. Puede servir al `estratega` para buscar tendencias más adelante |
+| Career Ops | Búsqueda de empleo | No encaja |
+| Headroom | Proxy que comprime lo que llega al modelo para gastar menos tokens | No por ahora; se reconsidera si el consumo de la suscripción de Claude se dispara |
+| unslop (theclaymethod) | Quitar rastros de IA en textos | No: Humanizer cubre lo mismo y es más completa |
+| Rea | — | No se encontró; pendiente de que Luminia aclare el nombre |
+
+## Efectos avanzados
+
+Luminia pidió animaciones muy llamativas aunque los clientes no las pidan. Se creó la skill propia `efectos-avanzados` y un laboratorio en `lab/efectos/` con siete efectos probados en el navegador (partículas, distorsión líquida, desintegración, galería en espiral, ASCII, vista explotada y antes y después). Cada web lleva un efecto protagonista, que no se repite en las 5 webs anteriores (eje `efecto` del registro de variedad).
 
 ## Descartadas
 

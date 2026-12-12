@@ -19,6 +19,7 @@ Ninguna web puede coincidir en **3 ejes o más** con ninguna de las 30 últimas 
 | `imagen` | `foto`, `ilustracion`, `3d`, `textura`, `degradado`, `ninguna` |
 | `hero` | descripción breve de la forma del hero |
 | `movimiento` | `baja`, `media`, `alta` |
+| `efecto` | id del efecto protagonista de `efectos-avanzados` (por ejemplo `particulas`, `liquido`, `disolucion`, `espiral`, `ascii`, `vista-explotada`, `antes-despues`). Además de contar como eje, **no puede repetirse en las 5 webs anteriores** |
 
 `paleta.familia` y `paleta.modo` cuentan como un solo eje (`paleta`) y coinciden si coinciden ambos. `hero` coincide si las descripciones comparten la misma forma principal (lo decide el script por palabras clave).
 

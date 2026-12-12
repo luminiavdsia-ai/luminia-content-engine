@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antes y después</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#111}
+.marco{position:fixed;inset:0}
+.web{position:absolute;inset:0;overflow:hidden;z-index:1}
+.web.antes{z-index:2}
+/* ANTES: web de 2012 */
+.antes{background:#dfe8f2;font-family:Verdana,Arial,sans-serif;color:#223}
+.antes .cab{height:96px;background:linear-gradient(#5b8fd1,#2a5ea6);border-bottom:4px solid #f2b705;display:flex;align-items:center;padding:0 30px;gap:18px}
+.antes .cab h1{margin:0;font:bold 30px "Comic Sans MS","Trebuchet MS",sans-serif;color:#fff;text-shadow:2px 2px 0 #123}
+.antes .menu{display:flex;gap:4px;margin-left:auto}
+.antes .menu a{background:linear-gradient(#fff,#cdd9e8);border:1px solid #6e8db8;border-radius:4px;padding:8px 14px;font-size:13px;color:#1c3e70;text-decoration:none;box-shadow:inset 0 1px #fff}
+.antes .marq{background:#ffef9f;border-bottom:1px solid #d9c25a;font-size:13px;padding:6px 30px;white-space:nowrap;color:#7a5b00}
+.antes .cuerpo{display:grid;grid-template-columns:220px 1fr;gap:20px;padding:24px 30px}
+.antes .lat{background:#fff;border:1px solid #9fb4cf;padding:14px;font-size:12px;line-height:1.7}
+.antes .lat b{color:#2a5ea6}
+.antes .cont{background:#fff;border:1px solid #9fb4cf;padding:18px}
+.antes .cont h2{margin:0 0 10px;font:bold 22px Georgia,serif;color:#2a5ea6;text-align:center}
+.antes .cont img{display:block;margin:10px auto;width:300px;height:180px;object-fit:cover;border:3px double #9fb4cf}
+.antes .cont p{font-size:13px;line-height:1.6;text-align:justify}
+.antes .boton{display:inline-block;margin-top:8px;background:linear-gradient(#ff9a3c,#e2560f);color:#fff;border:2px outset #ffb27a;padding:9px 18px;font-weight:bold;font-size:14px}
+.antes .cont .visitas{margin-top:14px;font-size:11px;color:#667;text-align:center}
+/* DESPUÉS */
+.despues{background:#f3efe8;font-family:system-ui,sans-serif;color:#151412}
+.despues .nav{position:absolute;left:0;right:0;top:0;height:76px;display:flex;align-items:center;padding:0 56px;gap:34px;font-size:14px;font-weight:550;z-index:2}
+.despues .nav b{font:600 22px Georgia,serif;margin-right:auto;letter-spacing:-.02em}
+.despues .nav .c{background:#151412;color:#f3efe8;padding:12px 20px;border-radius:999px}
+.despues .hero{position:absolute;left:56px;top:150px;width:46%;z-index:2}
+.despues .hero small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#6c6457}
+.despues .hero h2{margin:18px 0 0;font:400 clamp(48px,6.4vw,104px)/.92 Georgia,serif;letter-spacing:-.045em}
+.despues .hero p{margin:26px 0 0;max-width:420px;font-size:17px;line-height:1.55;color:#4e473e}
+.despues .hero .acc{margin-top:34px;display:flex;gap:12px}
+.despues .hero .acc span{padding:16px 26px;border-radius:999px;font-weight:600;font-size:15px}
+.despues .hero .acc span:first-child{background:#2f5d50;color:#f3efe8}
+.despues .hero .acc span:last-child{border:1px solid #cfc6b8}
+.despues .foto{position:absolute;right:56px;top:110px;bottom:56px;width:40%;border-radius:22px;overflow:hidden}
+.despues .foto img{width:100%;height:100%;object-fit:cover}
+.despues .dato{position:absolute;right:calc(40% + 20px);bottom:90px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 20px 40px -18px rgba(0,0,0,.3);font-size:13px;z-index:3}
+.despues .dato b{display:block;font:600 26px Georgia,serif}
+.linea{position:absolute;top:0;bottom:0;width:2px;background:#fff;box-shadow:0 0 24px 4px rgba(255,255,255,.55);z-index:10;transform:translateX(-1px)}
+.linea i{position:absolute;top:50%;left:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.linea i::before,.linea i::after{content:"";position:absolute;top:17px;border:6px solid transparent}
+.linea i::before{left:8px;border-right-color:#151412}.linea i::after{right:8px;border-left-color:#151412}
+.rot{position:absolute;top:24px;z-index:11;font:600 12px system-ui;letter-spacing:.18em;text-transform:uppercase;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.55);color:#fff}
+.et{position:fixed;left:24px;bottom:22px;color:#fff;font:13px system-ui;opacity:.75;z-index:12;mix-blend-mode:difference}
+</style></head><body>
+<div class="marco" id="m">
+  <div class="web despues">
+    <div class="nav"><b>Ribera Dental</b><span>Tratamientos</span><span>Equipo</span><span>Precios</span><span class="c">Pide cita</span></div>
+    <div class="hero"><small>Clínica dental · Zaragoza</small><h2>Sonríe sin<br>pensártelo.</h2><p>Primera visita sin coste, presupuesto cerrado y citas también por la tarde.</p><div class="acc"><span>Reservar primera visita</span><span>Ver tratamientos</span></div></div>
+    <div class="foto"><img src="img/pixabay-2181960.jpg" alt=""></div>
+    <div class="dato"><b>Hoy</b>3 huecos libres por la tarde</div>
+  </div>
+  <div class="web antes" id="antes">
+    <div class="cab"><h1>:: Clinica Dental Ribera ::</h1><div class="menu"><a>Inicio</a><a>Quienes somos</a><a>Servicios</a><a>Galeria</a><a>Contacto</a></div></div>
+    <div class="marq">*** BIENVENIDOS A NUESTRA PAGINA WEB *** Pidanos cita llamando al telefono de la clinica *** Ultima actualizacion: 14/03/2013 ***</div>
+    <div class="cuerpo"><div class="lat"><b>MENU</b><br>» Inicio<br>» Implantes<br>» Ortodoncia<br>» Blanqueamiento<br>» Noticias<br>» Enlaces de interes<br><br><b>HORARIO</b><br>L-V 9:00-14:00<br>16:00-20:00</div>
+    <div class="cont"><h2>Bienvenidos a Clinica Dental Ribera</h2><img src="img/pixabay-3112405.jpg" alt=""><p>En nuestra clinica ofrecemos todo tipo de tratamientos dentales con la mejor calidad y los mejores profesionales. Llevamos muchos años al servicio de nuestros pacientes. No dude en contactar con nosotros para cualquier consulta que necesite.</p><center><span class="boton">PIDA CITA AQUI &gt;&gt;</span></center><div class="visitas">Visitante numero: 004.512 · Optimizado para Internet Explorer 8</div></div></div>
+  </div>
+  <div class="rot" style="left:24px;top:auto;bottom:60px">Antes</div><div class="rot" style="right:24px;top:auto;bottom:60px">Después</div>
+  <div class="linea" id="l"><i></i></div>
+</div>
+<div class="et">Antes y después · el barrido revela el rediseño; se puede arrastrar</div>
+<script type="module">
+import { reloj, suave } from './comun.js';
+const t = reloj();
+const antes = document.getElementById('antes'), l = document.getElementById('l');
+let manual = null;
+addEventListener('pointerdown', (e) => { manual = e.clientX / innerWidth; });
+addEventListener('pointermove', (e) => { if (e.buttons) manual = e.clientX / innerWidth; });
+addEventListener('pointerup', () => setTimeout(() => (manual = null), 1500));
+const ciclo = 7;
+function frame() {
+  const k = t() % ciclo;
+  let p = k < 1 ? 1 : k < 3 ? 1 - suave((k - 1) / 2) * 0.9 : k < 4.2 ? 0.1 : k < 5.4 ? 0.1 + suave((k - 4.2) / 1.2) * 0.4 : k < 6 ? 0.5 : 0.5 + suave((k - 6) / 1) * 0.5;
+  if (manual !== null) p = manual;
+  antes.style.clipPath = `inset(0 ${(1 - p) * 100}% 0 0)`;
+  l.style.left = `${p * 100}%`;
+  requestAnimationFrame(frame);
+}
+frame();
+</script></body></html>
