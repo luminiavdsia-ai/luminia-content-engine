@@ -88,7 +88,7 @@ function kvFalso() {
 function entorno() {
   return {
     ESTADO: kvFalso(),
-    GRAPH_VERSION: 'v26.0',
+    GRAPH_VERSION: 'v27.0',
     PALABRAS_INTENCION: 'precio,info',
     META_APP_SECRET: 'sm',
     INSTAGRAM_APP_SECRET: 'si',
@@ -116,7 +116,7 @@ function fetchSimulado() {
       enviados.push(JSON.parse(init.body));
       return new Response('{"ok":true}');
     }
-    if (u.includes('graph.instagram.com') && u.includes('fields=name,username')) {
+    if (u.includes('graph.facebook.com') && u.includes('fields=name,username')) {
       return Response.json({ username: 'cliente', name: 'Cliente' });
     }
     return Response.json({ data: [] });
@@ -187,7 +187,6 @@ describe('Worker', () => {
       const u = String(url);
       if (u.includes('api.telegram.org')) { enviados.push(JSON.parse(init.body)); return new Response('{}'); }
       if (u.includes('/222/conversations')) return Response.json({ data: conversaciones });
-      if (u.includes('refresh_access_token')) return Response.json({ access_token: 'tok2', expires_in: 5184000 });
       return Response.json({ data: [] });
     }));
     const correr = async () => { const ctx = ctxFalso(); await worker.scheduled({}, env, ctx); await ctx.terminar(); };
@@ -206,6 +205,5 @@ describe('Worker', () => {
     const deFacebook = enviados.filter((e) => e.text.includes('Facebook'));
     expect(deFacebook).toHaveLength(1);
     expect(deFacebook[0].text).toContain('Marta');
-    expect(env.ESTADO.m.get('ig:token')).toBe('tok2');
   });
 });

@@ -4,13 +4,11 @@ import { firmaValida } from './firma.js';
 import {
   avisosDesdeWebhook,
   nombreRemitente,
-  renovarTokenInstagram,
   sondearFacebook,
   sondearInstagram,
 } from './meta.js';
 import { AYUDA, comando, enviar, escaparHtml, textoAviso } from './telegram.js';
 
-const DIA = 86_400_000;
 const MARGEN_SONDEO = 60_000; // deja 1 min a los webhooks antes de que el sondeo mire
 const ESCRIBIR_MARCA_CADA = 3_600_000; // marca de sondeo: como mucho una escritura por hora y red
 
@@ -51,7 +49,7 @@ async function webhookMeta(request, env, ctx) {
   const valida = await firmaValida(
     request.headers.get('x-hub-signature-256'),
     crudo,
-    [env.INSTAGRAM_APP_SECRET, env.META_APP_SECRET],
+    [env.META_APP_SECRET],
   );
   if (!valida) return new Response('Firma no válida', { status: 401 });
 
@@ -76,7 +74,7 @@ function palabras(env) {
 }
 
 async function tokenInstagram(env) {
-  return (await env.ESTADO.get('ig:token')) ?? env.INSTAGRAM_TOKEN;
+  return env.INSTAGRAM_TOKEN;
 }
 
 // Envía cada aviso una sola vez. La clave "visto:" se escribe solo cuando hay un aviso nuevo.
@@ -105,9 +103,8 @@ async function notificar(env, avisos) {
 async function tareasProgramadas(env) {
   const ahora = Date.now();
   const tareas = [];
-  if (env.INSTAGRAM_USER_ID) tareas.push(sondear(env, 'instagram', ahora));
+  if (env.INSTAGRAM_USER_ID && env.INSTAGRAM_TOKEN) tareas.push(sondear(env, 'instagram', ahora));
   if (env.FACEBOOK_PAGE_ID && env.FACEBOOK_PAGE_TOKEN) tareas.push(sondear(env, 'facebook', ahora));
-  tareas.push(revisarTokenInstagram(env, ahora));
   // Fase 6: aquí se añade el disparo de las publicaciones de Instagram a su hora.
   await Promise.allSettled(tareas);
 }
@@ -133,20 +130,6 @@ async function sondear(env, red, ahora) {
     }
   } catch (e) {
     await alertarUnaVez(env, `error:sondeo:${red}`, `⚠️ No se pudo consultar la bandeja de ${red}: ${escaparHtml(e.message)}`);
-  }
-}
-
-async function revisarTokenInstagram(env, ahora) {
-  if (!env.INSTAGRAM_TOKEN) return;
-  const renovado = Number(await env.ESTADO.get('ig:renovado')) || 0;
-  if (ahora - renovado < 7 * DIA) return;
-  try {
-    const { token, caducaMs } = await renovarTokenInstagram(await tokenInstagram(env));
-    await env.ESTADO.put('ig:token', token);
-    await env.ESTADO.put('ig:renovado', String(ahora));
-    await env.ESTADO.put('ig:caduca', String(caducaMs));
-  } catch (e) {
-    await alertarUnaVez(env, 'error:token-ig', `⚠️ No se pudo renovar el token de Instagram: ${escaparHtml(e.message)}. Caduca a los 60 días de su última renovación.`);
   }
 }
 
@@ -196,20 +179,17 @@ async function atenderComando(env, cmd) {
 }
 
 async function textoEstado(env) {
-  const [pausa, ig, fb, caduca] = await Promise.all([
+  const [pausa, ig, fb] = await Promise.all([
     env.ESTADO.get('pausa'),
     env.ESTADO.get('sondeo:instagram', 'json'),
     env.ESTADO.get('sondeo:facebook', 'json'),
-    env.ESTADO.get('ig:caduca'),
   ]);
   const hace = (ms) => (ms ? `hace ${Math.max(0, Math.round((Date.now() - ms) / 60000))} min` : 'sin datos');
-  const fecha = (ms) => new Date(Number(ms)).toLocaleDateString('es-ES', { timeZone: 'Europe/Madrid' });
   return [
     '<b>Estado de Luminia</b>',
     `Publicaciones: ${pausa ? '⏸️ en pausa' : '▶️ activas'}`,
     `Bandeja de Instagram revisada hasta: ${hace(ig?.hasta)}`,
     `Bandeja de Facebook revisada hasta: ${hace(fb?.hasta)}`,
-    `Token de Instagram: ${caduca ? `caduca el ${fecha(caduca)}` : 'sin renovar todavía'}`,
     'TikTok: los mensajes se atienden en la app (la API no funciona en el EEE).',
   ].join('\n');
 }

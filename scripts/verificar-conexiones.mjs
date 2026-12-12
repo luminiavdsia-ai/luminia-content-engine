@@ -25,16 +25,25 @@ await comprobar('Telegram', ['TELEGRAM_BOT_TOKEN', 'TELEGRAM_CHAT_ID'], async ()
 });
 
 await comprobar('Instagram', ['INSTAGRAM_TOKEN'], async () => {
-  const yo = await json(`https://graph.instagram.com/${GRAPH}/me?fields=user_id,username,account_type&access_token=${encodeURIComponent(env.INSTAGRAM_TOKEN)}`);
-  if (!env.INSTAGRAM_USER_ID || env.INSTAGRAM_USER_ID !== String(yo.user_id)) {
-    escribirEnv({ INSTAGRAM_USER_ID: String(yo.user_id) });
-    env.INSTAGRAM_USER_ID = String(yo.user_id);
+  // Instagram API con Unified Login: graph.facebook.com y el ID de la cuenta asignada.
+  const t = encodeURIComponent(env.INSTAGRAM_TOKEN);
+  const { data: cuentas } = await json(`https://graph.facebook.com/${GRAPH}/me/assigned_instagram_accounts?access_token=${t}`);
+  if (!cuentas?.length) throw new Error('el token no tiene ninguna cuenta de Instagram asignada');
+  const id = String(cuentas[0].id);
+  if (env.INSTAGRAM_USER_ID !== id) {
+    escribirEnv({ INSTAGRAM_USER_ID: id });
+    env.INSTAGRAM_USER_ID = id;
   }
-  const limite = await json(`https://graph.instagram.com/${GRAPH}/${yo.user_id}/content_publishing_limit?fields=quota_usage,config&access_token=${encodeURIComponent(env.INSTAGRAM_TOKEN)}`);
+  const perfil = await json(`https://graph.facebook.com/${GRAPH}/${id}?fields=username&access_token=${t}`);
+  const limite = await json(`https://graph.facebook.com/${GRAPH}/${id}/content_publishing_limit?fields=quota_usage,config&access_token=${t}`);
   const cuota = limite.data?.[0];
-  const conv = await json(`https://graph.instagram.com/${GRAPH}/${yo.user_id}/conversations?platform=instagram&limit=1&access_token=${encodeURIComponent(env.INSTAGRAM_TOKEN)}`);
-  const tipo = yo.account_type === 'BUSINESS' ? 'empresa' : yo.account_type;
-  return `@${yo.username} (${tipo}); publicaciones usadas hoy: ${cuota?.quota_usage ?? '?'} de ${cuota?.config?.quota_total ?? '?'}; bandeja legible (${conv.data?.length ?? 0} conversación de muestra)`;
+  const conv = await json(`https://graph.facebook.com/${GRAPH}/${id}/conversations?platform=instagram&limit=1&access_token=${t}`);
+  let caduca = '?';
+  if (env.META_APP_ID && env.META_APP_SECRET) {
+    const info = await json(`https://graph.facebook.com/${GRAPH}/debug_token?input_token=${t}&access_token=${env.META_APP_ID}|${env.META_APP_SECRET}`);
+    caduca = info.data?.expires_at ? new Date(info.data.expires_at * 1000).toLocaleDateString('es-ES') : 'nunca';
+  }
+  return `@${perfil.username}; token caduca: ${caduca}; publicaciones hoy: ${cuota?.quota_usage ?? '?'} de ${cuota?.config?.quota_total ?? '?'}; bandeja legible (${conv.data?.length ?? 0} conversación de muestra)`;
 });
 
 await comprobar('App de Meta', ['META_APP_ID', 'META_APP_SECRET'], async () => {

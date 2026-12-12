@@ -1,4 +1,7 @@
 // Lectura de mensajes y comentarios de Instagram y Facebook (Graph API de Meta).
+// Instagram usa la Instagram API con Unified Login: host graph.facebook.com,
+// token de usuario del sistema de integración empresarial y el ID de la cuenta de
+// Instagram en lugar de /me. Las apps nuevas ya no pueden usar Instagram Login.
 // Dos vías que acaban en el mismo formato de aviso:
 //  1. Webhooks (instantáneos).
 //  2. Sondeo de la API de conversaciones cada 5 minutos, de respaldo, porque hay
@@ -105,7 +108,7 @@ export async function nombreRemitente(aviso, env, token) {
   const v = env.GRAPH_VERSION;
   try {
     if (aviso.red === 'instagram') {
-      const d = await graph(`https://graph.instagram.com/${v}/${aviso.remitenteId}?fields=name,username&access_token=${encodeURIComponent(token)}`);
+      const d = await graph(`https://graph.facebook.com/${v}/${aviso.remitenteId}?fields=name,username&access_token=${encodeURIComponent(token)}`);
       return d.username ? `@${d.username}${d.name ? ` (${d.name})` : ''}` : d.name ?? null;
     }
     const d = await graph(`https://graph.facebook.com/${v}/${aviso.remitenteId}?fields=name&access_token=${encodeURIComponent(env.FACEBOOK_PAGE_TOKEN)}`);
@@ -118,7 +121,7 @@ export async function nombreRemitente(aviso, env, token) {
 // Mensajes recibidos en conversaciones actualizadas después de `desdeMs`.
 export async function sondearInstagram(env, token, desdeMs) {
   const v = env.GRAPH_VERSION;
-  const base = `https://graph.instagram.com/${v}/${env.INSTAGRAM_USER_ID}/conversations`;
+  const base = `https://graph.facebook.com/${v}/${env.INSTAGRAM_USER_ID}/conversations`;
   const campos = 'updated_time,messages.limit(5){id,created_time,from,message}';
   const d = await graph(`${base}?platform=instagram&fields=${encodeURIComponent(campos)}&limit=10&access_token=${encodeURIComponent(token)}`);
   const avisos = [];
@@ -128,7 +131,7 @@ export async function sondearInstagram(env, token, desdeMs) {
     // Si la API no expande los campos anidados, se piden mensaje a mensaje.
     if (mensajes.length && !mensajes[0].created_time) {
       mensajes = await Promise.all(
-        mensajes.slice(0, 5).map((m) => graph(`https://graph.instagram.com/${v}/${m.id}?fields=id,created_time,from,message&access_token=${encodeURIComponent(token)}`).catch(() => null)),
+        mensajes.slice(0, 5).map((m) => graph(`https://graph.facebook.com/${v}/${m.id}?fields=id,created_time,from,message&access_token=${encodeURIComponent(token)}`).catch(() => null)),
       ).then((xs) => xs.filter(Boolean));
     }
     for (const m of mensajes) {
@@ -174,10 +177,4 @@ export async function sondearFacebook(env, desdeMs) {
     }
   }
   return avisos;
-}
-
-// Renueva el token de larga duración de Instagram (60 días). Debe tener más de 24 h.
-export async function renovarTokenInstagram(token) {
-  const d = await graph(`https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${encodeURIComponent(token)}`);
-  return { token: d.access_token, caducaMs: Date.now() + (d.expires_in ?? 0) * 1000 };
 }

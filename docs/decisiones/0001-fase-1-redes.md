@@ -34,3 +34,15 @@ Fecha: 12 de diciembre de 2026.
 - Worker en `https://luminia-avisos.luminiavdsia.workers.dev`, con cron cada 5 minutos y KV `ESTADO`.
 - TikTok personal conectado a Buffer sin problemas.
 - Desde la red de Luminia, `*.workers.dev` no responde (también otros Workers ajenos), aunque el DNS resuelve. Es casi seguro el bloqueo de IP de Cloudflare que aplican operadores españoles durante los partidos de LaLiga. No afecta al sistema (Meta y Telegram llaman desde fuera de España), pero las pruebas locales del Worker deben hacerse fuera de esos horarios o comprobando `getWebhookInfo` de Telegram.
+
+## Cambio: Instagram API con Unified Login (12 de diciembre de 2026)
+
+Meta ya no deja configurar «Instagram API with Instagram Login» en apps nuevas; el panel solo ofrece **Unified Login** y **Facebook Login**. Se adopta Unified Login (la vía donde Meta lanza las novedades):
+
+- Host `graph.facebook.com`, versión **v27.0**, y el ID de la cuenta (`/me/assigned_instagram_accounts`) en lugar de `/me`.
+- Token de usuario del sistema de integración empresarial, generado en el panel. Que caduque depende de la configuración: el script de verificación lo muestra. Se elimina la renovación semanal del Worker (era para tokens de Instagram Login).
+- Credenciales: las de la app de Meta. Ya no hacen falta `INSTAGRAM_APP_ID` ni `INSTAGRAM_APP_SECRET`; los webhooks se firman con `META_APP_SECRET`.
+- Webhooks en el objeto **Instagram** de la app y suscripción con `POST graph.facebook.com/{ig-user-id}/subscribed_apps` (`scripts/suscribir-instagram.mjs`).
+- Con acceso estándar basta para cuentas con rol en la app (Luminia como Instagram Tester).
+
+Fuente: https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-instagram-login/migration-guide

@@ -2,7 +2,7 @@
 
 Guía para conectar Instagram, Facebook, TikTok y Telegram con el sistema. Los pasos marcados con **Tú** solo los puede hacer Luminia porque piden iniciar sesión, aceptar permisos o verificar la empresa. El resto lo hacen los scripts del repositorio.
 
-Comprobado contra la documentación oficial el 12 de diciembre de 2026 (Graph API v26.0). Si una pantalla ha cambiado, avisa y se actualiza esta guía.
+Comprobado contra la documentación oficial el 12 de diciembre de 2026 (Graph API v27.0). Si una pantalla ha cambiado, avisa y se actualiza esta guía.
 
 ## Cómo se guardan las claves
 
@@ -45,28 +45,23 @@ Después Claude Code instala Node.js, la CLI de GitHub y Wrangler. Solo hacen fa
 2. Categoría: «Diseñador de sitios web» (o «Servicio de diseño web» si aparece así).
 3. Conecta la página de Facebook de Luminia cuando lo pregunte (la crearás en el paso 4 si aún no existe). No es obligatorio para la API, pero unifica la bandeja de mensajes en Meta Business Suite.
 
-### 3.2 App de Meta
+### 3.2 App de Meta (Instagram API con Unified Login)
 
-1. **Tú:** entra en https://developers.facebook.com con tu cuenta de Facebook y regístrate como desarrollador si te lo pide.
-2. **Mis apps > Crear app.** Nombre: `Luminia Content Engine`. Email de contacto: el tuyo.
-3. Caso de uso: **Gestionar mensajes y contenido en Instagram** (Instagram API con inicio de sesión de Instagram). Si te pide un portfolio empresarial, elige o crea el de Luminia.
-4. En **Configuración de la app > Básica**, copia el **ID de la app** y la **clave secreta**: van a `META_APP_ID` y `META_APP_SECRET`.
-5. En **Casos de uso > Instagram > Configuración de la API con inicio de sesión de Instagram**:
-   - Copia el **ID de la app de Instagram** y la **clave secreta de la app de Instagram** a `INSTAGRAM_APP_ID` e `INSTAGRAM_APP_SECRET`. Son distintos de los de Meta: la clave de Instagram firma los webhooks de Instagram.
-   - En **Permisos**, añade `instagram_business_basic`, `instagram_business_content_publish`, `instagram_business_manage_messages` e `instagram_business_manage_comments`.
-   - **Generar tokens de acceso > Añadir cuenta:** inicia sesión con la cuenta de Instagram de Luminia y acepta los permisos. Pulsa **Generar token**. Es un token de larga duración (60 días): pégalo en `INSTAGRAM_TOKEN`. El Worker lo renueva solo cada semana.
-   - El script de verificación rellena `INSTAGRAM_USER_ID` a partir del token.
-6. Para una app que solo usa tus propias cuentas basta el **acceso estándar**: no hace falta revisión de Meta.
+Las apps nuevas ya no pueden usar «Instagram Login»: se usa **Unified Login** (`graph.facebook.com`).
+
+1. **Tú:** https://developers.facebook.com/apps > **Create App** > nombre `Luminia Content Engine` > caso de uso **Manage messaging & content on Instagram**.
+2. **App settings > Basic:** **App ID** → `META_APP_ID`; **App secret** (Show) → `META_APP_SECRET`.
+3. **Use cases > Instagram > Customize > API setup with Unified login:**
+   - **Create new configuration** > **Use this configuration**. Redirect URL: `https://www.luminiadesign.com/` > **Save**.
+   - **Add account** > `luminia_design` como **Instagram Tester**.
+   - En instagram.com (ordenador): **Configuración > Permisos de sitios web > Apps y sitios web > Invitaciones de prueba** > aceptar.
+   - Vuelve al panel > **Generate token** > inicia sesión, elige el portfolio y la cuenta > copia el token (solo se muestra una vez) → `INSTAGRAM_TOKEN`.
+4. En la app de Instagram: **Configuración > Mensajes y respuestas a historias > Herramientas conectadas > Permitir acceso a los mensajes** activado.
+5. El script de verificación rellena `INSTAGRAM_USER_ID` y dice si el token caduca.
 
 ### 3.3 Webhooks de Instagram
 
-Se hace después de desplegar el Worker (paso 7), porque Meta comprueba la URL al guardarla.
-
-1. En la misma pantalla, **Configurar webhooks**:
-   - URL de devolución: `https://luminia-avisos.<tu-subdominio>.workers.dev/meta/webhook`
-   - Token de verificación: el valor de `META_VERIFY_TOKEN` (lo genera el script, no lo inventes).
-2. Suscríbete a los campos `messages` y `comments`.
-3. Activa la suscripción de la cuenta de Instagram (interruptor junto a la cuenta).
+Tras desplegar el Worker: **Webhooks** de la app > objeto **Instagram** > Callback URL `https://luminia-avisos.luminiavdsia.workers.dev/meta/webhook`, Verify token = `META_VERIFY_TOKEN` > **Verify and save** > suscribir `messages` y `comments`. Después `node scripts/suscribir-instagram.mjs`.
 
 ## 4. Facebook
 

@@ -30,7 +30,7 @@ export function escribirEnv(cambios) {
 // Muestra solo el principio y el final de un secreto.
 export const ocultar = (v) => (!v ? '(vacío)' : v.length <= 10 ? '••••' : `${v.slice(0, 4)}…${v.slice(-3)}`);
 
-export const GRAPH = 'v26.0';
+export const GRAPH = 'v27.0';
 
 export async function json(url, init) {
   const r = await fetch(url, init);

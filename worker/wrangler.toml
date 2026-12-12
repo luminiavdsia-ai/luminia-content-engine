@@ -5,7 +5,7 @@ compatibility_date = "2026-12-01"
 workers_dev = true
 
 # Un solo disparador cada 5 minutos (la cuenta gratuita admite 5). El propio Worker
-# reparte el trabajo: sondeo de mensajes, renovación del token y, en la fase 6,
+# reparte el trabajo: sondeo de mensajes y, en la fase 6,
 # el disparo de las publicaciones de Instagram a su hora exacta.
 [triggers]
 crons = ["*/5 * * * *"]
@@ -17,11 +17,11 @@ binding = "ESTADO"
 id = "a896d7e63afc4fea8902a853e6256f88"
 
 [vars]
-GRAPH_VERSION = "v26.0"
+GRAPH_VERSION = "v27.0"
 # Palabras que convierten un comentario en aviso
 PALABRAS_INTENCION = "precio,presupuesto,info,cuánto,cuanto,web"
 
 # Secretos (wrangler secret put / scripts/subir-secretos.sh):
-# META_APP_SECRET, INSTAGRAM_APP_SECRET, META_VERIFY_TOKEN,
+# META_APP_SECRET, META_VERIFY_TOKEN,
 # INSTAGRAM_TOKEN, INSTAGRAM_USER_ID, FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN,
 # TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_WEBHOOK_SECRET
