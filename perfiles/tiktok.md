@@ -3,7 +3,7 @@
 ## Datos del perfil
 
 - **Usuario:** @luminiadesign
-- **Tipo de cuenta:** cuenta de empresa (TikTok Business).
+- **Tipo de cuenta:** personal. Luminia no puede pasar a cuenta de empresa porque TikTok le pide un identificador fiscal de empresa. Buffer dice que admite cuentas personales; si no conecta, se replantea.
 - **Categoría:** Servicios profesionales (o la más cercana a diseño web que ofrezca la app).
 - **Nombre:** `Luminia · Diseño web`
 - **Biografía** (68 de 80 caracteres):
@@ -12,7 +12,7 @@
 Webs a medida para tu negocio 💻 Desde 600 € + IVA · Escríbenos «WEB»
 ```
 
-- **Enlace:** `https://www.luminiadesign.com/?utm_source=tiktok&utm_medium=social&utm_campaign=perfil`. Sin 1.000 seguidores, TikTok solo muestra el enlace en cuentas de empresa y puede pedir prueba de registro de la empresa (por ejemplo, el alta de autónomo).
+- **Enlace:** `https://www.luminiadesign.com/?utm_source=tiktok&utm_medium=social&utm_campaign=perfil`. Con cuenta personal, TikTok no deja poner enlace hasta los 1.000 seguidores. Mientras tanto, la biografía y los vídeos dicen «luminiadesign.com» en texto y la llamada a la acción de TikTok invita a escribir «WEB» por mensaje.
 - **Foto de perfil:** `graficos/foto-perfil.png`
 - **Email de empresa:** info@luminiadesign.com
 

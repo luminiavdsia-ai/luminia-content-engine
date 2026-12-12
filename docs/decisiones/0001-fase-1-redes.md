@@ -27,3 +27,4 @@ Fecha: 12 de diciembre de 2026.
 - No se muestra dirección en ningún perfil: Luminia trabaja en remoto, sin atención presencial. Si una plataforma lo exige, solo «Zamora».
 - Trabajan con negocios de toda España por videollamada.
 - Tiene cuenta de GitHub. Buffer y Cloudflare: hay que crearlas.
+- TikTok se queda como cuenta personal: TikTok pide un identificador fiscal de empresa para cambiarla. Buffer afirma en buffer.com/TikTok que admite cuentas personales (su centro de ayuda aún dice que solo de empresa); se comprueba al conectar. Sin enlace en la biografía hasta los 1.000 seguidores.
