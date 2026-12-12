@@ -61,7 +61,7 @@ Las apps nuevas ya no pueden usar «Instagram Login»: se usa **Unified Login** 
 
 ### 3.3 Webhooks de Instagram
 
-Tras desplegar el Worker: **Webhooks** de la app > objeto **Instagram** > Callback URL `https://luminia-avisos.luminiavdsia.workers.dev/meta/webhook`, Verify token = `META_VERIFY_TOKEN` > **Verify and save** > suscribir `messages` y `comments`. Después `node scripts/suscribir-instagram.mjs`.
+Tras desplegar el Worker: **Webhooks** de la app > objeto **Instagram** > Callback URL `https://luminia-avisos.luminiavdsia.workers.dev/meta/webhook`, Verify token = `META_VERIFY_TOKEN` > **Verify and save** > suscribir `messages` y `comments`. Lo hacen `node scripts/configurar-webhooks-meta.mjs instagram` y `node scripts/suscribir-instagram.mjs`, sin tocar el panel.
 
 ## 4. Facebook
 
