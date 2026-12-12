@@ -6,7 +6,7 @@
 - **Tipo de cuenta:** personal. Luminia no puede pasar a cuenta de empresa porque TikTok le pide un identificador fiscal de empresa. Buffer dice que admite cuentas personales; si no conecta, se replantea.
 - **Categoría:** Servicios profesionales (o la más cercana a diseño web que ofrezca la app).
 - **Nombre:** `Luminia · Diseño web`
-- **Biografía** (68 de 80 caracteres):
+- **Biografía** (69 de 80 caracteres, publicada el 12 de diciembre de 2026; TikTok no guardó la versión con «luminiadesign.com»):
 
 ```text
 Webs a medida para tu negocio 💻 Desde 600 € + IVA · Escríbenos «WEB»

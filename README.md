@@ -8,7 +8,7 @@ El encargo completo está en [docs/prompt-maestro.md](docs/prompt-maestro.md). S
 
 | Fase | Estado |
 | --- | --- |
-| 1. Redes sociales, avisos y bot | En curso |
+| 1. Redes sociales, avisos y bot | Hecha (pendiente: respuestas automáticas por un fallo de Meta) |
 | 2. Marca y verificación | Pendiente |
 | 3. Agentes y skills | Pendiente |
 | 4. Webs | Pendiente |
