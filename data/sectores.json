@@ -1,0 +1,443 @@
+{
+  "descripcion": "Sectores de pequeños negocios españoles. peso: potencial comercial para Luminia (1-5). Un sector no se repite en 14 días.",
+  "sectores": [
+    {
+      "id": "restaurante-cocina-mercado",
+      "nombre": "Restaurante de cocina de mercado",
+      "grupo": "restauracion",
+      "peso": 5
+    },
+    {
+      "id": "asador",
+      "nombre": "Asador",
+      "grupo": "restauracion",
+      "peso": 4
+    },
+    {
+      "id": "marisqueria",
+      "nombre": "Marisquería",
+      "grupo": "restauracion",
+      "peso": 4
+    },
+    {
+      "id": "pizzeria-artesana",
+      "nombre": "Pizzería artesana",
+      "grupo": "restauracion",
+      "peso": 3
+    },
+    {
+      "id": "cafeteria-especialidad",
+      "nombre": "Cafetería de especialidad",
+      "grupo": "restauracion",
+      "peso": 4
+    },
+    {
+      "id": "panaderia-obrador",
+      "nombre": "Panadería y obrador",
+      "grupo": "restauracion",
+      "peso": 4
+    },
+    {
+      "id": "pasteleria",
+      "nombre": "Pastelería",
+      "grupo": "restauracion",
+      "peso": 3
+    },
+    {
+      "id": "bar-tapas",
+      "nombre": "Bar de tapas",
+      "grupo": "restauracion",
+      "peso": 3
+    },
+    {
+      "id": "heladeria",
+      "nombre": "Heladería artesana",
+      "grupo": "restauracion",
+      "peso": 2
+    },
+    {
+      "id": "catering",
+      "nombre": "Catering para eventos",
+      "grupo": "restauracion",
+      "peso": 4
+    },
+    {
+      "id": "clinica-dental",
+      "nombre": "Clínica dental",
+      "grupo": "salud",
+      "peso": 5
+    },
+    {
+      "id": "fisioterapia",
+      "nombre": "Clínica de fisioterapia",
+      "grupo": "salud",
+      "peso": 4
+    },
+    {
+      "id": "psicologia",
+      "nombre": "Consulta de psicología",
+      "grupo": "salud",
+      "peso": 5
+    },
+    {
+      "id": "nutricion",
+      "nombre": "Dietista-nutricionista",
+      "grupo": "salud",
+      "peso": 4
+    },
+    {
+      "id": "veterinaria",
+      "nombre": "Clínica veterinaria",
+      "grupo": "salud",
+      "peso": 5
+    },
+    {
+      "id": "podologia",
+      "nombre": "Clínica de podología",
+      "grupo": "salud",
+      "peso": 4
+    },
+    {
+      "id": "optica",
+      "nombre": "Óptica",
+      "grupo": "salud",
+      "peso": 4
+    },
+    {
+      "id": "medicina-estetica",
+      "nombre": "Clínica de medicina estética",
+      "grupo": "salud",
+      "peso": 5
+    },
+    {
+      "id": "abogados",
+      "nombre": "Despacho de abogados",
+      "grupo": "profesionales",
+      "peso": 5
+    },
+    {
+      "id": "asesoria-fiscal",
+      "nombre": "Asesoría fiscal y laboral",
+      "grupo": "profesionales",
+      "peso": 5
+    },
+    {
+      "id": "arquitectura",
+      "nombre": "Estudio de arquitectura",
+      "grupo": "profesionales",
+      "peso": 4
+    },
+    {
+      "id": "notaria",
+      "nombre": "Notaría",
+      "grupo": "profesionales",
+      "peso": 2
+    },
+    {
+      "id": "ingenieria",
+      "nombre": "Ingeniería técnica",
+      "grupo": "profesionales",
+      "peso": 3
+    },
+    {
+      "id": "traduccion",
+      "nombre": "Agencia de traducción",
+      "grupo": "profesionales",
+      "peso": 3
+    },
+    {
+      "id": "inmobiliaria",
+      "nombre": "Inmobiliaria",
+      "grupo": "inmobiliario",
+      "peso": 5
+    },
+    {
+      "id": "administrador-fincas",
+      "nombre": "Administración de fincas",
+      "grupo": "inmobiliario",
+      "peso": 4
+    },
+    {
+      "id": "alquiler-vacacional",
+      "nombre": "Apartamentos turísticos",
+      "grupo": "inmobiliario",
+      "peso": 4
+    },
+    {
+      "id": "taller-mecanico",
+      "nombre": "Taller mecánico",
+      "grupo": "motor",
+      "peso": 4
+    },
+    {
+      "id": "concesionario-ocasion",
+      "nombre": "Coches de ocasión",
+      "grupo": "motor",
+      "peso": 3
+    },
+    {
+      "id": "autoescuela",
+      "nombre": "Autoescuela",
+      "grupo": "formacion",
+      "peso": 4
+    },
+    {
+      "id": "academia-idiomas",
+      "nombre": "Academia de idiomas",
+      "grupo": "formacion",
+      "peso": 4
+    },
+    {
+      "id": "academia-oposiciones",
+      "nombre": "Academia de oposiciones",
+      "grupo": "formacion",
+      "peso": 4
+    },
+    {
+      "id": "escuela-musica",
+      "nombre": "Escuela de música",
+      "grupo": "formacion",
+      "peso": 3
+    },
+    {
+      "id": "escuela-baile",
+      "nombre": "Escuela de baile",
+      "grupo": "formacion",
+      "peso": 3
+    },
+    {
+      "id": "guarderia",
+      "nombre": "Escuela infantil",
+      "grupo": "formacion",
+      "peso": 4
+    },
+    {
+      "id": "gimnasio-boutique",
+      "nombre": "Gimnasio boutique",
+      "grupo": "deporte",
+      "peso": 5
+    },
+    {
+      "id": "estudio-pilates",
+      "nombre": "Estudio de pilates",
+      "grupo": "deporte",
+      "peso": 5
+    },
+    {
+      "id": "yoga",
+      "nombre": "Centro de yoga",
+      "grupo": "deporte",
+      "peso": 4
+    },
+    {
+      "id": "crossfit",
+      "nombre": "Box de entrenamiento funcional",
+      "grupo": "deporte",
+      "peso": 3
+    },
+    {
+      "id": "entrenador-personal",
+      "nombre": "Entrenador personal",
+      "grupo": "deporte",
+      "peso": 4
+    },
+    {
+      "id": "peluqueria",
+      "nombre": "Peluquería",
+      "grupo": "belleza",
+      "peso": 4
+    },
+    {
+      "id": "barberia",
+      "nombre": "Barbería",
+      "grupo": "belleza",
+      "peso": 4
+    },
+    {
+      "id": "centro-estetica",
+      "nombre": "Centro de estética",
+      "grupo": "belleza",
+      "peso": 4
+    },
+    {
+      "id": "unas",
+      "nombre": "Estudio de uñas",
+      "grupo": "belleza",
+      "peso": 3
+    },
+    {
+      "id": "tatuajes",
+      "nombre": "Estudio de tatuaje",
+      "grupo": "belleza",
+      "peso": 3
+    },
+    {
+      "id": "casa-rural",
+      "nombre": "Casa rural",
+      "grupo": "turismo",
+      "peso": 4
+    },
+    {
+      "id": "hotel-boutique",
+      "nombre": "Hotel boutique",
+      "grupo": "turismo",
+      "peso": 5
+    },
+    {
+      "id": "camping",
+      "nombre": "Camping",
+      "grupo": "turismo",
+      "peso": 3
+    },
+    {
+      "id": "turismo-activo",
+      "nombre": "Turismo activo y aventura",
+      "grupo": "turismo",
+      "peso": 4
+    },
+    {
+      "id": "guia-turistico",
+      "nombre": "Visitas guiadas",
+      "grupo": "turismo",
+      "peso": 3
+    },
+    {
+      "id": "bodega",
+      "nombre": "Bodega",
+      "grupo": "alimentacion",
+      "peso": 4
+    },
+    {
+      "id": "almazara",
+      "nombre": "Almazara",
+      "grupo": "alimentacion",
+      "peso": 3
+    },
+    {
+      "id": "queseria",
+      "nombre": "Quesería artesana",
+      "grupo": "alimentacion",
+      "peso": 3
+    },
+    {
+      "id": "tienda-gourmet",
+      "nombre": "Tienda gourmet",
+      "grupo": "comercio",
+      "peso": 3
+    },
+    {
+      "id": "fontaneria",
+      "nombre": "Fontanería",
+      "grupo": "oficios",
+      "peso": 4
+    },
+    {
+      "id": "electricista",
+      "nombre": "Electricista",
+      "grupo": "oficios",
+      "peso": 4
+    },
+    {
+      "id": "reformas",
+      "nombre": "Empresa de reformas",
+      "grupo": "oficios",
+      "peso": 5
+    },
+    {
+      "id": "carpinteria",
+      "nombre": "Carpintería a medida",
+      "grupo": "oficios",
+      "peso": 4
+    },
+    {
+      "id": "climatizacion",
+      "nombre": "Climatización e instalaciones",
+      "grupo": "oficios",
+      "peso": 4
+    },
+    {
+      "id": "jardineria",
+      "nombre": "Jardinería y paisajismo",
+      "grupo": "oficios",
+      "peso": 3
+    },
+    {
+      "id": "limpieza",
+      "nombre": "Empresa de limpieza",
+      "grupo": "oficios",
+      "peso": 3
+    },
+    {
+      "id": "cerrajeria",
+      "nombre": "Cerrajería",
+      "grupo": "oficios",
+      "peso": 3
+    },
+    {
+      "id": "fotografia-bodas",
+      "nombre": "Fotografía de bodas",
+      "grupo": "creativos",
+      "peso": 4
+    },
+    {
+      "id": "floristeria",
+      "nombre": "Floristería",
+      "grupo": "comercio",
+      "peso": 3
+    },
+    {
+      "id": "libreria",
+      "nombre": "Librería independiente",
+      "grupo": "comercio",
+      "peso": 2
+    },
+    {
+      "id": "tienda-ropa",
+      "nombre": "Tienda de ropa local",
+      "grupo": "comercio",
+      "peso": 3
+    },
+    {
+      "id": "joyeria",
+      "nombre": "Joyería",
+      "grupo": "comercio",
+      "peso": 3
+    },
+    {
+      "id": "muebles",
+      "nombre": "Tienda de muebles",
+      "grupo": "comercio",
+      "peso": 3
+    },
+    {
+      "id": "organizacion-eventos",
+      "nombre": "Organización de eventos y bodas",
+      "grupo": "servicios",
+      "peso": 4
+    },
+    {
+      "id": "guarda-muebles",
+      "nombre": "Trasteros y guardamuebles",
+      "grupo": "servicios",
+      "peso": 2
+    },
+    {
+      "id": "residencia-mayores",
+      "nombre": "Residencia de mayores",
+      "grupo": "servicios",
+      "peso": 4
+    },
+    {
+      "id": "peluqueria-canina",
+      "nombre": "Peluquería canina",
+      "grupo": "servicios",
+      "peso": 3
+    },
+    {
+      "id": "lavanderia",
+      "nombre": "Lavandería",
+      "grupo": "servicios",
+      "peso": 2
+    }
+  ]
+}
