@@ -1,0 +1,29 @@
+{
+  "ronda": 1,
+  "web": "Azulete · residencia de mayores en Córdoba (concepto)",
+  "aprobada": false,
+  "media": 7.4,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_imagenes": 6,
+    "version_movil": 7,
+    "factor_quiero_esto": 7,
+    "nivel_premium_en_movimiento": 8
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "shape-assembled-illustration: el SVG de la maceta (#maceta, unos 480×520 px, 20 formas básicas y 7 colores) parece un clip art provisional, no una ilustración"
+  ],
+  "veredicto": "Buen concepto y movimiento con nivel de estudio. La palabra «patio» calada que crece desde la «i» hasta llenar la pantalla con la foto funciona como momento «guau», y el día fijado con el reloj de 08:00 a 21:30 más el manifiesto que se enfoca palabra a palabra cumplen el estilo editorial cinético con más de dos técnicas reales. No se parece a los conceptos de Luminia ni a las huellas recientes y no tiene marcas ni personas reales. Lo que la hunde es el detalle que vende: la maceta «Su maceta, con su nombre» es un dibujo plano de formas básicas que choca con el resto de la web, todo fotografía, y da aspecto de plantilla justo en el plano corto del vídeo. Además hay huecos muertos, un fallo de solapamiento en móvil y un hero de móvil sin fuerza.",
+  "cambios": [
+    "Sustituir el SVG de la maceta (#maceta .maceta-pared) por una foto real con licencia de una maceta de azulete colgada en una pared encalada, con el nombre pintado encima en un SVG/texto con máscara de pincel y perspectiva ligera (transform: skew/rotate de 2-4°) para que parezca pintado a mano. Mantener la pincelada al escribir y el vaivén del geranio aplicado a una capa recortada. El detector no debe volver a avisar de shape-assembled-illustration.",
+    "En móvil (390 px), corregir el pie de foto de la jarra («Una jarra por residente: pesa poco y se maneja con una mano.»), que se monta sobre la línea divisoria de la lista Cuándo/Cómo/En verano: deja al menos 32 px de margen entre el figcaption y el borde superior de esa lista.",
+    "Hero en móvil: la palabra «patio» ocupa apenas un tercio del alto de la pantalla y la foto de dentro casi no se lee. Súbela hasta llenar el ancho a 390 px (font-size ≈ 38–42vw, con el interletrado ajustado) y lleva los botones «Llamar» y «Visitar el patio» debajo de la palabra para que el calado sea lo primero que se vea.",
+    "Quitar los huecos muertos de escritorio: entre el hero y «El taller de patio» hay unos 450 px de cal vacía y, tras «Un día en Azulete», más de 1000 px en blanco antes de «Lo que incluye la plaza». Ajusta la altura de los contenedores fijados para que la siguiente sección entre justo cuando acaba la animación; en ningún punto del scroll debe verse más de media pantalla vacía.",
+    "Dar a «Lo que incluye la plaza» y a la reserva un gesto de movimiento propio que no sea un fundido. Por ejemplo, que las filas de la lista se dibujen con una línea que crece de izquierda a derecha ligada al scroll y que la ficha de día elegida se desplace con un indicador azulete animado. Ahora son las dos únicas secciones quietas y se nota en la hoja de fotogramas.",
+    "Unificar el azul del logotipo gigante del pie: la «e» de «azulete» usa un azul claro distinto de #1F45B5. Usa el azulete de la paleta (o una variante aclarada que pase AA sobre #16181C y quede documentada en DESIGN.md) para que la marca sea la misma arriba y abajo."
+  ]
+}

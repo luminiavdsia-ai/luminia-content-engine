@@ -1,0 +1,26 @@
+[
+ {
+  "dia": "2026-12-15",
+  "sector": "veterinaria",
+  "grupo": "salud-animal",
+  "ciudad": "Zaragoza",
+  "estilo": "Inmersivo 3D (partículas)",
+  "web": "sites/2026-12-15-b"
+ },
+ {
+  "dia": "2026-12-16",
+  "sector": "reformas",
+  "grupo": "hogar",
+  "ciudad": "Sevilla",
+  "estilo": "Galería cinética",
+  "web": "sites/2026-12-16-a"
+ },
+ {
+  "dia": "2026-12-17",
+  "sector": "óptica",
+  "grupo": "salud",
+  "ciudad": "Valencia",
+  "estilo": "Inmersivo 3D",
+  "web": "sites/2026-12-17-a"
+ }
+]

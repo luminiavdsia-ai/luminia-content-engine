@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planeta Luminia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
+</head>
+<body>
+  <div id="cielo"></div>
+  <canvas id="lienzo"></canvas>
+  <div id="etiquetas"></div>
+
+  <header class="tarjeta cabecera">
+    <div class="marca">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="#a6aef0"/><path d="M7 22c6 3 20 3 26 0" stroke="#2D3470" stroke-width="2.4" fill="none" stroke-linecap="round"/><circle cx="31" cy="9" r="3.4" fill="#ffd166"/></svg>
+      <div>
+        <h1>Planeta Luminia</h1>
+        <p id="reloj">—</p>
+      </div>
+    </div>
+    <div id="senal" class="senal" title="Conexión">conectando…</div>
+  </header>
+
+  <div class="acciones">
+    <button id="btnTelefonos" class="boton telefonos" hidden></button>
+    <button id="btnInforme" class="boton">Informe del día</button>
+  </div>
+
+  <div id="progreso" class="tarjeta progreso"></div>
+
+  <section id="diario" class="tarjeta diario">
+    <h2>Diario del planeta</h2>
+    <ol id="listaDiario"></ol>
+  </section>
+
+  <nav id="muelle" class="muelle" aria-label="Habitantes"></nav>
+
+  <aside id="panel" class="panel" aria-hidden="true">
+    <button class="cerrar" id="cerrarPanel" aria-label="Volver al planeta">← Volver al planeta</button>
+    <div id="contenidoPanel"></div>
+  </aside>
+
+  <div id="informe" class="velo" hidden>
+    <div class="tarjeta informe" role="dialog" aria-label="Informe del día">
+      <button class="cerrar x" id="cerrarInforme" aria-label="Cerrar">✕</button>
+      <div id="contenidoInforme"></div>
+    </div>
+  </div>
+
+  <div id="avisos" class="avisos" aria-live="polite"></div>
+  <p class="ayuda">Arrastra para girar · rueda para acercar · clic en una casita para entrar · Esc para salir</p>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

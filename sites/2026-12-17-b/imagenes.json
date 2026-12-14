@@ -1,0 +1,57 @@
+{
+  "fuente": "Pixabay (node scripts/stock.mjs)",
+  "criterio": "El servicio sí tiene fotos dignas: los patios cordobeses con macetas azules son el diferencial de la residencia. Ninguna foto muestra residentes ni personas; la residencia se cuenta por su patio y por la tipografía.",
+  "busquedas_exploradas": [
+    {
+      "busqueda": "patio flower pots wall",
+      "resultado": "patios de otros países y rótulos; descartado"
+    },
+    {
+      "busqueda": "orange tree courtyard",
+      "resultado": "caquis y gatos; nada útil salvo un duplicado del hero"
+    },
+    {
+      "busqueda": "fountain courtyard tiles",
+      "resultado": "Alhambra, Marrakech y Plaza de España: monumentos reconocibles de otras ciudades; descartado"
+    },
+    {
+      "busqueda": "white bedroom window plant",
+      "resultado": "una foto con una persona posando; descartada"
+    },
+    {
+      "busqueda": "blue flower pot white wall",
+      "resultado": "flores de papel, ilustraciones y salones; nada sirve para la maceta"
+    },
+    {
+      "busqueda": "blue pot geranium wall",
+      "resultado": "vuelve la 4392053: su maceta derecha se recorta para el detalle de la maceta"
+    },
+    {
+      "busqueda": "flower pots whitewashed wall",
+      "resultado": "calles con rótulos y bicicletas; descartado"
+    }
+  ],
+  "busquedas": [
+    {
+      "busqueda": "cordoba patio flowers",
+      "uso": "pixabay-1520509.jpg (hero), pixabay-1520500.jpg y pixabay-1520511.jpg (Un día). pixabay-6040548.jpg descartada por salir una persona"
+    },
+    {
+      "busqueda": "geranium pots white wall",
+      "uso": "pixabay-4392053.jpg (taller). pixabay-5032038.jpg sin usar"
+    },
+    {
+      "busqueda": "watering can geranium",
+      "uso": "pixabay-1677576.jpg (taller)"
+    },
+    {
+      "busqueda": "white bedroom window plant",
+      "uso": "pixabay-1872196.jpg (habitación, 21:30)"
+    },
+    {
+      "busqueda": "andalusia patio pots",
+      "uso": "pixabay-585964.jpg (taller, foto grande). Descartadas: Alhambra, Plaza de España de Cádiz y monumentos reconocibles"
+    }
+  ],
+  "nota_resolucion": "Pixabay solo sirve 1.280 px por la API; el hero se ve primero a través de las letras y la foto entera aparece con un ligero zoom, así que aguanta a 1.440 px."
+}

@@ -1,0 +1,115 @@
+{
+ "dia": "2026-12-17",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-14T23:09:36.689Z",
+   "dato": {
+    "dia": "2026-12-17",
+    "web": {
+     "id": "2026-12-17-b",
+     "carpeta": "sites/2026-12-17-b",
+     "sector": "Residencia de mayores",
+     "sector_id": "residencia-mayores",
+     "grupo": "servicios",
+     "ciudad": "Córdoba",
+     "estilo": "Editorial cinético"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-17-A",
+      "formato": "sector",
+      "gancho_tipo": "imagina",
+      "intensidad": "suave",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-tauro-596",
+      "precio_en_voz": false
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-17-B",
+      "formato": "detalle",
+      "gancho_tipo": "dato",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-minimal-emotion-160",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-14T23:09:44.992Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-tauro-596.mp3",
+     "desde": 0,
+     "bpm": 120,
+     "mixkit": "mixkit-tauro-596"
+    },
+    "B": {
+     "archivo": "music/mixkit-minimal-emotion-160.mp3",
+     "desde": 2.29,
+     "bpm": 128,
+     "mixkit": "mixkit-minimal-emotion-160"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-14T23:23:50.127Z",
+   "dato": {
+    "carpeta": "sites/2026-12-17-b"
+   }
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-14T23:09:47.253Z",
+   "turnos": 1,
+   "coste_usd": 0,
+   "entrada": 0,
+   "salida": 0,
+   "cache": 0,
+   "error": ""
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-14T23:23:50.126Z",
+   "turnos": 55,
+   "coste_usd": 3.0286110000000006,
+   "entrada": 104,
+   "salida": 60128,
+   "cache": 3851895
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-14T23:24:36.419Z",
+   "turnos": 16,
+   "coste_usd": 0.3301604,
+   "entrada": 22,
+   "salida": 3847,
+   "cache": 120742
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-14T23:31:50.914Z",
+   "turnos": 46,
+   "coste_usd": 1.5146111999999998,
+   "entrada": 70,
+   "salida": 23464,
+   "cache": 1903376
+  }
+ ]
+}

@@ -16,3 +16,6 @@ out/
 *.mov
 tmp/
 .DS_Store
+
+# Latido local del Planeta Luminia (en GitHub va a la rama «planeta»)
+data/planeta/

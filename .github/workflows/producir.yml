@@ -1,0 +1,92 @@
+# Producción diaria de Luminia: una web nueva y sus dos vídeos, programados en Instagram, Facebook y TikTok.
+# Corre de madrugada en un minuto raro (03:17 UTC) para no coincidir con la alta demanda de los cron de GitHub,
+# y con un segundo intento a las 05:47 UTC por si el primero falla (el orquestador reanuda desde el último paso).
+name: producir
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+    - cron: "47 5 * * *"
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: "Día a producir (AAAA-MM-DD). Vacío: hoy en Madrid"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: producir
+  cancel-in-progress: false
+
+jobs:
+  producir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Sistema (ffmpeg y fuentes)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+
+      - name: Dependencias
+        run: |
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          (cd anuncio && npm ci --no-audit --no-fund)
+          npm i -g @anthropic-ai/claude-code
+
+      - name: Secretos a .env
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_PAGE_TOKEN: ${{ secrets.FACEBOOK_PAGE_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
+          BUFFER_INSTAGRAM_CHANNEL_ID: ${{ secrets.BUFFER_INSTAGRAM_CHANNEL_ID }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          umask 077
+          for k in TELEGRAM_BOT_TOKEN TELEGRAM_CHAT_ID META_APP_ID META_APP_SECRET INSTAGRAM_TOKEN INSTAGRAM_USER_ID FACEBOOK_PAGE_ID FACEBOOK_PAGE_TOKEN BUFFER_API_KEY BUFFER_TIKTOK_CHANNEL_ID BUFFER_INSTAGRAM_CHANNEL_ID ELEVENLABS_API_KEY PIXABAY_API_KEY CLAUDE_CODE_OAUTH_TOKEN; do
+            printf '%s=%s\n' "$k" "${!k}" >> .env
+          done
+
+      - name: Día
+        id: dia
+        run: echo "dia=${{ inputs.dia || '' }}" >> "$GITHUB_OUTPUT"
+
+      - name: Producir
+        run: |
+          DIA="${{ steps.dia.outputs.dia }}"
+          [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
+          node scripts/producir-dia.mjs "$DIA"
+
+      - name: Guardar vídeos (7 días)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-${{ github.run_id }}
+          path: anuncio/out/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Subir web y registros
+        if: always()
+        run: |
+          git config user.name "luminia-bot"
+          git config user.email "luminia-bot@users.noreply.github.com"
+          git add sites data anuncio/planes || true
+          git diff --cached --quiet || git commit -m "Producción $(TZ=Europe/Madrid date +%F)"
+          git pull --rebase -q && git push -q

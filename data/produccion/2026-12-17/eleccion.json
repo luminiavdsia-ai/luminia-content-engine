@@ -1,0 +1,42 @@
+{
+ "dia": "2026-12-17",
+ "web": {
+  "id": "2026-12-17-b",
+  "carpeta": "sites/2026-12-17-b",
+  "sector": "Residencia de mayores",
+  "sector_id": "residencia-mayores",
+  "grupo": "servicios",
+  "ciudad": "Córdoba",
+  "estilo": "Editorial cinético"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-17-A",
+   "formato": "sector",
+   "gancho_tipo": "imagina",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-tauro-596",
+   "precio_en_voz": false
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-17-B",
+   "formato": "detalle",
+   "gancho_tipo": "dato",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-minimal-emotion-160",
+   "precio_en_voz": false
+  }
+ ]
+}

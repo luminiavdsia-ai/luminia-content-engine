@@ -1,0 +1,15 @@
+{
+  "imagenes": "Pixabay Content License. Detalle por archivo (autor, página, búsqueda y notas de descarte) en img/licencias.json",
+  "tipografias": [
+    { "familia": "Bricolage Grotesque", "uso": "titulares, palabra del hero y logotipo", "licencia": "SIL Open Font License 1.1", "fuente": "Google Fonts" },
+    { "familia": "Onest", "uso": "texto", "licencia": "SIL Open Font License 1.1", "fuente": "Google Fonts" }
+  ],
+  "iconos": [
+    { "conjunto": "Lucide (phone, check, arrow-down)", "licencia": "ISC", "uso": "SVG en línea" }
+  ],
+  "ilustracion": "Ya no hay ilustración: la maceta es un recorte de pixabay-4392053.jpg (img/maceta-azulete.jpg) con el nombre pintado en SVG",
+  "librerias": [
+    { "nombre": "GSAP + ScrollTrigger + SplitText", "licencia": "Licencia estándar de GSAP (gratuita)" },
+    { "nombre": "Lenis", "licencia": "MIT" }
+  ]
+}

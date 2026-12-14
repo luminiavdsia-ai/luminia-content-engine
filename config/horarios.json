@@ -33,8 +33,8 @@
   "modo": {
     "DRY_RUN": false,
     "_DRY_RUN": "false desde el 14-12-2026: Luminia pidió publicar ya, sin semana de prueba. true = todo menos publicar (el resultado llega a Telegram).",
-    "videos_al_dia": 1,
-    "_videos_al_dia": "Fase 6: una semana en prueba; luego 1 al día durante 3 días; luego 2 al día.",
+    "videos_al_dia": 2,
+    "_videos_al_dia": "2 desde el 14-12-2026: Luminia pidió publicar ya y una web al día con dos vídeos (franja A y B).",
     "aviso_previo_horas": 2,
     "_aviso_previo": "Dos horas antes de cada franja el vídeo llega a Telegram; /vetar lo sustituye por uno del colchón. Activo el primer mes.",
     "webs_al_dia": 1,

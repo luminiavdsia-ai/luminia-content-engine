@@ -4,8 +4,20 @@
     {
       "name": "laboratorio",
       "runtimeExecutable": "/opt/homebrew/bin/node",
-      "runtimeArgs": ["scripts/servir.mjs", "4321"],
+      "runtimeArgs": [
+        "scripts/servir.mjs",
+        "4321"
+      ],
       "port": 4321
+    },
+    {
+      "name": "planeta",
+      "runtimeExecutable": "/opt/homebrew/bin/node",
+      "runtimeArgs": [
+        "scripts/planeta.mjs",
+        "4330"
+      ],
+      "port": 4330
     }
   ]
 }

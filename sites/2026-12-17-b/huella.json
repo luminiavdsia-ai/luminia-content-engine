@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-b",
+  "nombre": "Azulete",
+  "sector": "residencia-mayores",
+  "ciudad": "Córdoba",
+  "funcion": "reservar una visita al patio y pedir plaza (permanente, temporal o centro de día)",
+  "estructura": "tipografica",
+  "paleta": {
+    "familia": "cal-azulete-tinta",
+    "modo": "claro",
+    "colores": ["#EDF0F1", "#DCE1E4", "#16181C", "#1F45B5"]
+  },
+  "tipografias": { "titulos": "Bricolage Grotesque", "texto": "Onest" },
+  "imagen": "foto",
+  "hero": "palabra gigante «patio» calada en el papel que deja ver la foto del patio a través de las letras y crece desde la i hasta llenar la pantalla",
+  "movimiento": "alta",
+  "efecto": "tipografia-cinetica"
+}

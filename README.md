@@ -29,3 +29,14 @@ El encargo completo está en [docs/prompt-maestro.md](docs/prompt-maestro.md). S
 ## Claves
 
 Nunca en el repositorio. Copia `.env.ejemplo` como `.env`, rellénalo siguiendo `docs/conexion-redes.md` y ejecuta `npm run verificar`.
+
+## Planeta Luminia
+
+Un planeta de hexágonos donde cada agente y script tiene su casita y se le ve trabajar en directo. No gasta tokens: lee los archivos del proyecto y, con `gh`, la rama `planeta` (latidos que deja la producción en GitHub) y los flujos de Actions.
+
+```bash
+node scripts/planeta.mjs
+```
+
+Abre http://localhost:4330 (o `?demo` para ver todas las animaciones). Cuando alguien necesita tus manos, saca el plátano-teléfono.
+
