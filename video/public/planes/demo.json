@@ -1,0 +1,18 @@
+{
+  "fps": 30,
+  "duracion": 19,
+  "paleta": { "fondo": "#0F1512", "fondo2": "#1F2B24", "acento": "#F0A92E", "texto": "#F2EEE6" },
+  "etiqueta": true,
+  "palabras": [
+    { "texto": "¿Tu", "inicio": 0.2, "fin": 0.4 }, { "texto": "clínica", "inicio": 0.4, "fin": 0.8 }, { "texto": "cierra", "inicio": 0.8, "fin": 1.1 }, { "texto": "a", "inicio": 1.1, "fin": 1.2 }, { "texto": "las", "inicio": 1.2, "fin": 1.35 }, { "texto": "ocho?", "inicio": 1.35, "fin": 1.9 },
+    { "texto": "Así", "inicio": 3.2, "fin": 3.5 }, { "texto": "sería", "inicio": 3.5, "fin": 3.9 }, { "texto": "la", "inicio": 3.9, "fin": 4.0 }, { "texto": "web", "inicio": 4.0, "fin": 4.3 }, { "texto": "de", "inicio": 4.3, "fin": 4.4 }, { "texto": "una", "inicio": 4.4, "fin": 4.6 }, { "texto": "veterinaria", "inicio": 4.6, "fin": 5.3 }, { "texto": "abierta", "inicio": 5.3, "fin": 5.7 }, { "texto": "toda", "inicio": 5.7, "fin": 6.0 }, { "texto": "la", "inicio": 6.0, "fin": 6.1 }, { "texto": "noche.", "inicio": 6.1, "fin": 6.7 },
+    { "texto": "Urgencias", "inicio": 9.0, "fin": 9.6 }, { "texto": "y", "inicio": 9.6, "fin": 9.7 }, { "texto": "cita", "inicio": 9.7, "fin": 10.0 }, { "texto": "en", "inicio": 10.0, "fin": 10.1 }, { "texto": "dos", "inicio": 10.1, "fin": 10.4 }, { "texto": "toques.", "inicio": 10.4, "fin": 11.0 }
+  ],
+  "escenas": [
+    { "tipo": "gancho", "inicio": 0, "fin": 3, "texto": "¿Tu clínica cierra a las *ocho?*", "clip": "clips/vet-esc-hero.mp4" },
+    { "tipo": "dispositivo", "inicio": 3, "fin": 8.5, "clip": "clips/vet-esc-hero.mp4", "marco": "portatil", "movimiento": "girar" },
+    { "tipo": "dispositivo", "inicio": 8.5, "fin": 13, "clip": "clips/vet-movil.mp4", "marco": "movil", "movimiento": "quieto", "rotulo": "Cita y urgencias desde el móvil" },
+    { "tipo": "dispositivo", "inicio": 13, "fin": 15, "clip": "clips/vet-esc-recorrido.mp4", "marco": "portatil", "movimiento": "acercar", "enfoque": { "x": 30, "y": 40, "escala": 1.4 } },
+    { "tipo": "cierre", "inicio": 15, "fin": 19, "voz": "¿Quieres una web así para tu negocio? Escríbenos WEB.", "pantalla": "¿Una web así para tu negocio?", "url": "luminiadesign.com" }
+  ]
+}

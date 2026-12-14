@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="lm-flow" gradientUnits="userSpaceOnUse" x1="30" y1="16" x2="104" y2="104">
+      <stop offset="0" stop-color="#61699F"/><stop offset=".55" stop-color="#7D89DB"/><stop offset="1" stop-color="#C9CEF7"/>
+    </linearGradient>
+    <radialGradient id="lm-glow" cx="40%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#DCE0FA"/><stop offset="1" stop-color="#A6AEF0"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="#0B1533"/>
+  <rect x="1.5" y="1.5" width="117" height="117" rx="26.5" fill="none" stroke="#2D3470" stroke-width="3"/>
+  <g transform="translate(12.5 10) scale(.8)"><path d="M17 16V58A57 57 0 0 0 74 115H104A11 11 0 0 0 104 93H74A35 35 0 0 1 39 58V16A11 11 0 0 0 17 16Z" fill="url(#lm-flow)"/><circle cx="78" cy="52" r="15" fill="url(#lm-glow)"/></g>
+</svg>
