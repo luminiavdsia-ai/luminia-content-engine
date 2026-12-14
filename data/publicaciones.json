@@ -7,14 +7,19 @@
    "video": "p7-clarea-sector",
    "redes": {
     "instagram": {
-     "estado": "prueba",
+     "id": "6b20745c8f61f5c2da3ae0bf",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-15T12:36:00.000Z",
      "hora": "2026-12-15T12:36:00.000Z",
-     "cuando": "2026-12-14T22:31:49.430Z"
+     "cuando": "2026-12-14T22:57:32.557Z",
+     "intentos": 1
     },
     "facebook": {
-     "estado": "prueba",
+     "id": "1685241036632718",
+     "estado": "programado",
      "hora": "2026-12-15T12:41:00.000Z",
-     "cuando": "2026-12-14T22:31:49.430Z"
+     "cuando": "2026-12-14T22:53:11.711Z",
+     "intentos": 1
     },
     "tiktok": {
      "id": "6b206feeac21d036a8c1cbee",
@@ -38,6 +43,21 @@
      "detalle": "Buffer a las 2026-12-16T12:41:00.000Z",
      "hora": "2026-12-16T12:41:00.000Z",
      "cuando": "2026-12-14T22:38:44.658Z",
+     "intentos": 1
+    },
+    "facebook": {
+     "id": "2235570764045558",
+     "estado": "programado",
+     "hora": "2026-12-16T12:36:00.000Z",
+     "cuando": "2026-12-14T22:53:30.838Z",
+     "intentos": 1
+    },
+    "instagram": {
+     "id": "6b207463de170f7913b62b6a",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-16T12:31:00.000Z",
+     "hora": "2026-12-16T12:31:00.000Z",
+     "cuando": "2026-12-14T22:57:39.938Z",
      "intentos": 1
     }
    }

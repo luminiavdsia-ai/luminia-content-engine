@@ -81,14 +81,24 @@ export async function subirABuffer(archivo, env = leerEnv()) {
   return d.id;
 }
 
-export async function tiktok({ archivo, pie, hora }) {
+// Publicación programada en Buffer para cualquier canal (TikTok, e Instagram desde el 15-12-2026).
+async function porBuffer({ archivo, pie, hora, canal, metadata }) {
   const env = leerEnv();
+  const channelId = env[canal];
+  if (!channelId) throw new Error(`Falta ${canal} en el entorno`);
   const asset = await subirABuffer(archivo, env);
   const d = await buffer(`mutation Crear($input: CreatePostInput!) { createPost(input: $input) { ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }`, {
-    input: { text: pie, channelId: env.BUFFER_TIKTOK_CHANNEL_ID, schedulingType: 'automatic', mode: 'customScheduled', dueAt: new Date(hora).toISOString(), assets: [{ video: { id: asset } }] },
+    input: { text: pie, channelId, schedulingType: 'automatic', mode: 'customScheduled', dueAt: new Date(hora).toISOString(), assets: [{ video: { id: asset } }], ...(metadata ? { metadata } : {}) },
   }, env);
   if (!d.createPost?.post) throw new Error(`Buffer: ${d.createPost?.message ?? 'no se creó la publicación'}`);
   return { id: d.createPost.post.id, estado: 'programado', detalle: `Buffer a las ${d.createPost.post.dueAt}` };
 }
 
+export const tiktok = (o) => porBuffer({ ...o, canal: 'BUFFER_TIKTOK_CHANNEL_ID' });
+// Instagram por Buffer: Reel que también sale en el feed. Se programa en origen, como Facebook, así que no depende
+// de un disparo a la hora exacta (la API de Meta no programa Reels de Instagram).
+export const instagramBuffer = (o) => porBuffer({ ...o, canal: 'BUFFER_INSTAGRAM_CHANNEL_ID', metadata: { instagram: { type: 'reel', shouldShareToFeed: true } } });
+
+// Cada red usa la vía de config/horarios.json → redes.<red>.via ("meta" o "buffer").
+export const ADAPTADORES = { instagram: { meta: instagram, buffer: instagramBuffer }, facebook: { meta: facebook }, tiktok: { buffer: tiktok } };
 export const REDES = { instagram, facebook, tiktok };

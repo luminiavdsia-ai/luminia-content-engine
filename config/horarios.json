@@ -43,7 +43,8 @@
   "redes": {
     "instagram": {
       "activa": true,
-      "via": "meta"
+      "via": "buffer",
+      "_via": "Buffer desde el 15-12-2026: programa el Reel en origen. La vía «meta» (API directa, publica al momento) queda como alternativa."
     },
     "facebook": {
       "activa": true,

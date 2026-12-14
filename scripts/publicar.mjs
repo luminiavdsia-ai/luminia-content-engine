@@ -11,7 +11,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { RAIZ } from './lib/env.mjs';
 import { horarios, horasDe } from './calendario.mjs';
-import { REDES } from './lib/redes.mjs';
+import { ADAPTADORES } from './lib/redes.mjs';
 import * as tg from './lib/telegram.mjs';
 
 const args = process.argv.slice(2);
@@ -66,7 +66,10 @@ for (const r of pendientes) {
   for (const [i, ms] of ESPERAS.entries()) {
     if (ms) await new Promise((ok) => setTimeout(ok, ms));
     try {
-      const res = await REDES[r]({ archivo, pie: cola.pies[r] ?? cola.pies.instagram, hora: horas[r] });
+      const via = cfg.redes[r]?.via ?? 'meta';
+      const adaptador = ADAPTADORES[r]?.[via];
+      if (!adaptador) throw new Error(`No hay adaptador para ${r} por ${via}`);
+      const res = await adaptador({ archivo, pie: cola.pies[r] ?? cola.pies.instagram, hora: horas[r] });
       entrada.redes[r] = { ...res, hora: horas[r], cuando: new Date().toISOString(), intentos: i + 1 };
       guardar();
       console.log(`${clave} ${r}: ${res.estado} (${res.id})`);
