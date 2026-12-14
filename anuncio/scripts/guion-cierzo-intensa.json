@@ -1,0 +1,9 @@
+{ "modelo": "eleven_v3", "ajustes": { "stability": 0.0, "style": 0.6 }, "etiqueta": "excited", "lineas": [
+  { "id": "i1", "tono": "pregunta", "texto": "¿Tienes una clínica veterinaria?" },
+  { "id": "i2", "tono": "gancho", "texto": "Mira esta web.", "etiqueta": "confident" },
+  { "id": "i3", "tono": "cuerpo", "texto": "Urgencias, a un solo toque." },
+  { "id": "i4", "tono": "cuerpo", "texto": "La cita, en dos pasos." },
+  { "id": "i5", "tono": "cuerpo", "texto": "Y una sala de espera… solo para gatos." },
+  { "id": "i6", "tono": "pregunta", "texto": "¿La quieres para tu clínica?" },
+  { "id": "i7", "tono": "cierre", "texto": "Escríbenos «web». La primera llamada es gratis.", "etiqueta": "confident" }
+] }

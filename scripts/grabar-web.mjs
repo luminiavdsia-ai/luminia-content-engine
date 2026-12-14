@@ -81,7 +81,17 @@ export async function grabar(toma, salida) {
     }
     await pagina.evaluate((y) => window.scrollTo({ top: y, behavior: 'instant' }), yEn(t));
     await pagina.clock.runFor(Math.round(1000 / fps));
-    const png = await pagina.screenshot({ type: 'png', animations: 'allow', caret: 'hide' });
+    // Las escenas WebGL pesadas a veces hacen fallar o colgar una captura: se reintenta con un tiempo máximo.
+    let png;
+    for (let intento = 1; ; intento++) {
+      try {
+        png = await pagina.screenshot({ type: 'png', animations: 'allow', caret: 'hide', timeout: 15000 });
+        break;
+      } catch (e) {
+        if (intento >= 4) throw e;
+        await new Promise((r) => setTimeout(r, 400 * intento));
+      }
+    }
     if (!ffmpeg.stdin.write(png)) await new Promise((r) => ffmpeg.stdin.once('drain', r));
   }
   ffmpeg.stdin.end();

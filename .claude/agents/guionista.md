@@ -23,9 +23,10 @@ Brief JSON con: storyboard (escenas con duración y palabras de voz disponibles)
 ## Trabajo
 
 1. Guion de locución escena a escena, sin pasarte de las palabras disponibles de cada una. El gancho nombra al espectador o su problema en menos de 8 palabras.
-2. Texto para la voz con las normas de `voz-elevenlabs` (números con letra, URL hablada, pausas). Texto en pantalla aparte, con cifras.
-3. Cierre con la variante de llamada a la acción indicada, en voz y en pantalla.
-4. Pie de publicación para cada red (Instagram, TikTok y Facebook) con la estructura de `cta-luminia` y de 3 a 5 hashtags relevantes.
+2. **Que convenza al dueño:** sigue la sección «Qué convence al dueño de un negocio» de `.claude/skills/formatos-y-ganchos/SKILL.md`. Cada frase cuenta lo que gana el negocio (no lo que hace la web), sin cifras inventadas. En uno de cada tres cierres di el precio («Webs desde seiscientos euros más IVA»); mira los últimos en `data/experimentos-video.json`. Las preguntas terminan en «?» y van cortas para que la voz suba al final.
+3. Texto para la voz con las normas de `voz-elevenlabs` (números con letra, URL hablada, pausas). Texto en pantalla aparte, con cifras.
+4. Cierre con la variante de llamada a la acción indicada, en voz y en pantalla.
+5. Pie de publicación para cada red (Instagram, TikTok y Facebook) con la estructura de `cta-luminia` y de 3 a 5 hashtags relevantes.
 
 ## Salida
 

@@ -1,0 +1,50 @@
+{
+ "total": 24.336,
+ "bpm": 115,
+ "music": "music/southwaves.mp3",
+ "musicFrom": 2.61,
+ "clips": [
+  {
+   "id": "f1",
+   "file": "p3-vereda-sector-f1",
+   "at": 0.15,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "f2",
+   "file": "p3-vereda-sector-f2",
+   "at": 4.2940000000000005,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "f3",
+   "file": "p3-vereda-sector-f3",
+   "at": 8.468,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "f4",
+   "file": "p3-vereda-sector-f4",
+   "at": 12.642,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "f5",
+   "file": "p3-vereda-sector-f5",
+   "at": 16.946,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "f6",
+   "file": "p3-vereda-sector-f6",
+   "at": 19.396,
+   "from": 0,
+   "to": 99
+  }
+ ]
+}

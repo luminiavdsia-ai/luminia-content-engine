@@ -1,0 +1,10 @@
+{ "modelo": "eleven_v3", "lineas": [
+  { "id": "k1", "tono": "gancho", "texto": "Son las tres de la madrugada." },
+  { "id": "k2", "tono": "gancho", "texto": "Tu perro no está bien… y buscas una urgencia en el móvil." },
+  { "id": "k3", "tono": "cuerpo", "texto": "En esta web, llamas con un solo toque." },
+  { "id": "k4", "tono": "cuerpo", "texto": "Así sería la web de una veterinaria de guardia." },
+  { "id": "k5", "tono": "cuerpo", "texto": "La cita, en dos pasos." },
+  { "id": "k6", "tono": "cuerpo", "texto": "Y una sala de espera solo para gatos." },
+  { "id": "k7", "tono": "pregunta", "texto": "¿Tienes una clínica?" },
+  { "id": "k8", "tono": "cierre", "texto": "Escríbenos «web». La primera llamada es gratis." }
+] }

@@ -1,0 +1,220 @@
+{
+  "id": "p7-clarea-sector",
+  "formato": "sector",
+  "negocio": "Clarea",
+  "url": "concepto-clarea.luminiadesign.com",
+  "webOscura": true,
+  "intensidad": "media",
+  "tema": "claro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.5,
+      "style": 0.5
+    },
+    "etiqueta": "warmly"
+  },
+  "musica": {
+    "archivo": "music/deepurban.mp3",
+    "desde": 15.96,
+    "bpm": 124,
+    "titulo": "Deep Urban",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "tomas": [
+    {
+      "archivo": "clips/clarea/hero.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-a",
+        "dispositivo": "escritorio",
+        "escala": 1.5,
+        "fps": 60,
+        "duracion": 6.5,
+        "inicio": 1.2,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.5,
+            "y": 0
+          },
+          {
+            "t": 5.2,
+            "y": 2650,
+            "curva": "suave"
+          },
+          {
+            "t": 6.5,
+            "y": 2700,
+            "curva": "suave"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/clarea/carta.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-a",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 4.5,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 3500
+          },
+          {
+            "t": 4.5,
+            "y": 4750,
+            "curva": "suave"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/clarea/monturas.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-a",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 5,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 5116
+          },
+          {
+            "t": 5,
+            "y": 7850,
+            "curva": "suave"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/clarea/reserva-movil.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-a",
+        "dispositivo": "movil",
+        "escala": 3,
+        "fps": 60,
+        "duracion": 4.5,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": "#reserva",
+            "desfase": -90
+          }
+        ],
+        "acciones": [
+          {
+            "t": 0.9,
+            "tipo": "click",
+            "selector": ":nth-match(#dias .dia, 3)"
+          },
+          {
+            "t": 2.0,
+            "tipo": "click",
+            "selector": ":nth-match(#horas .hora:not([disabled]), 2)"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 3,
+      "clip": "clips/clarea/hero.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "c1",
+        "tono": "gancho",
+        "etiqueta": "curious",
+        "texto": "Esta web hace lo mismo que un optometrista.",
+        "pantalla": "Esta web hace lo mismo \n que un optometrista.",
+        "grad": [
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/clarea/carta.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "c2",
+        "texto": "Mientras bajas, enfoca la carta línea a línea.",
+        "pantalla": "Mientras bajas, \n enfoca la carta \n línea a línea.",
+        "grad": [
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/clarea/monturas.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "c3",
+        "texto": "Y enseña cada montura con sus medidas reales.",
+        "pantalla": "Y enseña cada montura \n con sus medidas reales.",
+        "grad": [
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 2,
+      "clip": "clips/clarea/reserva-movil.mp4",
+      "recorte": 0.4,
+      "frase": {
+        "id": "c4",
+        "texto": "Tu cliente reserva la revisión sin llamarte.",
+        "pantalla": "Tu cliente reserva \n la revisión sin llamarte.",
+        "grad": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "c5",
+        "tono": "pregunta",
+        "texto": "¿La quieres para tu óptica?",
+        "pantalla": "¿La quieres \n para tu óptica?",
+        "grad": [
+          4
+        ]
+      },
+      "cta": {
+        "id": "c6",
+        "tono": "cierre",
+        "texto": "Escríbenos «web». Webs desde seiscientos euros más IVA."
+      }
+    }
+  ]
+}

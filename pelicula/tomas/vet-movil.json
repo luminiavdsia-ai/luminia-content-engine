@@ -1,0 +1,1 @@
+{ "carpeta": "sites/2026-12-15-b", "dispositivo": "movil", "escala": 2, "fps": 30, "duracion": 6, "scroll": [{ "t": 0, "y": 0 }, { "t": 1.5, "y": 0 }, { "t": 5.5, "y": 1800, "curva": "suave" }] }

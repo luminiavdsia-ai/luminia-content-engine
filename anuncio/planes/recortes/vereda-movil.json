@@ -1,0 +1,4 @@
+{ "carpeta": "sites/2026-12-16-a", "dispositivo": "movil", "escala": 3, "piezas": [
+  { "nombre": "tipo-bano", "selector": "label:has(input[value=bano])", "antes": [{ "tipo": "click", "selector": "label:has(input[value=bano])" }] },
+  { "nombre": "boton-enviar", "selector": "#formulario button[type=submit]" }
+] }

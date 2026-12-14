@@ -1,0 +1,5 @@
+{ "carpeta": "sites/2026-12-16-a", "dispositivo": "escritorio", "escala": 2, "piezas": [
+  { "nombre": "boton-visita", "selector": ".hero-botones a.boton", "scroll": 0 },
+  { "nombre": "hoja-total", "selector": ".hoja-total", "scroll": "article.hoja", "desfase": -90 },
+  { "nombre": "hoja-entrega", "selector": ".hoja-entrega", "scroll": "article.hoja", "desfase": -90 }
+] }

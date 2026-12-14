@@ -1,0 +1,11 @@
+{
+  "bloques": [
+    { "texto": "Tu clínica abre toda la noche.", "tono": "gancho", "pausa_despues": 0.25 },
+    { "texto": "¿Y tu web?", "tono": "gancho", "pausa_despues": 0.5 },
+    { "texto": "Así sería la web de una veterinaria de guardia en Zaragoza.", "tono": "cuerpo", "pausa_despues": 0.35 },
+    { "texto": "Urgencias, a un toque.", "tono": "cuerpo", "pausa_despues": 0.3 },
+    { "texto": "La cita, en dos.", "tono": "cuerpo", "pausa_despues": 0.3 },
+    { "texto": "Y una sala de espera solo para gatos.", "tono": "cuerpo", "pausa_despues": 0.55 },
+    { "texto": "¿Quieres una web así para tu clínica? Escríbenos «web». La primera llamada es gratis.", "tono": "cierre", "pausa_despues": 0.6 }
+  ]
+}

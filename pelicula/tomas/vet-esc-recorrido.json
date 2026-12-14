@@ -1,0 +1,1 @@
+{ "carpeta": "sites/2026-12-15-b", "dispositivo": "escritorio", "escala": 1.25, "fps": 30, "duracion": 6, "inicio": 6, "scroll": [{ "t": 0, "y": 0 }, { "t": 5.5, "y": 2200, "curva": "suave" }] }

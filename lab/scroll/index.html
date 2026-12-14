@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de scroll · Ábside (estudio ficticio)</title>
+<!-- Demo de técnicas de scroll avanzadas para las webs de Luminia (references/estilos-web-avanzados.md).
+     Ábside es un estudio de arquitectura inventado. Fotos: Pixabay (img/licencias.json). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../node_modules/lenis/dist/lenis.css">
+<style>
+  :root { --tinta: #EDE9E1; --fondo: #0E0E0C; --gris: #8B877F; --acento: #C9A36B; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--fondo); }
+  body { color: var(--tinta); font-family: Geist, sans-serif; font-weight: 400; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  .serif { font-family: "Instrument Serif", serif; font-weight: 400; letter-spacing: -0.01em; }
+  .meta { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gris); }
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  /* cabecera mínima */
+  header { position: fixed; inset: 0 0 auto 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; padding: 28px 40px; mix-blend-mode: difference; }
+  header .marca { font-size: 22px; }
+  header nav { display: flex; gap: 32px; font-size: 14px; }
+
+  /* 1 · palabra que crece desde un pivote */
+  #intro { height: 260vh; }
+  #intro .fijo { position: sticky; top: 0; height: 100vh; overflow: hidden; display: grid; place-items: center; }
+  #intro .palabra { font-size: 22vw; line-height: 0.8; white-space: nowrap; will-change: transform; }
+  #intro .palabra .pivote { color: var(--acento); font-style: italic; }
+  #intro .sub { position: absolute; bottom: 9vh; left: 40px; right: 40px; display: flex; justify-content: space-between; align-items: end; }
+  #intro .sub p { max-width: 420px; font-size: 18px; line-height: 1.45; color: var(--tinta); }
+
+  /* 2 · imagen que se expande */
+  #expande { height: 320vh; }
+  #expande .fijo { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+  #expande .marco { position: absolute; inset: 0; clip-path: inset(22% 32% 22% 32% round 28px); will-change: clip-path; }
+  #expande .marco img { transform: scale(1.35); }
+  #expande .lineas { position: absolute; left: 40px; bottom: 10vh; font-size: 7vw; line-height: 0.95; }
+  #expande .lineas span { display: block; overflow: hidden; }
+  #expande .lineas span i { display: block; font-style: normal; transform: translateY(105%); }
+
+  /* 3 · galería horizontal fijada */
+  #horizontal { position: relative; }
+  #horizontal .pista { display: flex; gap: 4vw; padding: 0 40px; height: 100vh; align-items: center; width: max-content; }
+  #horizontal .titulo { width: 34vw; font-size: 5.4vw; line-height: 0.95; flex: none; }
+  #horizontal figure { flex: none; width: 38vw; height: 64vh; position: relative; }
+  #horizontal figure .caja { width: 100%; height: 100%; overflow: hidden; border-radius: 6px; }
+  #horizontal figure img { width: 130%; margin-left: -15%; }
+  #horizontal figcaption { position: absolute; bottom: -38px; left: 0; display: flex; gap: 18px; font-size: 14px; color: var(--gris); }
+  #horizontal figcaption b { color: var(--tinta); font-weight: 500; }
+
+  /* 4 · tarjetas apiladas */
+  #apiladas { padding: 20vh 40px 0; perspective: 1400px; }
+  #apiladas .tarjeta { position: sticky; top: 12vh; height: 76vh; margin-bottom: 14vh; border-radius: 18px; overflow: hidden; display: grid; grid-template-columns: 1fr 1.1fr; background: #1A1917; transform-origin: 50% 0; }
+  #apiladas .tarjeta .texto { padding: 48px; display: flex; flex-direction: column; justify-content: space-between; }
+  #apiladas .tarjeta .num { font-size: 15vw; line-height: 0.8; color: var(--acento); }
+  #apiladas .tarjeta h3 { font-size: 46px; line-height: 1; margin-bottom: 14px; }
+  #apiladas .tarjeta p { color: var(--gris); max-width: 380px; line-height: 1.5; }
+
+  /* 5 · rejilla que hace zoom */
+  #rejilla { height: 420vh; }
+  #rejilla .fijo { position: sticky; top: 0; height: 100vh; overflow: hidden; display: grid; place-items: center; }
+  #rejilla .cols { display: grid; grid-template-columns: repeat(3, 26vw); gap: 2vw; }
+  #rejilla .col { display: flex; flex-direction: column; gap: 2vw; }
+  #rejilla .col div { height: 34vh; overflow: hidden; border-radius: 6px; }
+  #rejilla .centro { position: relative; z-index: 2; }
+
+  /* 6 · hélice 3D */
+  #helice { height: 340vh; }
+  #helice .fijo { position: sticky; top: 0; height: 100vh; }
+  #helice canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #helice .rotulo { position: absolute; left: 40px; top: 50%; transform: translateY(-50%); font-size: 6vw; line-height: 0.95; z-index: 2; pointer-events: none; }
+
+  /* 7 · cierre */
+  #cierre { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 20vh 40px; }
+  #cierre h2 { font-size: 9vw; line-height: 0.9; margin-bottom: 48px; }
+  .cifras { display: flex; gap: 8vw; justify-content: center; margin-bottom: 64px; }
+  .cifras b { display: block; font-size: 64px; font-weight: 300; font-variant-numeric: tabular-nums; }
+  .magnetico { display: inline-flex; align-items: center; gap: 14px; padding: 22px 38px; border-radius: 999px; background: var(--tinta); color: var(--fondo); font-size: 17px; font-weight: 500; text-decoration: none; will-change: transform; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header><span class="marca serif">Ábside</span><nav><span>Obras</span><span>Estudio</span><span>Contacto</span></nav></header>
+
+<section id="intro">
+  <div class="fijo">
+    <div class="palabra serif" id="palabra">Áb<span class="pivote" id="pivote">s</span>ide</div>
+    <div class="sub"><p id="lema">Arquitectura que se recorre despacio. Casas, estudios y escaleras que se quedan en la memoria.</p><span class="meta">Desliza</span></div>
+  </div>
+</section>
+
+<section id="expande">
+  <div class="fijo">
+    <div class="marco" id="marco"><img src="img/5426581.jpg" alt="Galería de arcos de hormigón con luz rasante"></div>
+    <div class="lineas serif"><span><i>La luz entra</i></span><span><i>por donde la dibujamos.</i></span></div>
+  </div>
+</section>
+
+<section id="horizontal">
+  <div class="pista" id="pista">
+    <h2 class="titulo serif">Obras recientes, una detrás de otra.</h2>
+    <figure><div class="caja"><img src="img/3112405.jpg" alt="Escalera de caracol rosa vista desde abajo"></div><figcaption><b>Caracol</b> Vivienda · 2025</figcaption></figure>
+    <figure><div class="caja"><img src="img/5433432.jpg" alt="Biblioteca con galerías curvas iluminadas"></div><figcaption><b>Archivo</b> Biblioteca · 2024</figcaption></figure>
+    <figure><div class="caja"><img src="img/6218882.jpg" alt="Escalera de madera con luz lineal"></div><figcaption><b>Peldaño</b> Reforma · 2024</figcaption></figure>
+    <figure><div class="caja"><img src="img/1171462.jpg" alt="Cocina abierta con isla de madera"></div><figcaption><b>Isla</b> Cocina · 2023</figcaption></figure>
+  </div>
+</section>
+
+<section id="apiladas">
+  <article class="tarjeta"><div class="texto"><span class="num serif">01</span><div><h3 class="serif">Escuchar la casa</h3><p>Antes de dibujar, medimos la luz de cada hora y cómo se usa cada rincón.</p></div></div><img src="img/7427386.jpg" alt="Pared de hormigón con ventana estrecha"></article>
+  <article class="tarjeta"><div class="texto"><span class="num serif">02</span><div><h3 class="serif">Dibujar poco</h3><p>Tres materiales por obra. Lo que sobra, no se construye.</p></div></div><img src="img/2181994.jpg" alt="Oficina blanca con mesa larga"></article>
+  <article class="tarjeta"><div class="texto"><span class="num serif">03</span><div><h3 class="serif">Construir con calma</h3><p>Una obra cada vez, con el mismo equipo del primer al último día.</p></div></div><img src="img/283448.jpg" alt="Escaleras mecánicas cruzadas en un atrio"></article>
+</section>
+
+<section id="rejilla">
+  <div class="fijo">
+    <div class="cols">
+      <div class="col" data-dir="1"><div><img src="img/6218882.jpg" alt=""></div><div><img src="img/1171462.jpg" alt=""></div><div><img src="img/7427386.jpg" alt=""></div></div>
+      <div class="col centro" data-dir="-1"><div><img src="img/5433432.jpg" alt=""></div><div id="zoom"><img src="img/3112405.jpg" alt="Escalera de caracol"></div><div><img src="img/283448.jpg" alt=""></div></div>
+      <div class="col" data-dir="1"><div><img src="img/2181994.jpg" alt=""></div><div><img src="img/5426581.jpg" alt=""></div><div><img src="img/6218882.jpg" alt=""></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="helice">
+  <div class="fijo"><canvas id="lienzo"></canvas><h2 class="rotulo serif">Doce años,<br>una sola escalera.</h2></div>
+</section>
+
+<section id="cierre">
+  <div>
+    <h2 class="serif">Hablemos de tu casa.</h2>
+    <div class="cifras"><div><b data-n="48">0</b><span class="meta">obras</span></div><div><b data-n="12">0</b><span class="meta">años</span></div><div><b data-n="3">0</b><span class="meta">materiales</span></div></div>
+    <a class="magnetico" id="boton" href="#">Pedir una visita <span>→</span></a>
+  </div>
+</section>
+
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script src="../../node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="../../node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="../../node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module">
+import * as THREE from "../../node_modules/three/build/three.module.js";
+gsap.registerPlugin(ScrollTrigger, SplitText);
+
+// Lenis con el reloj de GSAP. En grabación (navigator.webdriver) el script de captura ya suaviza el scroll.
+if (!navigator.webdriver && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const lenis = new Lenis({ lerp: 0.08, wheelMultiplier: 1.4 });
+  lenis.on("scroll", ScrollTrigger.update);
+  gsap.ticker.add((t) => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+}
+
+// 1 · letras que se enfocan al cargar + palabra que crece desde el pivote al hacer scroll
+const lema = SplitText.create("#lema", { type: "words" });
+gsap.from(lema.words, { autoAlpha: 0, filter: "blur(10px)", y: 8, duration: 0.9, ease: "power2.out", stagger: { each: 0.035, from: "random" }, delay: 0.2 });
+const palabra = document.getElementById("palabra");
+const pivote = document.getElementById("pivote");
+let offset = 0;
+const medir = () => { gsap.set(palabra, { clearProps: "transform" }); const a = palabra.getBoundingClientRect(), b = pivote.getBoundingClientRect(); offset = (b.left + b.width / 2) - (a.left + a.width / 2); };
+medir();
+ScrollTrigger.create({ trigger: "#intro", start: "top top", end: "bottom bottom", scrub: 0.3, onRefreshInit: medir,
+  onUpdate: (s) => { const k = gsap.parseEase("power2.in")(s.progress); const scale = 1 + k * 38; gsap.set(palabra, { scale, x: -offset * (scale - 1), opacity: 1 - gsap.utils.clamp(0, 1, (s.progress - 0.82) / 0.18) }); } });
+
+// 2 · imagen que se expande + líneas con máscara
+gsap.timeline({ scrollTrigger: { trigger: "#expande", start: "top top", end: "bottom bottom", scrub: 0.3 } })
+  .to("#marco", { clipPath: "inset(0% 0% 0% 0% round 0px)", ease: "power2.inOut", duration: 1 })
+  .to("#marco img", { scale: 1, ease: "power2.out", duration: 1 }, 0)
+  .to("#expande .lineas i", { y: 0, stagger: 0.12, duration: 0.4, ease: "power3.out" }, 0.62);
+
+// 3 · galería horizontal fijada con parallax interior
+const pista = document.getElementById("pista");
+const mover = gsap.to(pista, { x: () => -(pista.scrollWidth - innerWidth), ease: "none",
+  scrollTrigger: { trigger: "#horizontal", pin: true, start: "top top", end: () => "+=" + (pista.scrollWidth - innerWidth), scrub: 0.3, invalidateOnRefresh: true } });
+document.querySelectorAll("#horizontal figure img").forEach((img) => {
+  gsap.fromTo(img, { xPercent: -8 }, { xPercent: 8, ease: "none", scrollTrigger: { trigger: img.closest("figure"), containerAnimation: mover, start: "left right", end: "right left", scrub: true } });
+});
+
+// 4 · tarjetas apiladas: la anterior se hunde y se inclina cuando llega la siguiente
+const tarjetas = gsap.utils.toArray("#apiladas .tarjeta");
+tarjetas.forEach((t, i) => {
+  if (i === tarjetas.length - 1) return;
+  gsap.to(t, { scale: 0.72, rotationX: 38, rotationZ: i % 2 ? 2 : -2, autoAlpha: 0.15, ease: "none",
+    scrollTrigger: { trigger: tarjetas[i + 1], start: "top bottom", end: "top 12%", scrub: 0.3 } });
+});
+
+// 5 · rejilla: columnas en sentidos opuestos y zoom a la imagen central
+gsap.timeline({ scrollTrigger: { trigger: "#rejilla", start: "top top", end: "bottom bottom", scrub: 0.3 } })
+  .fromTo("#rejilla .col[data-dir='1']", { y: "40vh" }, { y: "-10vh", ease: "power1.inOut", duration: 1 }, 0)
+  .fromTo("#rejilla .col[data-dir='-1']", { y: "-40vh" }, { y: "0vh", ease: "power1.inOut", duration: 1 }, 0)
+  .to("#rejilla .cols", { scale: 3.15, ease: "power3.inOut", duration: 1 }, 1)
+  .to("#rejilla .col[data-dir='1']:first-child", { xPercent: -40, autoAlpha: 0, ease: "power3.inOut", duration: 1 }, 1)
+  .to("#rejilla .col[data-dir='1']:last-child", { xPercent: 40, autoAlpha: 0, ease: "power3.inOut", duration: 1 }, 1);
+
+// 6 · hélice 3D: la cámara baja por una espiral de imágenes con el scroll
+{
+  const lienzo = document.getElementById("lienzo");
+  const render = new THREE.WebGLRenderer({ canvas: lienzo, antialias: true, alpha: true });
+  render.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const escena = new THREE.Scene();
+  escena.fog = new THREE.Fog(0x0e0e0c, 6, 16);
+  const camara = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+  const cargador = new THREE.TextureLoader();
+  const fotos = ["3112405", "5426581", "5433432", "6218882", "7427386", "283448", "1171462", "2181994", "5426581", "3112405", "5433432", "6218882"];
+  const grupo = new THREE.Group();
+  escena.add(grupo);
+  fotos.forEach((f, i) => {
+    const tex = cargador.load(`img/${f}.jpg`, () => dibuja());
+    tex.colorSpace = THREE.SRGBColorSpace;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 1.6, 1, 1), new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide }));
+    const a = i * 0.62;
+    m.position.set(Math.cos(a) * 3.2, -i * 0.55, Math.sin(a) * 3.2);
+    m.lookAt(0, m.position.y, 0);
+    m.rotateY(Math.PI);
+    grupo.add(m);
+  });
+  let progreso = 0;
+  const dibuja = () => {
+    const w = lienzo.clientWidth, h = lienzo.clientHeight;
+    if (render.domElement.width !== Math.floor(w * render.getPixelRatio())) { render.setSize(w, h, false); camara.aspect = w / h; camara.updateProjectionMatrix(); }
+    const y = -progreso * (fotos.length - 1) * 0.55;
+    grupo.rotation.y = progreso * Math.PI * 2.2;
+    camara.position.set(0.6, y + 1.2, 7.5 - progreso * 1.5);
+    camara.lookAt(0, y - 0.4, 0);
+    render.render(escena, camara);
+  };
+  render.compile(escena, camara);
+  ScrollTrigger.create({ trigger: "#helice", start: "top bottom", end: "bottom top", scrub: 0.3, onUpdate: (s) => { progreso = s.progress; dibuja(); } });
+  addEventListener("resize", dibuja);
+  dibuja();
+}
+
+// 7 · cifras que cuentan y botón magnético
+document.querySelectorAll(".cifras b").forEach((b) => {
+  const o = { v: 0 };
+  gsap.to(o, { v: +b.dataset.n, duration: 1.6, ease: "power2.out", onUpdate: () => (b.textContent = Math.round(o.v)), scrollTrigger: { trigger: b, start: "top 85%" } });
+});
+const boton = document.getElementById("boton");
+const xTo = gsap.quickTo(boton, "x", { duration: 0.5, ease: "elastic.out(1, 0.4)" });
+const yTo = gsap.quickTo(boton, "y", { duration: 0.5, ease: "elastic.out(1, 0.4)" });
+boton.addEventListener("pointermove", (e) => { const r = boton.getBoundingClientRect(); xTo((e.clientX - r.left - r.width / 2) * 0.25); yTo((e.clientY - r.top - r.height / 2) * 0.35); });
+boton.addEventListener("pointerleave", () => { xTo(0); yTo(0); });
+</script>
+</body>
+</html>

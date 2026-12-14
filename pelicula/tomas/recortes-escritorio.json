@@ -1,0 +1,3 @@
+{ "carpeta": "sites/2026-12-15-b", "dispositivo": "escritorio", "escala": 3, "piezas": [
+  { "nombre": "boton-urgencias", "selector": "[data-accion=urgencias-hero]" }
+] }

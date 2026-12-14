@@ -1,0 +1,50 @@
+{
+ "total": 25.139,
+ "bpm": 124,
+ "music": "music/deepurban.mp3",
+ "musicFrom": 15.96,
+ "clips": [
+  {
+   "id": "c1",
+   "file": "p7-clarea-sector-c1",
+   "at": 0.15,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "c2",
+   "file": "p7-clarea-sector-c2",
+   "at": 5.926,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "c3",
+   "file": "p7-clarea-sector-c3",
+   "at": 9.796999999999999,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "c4",
+   "file": "p7-clarea-sector-c4",
+   "at": 13.668,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "c5",
+   "file": "p7-clarea-sector-c5",
+   "at": 17.669,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "c6",
+   "file": "p7-clarea-sector-c6",
+   "at": 19.399,
+   "from": 0,
+   "to": 99
+  }
+ ]
+}

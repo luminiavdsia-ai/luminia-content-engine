@@ -1,0 +1,15 @@
+{
+  "fuente": "Pixabay (node scripts/stock.mjs)",
+  "criterio": "La dirección no depende de fotos: el hero es 3D (gafas de cristal que refractan el titular) y las monturas son dibujos técnicos en SVG hechos a mano. Solo una foto real, del foróptero, para la sección del taller.",
+  "busquedas_exploradas": [
+    { "busqueda": "eyeglasses dark background", "resultado": "casi todo retratos de personas; descartado" },
+    { "busqueda": "glasses frames shop", "resultado": "escaparates con marcas visibles y personas; descartado" },
+    { "busqueda": "optician lens workshop", "resultado": "manos y caras; descartado" },
+    { "busqueda": "eyeglasses on table", "resultado": "bodegones con libros y portátiles que no cuentan el negocio; descartado" },
+    { "busqueda": "eyeglass frames black", "resultado": "fondos claros que no casan con el modo oscuro; descartado" },
+    { "busqueda": "glasses macro lens", "resultado": "objetivos de cámara, no de gafas; descartado" }
+  ],
+  "busquedas": [
+    { "busqueda": "phoropter", "uso": "pixabay-3613710.jpg (foróptero sin marcas ni personas, en escala de grises en «Un día en el taller»). Las otras cinco descargadas se descartaron y están anotadas en img/licencias.json" }
+  ]
+}

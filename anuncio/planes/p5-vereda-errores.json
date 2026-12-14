@@ -1,0 +1,111 @@
+{
+  "id": "p5-vereda-errores",
+  "formato": "errores",
+  "negocio": "Vereda Reformas",
+  "url": "concepto-vereda.luminiadesign.com",
+  "intensidad": "media",
+  "tema": "claro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.5,
+      "style": 0.5
+    },
+    "etiqueta": "confident"
+  },
+  "musica": {
+    "archivo": "music/poptrack03.mp3",
+    "desde": 6.66,
+    "bpm": 109,
+    "titulo": "Pop Track 03",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 1,
+      "clip": "clips/vereda/hero.mp4",
+      "recorte": 1.0,
+      "frase": {
+        "id": "e1",
+        "tono": "gancho",
+        "etiqueta": "excited",
+        "texto": "Tres errores que hacen que no te llamen para una reforma.",
+        "pantalla": "3 errores que hacen \n que no te llamen \n para una reforma.",
+        "grad": [
+          1
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "numero": "1",
+      "clip": "clips/vereda/presupuesto.mp4",
+      "recorte": 0.2,
+      "frase": {
+        "id": "e2",
+        "texto": "No dar precios. Aquí, cada partida lleva el suyo.",
+        "pantalla": "No dar precios. \n Aquí, cada partida \n lleva el suyo.",
+        "grad": [
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "numero": "2",
+      "clip": "clips/vereda/presupuesto.mp4",
+      "recorte": 2.8,
+      "frase": {
+        "id": "e3",
+        "texto": "No dar fecha. Aquí, va firmada en el contrato.",
+        "pantalla": "No dar fecha. \n Aquí, va firmada \n en el contrato.",
+        "grad": [
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 2,
+      "numero": "3",
+      "clip": "clips/vereda/visita-movil.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "e4",
+        "texto": "Un formulario eterno. Aquí, dos toques y te llaman.",
+        "pantalla": "Un formulario eterno. \n Aquí, dos toques \n y te llaman.",
+        "grad": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "e5",
+        "tono": "pregunta",
+        "texto": "¿Te suena alguno?",
+        "grad": [
+          2
+        ]
+      },
+      "cta": {
+        "id": "e6",
+        "tono": "cierre",
+        "texto": "Escríbenos «web». La primera llamada es gratis."
+      }
+    }
+  ]
+}

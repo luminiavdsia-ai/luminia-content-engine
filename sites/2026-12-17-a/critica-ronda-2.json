@@ -1,0 +1,18 @@
+{
+  "aprobada": true,
+  "media": 8.1,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 8,
+    "coherencia_de_imagenes": 8,
+    "version_movil": 8,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 9
+  },
+  "veredicto": "Se aprueba. Esta ronda solo comprueba los cambios de la ronda 1, con el detector, las capturas nuevas a 1440 y 390 (21:49, posteriores al código) y las grabaciones nuevas del hero (hero.mp4 a 1440x900 y hero-movil.mp4 a 390x844). 1) Contraste de la carta: el detector sobre la URL a 1440x900 y 390x844 y sobre index.html ya no da ningún error. 2) Hero en móvil: en reposo, «Nítido, el mismo día.» se lee entero, las gafas ocupan la antigua franja vacía y, al hacer scroll, pasan por delante del texto y lo desenfocan. 3) Final del hero: es una toma fija en la que el aro de la lente enmarca «Graduado en 30 minutos.» entero y el resto queda desenfocado fuera del cristal. Ahora se entiende que te pones las gafas, y ya no hay texto cortado por el borde. 4) Cabecera: se vuelve sólida al terminar la escena y el titular ya no pisa la navegación. 5) Foto del taller: se ve en la captura estática de escritorio. 6) Menú móvil: botón de unos 44 px junto a «Pedir revisión». No se ha roto nada en lo revisado: el hero de escritorio mantiene el reposo, la prueba «uno o dos» y el cambio de titular, y el arranque de la carta se ve bien. El movimiento sube a 9 porque la toma de la lente ya funciona como momento del vídeo.",
+  "errores_detector": [],
+  "cambios": [],
+  "pendiente_no_verificado": "No he vuelto a medir la banda vacía entre el final de la carta y la cabecera de monturas (parte del cambio 5 de la ronda 1). No bloquea la aprobación, pero conviene mirarla en la grabación completa del vídeo. Tampoco he revisado los fotogramas de la pista horizontal ni la reserva en esta ronda: el coordinador pidió una revisión limitada a los cambios."
+}

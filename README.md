@@ -8,12 +8,12 @@ El encargo completo está en [docs/prompt-maestro.md](docs/prompt-maestro.md). S
 
 | Fase | Estado |
 | --- | --- |
-| 1. Redes sociales, avisos y bot | Hecha (pendiente: respuestas automáticas por un fallo de Meta) |
+| 1. Redes sociales, avisos y bot | Hecha (pendiente: respuestas automáticas; **Meta bloqueó la cuenta de desarrollador el 14-12 y hay que confirmarla**) |
 | 2. Marca y verificación | Hecha |
 | 3. Agentes y skills | Hecha |
 | 4. Webs | Hecha (2 aprobadas, 1 descartada) |
-| 5. Vídeo | Pendiente |
-| 6. Publicación | Pendiente |
+| 5. Vídeo | Hecha (motor `anuncio/`, ver `docs/como-se-hace-un-video.md`) |
+| 6. Publicación | En curso |
 | 7. Aprendizaje | Pendiente |
 | 8. Solidez | Pendiente |
 

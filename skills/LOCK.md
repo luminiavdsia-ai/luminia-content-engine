@@ -24,6 +24,8 @@ Cada skill se leyó entera antes de activarla (SKILL.md, referencias y scripts).
 | ui-ux-pro-max | `.claude/skills/ui-ux-pro-max` | nextlevelbuilder/ui-ux-pro-max-skill | `a1f412b42178` | — | MIT | 2026-12-12 | Base de estilos, 194 paletas por tipo de negocio, 74 parejas tipográficas y presets de GSAP para variar cada web (`disenador-web`, según el caso). Scripts de búsqueda en Python sin red; se quitaron sus pruebas |
 | unslop | `.claude/skills/unslop` | heydamir/unslop | `896748a3220f` | — | CC-BY-4.0 (se mantiene el crédito a Damir Sokolovsky) | 2026-12-12 | Pasada final contra el aspecto de web hecha con IA (`disenador-web`) y auditoría (`critico-diseno`). Su script `snapshot.mjs` solo usa Playwright en local |
 | humanizer | `.claude/skills/humanizer` | blader/humanizer | `a32f24407364` | 4.0.0 | MIT | 2026-12-12 | Quitar rastros de texto escrito por IA en guiones y pies (`guionista`). Se quitaron archivos de otros agentes (OpenAI, paquete) |
+| cinetic | `.claude/skills/cinetic` (+ kit copiado a `pelicula/`) | Leonxlnx/cinetic | `95252313ff82` | — | MIT | 2026-12-14 | Motor de vídeo: método de dirección, kit de Remotion, biblioteca de movimientos, comprobaciones y sonido con licencia (`director-video`) |
+| video-shotcraft | `references/video-shotcraft/` (solo referencia) | Vincentwei1021/video-shotcraft | `16e66b021d9d` | — | Apache-2.0 | 2026-12-14 | Fichas de plano para variar encuadres. No se instala como skill |
 | copywriting | `.claude/skills/copywriting` | coreyhaines31/marketingskills | `64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1` | — | MIT | 2026-12-12 | Titulares y textos de venta de las webs ficticias (`disenador-web`, según el caso) |
 
 ## Referencias (no son skills)
@@ -36,8 +38,8 @@ Cada skill se leyó entera antes de activarla (SKILL.md, referencias y scripts).
 
 | Skill | Repositorio | Commit revisado | Cuándo |
 | --- | --- | --- | --- |
-| hyperframes (+ hyperframes-cli, media-use) | heygen-com/hyperframes | `529233546147571119dc28a5a8d733bc97ec0278` | Se instala solo si HyperFrames gana la comparativa de la fase 5 |
-| brag (+ brag-slim) | latent-spaces/brag | `06379432a924` | Convierte una web en un vídeo de lanzamiento con HyperFrames: es casi nuestro caso de uso. Se prueba en la comparativa de la fase 5 |
+| hyperframes (+ hyperframes-cli, media-use) | heygen-com/hyperframes | `529233546147571119dc28a5a8d733bc97ec0278` | Descartada en la fase 5: gasta más tokens que Remotion + Cinetic (ver `docs/decisiones/0005-motor-de-video.md`) |
+| brag (+ brag-slim) | latent-spaces/brag | `06379432a924` | Descartada en la fase 5: depende de HyperFrames |
 | diagram-design | cathrynlavery/diagram-design | `bf8074d0449c` | Diagramas editoriales para escenas del formato «el detalle que vende» (por ejemplo, el proceso en 5 pasos). Fase 5 si hace falta |
 
 ## Notas de seguridad de la revisión

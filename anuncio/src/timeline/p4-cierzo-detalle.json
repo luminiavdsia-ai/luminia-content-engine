@@ -1,0 +1,43 @@
+{
+ "total": 17.756,
+ "bpm": 130,
+ "music": "music/beatingbreak.mp3",
+ "musicFrom": 2.06,
+ "clips": [
+  {
+   "id": "d1",
+   "file": "p4-cierzo-detalle-d1",
+   "at": 0.15,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "d2",
+   "file": "p4-cierzo-detalle-d2",
+   "at": 3.8120000000000003,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "d3",
+   "file": "p4-cierzo-detalle-d3",
+   "at": 7.5040000000000004,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "d4",
+   "file": "p4-cierzo-detalle-d4",
+   "at": 11.326,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "d5",
+   "file": "p4-cierzo-detalle-d5",
+   "at": 13.136,
+   "from": 0,
+   "to": 99
+  }
+ ]
+}

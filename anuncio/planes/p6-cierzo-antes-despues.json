@@ -1,0 +1,117 @@
+{
+  "id": "p6-cierzo-antes-despues",
+  "formato": "antes-despues",
+  "negocio": "Veterinaria Cierzo",
+  "url": "concepto-cierzo.luminiadesign.com",
+  "intensidad": "intensa",
+  "tema": "oscuro",
+  "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.0,
+      "style": 0.6
+    },
+    "etiqueta": "excited"
+  },
+  "musica": {
+    "archivo": "music/beforethedawn.mp3",
+    "desde": 2.11,
+    "bpm": 115,
+    "titulo": "Before the Dawn",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Rediseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "planos": [
+    {
+      "tipo": "antes-despues",
+      "compases": 2,
+      "antes": "clips/antes/cierzo-2012.png",
+      "clip": "clips/escritorio-hero.mp4",
+      "recorte": 0.5,
+      "cambio": 2.1,
+      "frase": {
+        "id": "a1",
+        "tono": "gancho",
+        "texto": "Tu web todavía parece de 2012.",
+        "pantalla": "Tu web todavía \n parece de 2012.",
+        "grad": [
+          4
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 1,
+      "clip": "clips/escritorio-hero.mp4",
+      "recorte": 2.0,
+      "frase": {
+        "id": "a2",
+        "texto": "Misma clínica. Otra web.",
+        "grad": [
+          3
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 1,
+      "clip": "clips/macro/cierzo-hero-4x.mp4",
+      "recorte": 0,
+      "toque": 4,
+      "pieza": {
+        "w": 452,
+        "h": 114,
+        "x": 0.147,
+        "y": 0.637
+      },
+      "frase": {
+        "id": "a3",
+        "texto": "Urgencias, ahora a un toque.",
+        "pantalla": "Urgencias, \n ahora a un toque.",
+        "grad": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 1,
+      "clip": "clips/movil-cita.mp4",
+      "recorte": 1.2,
+      "frase": {
+        "id": "a4",
+        "texto": "Y la cita, desde el móvil.",
+        "pantalla": "Y la cita, \n desde el móvil.",
+        "grad": [
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "a5",
+        "tono": "pregunta",
+        "texto": "¿Hacemos lo mismo con la tuya?",
+        "pantalla": "¿Hacemos lo mismo \n con la tuya?",
+        "grad": [
+          5
+        ]
+      },
+      "cta": {
+        "id": "a6",
+        "tono": "cierre",
+        "texto": "Escríbenos «web». La primera llamada es gratis."
+      }
+    }
+  ],
+  "webOscura": true
+}

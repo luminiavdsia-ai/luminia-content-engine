@@ -1,0 +1,252 @@
+[
+ {
+  "texto": "Tu",
+  "inicio": 0,
+  "fin": 0.16
+ },
+ {
+  "texto": "clínica",
+  "inicio": 0.24,
+  "fin": 0.64
+ },
+ {
+  "texto": "abre",
+  "inicio": 0.72,
+  "fin": 1.04
+ },
+ {
+  "texto": "toda",
+  "inicio": 1.12,
+  "fin": 1.28
+ },
+ {
+  "texto": "la",
+  "inicio": 1.36,
+  "fin": 1.44
+ },
+ {
+  "texto": "noche.",
+  "inicio": 1.52,
+  "fin": 2.16
+ },
+ {
+  "texto": "¿Y",
+  "inicio": 2.41,
+  "fin": 2.49
+ },
+ {
+  "texto": "tu",
+  "inicio": 2.5700000000000003,
+  "fin": 2.6500000000000004
+ },
+ {
+  "texto": "web?",
+  "inicio": 2.73,
+  "fin": 3.21
+ },
+ {
+  "texto": "Así",
+  "inicio": 3.71,
+  "fin": 3.95
+ },
+ {
+  "texto": "sería",
+  "inicio": 4.07,
+  "fin": 4.27
+ },
+ {
+  "texto": "la",
+  "inicio": 4.35,
+  "fin": 4.43
+ },
+ {
+  "texto": "web",
+  "inicio": 4.55,
+  "fin": 4.67
+ },
+ {
+  "texto": "de",
+  "inicio": 4.71,
+  "fin": 4.75
+ },
+ {
+  "texto": "una",
+  "inicio": 4.83,
+  "fin": 4.91
+ },
+ {
+  "texto": "veterinaria",
+  "inicio": 4.99,
+  "fin": 5.55
+ },
+ {
+  "texto": "de",
+  "inicio": 5.63,
+  "fin": 5.71
+ },
+ {
+  "texto": "guardia",
+  "inicio": 5.83,
+  "fin": 6.029999999999999
+ },
+ {
+  "texto": "en",
+  "inicio": 6.109999999999999,
+  "fin": 6.1899999999999995
+ },
+ {
+  "texto": "Zaragoza.",
+  "inicio": 6.23,
+  "fin": 7.23
+ },
+ {
+  "texto": "Urgencias,",
+  "inicio": 7.58,
+  "fin": 8.620000000000001
+ },
+ {
+  "texto": "a",
+  "inicio": 8.7,
+  "fin": 8.78
+ },
+ {
+  "texto": "un",
+  "inicio": 8.82,
+  "fin": 8.86
+ },
+ {
+  "texto": "toque.",
+  "inicio": 8.94,
+  "fin": 9.58
+ },
+ {
+  "texto": "La",
+  "inicio": 9.879999999999999,
+  "fin": 9.959999999999999
+ },
+ {
+  "texto": "cita,",
+  "inicio": 10.04,
+  "fin": 10.68
+ },
+ {
+  "texto": "en",
+  "inicio": 10.76,
+  "fin": 10.919999999999998
+ },
+ {
+  "texto": "dos.",
+  "inicio": 11.12,
+  "fin": 11.479999999999999
+ },
+ {
+  "texto": "Y",
+  "inicio": 11.78,
+  "fin": 11.86
+ },
+ {
+  "texto": "una",
+  "inicio": 11.94,
+  "fin": 12.1
+ },
+ {
+  "texto": "sala",
+  "inicio": 12.139999999999999,
+  "fin": 12.34
+ },
+ {
+  "texto": "de",
+  "inicio": 12.379999999999999,
+  "fin": 12.42
+ },
+ {
+  "texto": "espera",
+  "inicio": 12.5,
+  "fin": 12.979999999999999
+ },
+ {
+  "texto": "solo",
+  "inicio": 13.059999999999999,
+  "fin": 13.299999999999999
+ },
+ {
+  "texto": "para",
+  "inicio": 13.42,
+  "fin": 13.54
+ },
+ {
+  "texto": "gatos.",
+  "inicio": 13.58,
+  "fin": 14.579999999999998
+ },
+ {
+  "texto": "¿Quieres",
+  "inicio": 15.05,
+  "fin": 15.370000000000001
+ },
+ {
+  "texto": "una",
+  "inicio": 15.450000000000001,
+  "fin": 15.530000000000001
+ },
+ {
+  "texto": "web",
+  "inicio": 15.610000000000001,
+  "fin": 15.770000000000001
+ },
+ {
+  "texto": "así",
+  "inicio": 15.850000000000001,
+  "fin": 16.01
+ },
+ {
+  "texto": "para",
+  "inicio": 16.09,
+  "fin": 16.17
+ },
+ {
+  "texto": "tu",
+  "inicio": 16.25,
+  "fin": 16.330000000000002
+ },
+ {
+  "texto": "clínica?",
+  "inicio": 16.41,
+  "fin": 17.21
+ },
+ {
+  "texto": "Escríbenos",
+  "inicio": 17.25,
+  "fin": 17.93
+ },
+ {
+  "texto": "«web».",
+  "inicio": 18.09,
+  "fin": 18.89
+ },
+ {
+  "texto": "La",
+  "inicio": 18.93,
+  "fin": 18.97
+ },
+ {
+  "texto": "primera",
+  "inicio": 19.05,
+  "fin": 19.29
+ },
+ {
+  "texto": "llamada",
+  "inicio": 19.37,
+  "fin": 19.85
+ },
+ {
+  "texto": "es",
+  "inicio": 19.93,
+  "fin": 20.01
+ },
+ {
+  "texto": "gratis.",
+  "inicio": 20.09,
+  "fin": 20.810000000000002
+ }
+]

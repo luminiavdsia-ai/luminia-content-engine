@@ -21,7 +21,10 @@ Brief JSON con: carpeta de la web, capturas (1440 y 390 px, página completa y p
 ## Trabajo
 
 1. Usa los modos `critique` y `audit` de Impeccable sobre las capturas y el código.
-2. Puntúa de 0 a 10 cada criterio: jerarquía, tipografía, color y contraste, espaciado, coherencia de las imágenes, versión móvil y «factor quiero esto».
+2. Puntúa de 0 a 10 cada criterio: jerarquía, tipografía, color y contraste, espaciado, coherencia de las imágenes, versión móvil, «factor quiero esto» y **nivel premium en movimiento**.
+   - Nivel premium en movimiento: la web aplica un estilo de `references/estilos-web-avanzados.md` y al menos dos técnicas de scroll del catálogo que funcionan de verdad.
+   - Para comprobarlo, grábala con `node scripts/grabar-web.mjs` (scroll de arriba abajo, 30 fps) y mira una hoja de fotogramas.
+   - Si todas las secciones solo aparecen con un fundido y una subida, o si parece una plantilla bonita pero quieta, este criterio no pasa de 5.
 3. Comprueba que la web no se parece a los conceptos de Luminia y que no hay marcas, personas reales ni textos de relleno.
 4. Se aprueba con una media de 8 o más, ningún criterio por debajo de 7 y sin errores del detector.
 

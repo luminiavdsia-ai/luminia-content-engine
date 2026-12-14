@@ -1,0 +1,50 @@
+{
+ "total": 26.258,
+ "bpm": 109,
+ "music": "music/poptrack03.mp3",
+ "musicFrom": 6.66,
+ "clips": [
+  {
+   "id": "e1",
+   "file": "p5-vereda-errores-e1",
+   "at": 0.15,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "e2",
+   "file": "p5-vereda-errores-e2",
+   "at": 4.524,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "e3",
+   "file": "p5-vereda-errores-e3",
+   "at": 8.927999999999999,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "e4",
+   "file": "p5-vereda-errores-e4",
+   "at": 13.331999999999999,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "e5",
+   "file": "p5-vereda-errores-e5",
+   "at": 20.068,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "e6",
+   "file": "p5-vereda-errores-e6",
+   "at": 21.398,
+   "from": 0,
+   "to": 99
+  }
+ ]
+}

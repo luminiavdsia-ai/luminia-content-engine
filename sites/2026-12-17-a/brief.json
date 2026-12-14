@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-17-a",
+  "carpeta": "sites/2026-12-17-a",
+  "sector": "óptica",
+  "negocio": { "nombre": "elige tú un nombre corto y propio (ficticio, que no exista como marca)", "ciudad": "Valencia", "propuesta": "Óptica de barrio con taller propio: graduación completa en 30 minutos, monturas de fabricantes pequeños y lentes montadas en el día. Revisión gratuita de la graduación cada año." },
+  "formato_video": "sector",
+  "estilo": "Inmersivo 3D (references/estilos-web-avanzados.md)",
+  "momento_guau": "una lente o unas gafas de cristal en 3D (Three.js, MeshPhysicalMaterial con transmisión y refracción) que refractan el titular y la web detrás; al hacer scroll la lente gira, enfoca y desenfoca el texto, como una prueba de visión",
+  "tecnicas_scroll_minimas": ["escena fija con scrub (la lente)", "palabra o letras que se enfocan (SplitText blur→nítido, como una carta optométrica)", "y una más a tu elección: galería horizontal de monturas, tarjetas apiladas o imagen que se expande"],
+  "momentos_video": ["hero con la lente 3D", "el scroll que enfoca el texto", "la reserva de la revisión en el móvil"],
+  "huellas_recientes": ["Vereda Reformas: galería/editorial cálido, Gloock, almagra", "Veterinaria Cierzo: oscuro, partículas, Archivo, azafrán"],
+  "nota": "Web de demostración para los vídeos de Luminia. Luminia pidió webs que parezcan carísimas, futuristas y de estudio premiado, nada que parezca hecho con IA. Respeta el modo grabación (sin Lenis si navigator.webdriver)."
+}

@@ -1,0 +1,8 @@
+{ "modelo": "eleven_v3", "ajustes": { "stability": 0.5, "style": 0.45 }, "etiqueta": "warmly", "lineas": [
+  { "id": "s1", "tono": "gancho", "texto": "Si tu veterinaria tuviera esta web…", "etiqueta": "curious" },
+  { "id": "s2", "tono": "cuerpo", "texto": "tus clientes te llamarían de urgencias con un solo toque." },
+  { "id": "s3", "tono": "cuerpo", "texto": "Pedir cita les llevaría dos pasos." },
+  { "id": "s4", "tono": "cuerpo", "texto": "Y los gatos tendrían su propia sala de espera." },
+  { "id": "s5", "tono": "pregunta", "texto": "¿Te la imaginas con tu nombre?" },
+  { "id": "s6", "tono": "cierre", "texto": "Escríbenos «web». La primera llamada es gratis." }
+] }

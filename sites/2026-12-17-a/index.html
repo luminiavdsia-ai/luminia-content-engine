@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarea · Óptica y taller en Russafa, Valencia</title>
+<meta name="description" content="Óptica de barrio en Russafa con taller propio: graduación completa en 30 minutos, monturas de talleres pequeños y lentes montadas en el día. Revisión de la graduación gratis cada año. Concepto de diseño de Luminia.">
+<meta name="theme-color" content="#0C0D0F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500&family=Funnel+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+<script type="importmap">
+{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<p class="aviso-concepto">Concepto de diseño de Luminia · Clarea es una óptica ficticia</p>
+
+<header class="cabecera" id="cabecera">
+  <a class="marca" href="#" aria-label="Clarea, óptica y taller, inicio">Clarea <span>óptica y taller</span></a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#carta">Graduación</a>
+    <a href="#monturas">Monturas</a>
+    <a href="#taller">Taller</a>
+    <a href="#revision">Horario</a>
+  </nav>
+  <a class="boton boton-primario boton-cabecera" href="#revision">Pedir revisión</a>
+  <button class="menu-boton" id="menu-boton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="l1" d="M4 8h16" /><path class="l2" d="M4 16h16" /></svg>
+  </button>
+</header>
+
+<main id="contenido">
+
+  <!-- 1 · La prueba: gafas de cristal en 3D que refractan el titular -->
+  <section class="prueba" id="prueba" aria-labelledby="titular">
+    <div class="escenario" id="escenario">
+      <canvas class="lienzo" id="lienzo" aria-hidden="true"></canvas>
+
+      <h1 class="titular titular-a" id="titular" data-foco="mismo" data-corte="0">Nítido, el mismo día.</h1>
+      <p class="titular titular-b" id="titular-b" data-foco="30" data-corte="1" data-corte-movil="0" data-lente="izquierda">Graduado en 30 minutos.</p>
+
+      <p class="pregunta" aria-hidden="true">
+        <span class="pregunta-1">¿Mejor con la uno…</span>
+        <span class="pregunta-2">…o con la dos?</span>
+        <span class="pregunta-3">Con la dos.</span>
+      </p>
+
+      <div class="hero-pie">
+        <div class="hero-texto hero-texto-a">
+          <p>Óptica de barrio en Russafa con taller propio. Te graduamos en media hora y montamos tus lentes antes de cerrar.</p>
+          <div class="acciones">
+            <a class="boton boton-primario" href="#revision">Reservar revisión gratis</a>
+            <a class="boton boton-secundario" href="#monturas">Ver monturas</a>
+          </div>
+        </div>
+        <div class="hero-texto hero-texto-b" aria-hidden="true">
+          <p>Agudeza visual, refracción y visión binocular, con el optometrista y sin prisas. Lo que sale en la receta es lo que tallamos en el taller.</p>
+        </div>
+        <dl class="lectura" aria-label="Lectura de la graduación de ejemplo">
+          <div><dt>OD esf</dt><dd id="esf">−0,50</dd></div>
+          <div><dt>cil</dt><dd id="cil">−0,25</dd></div>
+          <div><dt>eje</dt><dd id="eje">90°</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · Carta optométrica: cada línea se enfoca al llegar -->
+  <section class="carta" id="carta" aria-labelledby="carta-titulo">
+    <div class="carta-cabeza">
+      <h2 id="carta-titulo">Léela de arriba abajo</h2>
+      <p>Es la carta que tenemos en la sala de graduación, con lo que hacemos en lugar de letras sueltas.</p>
+    </div>
+    <ol class="optotipo">
+      <li class="fila" style="--t: 1">
+        <span class="agudeza">0,1</span>
+        <strong class="fila-texto">30 minutos</strong>
+        <p class="fila-nota">Graduación completa con el optometrista: agudeza visual, refracción y visión binocular. Sin prisas y sin vendedores en la sala.</p>
+      </li>
+      <li class="fila" style="--t: 2">
+        <span class="agudeza">0,2</span>
+        <strong class="fila-texto">montadas hoy</strong>
+        <p class="fila-nota">Lentes monofocales de nuestro stock, talladas y montadas en el taller de la trastienda. Si entras por la mañana, te las llevas por la tarde.</p>
+      </li>
+      <li class="fila" style="--t: 3">
+        <span class="agudeza">0,4</span>
+        <strong class="fila-texto">monturas de taller</strong>
+        <p class="fila-nota">Acetato y titanio de talleres pequeños. Pocas unidades de cada modelo, así que es difícil cruzarte con las tuyas por la calle.</p>
+      </li>
+      <li class="fila" style="--t: 4">
+        <span class="agudeza">0,6</span>
+        <strong class="fila-texto">ajustes sin cita</strong>
+        <p class="fila-nota">Un tornillo flojo, una plaqueta que molesta o una varilla abierta: pásate cuando quieras y te lo dejamos bien. No se cobra.</p>
+      </li>
+      <li class="fila" style="--t: 5">
+        <span class="agudeza">0,8</span>
+        <strong class="fila-texto">revisión gratis cada año</strong>
+        <p class="fila-nota">Una vez al año revisamos tu graduación sin coste, seas cliente o no. Si te graduamos aquí, te avisamos cuando toque.</p>
+      </li>
+      <li class="fila" style="--t: 6">
+        <span class="agudeza">1,0</span>
+        <strong class="fila-texto">calle de Sueca, Russafa</strong>
+        <p class="fila-nota">De lunes a sábado, a diez minutos a pie de la estación del Norte.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 3 · Monturas: pista horizontal fijada con fichas técnicas -->
+  <section class="monturas" id="monturas" aria-labelledby="monturas-titulo">
+    <div class="pista" id="pista">
+      <div class="monturas-cabeza">
+        <h2 id="monturas-titulo">Monturas de talleres pequeños</h2>
+        <p>Las elegimos una a una y traemos pocas unidades de cada modelo. Cada ficha lleva sus medidas: calibre, puente y varilla, las mismas que vienen grabadas en la patilla de tus gafas.</p>
+        <p class="pista-ayuda" aria-hidden="true">Desliza para ver las cinco</p>
+      </div>
+
+      <div class="carrusel">
+      <article class="ficha">
+        <svg class="dibujo" data-forma="panto" data-material="acetato" data-color="#B9773C" data-calibre="48" data-puente="21" viewBox="0 0 420 230" role="img" aria-label="Dibujo frontal de la montura Túria"></svg>
+        <div class="ficha-datos">
+          <h3>Túria</h3>
+          <p class="medidas"><span>48</span><span class="caja" aria-label="por"></span><span>21</span><span class="varilla">145</span></p>
+          <p>Panto de acetato miel, cortado y pulido a mano en un taller familiar del Véneto.</p>
+          <p class="precio">189 €</p>
+        </div>
+      </article>
+
+      <article class="ficha">
+        <svg class="dibujo" data-forma="redonda" data-material="metal" data-color="#C9C6BE" data-calibre="46" data-puente="22" viewBox="0 0 420 230" role="img" aria-label="Dibujo frontal de la montura Malva-rosa"></svg>
+        <div class="ficha-datos">
+          <h3>Malva-rosa</h3>
+          <p class="medidas"><span>46</span><span class="caja" aria-label="por"></span><span>22</span><span class="varilla">145</span></p>
+          <p>Redonda de titanio de un milímetro, con plaquetas regulables. Pesa lo que una moneda.</p>
+          <p class="precio">245 €</p>
+        </div>
+      </article>
+
+      <article class="ficha">
+        <svg class="dibujo" data-forma="rectangular" data-material="acetato" data-color="#3A3C41" data-calibre="52" data-puente="18" viewBox="0 0 420 230" role="img" aria-label="Dibujo frontal de la montura Cabanyal"></svg>
+        <div class="ficha-datos">
+          <h3>Cabanyal</h3>
+          <p class="medidas"><span>52</span><span class="caja" aria-label="por"></span><span>18</span><span class="varilla">145</span></p>
+          <p>Rectangular de acetato negro de seis milímetros, con bisagra de cinco barriles.</p>
+          <p class="precio">165 €</p>
+        </div>
+      </article>
+
+      <article class="ficha">
+        <svg class="dibujo" data-forma="octogonal" data-material="metal" data-color="#C7A46A" data-calibre="49" data-puente="20" viewBox="0 0 420 230" role="img" aria-label="Dibujo frontal de la montura Albufera"></svg>
+        <div class="ficha-datos">
+          <h3>Albufera</h3>
+          <p class="medidas"><span>49</span><span class="caja" aria-label="por"></span><span>20</span><span class="varilla">140</span></p>
+          <p>Octogonal de acero dorado mate. Catorce gramos, para quien no aguanta peso en la nariz.</p>
+          <p class="precio">210 €</p>
+        </div>
+      </article>
+
+      <article class="ficha">
+        <svg class="dibujo" data-forma="mariposa" data-material="cristal" data-color="#DCD6CB" data-calibre="51" data-puente="17" viewBox="0 0 420 230" role="img" aria-label="Dibujo frontal de la montura Benimaclet"></svg>
+        <div class="ficha-datos">
+          <h3>Benimaclet</h3>
+          <p class="medidas"><span>51</span><span class="caja" aria-label="por"></span><span>17</span><span class="varilla">140</span></p>
+          <p>Mariposa de acetato transparente con el alambre de la varilla a la vista.</p>
+          <p class="precio">175 €</p>
+        </div>
+      </article>
+
+      <a class="ficha-final" href="#revision">
+        <span>Las cinco están en la tienda. Ven a probártelas con tu graduación delante.</span>
+        <span class="boton boton-secundario">Reservar hora</span>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · Un día en el taller -->
+  <section class="taller" id="taller" aria-labelledby="taller-titulo">
+    <div class="taller-foto">
+      <figure class="marco-foto" id="marco-foto">
+        <img src="img/pixabay-3613710.jpg" alt="Foróptero de la sala de graduación, con sus discos de lentes y escalas" width="1280" height="854" loading="lazy">
+      </figure>
+    </div>
+    <div class="taller-texto">
+      <h2 id="taller-titulo">Un día en el taller</h2>
+      <p class="taller-intro">Así va un par de gafas que entra por la puerta a primera hora.</p>
+      <ol class="horario-dia">
+        <li><time>10:00</time><div><h3>Graduación</h3><p>Media hora en la sala con el optometrista. Te explicamos la receta con números que se entienden.</p></div></li>
+        <li><time>10:30</time><div><h3>Montura y medidas</h3><p>Eliges montura y tomamos distancia pupilar y altura de montaje, con la montura puesta.</p></div></li>
+        <li><time>11:00</time><div><h3>Taller</h3><p>Tallamos y biselamos tus lentes en la trastienda. Se ve desde el mostrador, por si te quedas.</p></div></li>
+        <li><time>18:00</time><div><h3>Ajuste y a casa</h3><p>Te las ajustamos a la cara, revisamos que ves como debes y te las llevas puestas.</p></div></li>
+      </ol>
+      <p class="taller-nota">Monofocales de nuestro stock, en el día. Progresivas y lentes con tratamientos especiales, de dos a cuatro días.</p>
+    </div>
+  </section>
+
+  <!-- 5 · Reserva de la revisión -->
+  <section class="revision" id="revision" aria-labelledby="revision-titulo">
+    <div class="revision-info">
+      <h2 id="revision-titulo">Tu revisión de este año, gratis</h2>
+      <p>Una vez al año revisamos tu graduación sin coste, seas cliente o no. Elige hora y ven con tus gafas de ahora.</p>
+      <dl class="datos">
+        <div><dt>Dónde</dt><dd>Calle de Sueca, Russafa<br>46006 Valencia</dd></div>
+        <div><dt>Horario</dt><dd>Lunes a viernes, 10:00–14:00 y 17:00–20:30<br>Sábados, 10:00–14:00</dd></div>
+        <div><dt>Teléfono</dt><dd><a href="tel:+34960000000">960 000 000</a></dd></div>
+      </dl>
+    </div>
+
+    <form class="reserva" id="reserva" novalidate>
+      <div class="reserva-paso">
+        <h3 id="dias-titulo">Día</h3>
+        <div class="dias" id="dias" role="radiogroup" aria-labelledby="dias-titulo"></div>
+      </div>
+      <div class="reserva-paso">
+        <h3 id="horas-titulo">Hora <span class="leyenda">Las tachadas ya están cogidas</span></h3>
+        <div class="horas" id="horas" role="radiogroup" aria-labelledby="horas-titulo"></div>
+      </div>
+      <div class="campos">
+        <label>Nombre<input name="nombre" autocomplete="given-name" placeholder="Tu nombre" required></label>
+        <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="600 000 000" required></label>
+      </div>
+      <label class="consentimiento"><input type="checkbox" name="acepto" required> <span>Acepto que Clarea use estos datos solo para esta cita.</span></label>
+      <p class="error" id="error" role="alert" hidden></p>
+      <button class="boton boton-primario boton-reservar" id="reservar" type="submit" disabled>Elige una hora</button>
+
+      <div class="confirmacion" id="confirmacion" hidden tabindex="-1">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m7.5 12.5 3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Reservado</h3>
+        <p id="confirmacion-texto">Te esperamos el jueves 17 a las 11:30.</p>
+        <p class="confirmacion-nota">Trae tus gafas de ahora. Si no puedes venir, llámanos al 960 000 000.</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="pie-columnas">
+    <div><h2 class="pie-marca-texto">Clarea</h2><p>Óptica y taller en Russafa, Valencia.</p></div>
+    <div><h3>Visítanos</h3><p>Calle de Sueca, Russafa<br>46006 Valencia</p></div>
+    <div><h3>Escríbenos</h3><p><a href="mailto:cita@clarea.example">cita@clarea.example</a><br><a href="tel:+34960000000">960 000 000</a></p></div>
+    <div><h3>Legal</h3><p><a href="#">Aviso legal</a><br><a href="#">Privacidad</a></p></div>
+  </div>
+  <p class="pie-concepto">Concepto de diseño creado por Luminia. Clarea, sus monturas, precios y datos son ficticios. Foto del foróptero: Pixabay.</p>
+  <p class="pie-gigante" aria-hidden="true">Clarea</p>
+</footer>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

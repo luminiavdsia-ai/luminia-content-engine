@@ -1,0 +1,118 @@
+{
+  "id": "p3-vereda-sector",
+  "formato": "sector",
+  "negocio": "Vereda Reformas",
+  "url": "concepto-vereda.luminiadesign.com",
+  "intensidad": "media",
+  "tema": "oscuro",
+  "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.5,
+      "style": 0.5
+    },
+    "etiqueta": "confident"
+  },
+  "musica": {
+    "archivo": "music/southwaves.mp3",
+    "desde": 2.61,
+    "bpm": 115,
+    "titulo": "South Waves",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/vereda/hero.mp4",
+      "recorte": 0.5,
+      "frase": {
+        "id": "f1",
+        "tono": "gancho",
+        "texto": "Tus clientes no se fían de los presupuestos de obra.",
+        "pantalla": "Tus clientes no se fían \n de los presupuestos \n de obra.",
+        "grad": [
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/vereda/presupuesto.mp4",
+      "recorte": 0.2,
+      "frase": {
+        "id": "f2",
+        "texto": "Esta web se lo enseña partida a partida.",
+        "pantalla": "Esta web se lo enseña \n partida a partida.",
+        "grad": [
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "clip": "clips/vereda/presupuesto.mp4",
+      "recorte": 0.3,
+      "pieza": {
+        "src": "ui/vereda/hoja-total.png",
+        "w": 640,
+        "h": 88,
+        "x": 0.817,
+        "y": 0.546
+      },
+      "frase": {
+        "id": "f3",
+        "texto": "Precio cerrado. Y la fecha de entrega, en el contrato.",
+        "pantalla": "Precio cerrado. \n Y la fecha de entrega, \n en el contrato.",
+        "grad": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 2,
+      "clip": "clips/vereda/visita-movil.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "f4",
+        "texto": "Y pedir una visita, en dos toques.",
+        "pantalla": "Y pedir una visita, \n en dos toques.",
+        "grad": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "f5",
+        "tono": "pregunta",
+        "texto": "¿Quieres una web así para tu empresa?",
+        "pantalla": "¿Quieres una web así \n para tu empresa?",
+        "grad": [
+          6
+        ]
+      },
+      "cta": {
+        "id": "f6",
+        "tono": "cierre",
+        "texto": "Escríbenos «web». La primera llamada es gratis."
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Pesado o regenerable (scripts/producir.mjs lo vuelve a crear)
+public/audio-*.wav
+public/clips/
+!public/clips/antes/
+scripts/vo/*.wav
+scripts/vo/*.mp3
+# Música con licencia de Mixkit: se descarga con pelicula/scripts/sfx.mjs (ver planes/*.json)
+music/*.mp3

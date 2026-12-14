@@ -1,0 +1,1 @@
+{ "carpeta": "sites/2026-12-15-b", "dispositivo": "escritorio", "escala": 1.5, "fps": 30, "duracion": 4, "inicio": 6, "scroll": [{ "t": 0, "y": 0 }], "acciones": [{ "t": 0.7, "tipo": "hover", "selector": "[data-accion=urgencias-hero]" }] }

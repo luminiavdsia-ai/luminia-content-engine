@@ -1,0 +1,50 @@
+{
+ "total": 24.096,
+ "bpm": 115,
+ "music": "music/beforethedawn.mp3",
+ "musicFrom": 2.11,
+ "clips": [
+  {
+   "id": "a1",
+   "file": "p6-cierzo-antes-despues-a1",
+   "at": 0.15,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "a2",
+   "file": "p6-cierzo-antes-despues-a2",
+   "at": 4.2940000000000005,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "a3",
+   "file": "p6-cierzo-antes-despues-a3",
+   "at": 8.468,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "a4",
+   "file": "p6-cierzo-antes-despues-a4",
+   "at": 12.642,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "a5",
+   "file": "p6-cierzo-antes-despues-a5",
+   "at": 16.946,
+   "from": 0,
+   "to": 99
+  },
+  {
+   "id": "a6",
+   "file": "p6-cierzo-antes-despues-a6",
+   "at": 18.916,
+   "from": 0,
+   "to": 99
+  }
+ ]
+}

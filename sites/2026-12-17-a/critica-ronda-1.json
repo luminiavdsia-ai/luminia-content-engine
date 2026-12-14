@@ -1,0 +1,28 @@
+{
+  "aprobada": false,
+  "media": 7.5,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 7,
+    "espaciado": 7,
+    "coherencia_de_imagenes": 8,
+    "version_movil": 6,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 8
+  },
+  "veredicto": "Concepto con autoría clara: la prueba de visión con gafas de cristal en 3D que refractan el titular, la carta optométrica que se enfoca letra a letra y las fichas de montura con cotas son propias de una óptica y no parecen hechas por IA. No se aprueba por tres motivos: el detector da errores de contraste reales, el hero en móvil no se puede leer en reposo y el tramo final del hero tiene dos fallos de oficio que en el vídeo parecen errores (el titular ampliado cortado por el borde derecho y el titular pasando por debajo de una cabecera transparente). Estilo inmersivo 3D bien aplicado con cuatro técnicas de scroll que funcionan (escena fija con scrub, enfoque de letras con SplitText, pista horizontal fijada con parallax interior y foto que se abre con clip-path). Comprobado que la huella no coincide con los conceptos de Luminia (node scripts/variedad.mjs comprobar: ok), que lleva la etiqueta «Concepto de diseño» arriba y en el pie, y que no hay marcas, personas reales ni textos de relleno.",
+  "errores_detector": [
+    "low-contrast · li.fila > span.agudeza: #55534F sobre #0C0D0F, 2,5:1 (hace falta 4,5:1). Es el color inicial que app.js:157 aplica a las seis cifras de agudeza; es un error real.",
+    "low-contrast · li.fila > p.fila-nota: #2B2B2C sobre #0C0D0F, 1,4:1. Es el estado previo al enfoque (autoAlpha 0.2 en app.js:156), pero las notas de las filas 0,8 y 1,0 siguen casi invisibles mientras se ven en pantalla (lo muestran las capturas a 390 y a 1440)."
+  ],
+  "cambios": [
+    "Móvil, hero (#prueba por debajo de 861 px): en reposo, coloca y escala las gafas para que «el mismo» se pueda leer entero. Por ejemplo, gafas más pequeñas centradas sobre «mismo», con las dos lentes dentro del ancho del texto. Quita también la franja vacía de unos 270 px entre «día.» y el párrafo: sube .hero-pie o baja el titular para que el primer pantallazo se lea como un bloque. Comprobación: en la captura movil-seccion-02, las tres líneas del titular se leen sin esfuerzo y no queda ningún hueco de más de 120 px.",
+    "Contraste de la carta optométrica: en app.js:157, que .agudeza empiece en un color de al menos 4,5:1 sobre #0C0D0F (por ejemplo #8C8981) y termine en #A8A59E. En app.js:156, que .fila-nota empiece con autoAlpha 0.5 como mínimo y llegue a 1 antes de que la fila pase el 70 % de la pantalla, no al 50 %. Comprobación: impeccable detect sobre la URL a 1440x900 y a 390x844 no devuelve ningún low-contrast.",
+    "Cabecera durante la prueba: ahora el titular en WebGL sube y pasa por debajo de los enlaces de una cabecera transparente (fotogramas de 7 a 7,5 s de clarea.mp4). Dos opciones: activar .solida (fondo y filete) en cuanto termina la fijación de #prueba, o meter en la línea de tiempo un desvanecimiento o desenfoque del titular antes de que llegue a los 120 px de arriba. Comprobación: en ningún fotograma del vídeo se pisan el titular y la navegación.",
+    "Acercamiento final «te las pones» (0,75 a 0,92 del recorrido): ahora solo se ve el titular ampliado y cortado por la derecha, sin el punto de «minutos.», y un trozo de montura en la esquina (fotogramas de 6 a 6,2 s). Hay que dejar claro que se mira a través del cristal: el aro de la lente tiene que enmarcar la pantalla con su borde refractado y con una aberración o un desenfoque en los bordes, y el texto de dentro tiene que verse entero o cortado a propósito por el aro, nunca por el borde del navegador. Comprobación: una toma fija a 0,85 del recorrido muestra el titular dentro de la lente y el aro visible.",
+    "Ritmo vertical: elimina la banda muerta entre el final de la carta y la cabecera de monturas (unos 300 px vacíos a 1440, fotograma de 15 s) y el hueco entre el final de la pista y «Un día en el taller». Asegúrate además de que la foto del foróptero se ve aunque no se dispare el clip-path: en la captura escritorio-seccion-05 la columna izquierda está vacía. Pon un estado final visible por defecto y aplica el recorte inicial solo con gsap.from cuando el ScrollTrigger esté activo. Comprobación: en las capturas estáticas, la foto aparece y no hay ninguna franja vacía de más de 160 px entre secciones.",
+    "Móvil, navegación: por debajo de 861 px el menú desaparece sin alternativa. Añade un botón de menú de 44x44 px como mínimo, junto a «Pedir revisión», que abra los cuatro enlaces, o bien una fila de anclas desplazable bajo la cabecera. Comprobación: desde el primer pantallazo a 390 px se llega a Monturas y Taller sin hacer scroll."
+  ],
+  "notas": "Revisión hecha con capturas a 1440 y 390 px, la grabación de scroll a 30 fps (clarea.mp4 y su hoja de fotogramas) y el detector sobre el archivo (sin hallazgos) y sobre la URL a 1440x900 y 390x844 (dos low-contrast). El fotograma de 17 s, que parecía cortar la ficha final de la pista, es solo el retraso del scrub: a 17,5 s la pista termina bien. Sin cambios de texto: el copy es concreto y honesto (monofocales en el día y progresivas en 2 a 4 días, sin promesas médicas)."
+}

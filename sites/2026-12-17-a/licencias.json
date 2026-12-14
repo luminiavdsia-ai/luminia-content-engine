@@ -1,0 +1,14 @@
+{
+  "imagenes": "Ver img/licencias.json (Pixabay Content License; una foto usada y cinco descartadas con nota).",
+  "tipografias": [
+    { "familia": "Funnel Display", "licencia": "SIL Open Font License 1.1", "fuente": "Google Fonts", "uso": "titulares, carta optométrica y titular dibujado en WebGL" },
+    { "familia": "Funnel Sans", "licencia": "SIL Open Font License 1.1", "fuente": "Google Fonts", "uso": "texto, botones y datos" }
+  ],
+  "iconos": "Ninguna librería: el único icono (la marca de confirmación de la reserva) es un SVG propio de dos trazos.",
+  "librerias": [
+    { "nombre": "three.js", "licencia": "MIT", "uso": "gafas de cristal en 3D (montura con MeshPhysicalMaterial y transmisión, lentes con sombreado de refracción propio) y RoomEnvironment" },
+    { "nombre": "GSAP (ScrollTrigger, SplitText)", "licencia": "Licencia estándar de GSAP, gratuita con todos sus plugins", "uso": "líneas de tiempo con scrub, fijaciones y enfoque de letras" },
+    { "nombre": "Lenis", "licencia": "MIT", "uso": "desplazamiento suave (desactivado con navigator.webdriver y con movimiento reducido)" }
+  ],
+  "dibujos": "Las cinco monturas son dibujos técnicos en SVG generados en app.js; no copian modelos de ninguna marca real."
+}

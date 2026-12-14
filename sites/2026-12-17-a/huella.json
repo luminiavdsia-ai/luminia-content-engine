@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-a",
+  "nombre": "Clarea",
+  "sector": "optica",
+  "ciudad": "Valencia",
+  "funcion": "reservar la revisión de la graduación y ver monturas de talleres pequeños",
+  "estructura": "otra",
+  "paleta": {
+    "familia": "grafito-papel-bermellon",
+    "modo": "oscuro",
+    "colores": ["#0C0D0F", "#16181B", "#EFEDE8", "#F0573A"]
+  },
+  "tipografias": { "titulos": "Funnel Display", "texto": "Funnel Sans" },
+  "imagen": "3d",
+  "hero": "gafas de cristal en 3d que refractan el titular y lo enfocan y desenfocan al hacer scroll, como una prueba de visión",
+  "movimiento": "alta",
+  "efecto": "lente"
+}

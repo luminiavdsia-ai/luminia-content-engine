@@ -1,0 +1,17 @@
+{
+  "decidido": "2026-12-14 por Luminia tras escuchar 6 muestras en Telegram",
+  "principal": { "id": "7ilYbYb99yBZGMUUKSaf", "nombre": "Álex", "descripcion": "hombre de 40, natural y tranquilo, español de España" },
+  "reserva": { "id": "Nh2zY9kknu6z4pZy6FhD", "nombre": "David Martín", "descripcion": "hombre joven, seguro y equilibrado, español de España" },
+  "modelo": "eleven_v4",
+  "modelo_reserva": "eleven_v3",
+  "idioma": "es",
+  "ajustes_base": { "stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "speed": 0.93, "use_speaker_boost": true },
+  "rangos": { "stability": [0.35, 0.6], "style": [0.2, 0.5], "speed": [0.9, 0.98] },
+  "ritmo_objetivo_ppm": [150, 165],
+  "entonacion": [
+    "Luminia pidió entonaciones correctas: preguntas con subida real al final, afirmaciones que caen, énfasis en la palabra clave de cada frase.",
+    "El gancho va con energía (style alto dentro del rango); la explicación, tranquila; la llamada a la acción, cercana y segura.",
+    "Signos de apertura ¿ ¡ siempre, puntuación para respirar y frases cortas; etiquetas de tono como mucho dos por guion.",
+    "Se genera cada bloque (gancho, cuerpo, cierre) por separado con sus ajustes y se unen con pausas reales, en vez de un solo texto plano."
+  ]
+}

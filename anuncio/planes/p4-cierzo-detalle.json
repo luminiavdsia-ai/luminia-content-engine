@@ -1,0 +1,103 @@
+{
+  "id": "p4-cierzo-detalle",
+  "formato": "detalle",
+  "negocio": "Veterinaria Cierzo",
+  "url": "concepto-cierzo.luminiadesign.com",
+  "intensidad": "intensa",
+  "tema": "claro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.0,
+      "style": 0.6
+    },
+    "etiqueta": "confident"
+  },
+  "musica": {
+    "archivo": "music/beatingbreak.mp3",
+    "desde": 2.06,
+    "bpm": 130,
+    "titulo": "Beating Break",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 1,
+      "clip": "clips/escritorio-hero.mp4",
+      "recorte": 0.6,
+      "frase": {
+        "id": "d1",
+        "tono": "gancho",
+        "etiqueta": "excited",
+        "texto": "Una web de urgencias solo tiene un trabajo.",
+        "pantalla": "Una web de urgencias \n solo tiene \n un trabajo.",
+        "grad": [
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 1,
+      "clip": "clips/macro/cierzo-hero-4x.mp4",
+      "recorte": 0,
+      "toque": 5,
+      "pieza": {
+        "w": 452,
+        "h": 114,
+        "x": 0.147,
+        "y": 0.637
+      },
+      "frase": {
+        "id": "d2",
+        "texto": "Que llames con un solo toque.",
+        "pantalla": "Que llames \n con un solo toque.",
+        "grad": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 2,
+      "clip": "clips/movil-scroll.mp4",
+      "recorte": 1.8,
+      "frase": {
+        "id": "d3",
+        "texto": "Por eso, en el móvil, el botón te sigue mientras bajas.",
+        "pantalla": "Por eso, en el móvil, \n el botón te sigue \n mientras bajas.",
+        "grad": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "d4",
+        "tono": "pregunta",
+        "texto": "¿Tu web hace esto?",
+        "grad": [
+          3
+        ]
+      },
+      "cta": {
+        "id": "d5",
+        "tono": "cierre",
+        "texto": "Escríbenos «web». La primera llamada es gratis."
+      }
+    }
+  ],
+  "webOscura": true
+}

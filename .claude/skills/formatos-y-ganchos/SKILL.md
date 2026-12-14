@@ -11,12 +11,21 @@ Objetivo de cada vídeo: que un dueño de pequeño negocio en España piense «q
 
 | Formato | Qué muestra | Reparto | Vídeos/semana |
 | --- | --- | --- | --- |
-| `sector` | «Así sería la web de tu [sector]»: recorrido por una web nueva | 50 % | 7 |
+| `sector` | «Así sería la web de tu [sector]»: recorrido por una web nueva | 40 % | 6 |
 | `antes-despues` | Web ficticia anticuada y su rediseño (refuerza el servicio de rediseño) | 20 % | 3 |
 | `detalle` | Una decisión de diseño explicada: botón de reserva, hero, versión móvil o velocidad | 15 % | 2 |
-| `errores` | Tres errores típicos de las webs de un sector, corregidos en la web nueva | 15 % | 2 |
+| `errores` | Tres errores típicos de las webs de un sector, corregidos en la web nueva | 25 % | 3 |
 
 Ajusta el reparto con los datos de la semana anterior (guardados, compartidos y mensajes recibidos pesan más que las reproducciones). Ningún formato baja de un vídeo por semana.
+
+## Qué convence al dueño de un negocio (14-12-2026)
+
+Luminia duda de que una web bonita baste para convencer. Por eso cada guion:
+
+- **Habla de lo que gana el negocio, no de la web.** Por ejemplo: «que nadie se vaya a la competencia por no encontrar tu teléfono», «el cliente sabe lo que paga antes de llamarte» o «te piden cita mientras duermes». Nada de cifras ni resultados inventados.
+- **Pone el dedo en un problema que el dueño reconoce** en su propia web: es la razón de dar más peso al formato `errores`.
+- **Dice el precio en voz en uno de cada tres cierres:** «Webs desde seiscientos euros más IVA». En pantalla va siempre en las etiquetas.
+- **Enseña la web en movimiento de verdad:** el scroll y las animaciones son la prueba de que no es una plantilla.
 
 ## Reglas del gancho (0 a 1,5 s)
 
