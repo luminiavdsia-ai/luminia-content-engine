@@ -15,7 +15,7 @@ Motor: `anuncio/`, una copia del motor de los anuncios de Luminia de `~/Claude/l
 | Voz sobre el compás | `anuncio/scripts/timeline.py` | Gratis |
 | Mezcla (la música baja cuando habla la voz, −14 LUFS) | `anuncio/scripts/mezcla.mjs` | Gratis |
 | Montaje | `anuncio/src/cierzo/Escaparate.tsx` (móvil y navegador realistas, textos con desenfoque y degradado lila) | Gratis |
-| Render a 4K y 60 fps | `npx remotion render … --scale=2` | Gratis |
+| Render a 1080×1920 y 60 fps (las redes no muestran más; `--4k` para YouTube o anuncios) | `node anuncio/scripts/producir.mjs <plan> --render` | Gratis |
 | Envío para revisar | `scripts/telegram-video.mjs` (copia de 1080×1920 con sus medidas) | Gratis |
 
 ## Pasos

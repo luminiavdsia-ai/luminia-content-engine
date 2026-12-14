@@ -1,5 +1,5 @@
 // Produce un vídeo de Luminia a partir de su plan (anuncio/planes/<id>.json; tipos en src/formato/tipos.ts).
-//   node scripts/producir.mjs planes/<id>.json [--fotos 0.5,3,8] [--render] [--telegram "texto"]
+//   node scripts/producir.mjs planes/<id>.json [--fotos 0.5,3,8] [--render] [--4k] [--telegram "texto"]
 // 1. Graba las tomas que falten (scripts/grabar-web.mjs, 60 fps).
 // 2. Genera la voz frase a frase (voz-lineas.mjs); las preguntas se repiten hasta que suben al final (subida.py).
 // 3. Coloca cada plano en el compás de la música y cada frase al inicio de su plano.
@@ -120,7 +120,10 @@ if (opt("--fotos")) {
 }
 if (opt("--render")) {
   const salida = join(AQUI, "out", `${plan.id}.mp4`);
-  run(NPX, ["remotion", "render", bundle, "Video", salida, `--props=${props}`, "--scale=2", "--crf=16", "--color-space=bt709", "--audio-bitrate=320k", "--concurrency=4", "--log=error"]);
+  // Redes: Instagram, Facebook y TikTok reproducen como máximo 1080×1920, así que el render por defecto es 1080p60
+  // con calidad alta (4 veces más rápido que 4K). --4k solo para YouTube o anuncios.
+  const escala = opt("--4k") ? "2" : "1";
+  run(NPX, ["remotion", "render", bundle, "Video", salida, `--props=${props}`, `--scale=${escala}`, "--crf=15", "--color-space=bt709", "--audio-bitrate=320k", "--concurrency=4", "--log=error"]);
   console.log(`· vídeo: ${salida}`);
   if (opt("--telegram")) process.stdout.write(run(NODE, ["scripts/telegram-video.mjs", salida, String(opt("--telegram"))], RAIZ));
 }

@@ -40,5 +40,12 @@ Usa `rediseño` sobre todo en el formato `antes-despues`. Las variantes `asi`, `
 1. Primera línea: el gancho.
 2. Dos o tres líneas de valor sobre la web del vídeo (qué resuelve para ese negocio).
 3. La llamada a la acción de la red.
-4. De 3 a 5 hashtags relevantes: diseño web, sector y ciudad (por ejemplo `#diseñoweb #webparaclinicas #valencia`). Sin bloques de hashtags genéricos.
-5. Línea final: «Concepto de diseño creado por Luminia.»
+4. **Hashtags populares de verdad** (Luminia, 14-12-2026), con la receta y el banco de `data/hashtags.json`:
+   - Instagram: 5 como máximo, porque la plataforma no admite más. TikTok: 5. Facebook: 4.
+   - La mezcla es un hashtag del servicio (`#diseñoweb`), uno o dos generales con mucho volumen (`#emprendedores`, `#negocios`, `#marketingdigital`), el del sector y el de la ciudad. En TikTok, la ciudad se cambia por uno de descubrimiento (`#parati`).
+   - Nunca solo `#luminiadesign`: solo lo usamos nosotros y no trae a nadie.
+   - Nada de humor ni de hashtags que no tengan que ver con el vídeo.
+   - Cambia los generales de un vídeo a otro.
+5. Línea final, antes de los hashtags: «Concepto de diseño de Luminia: [negocio] es un negocio ficticio.»
+
+Cada red lleva su propio pie: Instagram y Facebook pueden llevar 3 o 4 líneas de valor; TikTok, una o dos (se lee menos).

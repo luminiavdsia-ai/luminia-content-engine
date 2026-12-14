@@ -1,0 +1,57 @@
+{
+  "_que_es": "Franjas de publicación (hora de Madrid). Luminia puede cambiarlas sin tocar código. El sistema las ajusta solo pasadas 4 semanas (fase 7).",
+  "zona": "Europe/Madrid",
+  "franjas": {
+    "laborable": {
+      "A": "13:30",
+      "B": "20:30"
+    },
+    "fin_de_semana": {
+      "A": "12:00",
+      "B": "20:00"
+    }
+  },
+  "escalonado_minutos": {
+    "instagram": {
+      "A": 0,
+      "B": 0
+    },
+    "facebook": {
+      "A": 5,
+      "B": 5
+    },
+    "tiktok": {
+      "A": 10,
+      "B": 30
+    }
+  },
+  "variacion_minutos": 7,
+  "nunca_entre": [
+    "23:00",
+    "08:00"
+  ],
+  "modo": {
+    "DRY_RUN": false,
+    "_DRY_RUN": "false desde el 14-12-2026: Luminia pidió publicar ya, sin semana de prueba. true = todo menos publicar (el resultado llega a Telegram).",
+    "videos_al_dia": 1,
+    "_videos_al_dia": "Fase 6: una semana en prueba; luego 1 al día durante 3 días; luego 2 al día.",
+    "aviso_previo_horas": 2,
+    "_aviso_previo": "Dos horas antes de cada franja el vídeo llega a Telegram; /vetar lo sustituye por uno del colchón. Activo el primer mes.",
+    "webs_al_dia": 1,
+    "_webs_al_dia": "Decidido por Luminia el 14-12-2026: una web nueva al día que da dos vídeos de formatos distintos (franja A y B), con distinto gancho, voz, música e intensidad. Gasta la mitad de uso de Claude."
+  },
+  "redes": {
+    "instagram": {
+      "activa": true,
+      "via": "meta"
+    },
+    "facebook": {
+      "activa": true,
+      "via": "meta"
+    },
+    "tiktok": {
+      "activa": true,
+      "via": "buffer"
+    }
+  }
+}

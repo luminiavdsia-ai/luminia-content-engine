@@ -1,0 +1,24 @@
+{
+  "_que_es": "Banco de hashtags para los pies de publicación (decidido con Luminia el 14-12-2026: hashtags populares de verdad, no solo #luminiadesign). Se mezclan uno o dos generales con mucho volumen y los concretos del vídeo.",
+  "limites": {
+    "instagram": 5, "_instagram": "Instagram limita a 5 hashtags por publicación desde diciembre de 2025 (lo aplica la plataforma).",
+    "tiktok": 5, "_tiktok": "Recomendado de 3 a 5.",
+    "facebook": 4, "_facebook": "En Facebook pesan poco; de 2 a 4."
+  },
+  "receta": {
+    "instagram": ["servicio", "general", "general", "sector", "ciudad"],
+    "facebook": ["servicio", "general", "sector", "ciudad"],
+    "tiktok": ["servicio", "general", "general", "sector", "descubrimiento"]
+  },
+  "servicio": ["#diseñoweb", "#paginaweb", "#paginasweb", "#diseñodepaginasweb", "#webdesign"],
+  "general": ["#emprendedores", "#negocios", "#marketingdigital", "#emprendimiento", "#pymes", "#negociolocal", "#autonomos"],
+  "descubrimiento": ["#parati", "#fyp"],
+  "sector": {
+    "veterinaria": ["#veterinaria", "#clinicaveterinaria"],
+    "óptica": ["#optica", "#gafas"],
+    "reformas": ["#reformas", "#reformasintegrales"],
+    "_resto": "Para un sector nuevo: su palabra en singular sin tilde (#peluqueria, #restaurante, #fisioterapia, #dentista…). Si duda, la que más publicaciones tenga en el buscador de Instagram."
+  },
+  "ciudad": { "_regla": "La ciudad del negocio ficticio sin tilde ni espacios: #valencia, #zaragoza, #sevilla, #madrid." },
+  "nunca": ["#luminiadesign como único hashtag", "hashtags de humor o memes", "bloques de más de 5", "#follow4follow y similares", "hashtags que no tengan que ver con el vídeo"]
+}

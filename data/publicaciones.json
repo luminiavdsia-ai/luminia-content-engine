@@ -1,0 +1,46 @@
+{
+ "publicaciones": [
+  {
+   "clave": "2026-12-15-A",
+   "dia": "2026-12-15",
+   "franja": "A",
+   "video": "p7-clarea-sector",
+   "redes": {
+    "instagram": {
+     "estado": "prueba",
+     "hora": "2026-12-15T12:36:00.000Z",
+     "cuando": "2026-12-14T22:31:49.430Z"
+    },
+    "facebook": {
+     "estado": "prueba",
+     "hora": "2026-12-15T12:41:00.000Z",
+     "cuando": "2026-12-14T22:31:49.430Z"
+    },
+    "tiktok": {
+     "id": "6b206feeac21d036a8c1cbee",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-15T12:46:00.000Z",
+     "hora": "2026-12-15T12:46:00.000Z",
+     "cuando": "2026-12-14T22:38:38.316Z",
+     "intentos": 1
+    }
+   }
+  },
+  {
+   "clave": "2026-12-16-A",
+   "dia": "2026-12-16",
+   "franja": "A",
+   "video": "cierzo-intensa",
+   "redes": {
+    "tiktok": {
+     "id": "6b206ff4cc96372284345b14",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-16T12:41:00.000Z",
+     "hora": "2026-12-16T12:41:00.000Z",
+     "cuando": "2026-12-14T22:38:44.658Z",
+     "intentos": 1
+    }
+   }
+  }
+ ]
+}
