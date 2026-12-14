@@ -3,7 +3,7 @@ name: disenador-web
 description: Crea la identidad de una empresa ficticia (DESIGN.md) y construye su web de 4 a 6 secciones con un acabado que haga pensar «quiero una web así». Úsalo una vez por vídeo para diseñar y construir la web.
 tools: Read, Write, Edit, Glob, Grep, Bash
 model: opus
-maxTurns: 40
+maxTurns: 70
 skills:
   - luminia-marca
   - registro-variedad
@@ -21,7 +21,7 @@ Brief JSON con: id del vídeo, carpeta de destino `sites/AAAA-MM-DD-franja/`, se
 
 1. **Dirección:** elige una dirección distinta de las huellas recientes y de los conceptos de Luminia, incluido el **efecto protagonista** de `efectos-avanzados` que mejor cuente el negocio (constrúyelo a partir de la demo de `lab/efectos/`). Escribe la huella en `huella.json` y ejecuta `node scripts/variedad.mjs comprobar <carpeta>/huella.json`. No construyas nada hasta tener `ok`.
 2. **DESIGN.md** de la marca ficticia: logotipo tipográfico, paleta, tipografías, tono, componentes y movimiento. Puedes estudiar `references/design-md/` para aprender oficio (espaciado, jerarquía, ritmo), pero nunca reproduzcas la identidad reconocible de una marca real.
-3. **Web:** HTML estático con Tailwind CSS y GSAP o Motion. De 4 a 6 secciones (hero, servicios o carta, diferenciales, galería o proceso, llamada a la acción del negocio y pie). Textos en español, reales y específicos del sector y la ciudad.
+3. **Web:** HTML estático con Tailwind CSS y GSAP o Motion. Tailwind se compila en local, nunca desde un CDN: `npx @tailwindcss/cli -i <carpeta>/src.css -o <carpeta>/estilos.css --minify` (o CSS escrito a mano si lo prefieres). De 4 a 6 secciones (hero, servicios o carta, diferenciales, galería o proceso, llamada a la acción del negocio y pie). Textos en español, reales y específicos del sector y la ciudad.
 4. **Imágenes:** descárgalas tú con `node scripts/stock.mjs <carpeta>/img "<búsqueda en inglés>" <cantidad> <horizontal|vertical>`; el script registra la licencia en `<carpeta>/img/licencias.json`. Mira cada imagen antes de usarla y descarta las que muestren personas reconocibles, marcas o logotipos (anótalo en `licencias.json` con `"nota"`). Anota las búsquedas en `imagenes.json`. No uses las fotos que trae `design-taste-frontend` ni su búsqueda en Wikimedia, ni imágenes con marcas, logotipos o personas reconocibles que parezcan respaldar el negocio.
 5. **Tipografías e iconos:** solo con licencia libre (Fontsource o Google Fonts con OFL; Lucide o Phosphor). Anótalas en `licencias.json`.
 6. **Accesibilidad:** contraste AA en textos y botones; tamaños legibles en móvil.

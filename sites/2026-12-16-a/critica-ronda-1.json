@@ -1,0 +1,28 @@
+{
+  "aprobada": false,
+  "ronda": 1,
+  "media": 7.0,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_de_las_imagenes": 5,
+    "version_movil": 7,
+    "factor_quiero_esto": 6
+  },
+  "errores_detector": [
+    "index.html: sin hallazgos (detect --json devuelve [])",
+    "css/vereda.css línea 28: [side-tab] .logo-palabra::after, franja absoluta de 3 px en el borde inferior",
+    "css/vereda.css línea 228: [side-tab] .campo.con-error input, box-shadow inset de 3 px solo abajo"
+  ],
+  "cambios": [
+    "Cambia las dos fotos del derribo por un par creíble: el antes tiene que ser una cocina doméstica anticuada (un piso de los años 70 a 90, no la cocina industrial abandonada con campana de acero y freidoras de pixabay-4474823) y el después una cocina actual (frentes lisos, encimera clara o de piedra, sin cuarterones ni azulejos decorados como los de pixabay-8442907). Las dos con encuadre y punto de vista parecidos para que se entienda que es la misma estancia. Si no hay un par así, quita «la misma estancia» del aria-label de #derribo. Comprobación: en ?t=1 y ?t=6.5 se ve la misma distribución y el después parece una reforma de 2026.",
+    "Reescribe el H1: «La obra termina el día que firmamos» se lee como que la obra acaba al firmar. Tiene que decir sin dudas que la fecha de entrega se fija al firmar, por ejemplo «Tu reforma, con fecha de entrega firmada» o «Firmamos el día que te damos las llaves». Que siga siendo corto (2 o 3 líneas a 1440 px) y conserva el Gloock.",
+    "Pon una foto de obra terminada en cada fila de #reformas (cocina, baño y piso completo), de Pixabay, sin personas ni marcas, con el mismo tratamiento cálido que el resto y registradas en licencias.json e imagenes.json. Ahora la web solo enseña una cocina y unas baldosas: un dueño de empresa de reformas quiere ver baños y casas acabadas. Comprobación: tres imágenes nuevas en la sección 2 a 1440 y 390 px y ninguna estirada por encima de su resolución a 2x.",
+    "Arregla la composición del hero. En escritorio, mete .hero-titulo y .hero-accion en una sola columna centrada en vertical frente a la imagen, con 28 px entre el H1 y el párrafo, para que desaparezca el hueco de unos 90 px que hay ahora a 1440 px. En móvil, el botón «Pedir visita sin coste» tiene que verse en la primera pantalla de 390×844: baja .derribo a aspect-ratio 4/3 o acorta el párrafo de entrada. Comprobación: el borde inferior del botón queda a 760 px o menos desde arriba.",
+    "Quita los dos avisos side-tab del detector. Logotipo: cambia el ::after absoluto por text-decoration: underline 3px var(--almagra) con text-underline-offset, o por un border-bottom en .logo-palabra. Error del campo: cambia el inset box-shadow inferior por un borde completo de 2 px (#FFD9C7) y deja el texto de error debajo. Comprobación: impeccable detect sobre css/vereda.css termina sin avisos.",
+    "Añade el consentimiento RGPD al formulario #formulario, encima del botón: «Al enviar aceptas la política de privacidad», con enlace a Privacidad, a 14 px y en #F1E6DC. Así lo piden las webs de Luminia, que llevan formularios con consentimiento, y con eso el contacto queda completo."
+  ],
+  "notas": "Lo que funciona y hay que mantener: el mundo de cal y zócalo, la pareja Gloock y Hanken, el contraste y la hoja de presupuesto por partidas, que es de nivel de estudio (subtotales, sello, partidas opcionales y fecha por contrato). No se parece a los conceptos de Luminia: solo coincide la estructura en pantalla partida con Olea; la paleta, las tipografías, la imagen y el movimiento son distintos. No hay marcas, personas reales ni textos de relleno. Las bandas de la cabecera que se ven a mitad de algunas capturas por secciones salen de la herramienta de captura (la cabecera es fija), no son un fallo de la web. Lo que la tumba es la imagen: el antes y el después del hero no son la misma estancia y el después parece una cocina anticuada, y eso le quita credibilidad al efecto protagonista."
+}

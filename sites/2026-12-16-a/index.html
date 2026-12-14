@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vereda Reformas · Reformas integrales en Sevilla con fecha de entrega por contrato</title>
+<meta name="description" content="Reformas de cocinas, baños y pisos completos en Sevilla y el Aljarafe. Un solo interlocutor, presupuesto cerrado por partidas y fecha de entrega firmada en el contrato. Concepto de diseño de Luminia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/pixabay-426383.jpg">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @theme {
+    --color-cal: #F3EEE3;
+    --color-calvieja: #E9E2D3;
+    --color-papel: #FBF8F1;
+    --color-hierro: #1E1A16;
+    --color-gastado: #5A5048;
+    --color-almagra: #8A3A22;
+    --color-almagraosc: #6E2C18;
+    --color-albero: #C8922E;
+    --font-display: "Gloock", "Georgia", serif;
+    --font-sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  }
+</style>
+<link rel="stylesheet" href="css/vereda.css">
+<script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js" } }</script>
+</head>
+<body class="bg-cal text-hierro font-sans antialiased">
+
+<a href="#contenido" class="saltar">Saltar al contenido</a>
+
+<div class="bg-hierro text-cal">
+  <p class="contenedor py-2 text-[13px] leading-5">Concepto de diseño de Luminia · Vereda Reformas es una empresa ficticia</p>
+</div>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor flex h-[76px] items-center justify-between gap-6">
+    <a href="#inicio" class="logo" aria-label="Vereda Reformas, inicio">
+      <span class="logo-palabra">Vereda</span>
+      <span class="logo-desc">reformas · Sevilla</span>
+    </a>
+    <nav aria-label="Principal" class="hidden lg:block">
+      <ul class="flex items-center gap-8 text-[15px] font-medium">
+        <li><a class="enlace-nav" href="#reformas">Qué reformamos</a></li>
+        <li><a class="enlace-nav" href="#presupuesto">Presupuesto</a></li>
+        <li><a class="enlace-nav" href="#obra">Cómo trabajamos</a></li>
+      </ul>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#visita" class="boton boton-sm hidden sm:inline-flex">Pedir visita</a>
+      <button class="boton-icono lg:hidden" id="abrirMenu" aria-expanded="false" aria-controls="menuMovil" aria-label="Abrir menú">
+        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="menuMovil" class="menu-movil" aria-label="Menú" hidden>
+    <ul class="contenedor flex flex-col py-4 text-[19px]">
+      <li><a href="#reformas">Qué reformamos</a></li>
+      <li><a href="#presupuesto">Presupuesto por partidas</a></li>
+      <li><a href="#obra">Cómo trabajamos</a></li>
+      <li><a href="#visita">Pedir visita</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<!-- 1 · Hero: la pared encalada y el derribo -->
+<section id="inicio" class="hero">
+  <div class="contenedor hero-rejilla">
+    <div class="hero-titulo">
+      <h1 class="h1" data-lineas>
+        <span class="linea">Tu reforma, con</span>
+        <span class="linea">fecha de entrega</span>
+        <span class="linea">firmada</span>
+      </h1>
+    </div>
+    <figure class="hero-figura">
+      <div class="derribo" id="derribo" role="img" aria-label="Un baño antiguo con bañera de patas y azulejo gastado se deshace en polvo y deja ver un baño reformado, con mueble de lavabo blanco y bañera exenta">
+        <img class="derribo-base" src="img/pixabay-3115450-recorte.jpg" alt="" width="1100" height="853">
+      </div>
+      <figcaption class="derribo-pie">
+        <button class="boton-icono boton-icono-claro" id="pausa" aria-label="Pausar la animación" aria-pressed="false">
+          <svg class="icono icono-pausa" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></svg>
+          <svg class="icono icono-play" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+        </button>
+        <label class="deslizador">
+          <span class="etiqueta-ad" data-lado="antes">Antes</span>
+          <input type="range" min="0" max="100" value="0" id="mando" aria-label="Arrastra para pasar del antes al después">
+          <span class="etiqueta-ad" data-lado="despues">Después</span>
+        </label>
+        <span class="derribo-nota">Imagen ilustrativa</span>
+      </figcaption>
+    </figure>
+    <div class="hero-accion">
+      <p class="hero-entrada">
+        Reformamos cocinas, baños y pisos enteros en Sevilla. Una sola persona te lleva la obra de principio a fin, el presupuesto va cerrado partida a partida y la fecha de entrega se escribe en el contrato.
+      </p>
+      <div class="hero-botones flex flex-wrap items-center gap-x-8 gap-y-5">
+        <a href="#visita" class="boton">Pedir visita sin coste
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="#presupuesto" class="enlace-flecha">Ver un presupuesto de ejemplo
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+      <p class="hero-zona">Sevilla capital, Dos Hermanas y el Aljarafe</p>
+    </div>
+  </div>
+  <div class="zocalo" aria-hidden="true"></div>
+</section>
+
+<!-- 2 · Qué reformamos -->
+<section id="reformas" class="seccion">
+  <div class="contenedor grid gap-12 lg:grid-cols-12 lg:gap-10">
+    <div class="lg:col-span-4">
+      <h2 class="h2 lg:sticky lg:top-28">Cocinas, baños y casas enteras</h2>
+    </div>
+    <div class="lg:col-span-8">
+      <p class="parrafo max-w-[58ch]">Casi todo lo que hacemos son pisos de los años sesenta a noventa: Nervión, Los Remedios, Triana, la Macarena. Tuberías de hierro, cuadros eléctricos sin diferencial, cocinas cerradas. Sabemos lo que hay detrás del azulejo antes de picar.</p>
+      <ul class="servicios mt-12">
+        <li class="servicio">
+          <img class="servicio-foto" src="img/pixabay-8385194.jpg" alt="Cocina reformada con frentes de madera lisos, encimera clara y lámparas colgantes" width="1280" height="853" loading="lazy">
+          <div class="servicio-texto">
+          <h3 class="h3">Cocina</h3>
+          <p class="servicio-desc">Derribo, fontanería y electricidad nuevas, muebles a medida, encimera y electrodomésticos colocados. Si quieres abrirla al salón, calculamos la viga.</p>
+          <dl class="servicio-datos">
+            <div><dt>Plazo habitual</dt><dd>4 a 5 semanas</dd></div>
+            <div><dt>Desde</dt><dd>8.900 €</dd></div>
+          </dl>
+          </div>
+        </li>
+        <li class="servicio">
+          <img class="servicio-foto" src="img/pixabay-10522548.jpg" alt="Baño reformado con mueble de madera, doble lavabo, ducha de obra con mampara y bañera exenta junto al ventanal" width="1280" height="714" loading="lazy">
+          <div class="servicio-texto">
+          <h3 class="h3">Baño</h3>
+          <p class="servicio-desc">Ducha a ras de suelo con mampara, bañera exenta si hay sitio, alicatado nuevo y mueble a medida. En casa con un solo baño, te lo dejamos usable cada noche.</p>
+          <dl class="servicio-datos">
+            <div><dt>Plazo habitual</dt><dd>2 a 3 semanas</dd></div>
+            <div><dt>Desde</dt><dd>4.900 €</dd></div>
+          </dl>
+          </div>
+        </li>
+        <li class="servicio">
+          <img class="servicio-foto" src="img/pixabay-2181947.jpg" alt="Salón comedor de un piso reformado, con suelo de madera clara y tres ventanas" width="1280" height="853" loading="lazy">
+          <div class="servicio-texto">
+          <h3 class="h3">Piso completo</h3>
+          <p class="servicio-desc">Distribución nueva, instalaciones, carpintería, suelos y pintura. Tramitamos la licencia con la Gerencia de Urbanismo y te damos las llaves con la casa limpia.</p>
+          <dl class="servicio-datos">
+            <div><dt>Plazo habitual</dt><dd>10 a 14 semanas</dd></div>
+            <div><dt>Desde</dt><dd>520 €/m²</dd></div>
+          </dl>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · Presupuesto por partidas -->
+<section id="presupuesto" class="seccion seccion-presupuesto">
+  <div class="contenedor grid gap-14 lg:grid-cols-12 lg:gap-10">
+    <div class="lg:col-span-4 presupuesto-texto">
+      <h2 class="h2">Lo que no está escrito, no lo pagas</h2>
+      <p class="parrafo mt-6">Cada partida lleva su medición y su precio. Si en la obra aparece algo que no estaba previsto, lo asumimos nosotros: para eso vamos a ver tu casa antes de presupuestar.</p>
+      <ul class="garantias mt-10">
+        <li>
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <span><strong>Precio cerrado.</strong> El total no cambia aunque la obra se complique.</span>
+        </li>
+        <li>
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <span><strong>Fecha en el contrato.</strong> Si nos retrasamos, te descontamos 60 € por cada día.</span>
+        </li>
+        <li>
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          <span><strong>Pagas por fases.</strong> 30 % al firmar, 40 % a mitad de obra y 30 % con las llaves.</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-8">
+      <article class="hoja" aria-labelledby="hojaTitulo">
+        <header class="hoja-cabecera">
+          <div>
+            <p class="hoja-num">Presupuesto de ejemplo · nº 2027-014</p>
+            <h3 class="hoja-titulo" id="hojaTitulo">Baño completo en Nervión</h3>
+            <p class="hoja-meta" id="hojaMeta">Piso de 1974 · baño de 5,2 m² · una sola planta</p>
+          </div>
+          <div class="pestanas" role="tablist" aria-label="Tipo de obra">
+            <button role="tab" aria-selected="true" aria-controls="hojaCuerpo" data-obra="bano" id="tabBano">Baño</button>
+            <button role="tab" aria-selected="false" aria-controls="hojaCuerpo" data-obra="cocina" id="tabCocina" tabindex="-1">Cocina</button>
+          </div>
+        </header>
+
+        <div class="hoja-tabla" id="hojaCuerpo" role="tabpanel" aria-labelledby="tabBano">
+          <div class="fila fila-cabeza" aria-hidden="true">
+            <span>Partida</span><span>Medición</span><span>Precio</span><span>Importe</span>
+          </div>
+          <div id="partidas"></div>
+        </div>
+
+        <footer class="hoja-pie">
+          <div class="hoja-entrega">
+            <p class="hoja-entrega-titulo">Entrega por contrato</p>
+            <p class="hoja-fecha" id="hojaFecha">12 de marzo de 2027</p>
+            <p class="hoja-clausula">Cláusula 7: 60 € de descuento por cada día de retraso</p>
+          </div>
+          <dl class="hoja-totales">
+            <div><dt>Base</dt><dd id="totBase">0,00 €</dd></div>
+            <div><dt>IVA 10 %</dt><dd id="totIva">0,00 €</dd></div>
+            <div class="hoja-total"><dt>Total cerrado</dt><dd id="totTotal">0,00 €</dd></div>
+          </dl>
+          <svg class="sello" viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="circSello" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="60" cy="60" r="33" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            <text font-size="11.5" letter-spacing="1.6" fill="currentColor"><textPath href="#circSello">VEREDA REFORMAS · PRECIO CERRADO ·</textPath></text>
+            <text x="60" y="66" text-anchor="middle" font-size="17" fill="currentColor" font-family="Gloock, serif">V</text>
+          </svg>
+        </footer>
+      </article>
+      <p class="hoja-aviso">Precios de ejemplo para un concepto de diseño. Marca o desmarca las partidas opcionales para ver cómo cambia el total.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · Cómo trabajamos -->
+<section id="obra" class="seccion">
+  <div class="contenedor grid gap-12 lg:grid-cols-12 lg:gap-10">
+    <figure class="lg:col-span-5 obra-figura">
+      <img src="img/pixabay-2748665.jpg" alt="Baldosas de porcelánico recién colocadas sobre cemento cola, con las crucetas aún puestas" width="1280" height="853" loading="lazy">
+    </figure>
+    <div class="lg:col-span-7 lg:pl-10">
+      <h2 class="h2">Un solo interlocutor, de la visita a las llaves</h2>
+      <p class="parrafo mt-6 max-w-[56ch]">Tu jefe de obra es el mismo desde el primer día. Él coordina al fontanero, al electricista y al alicatador, y tú tienes su móvil.</p>
+      <ol class="pasos mt-12" id="pasos">
+        <li class="paso">
+          <p class="paso-cuando">Esta semana</p>
+          <div><h3 class="paso-titulo">Visita y medición</h3><p class="paso-texto">Vamos a tu casa, medimos, abrimos una cata si hace falta y te escuchamos. Una hora, sin coste.</p></div>
+        </li>
+        <li class="paso">
+          <p class="paso-cuando">En 5 días laborables</p>
+          <div><h3 class="paso-titulo">Presupuesto por partidas</h3><p class="paso-texto">Con mediciones, materiales con marca y modelo, y planos si cambia la distribución.</p></div>
+        </li>
+        <li class="paso">
+          <p class="paso-cuando">Al firmar</p>
+          <div><h3 class="paso-titulo">Fecha de entrega en el contrato</h3><p class="paso-texto">Fijamos el día de inicio y el de entrega. Pedimos los materiales antes de picar para no parar la obra.</p></div>
+        </li>
+        <li class="paso">
+          <p class="paso-cuando">Cada viernes</p>
+          <div><h3 class="paso-titulo">Parte de obra con fotos</h3><p class="paso-texto">Qué se ha hecho, qué toca la semana que viene y si vamos en fecha. Por escrito.</p></div>
+        </li>
+        <li class="paso">
+          <p class="paso-cuando">El día fijado</p>
+          <div><h3 class="paso-titulo">Repaso y llaves</h3><p class="paso-texto">Recorremos la casa contigo, apuntamos cualquier detalle y lo resolvemos antes de cobrar el último pago.</p></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Pedir visita: el zócalo -->
+<section id="visita" class="visita">
+  <div class="cenefa" aria-hidden="true"></div>
+  <div class="contenedor grid gap-12 lg:grid-cols-12 lg:gap-10">
+    <div class="lg:col-span-5">
+      <h2 class="h2 text-cal">Cuéntanos qué quieres cambiar</h2>
+      <p class="mt-6 max-w-[44ch] text-[18px] leading-[28px] text-[#F1E6DC]">Te llamamos en el día para fijar la visita. Medimos, te escuchamos y en cinco días laborables tienes el presupuesto por partidas, sin compromiso.</p>
+      <dl class="visita-datos">
+        <div><dt>Horario</dt><dd>Lunes a viernes, de 8:00 a 19:00</dd></div>
+        <div><dt>Dónde trabajamos</dt><dd>Sevilla capital, Dos Hermanas y el Aljarafe</dd></div>
+      </dl>
+    </div>
+    <form class="lg:col-span-6 lg:col-start-7 formulario" id="formulario" novalidate>
+      <fieldset class="tipos">
+        <legend class="campo-etiqueta">¿Qué quieres reformar?</legend>
+        <div class="tipos-opciones">
+          <label><input type="radio" name="tipo" value="cocina" checked><span>Cocina</span></label>
+          <label><input type="radio" name="tipo" value="bano"><span>Baño</span></label>
+          <label><input type="radio" name="tipo" value="piso"><span>Piso completo</span></label>
+          <label><input type="radio" name="tipo" value="otra"><span>Otra cosa</span></label>
+        </div>
+      </fieldset>
+      <div class="grid gap-6 sm:grid-cols-2">
+        <label class="campo">
+          <span class="campo-etiqueta">Nombre</span>
+          <input type="text" name="nombre" autocomplete="given-name" required>
+        </label>
+        <label class="campo">
+          <span class="campo-etiqueta">Teléfono</span>
+          <input type="tel" name="telefono" autocomplete="tel" inputmode="tel" required aria-describedby="errorTel">
+          <span class="campo-error" id="errorTel" hidden>Escribe un teléfono de 9 cifras para que podamos llamarte</span>
+        </label>
+        <label class="campo">
+          <span class="campo-etiqueta">Barrio o municipio</span>
+          <select name="zona">
+            <option>Nervión</option><option>Triana</option><option>Los Remedios</option><option>Macarena</option><option>Casco Antiguo</option><option>Sevilla Este</option><option>Dos Hermanas</option><option>Aljarafe</option><option>Otro</option>
+          </select>
+        </label>
+        <label class="campo">
+          <span class="campo-etiqueta">Metros aproximados</span>
+          <input type="text" name="metros" inputmode="numeric" placeholder="Por ejemplo, 85">
+        </label>
+      </div>
+      <p class="consentimiento">Al enviar aceptas la <a href="#inicio">política de privacidad</a></p>
+      <button type="submit" class="boton boton-claro mt-6 w-full sm:w-auto">Pedir visita
+        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
+      <p class="formulario-ok" id="formOk" role="status" hidden>
+        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        Recibido. Te llamamos hoy antes de las 19:00 para fijar la visita.
+      </p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor grid gap-10 py-16 md:grid-cols-12">
+    <div class="md:col-span-5">
+      <p class="logo logo-claro"><span class="logo-palabra">Vereda</span><span class="logo-desc">reformas · Sevilla</span></p>
+      <p class="mt-6 max-w-[40ch] text-[15px] leading-6 text-[#CFC6B8]">Reformas integrales de pisos y casas con un solo interlocutor, presupuesto cerrado por partidas y fecha de entrega por contrato.</p>
+    </div>
+    <nav class="md:col-span-3" aria-label="Pie">
+      <ul class="pie-lista">
+        <li><a href="#reformas">Qué reformamos</a></li>
+        <li><a href="#presupuesto">Presupuesto por partidas</a></li>
+        <li><a href="#obra">Cómo trabajamos</a></li>
+        <li><a href="#visita">Pedir visita</a></li>
+      </ul>
+    </nav>
+    <ul class="md:col-span-4 pie-lista">
+      <li><a href="#inicio">Aviso legal</a></li>
+      <li><a href="#inicio">Privacidad</a></li>
+      <li><a href="#inicio">Condiciones de garantía</a></li>
+    </ul>
+  </div>
+  <div class="pie-legal">
+    <p class="contenedor text-[13px] leading-5">Concepto de diseño creado por Luminia. Vereda Reformas, sus precios y sus datos son ficticios. Fotos de Pixabay.</p>
+  </div>
+</footer>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script type="module" src="js/pagina.js"></script>
+</body>
+</html>

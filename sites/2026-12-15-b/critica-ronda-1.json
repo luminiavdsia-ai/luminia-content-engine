@@ -1,0 +1,27 @@
+{
+  "aprobada": false,
+  "media": 7.57,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_imagenes": 6,
+    "version_movil": 8,
+    "factor_quiero_esto": 8
+  },
+  "errores_detector": [],
+  "nota_detector": "Pasada estática sin la exención: 8 avisos cramped-padding (líneas 65, 73, 109, 166, 174, 175, 176 y 177). Los 8 son falsos positivos: el CSS compilado da 80 px (py-20), 28 px (py-7) y 20 px (py-5) de separación con los bordes, y la pasada en navegador a 1440x900 y 390x844 con --no-inline-ignores sale con 0 avisos. La exención se acepta. Con la exención, el detector estático también da 0 avisos.",
+  "comprobaciones": {
+    "parecido_conceptos_luminia": "No se parece a ninguno: solo coincide en la función de cita online con Alba y en el movimiento alto con Vértice (como mucho 1 eje con cada uno).",
+    "marcas_personas_relleno": "Sin marcas, personas reales ni textos de relleno. La etiqueta «Concepto de diseño» está en el pie. Falta sustituir el teléfono por uno claramente ficticio (cambio 2)."
+  },
+  "cambios": [
+    "Cambiar la foto de la sala de gatos (img/pixabay-947816.jpg, index.html línea 113): sale una despensa de casa con tarros de mermelada a pleno día y choca con el titular «Una sala de espera donde no entra ningún perro». Sustitúyela por una foto de Pixabay de un gato tranquilo en un interior neutro, o en un transportín en alto, con luz baja, como pide DESIGN.md. Haz lo mismo con la del cachorro (img/pixabay-423398.jpg, un porche de madera a pleno sol): elige otra con fondo oscuro. Actualiza alt, imagenes.json y licencias.json. Para comprobarlo: ninguna foto muestra objetos de cocina ni luz de mediodía, y las cuatro tienen un tono parecido.",
+    "OBLIGATORIO: cambiar el teléfono «976 30 24 24» por «976 000 000» en todas partes: cabecera (línea 34), teléfono grande y su aria-label (líneas 172-173), aviso del formulario (línea 232), pie (línea 269) y notas.md. Para comprobarlo, `grep -rn '30 24 24' sites/2026-12-15-b` no devuelve nada, salvo las capturas, que hay que volver a generar.",
+    "Quitar el hueco vacío de unos 350 px bajo «Si tiene que quedarse, tú te enteras de todo» a 1440 px: elimina `lg:mt-32` de #cachorros y alinea las dos columnas (por ejemplo, con `lg:items-end` en la rejilla o pasando la lista de datos de hospitalización debajo del texto). Para comprobarlo: a 1440 px, el final de las dos columnas no se separa más de 96 px.",
+    "Corregir el titular de servicios «Todo lo que necesita, en tu misma calle» (línea 70): el sujeto de «necesita» no está claro y mezcla persona con «tu». Propuesta: «Todo lo que necesita tu animal, en tu misma calle» o «Todo lo que puede necesitar, sin salir de Delicias».",
+    "Dejar como mucho dos usos de azafrán por pantalla en el hero, como marca DESIGN.md. Ahora hay cuatro: el botón de la cabecera, el botón del hero, el punto de guardia y el ojo del gato. Pasa el punto de guardia (línea 58) a `bg-hueso`, o déjalo en azafrán sin borde y quita el azafrán del botón de la cabecera mientras se ve el hero.",
+    "Igualar las filas de servicios a 1440 px: la tercera columna, con ancho `auto`, cambia el ancho de la descripción en cada fila («Presupuesto cerrado» deja «Cirugía» en tres líneas). Usa un ancho fijo, como `md:grid-cols-[15rem_1fr_11rem]` con el dato alineado a la derecha, para que todas las descripciones tengan el mismo ancho y ninguna pase de dos líneas."
+  ]
+}

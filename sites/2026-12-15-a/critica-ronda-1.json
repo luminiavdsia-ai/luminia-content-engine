@@ -1,0 +1,30 @@
+{
+  "aprobada": false,
+  "media": 7.1,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_imagenes": 5,
+    "version_movil": 7,
+    "factor_quiero_esto": 7
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "repeating-stripes-gradient (aviso, no cuenta como error): son las bandas del marco graduado (.banda-n/s/o/e), un componente justificado en DESIGN.md. Falso positivo, se puede dejar."
+  ],
+  "comprobaciones": {
+    "parecido_conceptos_luminia": "Sin parecido: coincide como mucho en 1 eje con cada concepto (estructura editorial con Vértice y movimiento medio con Alba). Paleta, tipografías, hero e imagen distintos.",
+    "marcas_personas_textos_relleno": "Sin marcas ni caras reconocibles, sin testimonios ni cifras inventadas, sin texto de relleno. Lleva «Concepto de diseño de Luminia» en el pie. El nombre «Carmen» solo sale en el estado de demostración ?estado=enviada.",
+    "senales_unslop": "Pocas: botones y horas en peso 700, enlaces vacíos href=\"#\" (WhatsApp y Privacidad, dos veces) y fotos que no casan con la paleta. Copy, plano, horario y leyenda tienen mucho oficio y son propios de este negocio."
+  },
+  "cambios": [
+    "Cambiar la foto de la sala (img/pixabay-2259761.jpg, fase «La clase» del hero): ahora es una pared gris plana con un interruptor a la vista, el acolchado azul choca con la paleta y está recortada en unos brazos sueltos. Poner un reformer con luz cálida, madera o pared encalada, sin caras ni interruptores, de 1920 px de ancho como mínimo. Se verifica en index.html?t=18: la foto llena el marco sin elementos azules ni grises fríos.",
+    "Contar una sola casa: usar el mismo patio en el hero (fase «La casa») y en #casa, y quitar las fotos que lo contradicen. pixabay-185596 (patio de palacio con fuente, estatua y jardín) no encaja con «una casa de tres plantas entre callejones», y pixabay-1449251 (pared encalada con ventana amarilla y cielo azul) parece una isla, no Toledo. Quitar la segunda figura de #casa o cambiarla por un detalle de piedra, ladrillo o viga en tonos de la paleta. Se verifica si en la página no queda cielo azul ni más de un patio distinto.",
+    "Arreglar el flujo de reserva en móvil (menos de 768 px): al tocar una clase, hacer scrollIntoView de #panel y poner el foco en #f-nombre. Ahora el formulario aparece debajo de la lista y la leyenda sin ninguna señal. Poner los filtros en una sola fila con desplazamiento horizontal (flex-nowrap overflow-x-auto) en lugar de dos líneas, y añadir un botón «Menú» que abra los cuatro enlaces de la navegación, que ahora en móvil no existen. En el plano, subir .rotulo-mapa en móvil para que mida 11 px o más en pantalla (ahora unos 9 px).",
+    "Pasar la web a producción: compilar Tailwind a un CSS estático (CLI de Tailwind v4) en lugar de @tailwindcss/browser, que añade unos 270 KB de JS, compila al cargar y deja la página sin estilos un momento. Copiar GSAP a una carpeta local de la web (ahora se carga de /node_modules, que no existe al publicarla). Convertir las fotos a WebP con srcset (el hero pesa 450 KB en JPG) y borrar img/pixabay-1561698.jpg, que no se usa. Se verifica si no hay scripts de cdn.jsdelivr ni rutas /node_modules en index.html.",
+    "Igualar las tarjetas del horario de escritorio: todas las filas con la misma altura (.rejilla .celda con altura fija de 140 px; ahora la fila de las 19:15 es más baja). Evitar el corte «Mayores de / 60» con un espacio de no separación entre «de» y «60» en TIPOS y en la leyenda. Hacer que las plazas libres se distingan de verdad: borde de 1,5 px en Tajo o relleno papel hondo, porque a 9 px los cuadros «verdes» que promete el panel se ven grises.",
+    "Quitar los enlaces vacíos y repartir mejor el aire: «Escribir por WhatsApp» y «Privacidad» (pie y formulario) apuntan a href=\"#\". Ponerles un destino de muestra coherente (por ejemplo, una nota #privacidad en el pie que diga que es un concepto) o convertirlos en texto. En #casa (escritorio), llenar el hueco vacío de unos 450 px bajo la foto del patio: alinear la columna de texto al centro o subir la figura secundaria a la columna izquierda. Bajar el peso de .btn y .hora de 700 a 600."
+  ]
+}

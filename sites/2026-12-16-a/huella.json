@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-16-a",
+  "nombre": "Vereda Reformas",
+  "sector": "reformas",
+  "ciudad": "Sevilla",
+  "funcion": "pedir visita y presupuesto cerrado por partidas",
+  "estructura": "pantalla-partida",
+  "paleta": { "familia": "cal-almagra-albero", "modo": "claro", "colores": ["#F3EEE3", "#1E1A16", "#8A3A22", "#C8922E"] },
+  "tipografias": { "titulos": "Gloock", "texto": "Hanken Grotesk" },
+  "imagen": "foto",
+  "hero": "titular serif sobre muro encalado con zócalo de almagra y la cocina antigua que se derrumba en polvo de obra para dejar ver la reformada",
+  "movimiento": "alta",
+  "efecto": "disolucion"
+}

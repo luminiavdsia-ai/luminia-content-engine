@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-16-a",
+  "carpeta": "sites/2026-12-16-a",
+  "sector": "reformas",
+  "negocio": { "nombre": "Vereda Reformas", "ciudad": "Sevilla", "propuesta": "Reformas integrales de pisos y casas con un solo interlocutor, presupuesto cerrado por partidas y fecha de entrega por contrato. Cocinas, baños y reformas completas." },
+  "formato_video": "antes-despues",
+  "momentos_video": ["hero con el efecto protagonista mostrando el antes y el después de una estancia", "presupuesto por partidas", "versión móvil"],
+  "efecto_sugerido": "disolucion (la estancia antigua se deshace en polvo y aparece la reformada), u otro que no sea liquido ni particulas",
+  "huellas_recientes": [],
+  "nota": "Web de prueba de la fase 4. Debe quedar al nivel de un estudio de diseño premiado: nada que parezca hecho con IA."
+}

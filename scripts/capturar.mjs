@@ -30,7 +30,17 @@ for (const [nombre, viewport, dpr] of [['escritorio', { width: 1440, height: 900
   await pagina.screenshot({ path: completa, fullPage: true });
   resumen.capturas.push(relative(RAIZ, completa));
   const secciones = await pagina.$$('header, section, footer');
+  // En las capturas por sección se ocultan los elementos fijos o pegajosos (cabeceras,
+  // barras inferiores) para que no se cuelen a media imagen; la primera sección los conserva.
+  const ocultarFijos = (ocultar) => pagina.evaluate((o) => {
+    for (const el of document.querySelectorAll('body *')) {
+      const pos = getComputedStyle(el).position;
+      if (o && (pos === 'fixed' || pos === 'sticky')) { el.dataset.capturaOculto = '1'; el.style.setProperty('visibility', 'hidden', 'important'); }
+      if (!o && el.dataset.capturaOculto) { el.style.removeProperty('visibility'); delete el.dataset.capturaOculto; }
+    }
+  }, ocultar);
   for (let i = 0; i < secciones.length; i++) {
+    await ocultarFijos(i > 0);
     await secciones[i].scrollIntoViewIfNeeded(); await pagina.waitForTimeout(700);
     const f = join(salida, `${nombre}-seccion-${String(i + 1).padStart(2, '0')}.png`);
     try { await secciones[i].screenshot({ path: f }); resumen.capturas.push(relative(RAIZ, f)); } catch { /* sección invisible */ }

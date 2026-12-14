@@ -1,0 +1,10 @@
+{
+  "fuente": "Pixabay, descargadas con node scripts/stock.mjs (licencias en img/licencias.json)",
+  "busquedas": [
+    { "busqueda": "pilates reformer", "orientacion": "horizontal", "uso": "Hero, fase «La clase» (pixabay-2259761). El resto descartadas por caras reconocibles" },
+    { "busqueda": "toledo spain old town", "orientacion": "horizontal", "uso": "Hero, fase «La ciudad» (pixabay-1811636)" },
+    { "busqueda": "white wall sunlight shadow window", "orientacion": "horizontal", "uso": "Sección La casa (pixabay-1449251)" },
+    { "busqueda": "spanish courtyard patio arch", "orientacion": "horizontal", "uso": "Hero, fase «La casa» y respaldo estático (pixabay-595831); sección La casa (pixabay-185596)" },
+    { "busqueda": "pilates equipment studio / wooden floor sunlight room empty / terracotta roof tiles toledo", "orientacion": "horizontal", "uso": "Probadas y descartadas (colores chillones, renders o sin relación); no se guardaron en la carpeta" }
+  ]
+}

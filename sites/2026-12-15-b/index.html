@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- impeccable-disable cramped-padding -- falso positivo del análisis estático: no calcula el espaciado de Tailwind 4 (py-20, py-5); la pasada en navegador a 1440 y 390 px sale sin avisos -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veterinaria Cierzo · Urgencias 24 horas en Delicias, Zaragoza</title>
+<meta name="description" content="Clínica veterinaria de barrio en Delicias, Zaragoza. Urgencias y hospitalización 24 horas, sala de espera solo para gatos y Plan Cachorro con la primera revisión incluida.">
+<meta name="theme-color" content="#0F1412">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+<script type="importmap">{"imports":{"three":"./js/vendor/three.module.js","gsap":"./js/vendor/gsap/index.js","gsap/ScrollTrigger":"./js/vendor/gsap/ScrollTrigger.js"}}</script>
+</head>
+<body class="bg-noche text-hueso pb-20 md:pb-0">
+
+<header class="fixed inset-x-0 top-0 z-40 border-b border-hueso/10 bg-noche/85 backdrop-blur-md">
+  <div class="contenedor flex h-16 items-center justify-between gap-6 md:h-20">
+    <a href="#inicio" class="flex items-center gap-3" aria-label="Veterinaria Cierzo, inicio">
+      <svg class="h-4 w-6 text-hueso" viewBox="0 0 28 20" fill="none" aria-hidden="true"><path d="M2 4h15M9 10h17M4 16h11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <span class="titulo text-[1.375rem] font-semibold leading-none">Cierzo</span>
+      <span class="hidden text-sm text-niebla sm:inline">veterinaria</span>
+    </a>
+    <nav class="hidden items-center gap-8 text-[0.9375rem] lg:flex" aria-label="Principal">
+      <a class="text-niebla transition-colors hover:text-hueso" href="#servicios">Servicios</a>
+      <a class="text-niebla transition-colors hover:text-hueso" href="#gatos">Sala de gatos</a>
+      <a class="text-niebla transition-colors hover:text-hueso" href="#hospitalizacion">Hospitalización</a>
+      <a class="text-niebla transition-colors hover:text-hueso" href="#cachorros">Plan Cachorro</a>
+      <a class="text-niebla transition-colors hover:text-hueso" href="#cita">Cita online</a>
+    </nav>
+    <a href="#urgencias" class="btn-urgencias btn-cabecera !px-4 !py-2.5 text-[0.9375rem]" data-accion="urgencias-cabecera" data-solido="false">
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="hidden sm:inline">Urgencias</span><span class="cifras">976 000 000</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <!-- 1. Hero con el retrato de partículas -->
+  <section id="inicio" class="relative isolate overflow-hidden" aria-labelledby="titulo-hero">
+    <canvas id="cierzo" class="absolute inset-x-0 top-16 -z-10 h-[48svh] w-full md:inset-0 md:h-full" aria-hidden="true"></canvas>
+    <img src="img/pixabay-778315-1280.webp" alt="" class="gato-respaldo absolute right-0 top-0 -z-10 h-[56svh] w-full object-cover object-[45%_30%] opacity-80 md:h-full md:w-3/5" aria-hidden="true">
+    <div class="contenedor grid min-h-[100svh] grid-cols-12 items-end pb-12 pt-[52svh] md:items-center md:pb-24 md:pt-28">
+      <div class="col-span-12 md:col-span-7 lg:col-span-6">
+        <h1 id="titulo-hero" class="titulo text-[clamp(2.5rem,4.4vw,4rem)]" data-entrada>Abiertos toda la noche, sople lo que sople</h1>
+        <p class="mt-6 max-w-[34rem] text-lg text-niebla md:text-xl" data-entrada>Clínica veterinaria de barrio en Delicias, Zaragoza. Urgencias y hospitalización las 24 horas, todos los días del año, y una sala de espera solo para gatos.</p>
+        <div class="mt-9 flex flex-wrap items-center gap-x-8 gap-y-5" data-entrada data-cta-hero>
+          <a href="#urgencias" class="btn-urgencias text-[1.0625rem]" data-accion="urgencias-hero">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Llamar a urgencias
+          </a>
+          <a href="#cita" class="btn-texto" data-accion="cita-hero">Pedir cita online
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+        <p class="mt-10 flex max-w-[30rem] gap-3 border-t border-hueso/10 pt-5 text-[0.9375rem] text-niebla" data-entrada>
+          <span class="mt-[0.55em] h-2 w-2 flex-none rounded-full bg-hueso" aria-hidden="true"></span>
+          <span><strong class="font-bold text-hueso">Ahora hay veterinaria de guardia en la clínica.</strong> Llama antes de venir y te esperamos en la puerta.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Servicios -->
+  <section id="servicios" class="border-t border-hueso/10 py-20 md:py-28" aria-labelledby="titulo-servicios">
+    <div class="contenedor">
+      <div class="grid grid-cols-12 items-end gap-y-5 md:gap-x-10">
+        <h2 id="titulo-servicios" class="titulo col-span-12 text-[clamp(2rem,3.4vw,3.1rem)] md:col-span-8 lg:col-span-7" data-aparece>Todo lo que puede necesitar, sin salir de Delicias</h2>
+        <p class="col-span-12 max-w-[26rem] text-niebla md:col-span-4 md:col-start-9 md:justify-self-end">Desde la primera vacuna hasta una cirugía de madrugada, sin mandarte a la otra punta de Zaragoza.</p>
+      </div>
+      <ul class="mt-12 border-t border-hueso/12 md:mt-16">
+        <li><a href="#urgencias" class="fila-servicio grid grid-cols-[1fr_auto] items-start gap-x-6 gap-y-2 border-b border-hueso/12 px-2 py-7 md:grid-cols-[17rem_1fr_12rem] lg:grid-cols-[20rem_minmax(0,36rem)_1fr] md:px-5">
+          <h3 class="titulo text-[1.5rem] md:col-start-1 md:row-start-1 md:text-[1.625rem]">Urgencias</h3>
+          <p class="col-span-2 row-start-2 text-niebla md:col-span-1 md:col-start-2 md:row-start-1">Te atendemos en la clínica a cualquier hora. Por teléfono te decimos qué hacer mientras llegas.</p>
+          <span class="col-start-2 row-start-1 flex items-center justify-end gap-2 whitespace-nowrap pt-1.5 text-right text-[0.9375rem] text-azafran md:col-start-3">24 h, 365 días<svg class="flecha h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </a></li>
+        <li><a href="#hospitalizacion" class="fila-servicio grid grid-cols-[1fr_auto] items-start gap-x-6 gap-y-2 border-b border-hueso/12 px-2 py-7 md:grid-cols-[17rem_1fr_12rem] lg:grid-cols-[20rem_minmax(0,36rem)_1fr] md:px-5">
+          <h3 class="titulo text-[1.5rem] md:col-start-1 md:row-start-1 md:text-[1.625rem]">Hospitalización</h3>
+          <p class="col-span-2 row-start-2 text-niebla md:col-span-1 md:col-start-2 md:row-start-1">Boxes separados para perros y gatos, vigilancia toda la noche y un parte diario con foto.</p>
+          <span class="col-start-2 row-start-1 flex items-center justify-end gap-2 whitespace-nowrap pt-1.5 text-right text-[0.9375rem] text-niebla md:col-start-3">Visitas a diario<svg class="flecha h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </a></li>
+        <li><a href="#cita" class="fila-servicio grid grid-cols-[1fr_auto] items-start gap-x-6 gap-y-2 border-b border-hueso/12 px-2 py-7 md:grid-cols-[17rem_1fr_12rem] lg:grid-cols-[20rem_minmax(0,36rem)_1fr] md:px-5">
+          <h3 class="titulo text-[1.5rem] md:col-start-1 md:row-start-1 md:text-[1.625rem]">Consulta y vacunas</h3>
+          <p class="col-span-2 row-start-2 text-niebla md:col-span-1 md:col-start-2 md:row-start-1">Revisiones, vacunas, desparasitación y microchip. Con cita, para que no esperes.</p>
+          <span class="cifras col-start-2 row-start-1 flex items-center justify-end gap-2 whitespace-nowrap pt-1.5 text-right text-[0.9375rem] text-niebla md:col-start-3">Desde 35 €<svg class="flecha h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </a></li>
+        <li><a href="#cita" class="fila-servicio grid grid-cols-[1fr_auto] items-start gap-x-6 gap-y-2 border-b border-hueso/12 px-2 py-7 md:grid-cols-[17rem_1fr_12rem] lg:grid-cols-[20rem_minmax(0,36rem)_1fr] md:px-5">
+          <h3 class="titulo text-[1.5rem] md:col-start-1 md:row-start-1 md:text-[1.625rem]">Cirugía</h3>
+          <p class="col-span-2 row-start-2 text-niebla md:col-span-1 md:col-start-2 md:row-start-1">Esterilizaciones, tejidos blandos y traumatología, con la anestesia vigilada de principio a fin.</p>
+          <span class="col-start-2 row-start-1 flex items-center justify-end gap-2 whitespace-nowrap pt-1.5 text-right text-[0.9375rem] text-niebla md:col-start-3">Presupuesto cerrado<svg class="flecha h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </a></li>
+        <li><a href="#cita" class="fila-servicio grid grid-cols-[1fr_auto] items-start gap-x-6 gap-y-2 border-b border-hueso/12 px-2 py-7 md:grid-cols-[17rem_1fr_12rem] lg:grid-cols-[20rem_minmax(0,36rem)_1fr] md:px-5">
+          <h3 class="titulo text-[1.5rem] md:col-start-1 md:row-start-1 md:text-[1.625rem]">Rayos X y ecografía</h3>
+          <p class="col-span-2 row-start-2 text-niebla md:col-span-1 md:col-start-2 md:row-start-1">Las pruebas se hacen aquí mismo y te explicamos el resultado en la misma visita.</p>
+          <span class="col-start-2 row-start-1 flex items-center justify-end gap-2 whitespace-nowrap pt-1.5 text-right text-[0.9375rem] text-niebla md:col-start-3">En el día<svg class="flecha h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </a></li>
+        <li><a href="#cita" class="fila-servicio grid grid-cols-[1fr_auto] items-start gap-x-6 gap-y-2 border-b border-hueso/12 px-2 py-7 md:grid-cols-[17rem_1fr_12rem] lg:grid-cols-[20rem_minmax(0,36rem)_1fr] md:px-5">
+          <h3 class="titulo text-[1.5rem] md:col-start-1 md:row-start-1 md:text-[1.625rem]">Boca y dientes</h3>
+          <p class="col-span-2 row-start-2 text-niebla md:col-span-1 md:col-start-2 md:row-start-1">Limpieza con ultrasonidos y extracciones. Le miramos la boca en cada consulta.</p>
+          <span class="cifras col-start-2 row-start-1 flex items-center justify-end gap-2 whitespace-nowrap pt-1.5 text-right text-[0.9375rem] text-niebla md:col-start-3">Desde 90 €<svg class="flecha h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. Sala de espera para gatos -->
+  <section id="gatos" class="bg-hueso py-20 text-noche md:py-28" aria-labelledby="titulo-gatos">
+    <div class="contenedor grid grid-cols-12 items-center gap-y-12 md:gap-x-10">
+      <figure class="col-span-12 md:col-span-6 lg:col-span-5">
+        <img src="img/pixabay-7046195-960.webp" srcset="img/pixabay-7046195-640.webp 640w, img/pixabay-7046195-960.webp 960w, img/pixabay-7046195-1280.webp 1280w" sizes="(min-width: 1024px) 520px, (min-width: 768px) 50vw, 100vw" alt="Gato de pelo oscuro descansando tranquilo con luz tenue" class="aspect-[4/3] w-full rounded-[20px] object-cover saturate-[.85] md:aspect-[4/5]" loading="lazy" width="1280" height="853">
+      </figure>
+      <div class="col-span-12 md:col-span-6 lg:col-span-6 lg:col-start-7">
+        <h2 id="titulo-gatos" class="titulo text-[clamp(2rem,3.4vw,3.1rem)]" data-aparece>Una sala de espera donde no entra ningún perro</h2>
+        <p class="mt-6 max-w-[36rem] text-lg text-tinta-suave">Para un gato, el viaje ya es bastante. Por eso tiene su propia puerta, su sala y su consulta, lejos de ladridos y de olores que no conoce.</p>
+        <ul class="mt-10 space-y-5 border-t border-noche/15 pt-8">
+          <li class="flex gap-4"><span class="guion" aria-hidden="true"></span><span><strong class="font-bold">Entrada propia por el lateral.</strong> <span class="text-tinta-suave">No hace falta cruzar la recepción.</span></span></li>
+          <li class="flex gap-4"><span class="guion" aria-hidden="true"></span><span><strong class="font-bold">Estantes para el transportín.</strong> <span class="text-tinta-suave">En alto se sienten más seguros que en el suelo.</span></span></li>
+          <li class="flex gap-4"><span class="guion" aria-hidden="true"></span><span><strong class="font-bold">Luz suave y difusor de feromonas.</strong> <span class="text-tinta-suave">En la sala y en la consulta.</span></span></li>
+          <li class="flex gap-4"><span class="guion" aria-hidden="true"></span><span><strong class="font-bold">Horario de gatos de 15:30 a 17:00.</strong> <span class="text-tinta-suave">La hora más tranquila de la clínica.</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Hospitalización y Plan Cachorro -->
+  <section class="py-20 md:py-28" aria-label="Hospitalización y Plan Cachorro">
+    <div class="contenedor grid grid-cols-12 gap-y-16 md:gap-x-10">
+      <article id="hospitalizacion" class="col-span-12 lg:col-span-7">
+        <img src="img/pixabay-5021084-960.webp" srcset="img/pixabay-5021084-640.webp 640w, img/pixabay-5021084-960.webp 960w, img/pixabay-5021084-1280.webp 1280w" sizes="(min-width: 1024px) 760px, 100vw" alt="Perro descansando tapado con una manta de cuadros" class="aspect-[16/10] w-full rounded-[20px] object-cover" loading="lazy" width="1280" height="848">
+        <div class="mt-9 grid gap-8 md:grid-cols-[1.3fr_1fr] lg:grid-cols-1">
+          <div>
+            <h2 class="titulo text-[clamp(1.85rem,2.8vw,2.6rem)]" data-aparece>Si tiene que quedarse, tú te enteras de todo</h2>
+            <p class="mt-5 text-niebla">Cada tarde, a las 19:00, te mandamos un mensaje con cómo ha pasado el día y una foto. Si algo cambia por la noche, te llamamos.</p>
+          </div>
+          <dl class="cifras divide-y divide-hueso/12 border-y border-hueso/12 text-[0.9375rem] md:self-end">
+            <div class="flex justify-between gap-4 py-3.5"><dt class="text-niebla">Visitas</dt><dd class="text-right">12:00 a 13:00 y 18:00 a 19:00</dd></div>
+            <div class="flex justify-between gap-4 py-3.5"><dt class="text-niebla">Gatos</dt><dd class="text-right">Sala de boxes aparte</dd></div>
+            <div class="flex justify-between gap-4 py-3.5"><dt class="text-niebla">De casa</dt><dd class="text-right">Su manta y su comida</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article id="cachorros" class="col-span-12 flex flex-col rounded-[20px] bg-pizarra p-6 md:p-9 lg:col-span-5">
+        <img src="img/pixabay-7630252-960.webp" srcset="img/pixabay-7630252-640.webp 640w, img/pixabay-7630252-960.webp 960w, img/pixabay-7630252-1280.webp 1280w" sizes="(min-width: 1024px) 480px, 100vw" alt="Cachorro de pelo marrón sentado sobre fondo oscuro" class="aspect-[4/3] w-full rounded-[12px] object-cover" loading="lazy" width="1280" height="853">
+        <h2 class="titulo mt-8 text-[clamp(1.85rem,2.8vw,2.6rem)]" data-aparece>La primera revisión del cachorro va por nuestra cuenta</h2>
+        <p class="mt-5 text-niebla">Viene incluida en el Plan Cachorro, con todo lo que necesita durante su primer año.</p>
+        <ul class="mt-7 space-y-3">
+          <li class="flex gap-4"><span class="guion text-azafran" aria-hidden="true"></span>Primera revisión completa</li>
+          <li class="flex gap-4"><span class="guion text-azafran" aria-hidden="true"></span>Vacunas y desparasitación del primer año</li>
+          <li class="flex gap-4"><span class="guion text-azafran" aria-hidden="true"></span>Microchip y alta en el registro de Aragón</li>
+          <li class="flex gap-4"><span class="guion text-azafran" aria-hidden="true"></span>10 % menos en urgencias</li>
+        </ul>
+        <div class="mt-9 flex flex-wrap items-end justify-between gap-4 border-t border-hueso/12 pt-6">
+          <p class="cifras"><span class="titulo text-[2.25rem]">18 €</span> <span class="text-niebla">al mes, sin permanencia</span></p>
+          <a href="#cita" class="btn-texto" data-accion="plan-cachorro">Apuntar a mi cachorro
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. Urgencias y cita online -->
+  <section id="cita" class="border-t border-hueso/10 py-20 md:py-28" aria-label="Urgencias y cita online">
+    <div class="contenedor grid grid-cols-12 gap-y-16 md:gap-x-10">
+      <div id="urgencias" class="col-span-12 scroll-mt-28 lg:col-span-6">
+        <h2 class="titulo text-[clamp(2rem,3.4vw,3.1rem)]" data-aparece>¿Es urgente?</h2>
+        <p class="mt-4 max-w-[30rem] text-niebla">Llama a cualquier hora. Contesta siempre alguien del equipo que está en la clínica.</p>
+        <a href="#urgencias" class="titulo cifras mt-8 inline-flex items-center gap-4 text-[clamp(2.4rem,5.4vw,4.6rem)] text-azafran transition-opacity hover:opacity-85" data-accion="telefono-grande" aria-label="Llamar a urgencias: 976 000 000">
+          976 000 000
+        </a>
+        <ol class="mt-12 space-y-0 border-t border-hueso/12">
+          <li class="grid grid-cols-[2.5rem_1fr] gap-4 border-b border-hueso/12 py-5"><span class="titulo cifras text-niebla">1</span><p><strong class="font-bold">Llama y cuéntanos qué pasa.</strong> <span class="text-niebla">Te decimos si hay que venir ya o si puede esperar a mañana.</span></p></li>
+          <li class="grid grid-cols-[2.5rem_1fr] gap-4 border-b border-hueso/12 py-5"><span class="titulo cifras text-niebla">2</span><p><strong class="font-bold">De camino, te guiamos.</strong> <span class="text-niebla">Qué hacer, qué no darle y cómo llevarlo sin que sufra.</span></p></li>
+          <li class="grid grid-cols-[2.5rem_1fr] gap-4 border-b border-hueso/12 py-5"><span class="titulo cifras text-niebla">3</span><p><strong class="font-bold">Aparca en la puerta.</strong> <span class="text-niebla">Hay dos plazas reservadas para urgencias y alguien esperándote.</span></p></li>
+        </ol>
+      </div>
+
+      <div class="col-span-12 lg:col-span-6 lg:col-start-7">
+        <form id="form-cita" class="rounded-[20px] bg-pizarra p-6 md:p-9" novalidate>
+          <div data-paso="formulario">
+            <h2 class="titulo text-[1.875rem] md:text-[2.25rem]">Pide cita online</h2>
+            <p class="mt-3 text-niebla">Para consultas, vacunas y revisiones. Te la confirmamos por SMS.</p>
+
+            <fieldset class="mt-8">
+              <legend class="mb-3 text-[0.9375rem] text-niebla">¿Quién viene?</legend>
+              <div class="grid grid-cols-3 gap-2">
+                <label class="chip"><input type="radio" name="animal" value="perro" checked><span>Perro</span></label>
+                <label class="chip"><input type="radio" name="animal" value="gato"><span>Gato</span></label>
+                <label class="chip"><input type="radio" name="animal" value="otro"><span>Otro</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="mt-7">
+              <legend class="mb-3 text-[0.9375rem] text-niebla">Motivo</legend>
+              <div class="grid grid-cols-2 gap-2">
+                <label class="chip"><input type="radio" name="motivo" value="consulta" checked><span>Consulta</span></label>
+                <label class="chip"><input type="radio" name="motivo" value="vacuna"><span>Vacuna</span></label>
+                <label class="chip"><input type="radio" name="motivo" value="revision"><span>Revisión anual</span></label>
+                <label class="chip"><input type="radio" name="motivo" value="cachorro"><span>Plan Cachorro</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="mt-7">
+              <legend class="mb-3 text-[0.9375rem] text-niebla">Día</legend>
+              <div class="cifras grid grid-cols-5 gap-2 text-[0.9375rem]">
+                <label class="chip"><input type="radio" name="dia" value="martes 15" data-dia="martes 15"><span class="flex-col !gap-0 leading-tight">mar<b class="text-lg">15</b></span></label>
+                <label class="chip"><input type="radio" name="dia" value="miércoles 16" checked><span class="flex-col !gap-0 leading-tight">mié<b class="text-lg">16</b></span></label>
+                <label class="chip"><input type="radio" name="dia" value="jueves 17"><span class="flex-col !gap-0 leading-tight">jue<b class="text-lg">17</b></span></label>
+                <label class="chip"><input type="radio" name="dia" value="viernes 18"><span class="flex-col !gap-0 leading-tight">vie<b class="text-lg">18</b></span></label>
+                <label class="chip"><input type="radio" name="dia" value="sábado 19"><span class="flex-col !gap-0 leading-tight">sáb<b class="text-lg">19</b></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="mt-7">
+              <legend class="mb-3 text-[0.9375rem] text-niebla">Hora</legend>
+              <div class="cifras grid grid-cols-3 gap-2 sm:grid-cols-5 text-[0.9375rem]">
+                <label class="chip"><input type="radio" name="hora" value="10:00" disabled><span>10:00</span></label>
+                <label class="chip"><input type="radio" name="hora" value="11:30"><span>11:30</span></label>
+                <label class="chip"><input type="radio" name="hora" value="13:00" disabled><span>13:00</span></label>
+                <label class="chip"><input type="radio" name="hora" value="17:00" checked><span>17:00</span></label>
+                <label class="chip"><input type="radio" name="hora" value="18:30"><span>18:30</span></label>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="mt-9 flex min-h-[52px] w-full items-center justify-center gap-3 rounded-[12px] bg-hueso px-6 font-bold text-noche transition-colors hover:bg-hueso-2 active:scale-[.99]" data-accion="reservar">
+              <span data-texto-boton>Reservar miércoles 16, 17:00</span>
+            </button>
+            <p class="mt-4 text-center text-sm text-niebla">Si es una urgencia, no esperes a la cita: llama al <span class="cifras">976 000 000</span>.</p>
+          </div>
+
+          <div data-paso="hecho" class="hidden py-6" role="status" aria-live="polite">
+            <svg class="h-10 w-10 text-azafran" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></svg>
+            <h2 class="titulo mt-6 text-[1.875rem] md:text-[2.25rem]">Cita reservada</h2>
+            <p class="mt-3 text-lg" data-resumen>Miércoles 16 a las 17:00, consulta para tu perro.</p>
+            <p class="mt-2 text-niebla">Te llega un SMS de confirmación. Si no puedes venir, contesta al mensaje y la cambiamos.</p>
+            <button type="button" class="btn-texto mt-8" data-accion="otra-cita">Pedir otra cita</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-hueso/10 pb-10 pt-16 md:pt-20">
+  <div class="contenedor">
+    <div class="grid grid-cols-12 gap-y-10 md:gap-x-10">
+      <div class="col-span-12 md:col-span-5">
+        <p class="flex items-center gap-3">
+          <svg class="h-5 w-7 text-hueso" viewBox="0 0 28 20" fill="none" aria-hidden="true"><path d="M2 4h15M9 10h17M4 16h11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+          <span class="titulo text-[1.75rem] font-semibold leading-none">Cierzo</span>
+        </p>
+        <p class="mt-4 max-w-[22rem] text-niebla">Clínica veterinaria de barrio en Delicias. Abierta cuando la necesitas.</p>
+      </div>
+      <div class="col-span-6 md:col-span-3">
+        <h2 class="font-bold">Horario</h2>
+        <dl class="cifras mt-3 space-y-1.5 text-[0.9375rem] text-niebla">
+          <div><dt class="inline">Consultas:</dt> <dd class="inline">lunes a viernes, 9:30 a 20:30</dd></div>
+          <div><dt class="inline">Sábados:</dt> <dd class="inline">10:00 a 14:00</dd></div>
+          <div><dt class="inline text-hueso">Urgencias:</dt> <dd class="inline text-hueso">siempre</dd></div>
+        </dl>
+      </div>
+      <div class="col-span-6 md:col-span-4">
+        <h2 class="font-bold">Dónde estamos</h2>
+        <p class="mt-3 text-[0.9375rem] text-niebla">Barrio de Delicias<br>50017 Zaragoza</p>
+        <p class="cifras mt-3 text-[0.9375rem]"><a href="#urgencias" class="underline decoration-hueso/30 hover:decoration-hueso">976 000 000</a></p>
+      </div>
+    </div>
+    <div class="mt-14 flex flex-col gap-3 border-t border-hueso/10 pt-6 text-sm text-niebla md:flex-row md:items-center md:justify-between">
+      <p>Concepto de diseño. Veterinaria Cierzo es un negocio ficticio creado por Luminia.</p>
+      <p>Fotos: Pixabay</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Barra de llamada en móvil -->
+<div class="fixed inset-x-0 bottom-0 z-40 translate-y-full transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] data-[visible=true]:translate-y-0 border-t border-hueso/12 bg-noche/92 px-4 pb-[max(12px,env(safe-area-inset-bottom))] pt-3 backdrop-blur-md md:hidden" data-barra-movil>
+  <div class="flex gap-3">
+    <a href="#urgencias" class="btn-urgencias flex-1 justify-center !py-3.5" data-accion="urgencias-movil">
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Llamar a urgencias
+    </a>
+    <a href="#cita" class="flex items-center justify-center rounded-full border border-hueso/25 px-5 font-bold" data-accion="cita-movil">Cita</a>
+  </div>
+</div>
+
+<script type="module" src="cierzo.js"></script>
+<script type="module" src="web.js"></script>
+</body>
+</html>

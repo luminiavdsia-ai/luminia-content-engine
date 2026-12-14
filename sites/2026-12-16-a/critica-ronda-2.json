@@ -1,0 +1,29 @@
+{
+  "aprobada": true,
+  "ronda": 2,
+  "media": 8.0,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 8,
+    "coherencia_de_las_imagenes": 7,
+    "version_movil": 8,
+    "factor_quiero_esto": 8
+  },
+  "errores_detector": [],
+  "comprobacion_ronda_1": {
+    "par_del_efecto": "Hecho en parte. Ahora va de un baño antiguo (lavabo a la izquierda, bañera a la derecha, zócalo de azulejo) a un baño actual con el mismo reparto. No es la misma estancia, pero se lee como un antes y un después creíbles, y el aria-label ya no dice «la misma estancia». Visto en ?t=1, ?t=3.3 y ?t=6.5.",
+    "h1": "Hecho. «Tu reforma, con fecha de entrega firmada» no da lugar a dudas y ocupa 3 líneas a 1440 px.",
+    "fotos_de_servicios": "Hecho. Cocina, baño y piso completo, con licencia y tratamiento cálido, a 1440 y 390 px.",
+    "hero": "Hecho. El texto está centrado en vertical frente a la imagen, sin hueco. En 390×844 el botón queda en unos 700 px y se ve en la primera pantalla.",
+    "detector": "Hecho. index.html devuelve [] y css/vereda.css termina sin avisos (el logotipo usa border-bottom y el campo con error un borde completo de 2 px).",
+    "rgpd": "Hecho. El aviso de consentimiento está encima del botón y enlaza a la política de privacidad."
+  },
+  "cambios": [
+    "Recorta la franja vertical azul oscura del borde izquierdo de img/pixabay-3115450.jpg (el después del hero). Se ve en escritorio y en móvil cuando el efecto termina. Comprobación: en ?t=6.5 el borde izquierdo de la imagen es pared gris, no una línea oscura.",
+    "Arregla la contradicción de la fila «Baño»: el texto dice «Cambiamos la bañera por un plato de ducha» y la foto (pixabay-10522548) enseña una bañera exenta con ventanal al bosque. Busca una foto de baño con plato de ducha a ras de suelo y mampara, o cambia el texto. Pon además el height real de la imagen (714 en vez de 853) o recórtala a 4:3.",
+    "Iguala el espacio entre «Plazo habitual» y «Desde» en las tres filas de servicios. En «Baño» el bloque se estira por la altura del texto: pon align-content: start o align-self: start en .servicio-datos."
+  ],
+  "notas": "Aprobada justo en el límite: media de 8,0 y ningún criterio por debajo de 7. Lo que la sostiene es la hoja de presupuesto por partidas, el mundo de cal y zócalo bien llevado y un efecto protagonista que ahora sí cuenta un antes y un después. Lo que la frena son las imágenes: el baño reformado del hero es abuhardillado y de gris frío, y el piso y el baño de servicios tienen aire de vivienda extranjera, lejos de un piso sevillano. Los tres cambios son pulido y no tumban la aprobación; conviene hacerlos antes de grabar el vídeo, sobre todo el primero, porque la franja oscura sale en el momento después del hero. Sigue sin parecerse a los conceptos de Luminia y no hay marcas, personas reales ni textos de relleno."
+}

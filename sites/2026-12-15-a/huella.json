@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-15-a",
+  "nombre": "Raíz Pilates",
+  "sector": "estudio-pilates",
+  "ciudad": "Toledo",
+  "funcion": "horario semanal y reserva de clase de prueba",
+  "estructura": "editorial",
+  "paleta": { "familia": "papel-plano-almagre", "modo": "claro", "colores": ["#EEE6D4", "#2A2119", "#9C4129", "#3F5E58"] },
+  "tipografias": { "titulos": "Bodoni Moda", "texto": "Figtree" },
+  "imagen": "foto",
+  "hero": "hoja de plano antiguo con fotografía líquida dentro del marco graduado y cartela de reserva en la esquina",
+  "movimiento": "media",
+  "efecto": "liquido"
+}

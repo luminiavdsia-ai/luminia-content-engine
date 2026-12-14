@@ -3,7 +3,7 @@ name: critico-diseno
 description: Revisa la web de cada vídeo con capturas y con el detector de Impeccable, la puntúa de 0 a 10 y la aprueba o devuelve cambios concretos. Úsalo después de que disenador-web termine una web.
 tools: Read, Write, Glob, Grep, Bash
 model: opus
-maxTurns: 15
+maxTurns: 30
 skills:
   - luminia-marca
   - impeccable

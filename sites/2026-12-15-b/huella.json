@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-15-b",
+  "nombre": "Veterinaria Cierzo",
+  "sector": "veterinaria",
+  "ciudad": "Zaragoza",
+  "funcion": "urgencias 24 horas y cita online",
+  "estructura": "rejilla-asimetrica",
+  "paleta": { "familia": "carbon-verdoso-hueso-azafran", "modo": "oscuro", "colores": ["#0F1412", "#18201C", "#ECE7DC", "#E9A83A"] },
+  "tipografias": { "titulos": "Archivo expandida", "texto": "Atkinson Hyperlegible Next" },
+  "imagen": "foto",
+  "hero": "gato que se forma de partículas arrastradas por el viento, con teléfono de urgencias y estado de guardia",
+  "movimiento": "alta",
+  "efecto": "particulas"
+}

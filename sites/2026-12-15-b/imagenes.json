@@ -1,0 +1,60 @@
+{
+  "fuente": "Pixabay vía node scripts/stock.mjs",
+  "busquedas": [
+    {
+      "busqueda": "cat portrait black background",
+      "orientacion": "all",
+      "elegida": "pixabay-778315.jpg",
+      "para": "retrato de partículas del hero: sujeto aislado sobre negro"
+    },
+    {
+      "busqueda": "cat sitting shelf",
+      "orientacion": "vertical",
+      "elegida": null,
+      "para": "retirada en la ronda 2 (despensa a pleno día)"
+    },
+    {
+      "busqueda": "puppy vet stethoscope",
+      "orientacion": "horizontal",
+      "elegida": null,
+      "para": "descartada: personas o marcas en todas"
+    },
+    {
+      "busqueda": "dog sleeping blanket",
+      "orientacion": "horizontal",
+      "elegida": "pixabay-5021084.jpg",
+      "para": "hospitalización"
+    },
+    {
+      "busqueda": "puppy portrait",
+      "orientacion": "horizontal",
+      "elegida": null,
+      "para": "retirada en la ronda 2 (porche al sol)"
+    },
+    {
+      "busqueda": "cat resting dark",
+      "orientacion": "all",
+      "elegida": "pixabay-7046195.jpg",
+      "para": "sala de espera para gatos: luz baja y cálida"
+    },
+    {
+      "busqueda": "cat carrier",
+      "orientacion": "all",
+      "elegida": null,
+      "para": "descartadas: fondos claros o persona detrás"
+    },
+    {
+      "busqueda": "puppy black background",
+      "orientacion": "all",
+      "elegida": "pixabay-7630252.jpg",
+      "para": "Plan Cachorro: fondo oscuro de estudio"
+    },
+    {
+      "busqueda": "puppy dark",
+      "orientacion": "all",
+      "elegida": null,
+      "para": "descartadas: exteriores a pleno sol"
+    }
+  ],
+  "formato": "WebP 640/960/1280 con srcset (sharp)"
+}

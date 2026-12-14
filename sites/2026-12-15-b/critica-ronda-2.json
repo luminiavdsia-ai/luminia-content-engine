@@ -1,0 +1,35 @@
+{
+  "aprobada": true,
+  "media": 8.0,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 8,
+    "coherencia_imagenes": 7,
+    "version_movil": 8,
+    "factor_quiero_esto": 9
+  },
+  "errores_detector": [],
+  "nota_detector": "Detector estático con la exención: 0 avisos. Sin la exención (--no-inline-ignores): los mismos 8 avisos cramped-padding de la ronda 1 (líneas 66, 72, 108, 165, 173, 174, 175 y 176), en las mismas estructuras con py-20, py-7 y py-5; siguen siendo falsos positivos. Pasada en navegador con --no-inline-ignores a 1440x900 y 390x844: 0 avisos.",
+  "verificacion_ronda_1": {
+    "fotos": "Hecho. La despensa se ha cambiado por un gato oscuro descansando con luz baja y cálida (pixabay-7046195) y el porche al sol por un cachorro sobre fondo oscuro de estudio (pixabay-7630252). Fotos WebP de 640, 960 y 1280 con srcset.",
+    "telefono": "Hecho. `grep '30 24 24'` no devuelve nada en index.html, notas.md, DESIGN.md ni en los JS. «976 000 000» aparece en la cabecera, en el teléfono grande y su aria-label, en el formulario y en el pie, y también en las capturas nuevas.",
+    "hueco_hospitalizacion": "Hecho. Se ha quitado lg:mt-32 y la lista de datos va bajo el texto. A 1440 px, las columnas terminan a unos 105 px una de otra (antes, unos 350): aceptable.",
+    "titular_servicios": "Hecho: «Todo lo que puede necesitar, sin salir de Delicias».",
+    "azafran_hero": "Hecho. En el hero, el botón de la cabecera va con contorno hasta que se hace scroll y el punto de guardia es hueso. Quedan dos usos de azafrán: el botón del hero y el ojo del gato.",
+    "filas_servicios": "Hecho. Columnas fijas a todo el ancho: las descripciones miden igual y ninguna pasa de dos líneas a 1440 px.",
+    "vendor": "three.js y GSAP en js/vendor/ con su licencia; el importmap ya no depende de /node_modules."
+  },
+  "revision_movil_completa": "Bien a 390 px: el orden de lectura se mantiene, los titulares bajan bien de tamaño, las filas de servicios tienen el dato a la derecha, los chips miden al menos 44 px, el teléfono grande se lee de un vistazo, la barra fija de llamada funciona y el pie lleva «Concepto de diseño». La cabecera y la barra que aparecen en mitad de las capturas por sección son un efecto de capturar elementos fijos, no un fallo de la web.",
+  "comprobaciones": {
+    "parecido_conceptos_luminia": "No se parece a ninguno: coincide como mucho en un eje con Alba (cita online) y con Vértice (movimiento alto).",
+    "marcas_personas_relleno": "Sin marcas, personas reales ni textos de relleno. El teléfono es claramente ficticio."
+  },
+  "cambios": [
+    "Pendiente, no bloquea: la foto de hospitalización (pixabay-5021084) es ahora la única clara, con una sábana blanca y un sofá de casa. Para igualarla con las otras tres, bájale la luz (por ejemplo, `filter: brightness(.85)` o un retoque en la exportación WebP) o cámbiala por una de un perro descansando con luz baja. Para comprobarlo: ninguna foto tiene zonas blancas grandes.",
+    "Pendiente, no bloquea: en el móvil, al aparecer la barra fija hay dos botones de llamada a la vez (cabecera y barra) y, en «¿Es urgente?», tres elementos en azafrán. Oculta el botón de teléfono de la cabecera mientras `[data-barra-movil][data-visible=true]` esté visible, por ejemplo con una clase en `body` que pone web.js.",
+    "Pendiente del proceso, no de la web: en las capturas por sección la cabecera y la barra fijas se ven en mitad de la imagen y tapan titulares. Antes de capturar cada sección, oculta `header` y `[data-barra-movil]` en scripts/capturar.mjs (o captura con el viewport colocado en la sección) para que los planos del vídeo salgan limpios.",
+    "Pendiente, no bloquea: img/licencias.json y licencias.json siguen nombrando los .jpg originales, pero la web carga los WebP. Añade a cada entrada los archivos derivados (`-640.webp`, `-960.webp` y `-1280.webp`) para que la trazabilidad de las licencias coincida con lo publicado."
+  ]
+}

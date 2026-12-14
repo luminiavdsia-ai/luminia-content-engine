@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-15-b",
+  "carpeta": "sites/2026-12-15-b",
+  "sector": "veterinaria",
+  "negocio": { "nombre": "Veterinaria Cierzo", "ciudad": "Zaragoza", "propuesta": "Clínica veterinaria de barrio con urgencias 24 horas, hospitalización y una sala de espera separada para gatos. Primera revisión de cachorros incluida en el plan de salud." },
+  "formato_video": "sector",
+  "momentos_video": ["hero con el efecto protagonista", "botón de urgencias y cita online", "versión móvil con llamada directa"],
+  "efecto_sugerido": "particulas (un animal o un objeto del sector que se forma de partículas sobre fondo oscuro), u otro que no sea liquido ni disolucion",
+  "huellas_recientes": [],
+  "nota": "Web de prueba de la fase 4. Debe quedar al nivel de un estudio de diseño premiado: nada que parezca hecho con IA."
+}

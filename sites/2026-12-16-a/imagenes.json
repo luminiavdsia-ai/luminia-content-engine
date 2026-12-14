@@ -1,0 +1,31 @@
+{
+  "fuente": "Pixabay (node scripts/stock.mjs)",
+  "busquedas": [
+    {
+      "busqueda": "old bathroom",
+      "uso": "pixabay-426383.jpg (antes del hero: baño antiguo con lavabo a la izquierda y bañera a la derecha)"
+    },
+    {
+      "busqueda": "bathroom shower modern",
+      "uso": "pixabay-3115450.jpg (después del hero: mueble de lavabo a la izquierda y bañera exenta a la derecha, mismo reparto) y pixabay-10522548.jpg (baño en Qué reformamos)"
+    },
+    {
+      "busqueda": "kitchen interior design modern",
+      "uso": "pixabay-8385194.jpg (cocina en Qué reformamos)"
+    },
+    {
+      "busqueda": "apartment living room modern",
+      "uso": "pixabay-2181947.jpg (piso completo en Qué reformamos)"
+    },
+    {
+      "busqueda": "cement tiles floor",
+      "uso": "pixabay-2748665.jpg (Cómo trabajamos)"
+    },
+    {
+      "busqueda": "old kitchen, retro kitchen interior, abandoned kitchen, outdated kitchen, old kitchen tiles, grandmother kitchen, kitchen 80s, modern kitchen minimalist, contemporary kitchen, modern bathroom interior",
+      "uso": "revisadas y descartadas: no había un par de cocina con el mismo encuadre; varias con personas o marcas"
+    }
+  ],
+  "revision": "Todas las usadas revisadas a mano: sin personas, sin marcas ni logotipos legibles.",
+  "ronda": 2
+}

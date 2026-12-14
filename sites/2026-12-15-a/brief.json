@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-15-a",
+  "carpeta": "sites/2026-12-15-a",
+  "sector": "estudio-pilates",
+  "negocio": { "nombre": "Raíz Pilates", "ciudad": "Toledo", "propuesta": "Estudio de pilates con reformer en grupos de máximo seis personas, en una casa antigua rehabilitada del casco histórico. Clases para dolor de espalda, embarazo y posparto y mayores de 60." },
+  "formato_video": "sector",
+  "momentos_video": ["hero con el efecto protagonista", "horario y reserva de clase de prueba", "versión móvil del horario"],
+  "efecto_sugerido": "liquido (u otro de efectos-avanzados que cuente mejor el negocio, sin repetir los de las otras webs de prueba: particulas y disolucion)",
+  "huellas_recientes": [],
+  "nota": "Web de prueba de la fase 4. Debe quedar al nivel de un estudio de diseño premiado: nada que parezca hecho con IA."
+}

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@source "./index.html";
+
+/* Cifras de Archivo (OFL) dentro del texto: Atkinson dibuja el cero tachado */
+@font-face { font-family: "Cierzo Cifras"; src: url("fuentes/archivo-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; unicode-range: U+0030-0039; }
+
+@theme {
+  --color-noche: #0F1412;
+  --color-pizarra: #161D1A;
+  --color-musgo: #1E2823;
+  --color-hueso: #ECE7DC;
+  --color-hueso-2: #E2DCCF;
+  --color-niebla: #A3ABA4;
+  --color-tinta-suave: #4A524C;
+  --color-azafran: #E9A83A;
+  --color-azafran-osc: #D4952A;
+  --font-titulo: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-texto: "Cierzo Cifras", "Atkinson Hyperlegible Next", ui-sans-serif, system-ui, sans-serif;
+  --ease-salida: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html { background: var(--color-noche); color: var(--color-hueso); scrollbar-color: #3A4540 var(--color-noche); }
+  body { font-family: var(--font-texto); font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  ::selection { background: var(--color-azafran); color: var(--color-noche); }
+  :focus-visible { outline: 2px solid var(--color-azafran); outline-offset: 3px; border-radius: 6px; }
+  a { text-underline-offset: 6px; text-decoration-thickness: 1px; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+}
+
+@layer components {
+  .titulo { font-family: var(--font-titulo); font-stretch: 118%; font-weight: 500; letter-spacing: -0.02em; line-height: 1.02; }
+  .cifras { font-variant-numeric: tabular-nums; }
+  .contenedor { width: 100%; max-width: 1320px; margin-inline: auto; padding-inline: 24px; }
+  @media (min-width: 768px) { .contenedor { padding-inline: 40px; } }
+
+  .btn-urgencias { display: inline-flex; align-items: center; gap: 10px; background: var(--color-azafran); color: var(--color-noche); font-weight: 700; border-radius: 999px; padding: 14px 22px; transition: background-color .2s var(--ease-salida), transform .15s var(--ease-salida); }
+  .btn-urgencias:hover { background: var(--color-azafran-osc); }
+  .btn-urgencias:active { transform: scale(.98); }
+  /* En la cabecera, contorno mientras se ve el botón del hero; sólido al bajar */
+  .btn-cabecera[data-solido="false"] { background: transparent; color: var(--color-hueso); box-shadow: inset 0 0 0 1px rgba(236,231,220,.3); }
+  .btn-cabecera[data-solido="false"]:hover { box-shadow: inset 0 0 0 1px var(--color-hueso); background: transparent; }
+  .btn-texto { display: inline-flex; align-items: center; gap: 8px; color: var(--color-hueso); font-weight: 700; text-decoration: underline; text-underline-offset: 6px; text-decoration-color: rgba(236,231,220,.35); transition: text-decoration-color .2s; }
+  .btn-texto svg { transition: transform .25s var(--ease-salida); }
+  .btn-texto:hover { text-decoration-color: currentColor; }
+  .btn-texto:hover svg { transform: translateX(4px); }
+
+  .guion { display: inline-block; width: 14px; height: 2px; background: currentColor; border-radius: 2px; flex: none; margin-top: .8em; }
+
+  .fila-servicio { transition: background-color .25s var(--ease-salida); }
+  .fila-servicio .flecha { opacity: 0; transform: translateX(-6px); transition: opacity .25s, transform .25s var(--ease-salida); }
+  .fila-servicio:hover { background: var(--color-musgo); }
+  .fila-servicio:hover .flecha { opacity: 1; transform: none; }
+
+  .chip { position: relative; }
+  .chip input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+  .chip span { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(236,231,220,.16); color: var(--color-hueso); transition: background-color .2s, border-color .2s, color .2s; }
+  .chip:hover span { border-color: rgba(236,231,220,.4); }
+  .chip input:checked + span { background: var(--color-hueso); color: var(--color-noche); border-color: var(--color-hueso); font-weight: 700; }
+  .chip input:focus-visible + span { outline: 2px solid var(--color-azafran); outline-offset: 2px; }
+  .chip input:disabled { cursor: not-allowed; }
+  .chip input:disabled + span { color: var(--color-niebla); border-style: dashed; border-color: rgba(236,231,220,.14); text-decoration: line-through; }
+
+  .gato-respaldo { display: none; }
+  .sin-webgl .gato-respaldo { display: block; }
+  .sin-webgl #cierzo { display: none; }
+}
