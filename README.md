@@ -11,7 +11,7 @@ El encargo completo está en [docs/prompt-maestro.md](docs/prompt-maestro.md). S
 | 1. Redes sociales, avisos y bot | Hecha (pendiente: respuestas automáticas por un fallo de Meta) |
 | 2. Marca y verificación | Hecha |
 | 3. Agentes y skills | Hecha |
-| 4. Webs | Pendiente |
+| 4. Webs | Hecha (2 aprobadas, 1 descartada) |
 | 5. Vídeo | Pendiente |
 | 6. Publicación | Pendiente |
 | 7. Aprendizaje | Pendiente |

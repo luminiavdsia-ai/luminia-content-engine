@@ -1,14 +1,46 @@
 {
   "tipografias": [
-    { "nombre": "Bodoni Moda", "licencia": "SIL Open Font License 1.1", "fuente": "Google Fonts", "url": "https://fonts.google.com/specimen/Bodoni+Moda" },
-    { "nombre": "Figtree", "licencia": "SIL Open Font License 1.1", "fuente": "Google Fonts", "url": "https://fonts.google.com/specimen/Figtree" }
+    {
+      "nombre": "Bodoni Moda",
+      "licencia": "SIL Open Font License 1.1",
+      "fuente": "Google Fonts",
+      "url": "https://fonts.google.com/specimen/Bodoni+Moda"
+    },
+    {
+      "nombre": "Figtree",
+      "licencia": "SIL Open Font License 1.1",
+      "fuente": "Google Fonts",
+      "url": "https://fonts.google.com/specimen/Figtree"
+    }
   ],
   "iconos": [
-    { "nombre": "Lucide (arrow-right, check)", "licencia": "ISC", "url": "https://lucide.dev", "nota": "Trazados copiados en línea. Los signos de la leyenda, el logotipo y el plano son SVG propios del concepto" }
+    {
+      "nombre": "Lucide (arrow-right, check)",
+      "licencia": "ISC",
+      "url": "https://lucide.dev",
+      "nota": "Trazados copiados en línea. Los signos de la leyenda, el logotipo y el plano son SVG propios del concepto"
+    }
   ],
-  "imagenes": { "archivo": "img/licencias.json", "licencia": "Pixabay Content License", "nota": "Cada foto lleva autor, página y uso. Revisadas: sin marcas ni personas reconocibles" },
+  "imagenes": {
+    "archivo": "img/licencias.json",
+    "licencia": "Pixabay Content License",
+    "nota": "Cada foto lleva autor, página, uso y nota de descarte. Revisadas: sin marcas ni personas reconocibles. La web sirve WebP derivados de los originales de img/originales/"
+  },
   "librerias": [
-    { "nombre": "GSAP + ScrollTrigger", "licencia": "Licencia estándar de GSAP (gratuita)", "carga": "/node_modules/gsap" },
-    { "nombre": "Tailwind CSS (navegador, v4)", "licencia": "MIT", "carga": "cdn.jsdelivr.net/npm/@tailwindcss/browser@4" }
+    {
+      "nombre": "GSAP + ScrollTrigger",
+      "licencia": "Licencia estándar de GSAP (gratuita)",
+      "carga": "js/vendor/gsap.min.js y js/vendor/ScrollTrigger.min.js (copiados de node_modules/gsap)"
+    },
+    {
+      "nombre": "Tailwind CSS v4",
+      "licencia": "MIT",
+      "carga": "Compilado en local con @tailwindcss/cli: src.css a estilos.css (minificado). Sin CDN"
+    },
+    {
+      "nombre": "sharp",
+      "licencia": "Apache 2.0",
+      "carga": "Solo en la preparación: conversión de fotos a WebP; no se sirve con la web"
+    }
   ]
 }

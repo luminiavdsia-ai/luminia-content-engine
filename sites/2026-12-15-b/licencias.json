@@ -6,15 +6,27 @@
       "autor": "334092",
       "pagina": "https://pixabay.com/photos/cat-feline-head-cat-head-face-778315/",
       "licencia": "Pixabay Content License",
-      "uso": "Hero: retrato de partículas (gato gris sobre fondo negro)"
+      "uso": "Hero: retrato de partículas (gato gris sobre fondo negro)",
+      "original": "img/pixabay-778315.jpg",
+      "archivos": [
+        "img/pixabay-778315-640.webp",
+        "img/pixabay-778315-960.webp",
+        "img/pixabay-778315-1280.webp"
+      ]
     },
     {
-      "archivo": "img/pixabay-5021084-{640,960,1280}.webp",
+      "archivo": "img/pixabay-5960527-{640,960,1280}.webp",
       "fuente": "Pixabay",
-      "autor": "falellorente",
-      "pagina": "https://pixabay.com/photos/dogs-animals-dog-pets-mammals-5021084/",
+      "autor": "Mylene2401",
+      "pagina": "https://pixabay.com/photos/french-bulldog-dog-sleep-face-fur-5960527/",
       "licencia": "Pixabay Content License",
-      "uso": "Hospitalización"
+      "uso": "Hospitalización",
+      "original": "img/pixabay-5960527.jpg",
+      "archivos": [
+        "img/pixabay-5960527-640.webp",
+        "img/pixabay-5960527-960.webp",
+        "img/pixabay-5960527-1280.webp"
+      ]
     },
     {
       "archivo": "img/pixabay-7046195-{640,960,1280}.webp",
@@ -22,7 +34,13 @@
       "autor": "mariya_m",
       "pagina": "https://pixabay.com/photos/cat-domestic-animal-animal-fur-7046195/",
       "licencia": "Pixabay Content License",
-      "uso": "Sección sala de espera para gatos"
+      "uso": "Sección sala de espera para gatos",
+      "original": "img/pixabay-7046195.jpg",
+      "archivos": [
+        "img/pixabay-7046195-640.webp",
+        "img/pixabay-7046195-960.webp",
+        "img/pixabay-7046195-1280.webp"
+      ]
     },
     {
       "archivo": "img/pixabay-7630252-{640,960,1280}.webp",
@@ -30,41 +48,19 @@
       "autor": "SvenssonDIN",
       "pagina": "https://pixabay.com/photos/dog-puppy-canine-7630252/",
       "licencia": "Pixabay Content License",
-      "uso": "Plan Cachorro"
+      "uso": "Plan Cachorro",
+      "original": "img/pixabay-7630252.jpg",
+      "archivos": [
+        "img/pixabay-7630252-640.webp",
+        "img/pixabay-7630252-960.webp",
+        "img/pixabay-7630252-1280.webp"
+      ]
     }
   ],
   "imagenes_descartadas": [
     {
-      "archivo": "pixabay-1149148.jpg",
-      "nota": "Descartada: manos de persona y portátil, no es del sector"
-    },
-    {
-      "archivo": "pixabay-1733352.jpg",
-      "nota": "Descartada: persona reconocible"
-    },
-    {
-      "archivo": "pixabay-2019420.jpg",
-      "nota": "Descartada: persona reconocible"
-    },
-    {
-      "archivo": "pixabay-4931514.jpg",
-      "nota": "Descartada: lomos de libros con texto y marca"
-    },
-    {
-      "archivo": "pixabay-91765.jpg",
-      "nota": "Descartada: mano con reloj de marca visible"
-    },
-    {
-      "archivo": "pixabay-3715733.jpg",
-      "nota": "Descartada: fondo rosa, no encaja con la paleta"
-    },
-    {
-      "archivo": "pixabay-947816.jpg",
-      "nota": "Retirada en la ronda 2: despensa de casa a pleno día, no encaja con una sala de clínica ni con la luz baja"
-    },
-    {
-      "archivo": "pixabay-423398.jpg",
-      "nota": "Retirada en la ronda 2: porche a pleno sol, tono distinto al resto"
+      "archivo": "pixabay-5021084.jpg",
+      "nota": "Retirada en la ronda 3: foto clara, no encaja con la luz baja del resto"
     }
   ],
   "tipografias": [

@@ -22,8 +22,8 @@
     {
       "busqueda": "dog sleeping blanket",
       "orientacion": "horizontal",
-      "elegida": "pixabay-5021084.jpg",
-      "para": "hospitalización"
+      "elegida": null,
+      "para": "sustituida en la ronda 3 (demasiado clara)"
     },
     {
       "busqueda": "puppy portrait",
@@ -54,6 +54,12 @@
       "orientacion": "all",
       "elegida": null,
       "para": "descartadas: exteriores a pleno sol"
+    },
+    {
+      "busqueda": "dog sleeping dark",
+      "orientacion": "horizontal",
+      "elegida": "pixabay-5960527.jpg",
+      "para": "hospitalización: luz baja"
     }
   ],
   "formato": "WebP 640/960/1280 con srcset (sharp)"

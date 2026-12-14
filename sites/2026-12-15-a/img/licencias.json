@@ -10,10 +10,10 @@
     "ancho": 4256,
     "alto": 2832,
     "fecha": "2026-12-12",
-    "nota": "Descartada: caras reconocibles"
+    "nota": "Descartada: caras reconocibles y logotipo en una camiseta; el recorte sin personas queda demasiado pequeño"
   },
   {
-    "archivo": "pixabay-2959235.jpg",
+    "archivo": "originales/pixabay-2959235.jpg",
     "fuente": "Pixabay",
     "id": 2959235,
     "autor": "AndiP",
@@ -23,7 +23,7 @@
     "ancho": 4284,
     "alto": 3495,
     "fecha": "2026-12-12",
-    "nota": "Descartada: caras reconocibles"
+    "nota": "Usada solo como recorte: la mitad izquierda (reformer, caja y correas, sin personas ni marcas), pasada a blanco y negro con virado cálido. Sección Clases (img/pixabay-2959235-sala-*.webp). Original en img/originales/"
   },
   {
     "archivo": "pixabay-2259761.jpg",
@@ -91,7 +91,7 @@
     "nota": "Descartada: no se usa"
   },
   {
-    "archivo": "pixabay-1811636.jpg",
+    "archivo": "originales/pixabay-1811636.jpg",
     "fuente": "Pixabay",
     "id": 1811636,
     "autor": "steven_yu",
@@ -101,7 +101,7 @@
     "ancho": 5722,
     "alto": 3815,
     "fecha": "2026-12-12",
-    "nota": "Usada. Hero (fase «La ciudad»)"
+    "nota": "Usada. Hero, fase «La ciudad» (img/pixabay-1811636-{640,960,1280}.webp)"
   },
   {
     "archivo": "pixabay-1561698.jpg",
@@ -182,7 +182,7 @@
     "nota": "Descartada: no encaja"
   },
   {
-    "archivo": "pixabay-595831.jpg",
+    "archivo": "originales/pixabay-595831.jpg",
     "fuente": "Pixabay",
     "id": 595831,
     "autor": "AFIB",
@@ -192,7 +192,7 @@
     "ancho": 3446,
     "alto": 2288,
     "fecha": "2026-12-12",
-    "nota": "Usada. Hero (fase «El patio») y sección La casa: el mismo patio en toda la web"
+    "nota": "Usada. Hero, fase «El patio» y respaldo estático, y sección La casa (img/pixabay-595831-{640,960,1280}.webp): el mismo patio en toda la web"
   },
   {
     "archivo": "pixabay-201725.jpg",
@@ -234,7 +234,7 @@
     "nota": "Descartada: no encaja"
   },
   {
-    "archivo": "pixabay-5096708.jpg",
+    "archivo": "originales/pixabay-5096708.jpg",
     "fuente": "Pixabay",
     "id": 5096708,
     "autor": "matthiasboeckel",
@@ -244,6 +244,188 @@
     "ancho": 4404,
     "alto": 3097,
     "fecha": "2026-12-12",
-    "nota": "Usada. Hero (fase «La puerta») y detalle en la sección La casa. Sin personas ni marcas"
+    "nota": "Usada. Hero, fase «La puerta» (img/pixabay-5096708-{640,960,1280}.webp) y detalle recortado en la sección La casa (img/pixabay-5096708-detalle-{480,760}.webp). Sin personas ni marcas"
+  },
+  {
+    "archivo": "pixabay-2557460.jpg",
+    "fuente": "Pixabay",
+    "id": 2557460,
+    "autor": "StockSnap",
+    "pagina": "https://pixabay.com/photos/people-woman-pink-yoga-mat-2557460/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates studio",
+    "ancho": 4460,
+    "alto": 2973,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: persona reconocible"
+  },
+  {
+    "archivo": "pixabay-2557547.jpg",
+    "fuente": "Pixabay",
+    "id": 2557547,
+    "autor": "StockSnap",
+    "pagina": "https://pixabay.com/photos/people-woman-yoga-mat-meditation-2557547/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates studio",
+    "ancho": 4460,
+    "alto": 2973,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: cara reconocible"
+  },
+  {
+    "archivo": "pixabay-1685897.jpg",
+    "fuente": "Pixabay",
+    "id": 1685897,
+    "autor": "Keifit",
+    "pagina": "https://pixabay.com/photos/sport-fitness-exercise-pilates-1685897/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates studio",
+    "ancho": 6000,
+    "alto": 4000,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: cara reconocible"
+  },
+  {
+    "archivo": "pixabay-1994667.jpg",
+    "fuente": "Pixabay",
+    "id": 1994667,
+    "autor": "shushipu",
+    "pagina": "https://pixabay.com/photos/yoga-yoga-class-fitness-exercise-1994667/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates studio",
+    "ancho": 4496,
+    "alto": 3000,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: personas reconocibles"
+  },
+  {
+    "archivo": "pixabay-1327256.jpg",
+    "fuente": "Pixabay",
+    "id": 1327256,
+    "autor": "HannahWells",
+    "pagina": "https://pixabay.com/photos/plank-fitness-muscular-exercising-1327256/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates studio",
+    "ancho": 2400,
+    "alto": 1920,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: cara reconocible y esterilla verde"
+  },
+  {
+    "archivo": "pixabay-595597.jpg",
+    "fuente": "Pixabay",
+    "id": 595597,
+    "autor": "andremcenroe",
+    "pagina": "https://pixabay.com/photos/gym-training-sports-fitness-595597/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates machine",
+    "ancho": 4688,
+    "alto": 3125,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: gimnasio con máquinas de cardio, frío"
+  },
+  {
+    "archivo": "pixabay-2557534.jpg",
+    "fuente": "Pixabay",
+    "id": 2557534,
+    "autor": "StockSnap",
+    "pagina": "https://pixabay.com/photos/people-woman-girl-yoga-mat-2557534/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates machine",
+    "ancho": 4460,
+    "alto": 2974,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: colores chillones"
+  },
+  {
+    "archivo": "pixabay-1850469.jpg",
+    "fuente": "Pixabay",
+    "id": 1850469,
+    "autor": "Pexels",
+    "pagina": "https://pixabay.com/photos/photography-studio-photo-shoot-1850469/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "reformer pilates studio empty",
+    "ancho": 4459,
+    "alto": 2508,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: plató de fotografía, sin relación"
+  },
+  {
+    "archivo": "pixabay-459324.jpg",
+    "fuente": "Pixabay",
+    "id": 459324,
+    "autor": "Nikiko",
+    "pagina": "https://pixabay.com/photos/mugs-cups-empty-coffee-mugs-459324/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "reformer pilates studio empty",
+    "ancho": 3775,
+    "alto": 2512,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: sin relación"
+  },
+  {
+    "archivo": "pixabay-1931107.jpg",
+    "fuente": "Pixabay",
+    "id": 1931107,
+    "autor": "ArsAdAstra",
+    "pagina": "https://pixabay.com/photos/workout-ball-pilates-fitness-gym-1931107/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates equipment",
+    "ancho": 4711,
+    "alto": 3141,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: colores chillones"
+  },
+  {
+    "archivo": "pixabay-4650150.jpg",
+    "fuente": "Pixabay",
+    "id": 4650150,
+    "autor": "Peggy_Marco",
+    "pagina": "https://pixabay.com/photos/yoga-yoga-mats-multicoloured-4650150/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates equipment",
+    "ancho": 6240,
+    "alto": 4160,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: esterillas de colores chillones"
+  },
+  {
+    "archivo": "pixabay-940359.jpg",
+    "fuente": "Pixabay",
+    "id": 940359,
+    "autor": "pixelcreatures",
+    "pagina": "https://pixabay.com/photos/yoga-yoga-mat-green-940359/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates equipment",
+    "ancho": 4752,
+    "alto": 3168,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: esterilla verde chillona"
+  },
+  {
+    "archivo": "pixabay-1743203.jpg",
+    "fuente": "Pixabay",
+    "id": 1743203,
+    "autor": "Ben_Kerckx",
+    "pagina": "https://pixabay.com/photos/yoga-mat-mats-colors-yoga-wall-1743203/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates equipment",
+    "ancho": 4777,
+    "alto": 3187,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: esterillas moradas, ajenas a la paleta"
+  },
+  {
+    "archivo": "pixabay-3499607.jpg",
+    "fuente": "Pixabay",
+    "id": 3499607,
+    "autor": "Engin_Akyurt",
+    "pagina": "https://pixabay.com/photos/plates-ball-sport-woman-leg-hip-3499607/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "pilates equipment",
+    "ancho": 5109,
+    "alto": 3082,
+    "fecha": "2026-12-14",
+    "nota": "Descartada: zapatillas con marca visible"
   }
 ]

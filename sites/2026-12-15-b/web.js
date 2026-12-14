@@ -21,6 +21,7 @@ new IntersectionObserver(([en]) => {
   const pasado = !en.isIntersecting && en.boundingClientRect.top < 0;
   barra.dataset.visible = String(pasado);
   botonCabecera.dataset.solido = String(pasado);
+  botonCabecera.dataset.oculto = String(pasado);
 }).observe(ctaHero);
 addEventListener('load', () => ScrollTrigger.refresh());
 

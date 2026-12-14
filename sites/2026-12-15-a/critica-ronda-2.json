@@ -1,0 +1,40 @@
+{
+  "aprobada": false,
+  "descartada": true,
+  "ronda": 2,
+  "media": 7.6,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_imagenes": 7,
+    "version_movil": 8,
+    "factor_quiero_esto": 7
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "repeating-stripes-gradient (aviso, no cuenta como error): son las bandas del marco graduado (.banda-*), la firma visual que justifica DESIGN.md y que se repite en el hero, el patio de #casa y el plano. Es aceptable."
+  ],
+  "verificacion_ronda_1": {
+    "foto_sala": "Hecho a medias. El hero ya no tiene la fase de la sala y en «Clases» hay un reformer en blanco y negro con virado. Pero es un recorte pequeño de correas y topes sobre una pared gris, y el pie («con la luz de la tarde que entra del patio») describe una luz que la foto no tiene.",
+    "una_sola_casa": "Hecho. El mismo patio (pixabay-595831) sale en el hero y en #casa, sin cielo azul ni otro patio. La puerta (pixabay-5096708) se repite como fase del hero y como detalle en #casa: entre las dos solo hay tres fotos de lugar para toda la web.",
+    "flujo_movil": "Hecho. scrollIntoView de #panel y foco en #f-nombre (horario.js:131-132), botón «Menú» con aria-expanded, filtros en una fila con desplazamiento, pestañas de día y rótulos del plano legibles a 390 px.",
+    "produccion": "Hecho. estilos.css compilado (23 KB), GSAP en js/vendor/, WebP con srcset y preload del hero, sin cdn ni /node_modules.",
+    "horario_escritorio": "Hecho. Filas de la misma altura, «Mayores de 60» ya no parte el número y las plazas libres llevan borde Tajo.",
+    "enlaces_y_pesos": "Hecho. «Privacidad» lleva a #privacidad, WhatsApp pasa a texto y .btn y .hora tienen peso 600. El hueco de #casa se ha reducido."
+  },
+  "reformer_en_el_hero": "Es un problema real. El titular promete «Seis reformers» y la primera pantalla enseña un patio de palacio (escritorio) o un muro desconchado con una tubería (móvil). La única máquina de la web es un recorte gris de 26 rem. Una dueña de un estudio de pilates vende la sala, la luz y el trato; aquí no ve ni la sala ni una clase, y la web podría ser de una casa rural o de un hotel con encanto. La tarjeta de reserva con plazas reales salva la conversión, pero no el deseo.",
+  "comprobaciones": {
+    "parecido_conceptos_luminia": "Sin cambios estructurales desde la ronda 1: no se parece a ninguno de los cinco conceptos.",
+    "marcas_personas_textos_relleno": "Sin marcas, sin caras, sin opiniones ni cifras inventadas y sin relleno. El pie dice que es un concepto de diseño de Luminia y un negocio ficticio. El patio parece de una casa señorial de Palma, no de Toledo, pero no identifica ningún negocio real."
+  },
+  "cambios": [
+    "Poner la sala en la primera pantalla: sustituir la fase «La puerta» del hero (la que se ve en móvil) por una foto en color de un reformer o de una sala de reformers con luz cálida (tarima, pared encalada, sin caras ni logotipos), aunque sea con un encuadre más cerrado. Se verifica si en movil-seccion-02.png y escritorio-seccion-02.png se ve una máquina antes del titular.",
+    "Hacer que el pie de la foto de «Clases» diga lo que se ve («Uno de los seis reformers de la sala de abajo») o cambiar la foto por una con la luz de tarde que describe. Subirla de tamaño para que cierre el hueco de unos 480 px que queda en escritorio bajo la lista de las tres clases (columna derecha vacía).",
+    "Corregir el hueco doble del botón de la cabecera en escritorio («Reservar    prueba»): .btn tiene gap .625rem y el texto y el <span> son dos hijos flex. Meter «Reservar» y «prueba» en el mismo nodo de texto o quitar el &nbsp; y usar gap. Se verifica en escritorio-seccion-01.png con un solo espacio entre palabras.",
+    "No repetir la puerta: en #casa, cambiar el detalle de pixabay-5096708 por otro material de la casa (viga, suelo de barro, ventana al patio) o quitar la puerta como fase del hero, para que cada foto aparezca una vez.",
+    "Cambiar el patio por uno más modesto y toledano (corrala o patio de casa con galería de madera, no de palacio con medallones), coherente con «una casa de tres plantas entre callejones».",
+    "En #casa (escritorio), alinear la columna de texto al centro de la foto del patio para que no quede un vacío bajo la lista de ventajas junto a la foto de la puerta."
+  ]
+}

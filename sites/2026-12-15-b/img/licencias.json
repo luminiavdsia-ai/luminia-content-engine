@@ -10,20 +10,12 @@
     "ancho": 3872,
     "alto": 2592,
     "fecha": "2026-12-12",
-    "uso": "Hero: retrato de partículas (gato gris sobre fondo negro)"
-  },
-  {
-    "archivo": "pixabay-5021084.jpg",
-    "fuente": "Pixabay",
-    "id": 5021084,
-    "autor": "falellorente",
-    "pagina": "https://pixabay.com/photos/dogs-animals-dog-pets-mammals-5021084/",
-    "licencia": "Pixabay Content License",
-    "busqueda": "dog sleeping blanket",
-    "ancho": 4928,
-    "alto": 3264,
-    "fecha": "2026-12-12",
-    "uso": "Hospitalización"
+    "uso": "Hero: retrato de partículas (gato gris sobre fondo negro)",
+    "derivados": [
+      "pixabay-778315-640.webp",
+      "pixabay-778315-960.webp",
+      "pixabay-778315-1280.webp"
+    ]
   },
   {
     "archivo": "pixabay-7046195.jpg",
@@ -36,7 +28,12 @@
     "ancho": 6000,
     "alto": 4000,
     "fecha": "2026-12-12",
-    "uso": "Sección sala de espera para gatos"
+    "uso": "Sección sala de espera para gatos",
+    "derivados": [
+      "pixabay-7046195-640.webp",
+      "pixabay-7046195-960.webp",
+      "pixabay-7046195-1280.webp"
+    ]
   },
   {
     "archivo": "pixabay-7630252.jpg",
@@ -49,6 +46,29 @@
     "ancho": 5180,
     "alto": 3454,
     "fecha": "2026-12-12",
-    "uso": "Plan Cachorro"
+    "uso": "Plan Cachorro",
+    "derivados": [
+      "pixabay-7630252-640.webp",
+      "pixabay-7630252-960.webp",
+      "pixabay-7630252-1280.webp"
+    ]
+  },
+  {
+    "archivo": "pixabay-5960527.jpg",
+    "fuente": "Pixabay",
+    "id": 5960527,
+    "autor": "Mylene2401",
+    "pagina": "https://pixabay.com/photos/french-bulldog-dog-sleep-face-fur-5960527/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "dog sleeping dark",
+    "ancho": 5387,
+    "alto": 3300,
+    "fecha": "2026-12-14",
+    "uso": "Hospitalización",
+    "derivados": [
+      "pixabay-5960527-640.webp",
+      "pixabay-5960527-960.webp",
+      "pixabay-5960527-1280.webp"
+    ]
   }
 ]

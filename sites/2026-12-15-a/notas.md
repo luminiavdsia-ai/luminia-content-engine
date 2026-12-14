@@ -9,6 +9,7 @@ Distorsión líquida con curvas de nivel (WebGL propio, adaptado de `lab/efectos
 - Instante fijo: `?t=segundos` o `window.__t = 5.6` (todo depende del tiempo, también las anotaciones y la leyenda «La ciudad · La puerta · El patio»).
 - Mejores momentos: `t=4.2` a `t=7` (ciudad a puerta) y `t=11.2` a `t=14` (puerta a patio). Anotaciones visibles hacia `t=1.5`, `t=8.5` y `t=15.5` (solo escritorio).
 - El ratón deja una onda suave sobre la foto.
+- `t=18`: el patio a pantalla completa, sin azules ni grises fríos. Es el mismo patio que se ve en «La casa».
 - `prefers-reduced-motion`: foto fija del patio, sin transición; la ruta del mapa aparece dibujada.
 
 ## Estados que se pueden enseñar
@@ -22,6 +23,10 @@ Distorsión líquida con curvas de nivel (WebGL propio, adaptado de `lab/efectos
 - **Móvil (390 px):** el horario pasa a pestañas de día (Lun 14 a Sáb 19) con la lista de clases del día; `?dia=jue`. Al tocar una clase, la página baja al formulario y el foco queda en «Nombre». Los filtros van en una fila que se desliza en horizontal. Botón «Menú» en la cabecera con los cuatro enlaces.
 - **Cómo llegar:** la ruta del remonte de Recaredo al estudio se dibuja en el plano al entrar en pantalla.
 - Pasar el ratón: botones principales de almagre a tinta; enlaces con subrayado en almagre; bloques del horario con filete tinta.
+
+## Fotos
+
+Una sola casa: la ciudad, la puerta y el patio del hero son los mismos que aparecen en «La casa». El reformer (recorte sin personas, con virado cálido) está en la sección «Clases», bajo los precios. Archivos y licencias en `imagenes.json` e `img/licencias.json`.
 
 ## Honestidad
 

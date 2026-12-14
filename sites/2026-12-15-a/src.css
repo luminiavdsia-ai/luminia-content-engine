@@ -3,8 +3,8 @@
 @source "./horario.js";
 
 @theme static {
-  --color-papel: #EEE6D4;
-  --color-hondo: #E3D7BE;
+  --color-papel: #E2DBCA;
+  --color-hondo: #D8CFB9;
   --color-tinta: #2A2119;
   --color-suave: #5E5042;
   --color-almagre: #8E3A24;
@@ -122,7 +122,7 @@
   .ruta.dibujada { stroke-dashoffset: 0; }
   .rotulo-mapa { font-family: var(--font-texto); font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; fill: var(--color-tinta); paint-order: stroke; stroke: var(--color-hondo); stroke-width: 4px; stroke-linejoin: round; }
   .rotulo-n { font-family: var(--font-texto); font-size: 13px; }
-  @media (max-width: 767px) { .rotulo-mapa { font-size: 14px; letter-spacing: .06em; } .rotulo-n { font-size: 15px; } }
+  @media (max-width: 767px) { .rotulo-mapa { font-size: 15px; letter-spacing: .05em; } .rotulo-n { font-size: 15px; } }
   .filtros-fila { scrollbar-width: none; } .filtros-fila::-webkit-scrollbar { display: none; }
   .menu-movil[hidden] { display: none; }
   .rotulo-raiz { paint-order: stroke; stroke: var(--color-hondo); stroke-width: 5px; stroke-linejoin: round; }

@@ -66,3 +66,4 @@
   .sin-webgl .gato-respaldo { display: block; }
   .sin-webgl #cierzo { display: none; }
 }
+@media (max-width:767px){[data-accion="urgencias-cabecera"][data-oculto="true"]{visibility:hidden;pointer-events:none}}

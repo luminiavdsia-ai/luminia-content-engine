@@ -70,7 +70,7 @@ function pintarHero() {
     <p class="mt-5 text-sm text-suave">Próximas plazas</p>
     <ul class="mt-2 border-t border-tinta" role="list">
       ${HERO.map((id) => { const s = SESIONES.find((x) => x.id === id), d = dia(s.dia); return `
-      <li class="border-b border-linea"><button type="button" class="hueco flex w-full items-center gap-3 px-2 py-3 text-left text-base transition-colors hover:bg-hondo/60" data-hero="${id}" aria-pressed="${estado.heroSesion === id}">
+      <li class="border-b border-linea"><button type="button" class="hueco flex w-full items-center gap-3 px-2 pt-3 pb-3 text-left text-base transition-colors hover:bg-hondo/60" data-hero="${id}" aria-pressed="${estado.heroSesion === id}">
         <span class="w-16 flex-none tabular"><span class="block text-sm text-suave">${d.corto} ${d.num}</span><span class="font-semibold">${s.hora}</span></span>
         <span class="flex flex-1 items-center gap-2">${signo(s.tipo, 14)}<span>${TIPOS[s.tipo]}</span></span>
         <span class="flex-none text-sm font-medium text-tajo">${textoLibres(s)}</span>

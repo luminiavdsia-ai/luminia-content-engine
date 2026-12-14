@@ -1,10 +1,11 @@
 {
-  "fuente": "Pixabay, descargadas con node scripts/stock.mjs (licencias en img/licencias.json)",
+  "fuente": "Pixabay, descargadas con node scripts/stock.mjs (licencias en img/licencias.json). Originales en img/originales/; la web usa WebP hechos con sharp a 480-1280 px con srcset",
   "busquedas": [
-    { "busqueda": "pilates reformer", "orientacion": "horizontal", "uso": "Hero, fase «La clase» (pixabay-2259761). El resto descartadas por caras reconocibles" },
     { "busqueda": "toledo spain old town", "orientacion": "horizontal", "uso": "Hero, fase «La ciudad» (pixabay-1811636)" },
-    { "busqueda": "white wall sunlight shadow window", "orientacion": "horizontal", "uso": "Sección La casa (pixabay-1449251)" },
-    { "busqueda": "spanish courtyard patio arch", "orientacion": "horizontal", "uso": "Hero, fase «La casa» y respaldo estático (pixabay-595831); sección La casa (pixabay-185596)" },
-    { "busqueda": "pilates equipment studio / wooden floor sunlight room empty / terracotta roof tiles toledo", "orientacion": "horizontal", "uso": "Probadas y descartadas (colores chillones, renders o sin relación); no se guardaron en la carpeta" }
+    { "busqueda": "stone wall wooden beams", "orientacion": "horizontal", "uso": "Hero, fase «La puerta», y detalle de piedra y ladrillo en La casa (pixabay-5096708)" },
+    { "busqueda": "spanish courtyard patio arch", "orientacion": "horizontal", "uso": "Hero, fase «El patio», respaldo estático y sección La casa: un solo patio en toda la web (pixabay-595831). Quitado en la ronda 2: pixabay-185596 (patio de palacio)" },
+    { "busqueda": "pilates reformer / reformer pilates / pilates studio / pilates machine", "orientacion": "horizontal y todas", "uso": "Sección Clases: recorte sin personas de pixabay-2959235 (reformer, caja y correas), en blanco y negro con virado cálido. Quitada en la ronda 2: pixabay-2259761 (sala gris con interruptor y acolchado azul)" },
+    { "busqueda": "white wall sunlight shadow window", "orientacion": "horizontal", "uso": "Quitada en la ronda 2: pixabay-1449251 (pared encalada con cielo azul)" },
+    { "busqueda": "pilates / pilates class / pilates studio interior / pilates equipment / reformer pilates studio empty / pilates reformer studio wood / gym equipment wooden floor / fitness studio sunlight / pilates machine wood / pilates studio warm / pilates springs / cadillac pilates / pilates footbar / pilates bed / reformer / pilates room / physiotherapy room / pilates apparatus", "orientacion": "horizontal y todas", "uso": "Probadas en la ronda 2 y descartadas: caras reconocibles, marcas, colores chillones o sin relación. Pixabay no tiene un reformer con luz cálida, sin personas y a más de 1280 px" }
   ]
 }

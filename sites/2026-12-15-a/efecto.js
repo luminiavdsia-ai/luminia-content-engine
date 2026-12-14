@@ -80,7 +80,7 @@ export async function iniciarLiquido({ lienzo, alCambiarFase, alDibujar }) {
     return x;
   });
   gl.uniform1i(u.t0, 0); gl.uniform1i(u.t1, 1);
-  gl.uniform3f(u.uPapel, 238 / 255, 230 / 255, 212 / 255);
+  gl.uniform3f(u.uPapel, 226 / 255, 219 / 255, 202 / 255);
 
   let ancho = 1, alto = 1;
   const medir = () => {
