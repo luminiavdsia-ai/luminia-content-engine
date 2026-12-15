@@ -94,6 +94,57 @@
    "hecho": true,
    "cuando": "2026-12-14T23:38:44.574Z",
    "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2026-12-15T23:43:46.366Z",
+   "dato": {
+    "2026-12-17-A": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico sin errores: 26,1 s, 1080x1920 a 60 fps, sin negros ni congelados, -14,2 LUFS.",
+      "La web ocupa unos 18 s de 26,1 (≈69 %), por encima del 65 %, y se lee bien en escritorio y en móvil.",
+      "La etiqueta «Concepto de diseño · Azulete» aparece en todos los planos de la web y los pies incluyen «Concepto de diseño de Luminia: Azulete es un negocio ficticio».",
+      "No hay logotipos de terceros ni personas reconocibles. El teléfono 957 000 000 es claramente ficticio.",
+      "El cierre tiene la pregunta, «Escríbenos «WEB»», el botón luminiadesign.com y las etiquetas «Desde 600 € + IVA» y «Primera llamada gratis». En voz se dice «Escríbenos web», como se acordó.",
+      "No veo faltas de ortografía en pantalla ni en los pies. No hay promesas medibles ni cifras inventadas.",
+      "Los subtítulos resaltan la palabra activa y van sincronizados con la voz.",
+      "El ritmo alterna escritorio, línea del día y móvil con clics, así que no se adivina el siguiente plano.",
+      "El gancho «Imagina que tu residencia tuviera esta web» arranca con la web grande y el rótulo «patio».",
+      "La variedad ya la comprobó scripts/variedad.mjs al registrar la web."
+     ],
+     "arreglos": []
+    },
+    "2026-12-17-B": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico sin errores: 27,2 s, 1080x1920 a 60 fps, sin negros ni congelados, -14,2 LUFS.",
+      "La web se ve en pantalla unos 20,6 s de 27,2 (cerca del 76 %), grande y legible; la etiqueta «Concepto de diseño · Azulete» aparece en todos los planos de la web.",
+      "Sin textos cortados ni solapados, sin ortografía dudosa en pantalla ni en los pies; los desenfoques de palabra son la animación de subtítulos.",
+      "Cierre correcto: pregunta, «Escríbenos «WEB»» y botón luminiadesign.com; en voz se dice «Escríbenos web». Precio «Desde 600 € + IVA» y «Primera llamada gratis», sin cifras inventadas.",
+      "Pies de las tres redes coherentes con el vídeo, con aviso de negocio ficticio. Paleta azul y blanca coherente con la web. Planos variados: escritorio, macro de la maceta, scroll del patio y móvil con reserva."
+     ],
+     "arreglos": []
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2026-12-15T23:43:46.367Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2026-12-15T23:44:30.618Z",
+   "dato": {
+    "A": "programado",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2026-12-15T23:44:30.620Z",
+   "dato": true
   }
  },
  "uso": [
@@ -170,6 +221,60 @@
    "salida": 0,
    "cache": 0,
    "error": ""
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-15T23:24:58.121Z",
+   "turnos": 14,
+   "coste_usd": 0.0782875,
+   "entrada": 8,
+   "salida": 2698,
+   "cache": 22115
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-15T23:36:10.121Z",
+   "turnos": 15,
+   "coste_usd": 0.06999029999999999,
+   "entrada": 10,
+   "salida": 2563,
+   "cache": 35883
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-15T23:39:16.788Z",
+   "turnos": 16,
+   "coste_usd": 0.0839883,
+   "entrada": 8,
+   "salida": 2254,
+   "cache": 31683
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-15T23:39:35.702Z",
+   "turnos": 9,
+   "coste_usd": 0.09050910000000001,
+   "entrada": 14,
+   "salida": 1909,
+   "cache": 74231
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-15T23:41:17.197Z",
+   "turnos": 16,
+   "coste_usd": 0.096887,
+   "entrada": 8,
+   "salida": 3182,
+   "cache": 31630
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-15T23:43:46.364Z",
+   "turnos": 16,
+   "coste_usd": 0.09525240000000001,
+   "entrada": 8,
+   "salida": 2997,
+   "cache": 31904
   }
  ]
 }

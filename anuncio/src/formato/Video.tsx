@@ -44,11 +44,17 @@ const Numero: React.FC<{ t: number; n: string; at: number; hasta: number; c: Ctx
   );
 };
 
-const Etiqueta: React.FC<{ t: number; at: number; hasta: number; top: number; c: Ctx }> = ({ t, at, hasta, top, c }) => (
-  <div style={{ position: "absolute", left: 0, right: 0, top, textAlign: "center", fontFamily: F.ui, fontWeight: 500, fontSize: 26, color: c.muted, opacity: p(t, at, 0.4) * (1 - p(t, hasta - 0.3, 0.3)) }}>
-    Concepto de diseño · {c.plan.negocio}
-  </div>
-);
+// Etiqueta honesta «Concepto de diseño»: pastilla con fondo para que se lea sobre cualquier web (revisor, 16-12-2026).
+const Etiqueta: React.FC<{ t: number; at: number; hasta: number; top: number; c: Ctx; sobreWeb?: boolean }> = ({ t, at, hasta, top, c, sobreWeb }) => {
+  const oscura = sobreWeb ? true : c.oscuro;
+  return (
+    <div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", justifyContent: "center", opacity: p(t, at, 0.4) * (1 - p(t, hasta - 0.3, 0.3)), zIndex: 6 }}>
+      <div style={{ fontFamily: F.ui, fontWeight: 550, fontSize: 26, padding: "10px 22px", borderRadius: 999, color: oscura ? "rgba(255,255,255,0.92)" : "#1D1D1F", background: oscura ? "rgba(0,0,0,0.55)" : "rgba(255,255,255,0.8)", backdropFilter: "blur(10px)", boxShadow: "0 8px 24px rgba(0,0,0,0.12)" }}>
+        Concepto de diseño · {c.plan.negocio}
+      </div>
+    </div>
+  );
+};
 
 const Medio: React.FC<{ src: string; desde: number; recorte?: number; w: number; h: number }> = ({ src, desde, recorte = 0, w, h }) =>
   /\.(png|jpe?g|webp)$/i.test(src) ? (
@@ -176,6 +182,7 @@ const PlanoMacro: React.FC<{ t: number; pl: Plano; c: Ctx }> = ({ t, pl, c }) =>
       {t >= toque && <div style={{ position: "absolute", left: 540 - bw / 2 - 10 - 80 * onda, top: cy - bh / 2 - 10 - 80 * onda, width: bw + 20 + 160 * onda, height: bh + 20 + 160 * onda, borderRadius: radio + 10 + 80 * onda, border: `3px solid ${claro ? "rgba(29,29,31,0.5)" : "rgba(255,255,255,0.75)"}`, opacity: 1 - onda }} />}
       <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 700, background: `linear-gradient(180deg, ${velo} 0%, ${velo} 60%, ${velo}00 100%)`, opacity: foco }} />
       {pl.frase && <Frase t={t} f={pl.frase} hasta={hasta} top={pl.numero ? 470 : 330} color={claro ? c.ink : "#F5F5F7"} dark={!claro} />}
+      <Etiqueta t={t} at={at + 0.4} hasta={hasta} top={1460} c={c} sobreWeb={!claro} />
     </AbsoluteFill>
   );
 };

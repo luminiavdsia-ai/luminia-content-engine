@@ -141,28 +141,31 @@ try {
     return true;
   });
 
-  // 6 · fotogramas de prueba y revisión final de cada vídeo
+  // 6 · render 1080p60, informe técnico, fotogramas del vídeo real y revisión final.
+  //     Si el revisor veta, el director aplica sus arreglos y se renderiza y revisa una vez más.
+  const revisar = (id, intento) => {
+    latido({ actor: 'render', tipo: 'nota', texto: `Funde ${id} a 1080p60 y saca su informe técnico`, dia });
+    node('anuncio/scripts/producir.mjs', `planes/${id}.json`, '--render');
+    const franja = id.slice(-1);
+    agente('revisor-final', `Revisa el vídeo ${id} (intento ${intento}). Tienes: el informe técnico en anuncio/out/${id}-informe.json (duración, formato, negros, volumen, cierre, voz completa), 8 fotogramas del vídeo renderizado en anuncio/out/${id}-fotos/ (el último es el cierre, con la URL luminiadesign.com en el botón), el plan en anuncio/planes/${id}.json y los pies de cada red en data/cola/${dia}-${franja}.json. La web de los vídeos de hoy es ${web.carpeta} (concepto ficticio; la variedad ya la comprobó scripts/variedad.mjs al registrarla). La URL basta con que esté escrita en el botón del cierre; en voz se dice «Escríbenos web». Escribe anuncio/out/${id}-revision.json con {"publicar": true|false, "motivos": [...], "arreglos": [...]} (veta solo por problemas reales que vea un espectador o que incumplan la checklist) y responde con 3 líneas.`, `Revisa ${id} antes de publicar`);
+    return JSON.parse(readFileSync(join(RAIZ, 'anuncio', 'out', `${id}-revision.json`), 'utf8'));
+  };
   await paso('revision', () => {
     const r = {};
     for (const id of ids) {
-      latido({ actor: 'revisor-final', tipo: 'nota', texto: `Saca 8 fotos de prueba de ${id}`, dia });
-      node('anuncio/scripts/producir.mjs', `planes/${id}.json`, '--fotos', '0.4,2,4,6.5,9,12,15,19');
-      agente('revisor-final', `Revisa el vídeo ${id}: fotogramas clave en anuncio/out/${id}-fotos/ y su plan en anuncio/planes/${id}.json. Escribe anuncio/out/${id}-revision.json con {"publicar": true|false, "motivos": [...], "arreglos": [...]} y responde con 3 líneas.`, `Mira los fotogramas de ${id} y decide si sale`);
-      r[id] = JSON.parse(readFileSync(join(RAIZ, 'anuncio', 'out', `${id}-revision.json`), 'utf8'));
-      if (r[id].publicar === false) latido({ actor: 'revisor-final', tipo: 'recado', texto: `He vetado ${id}: ${(r[id].motivos ?? []).join('; ').slice(0, 300)}. No se publica; si quieres, sustitúyelo por uno del colchón.`, dia });
-      else latido({ actor: 'revisor-final', tipo: 'nota', texto: `${id}: aprobado para publicar`, dia });
+      r[id] = revisar(id, 1);
+      if (r[id].publicar === false) {
+        latido({ actor: 'director-video', tipo: 'nota', texto: `Arregla ${id} con lo que pide el revisor`, dia });
+        agente('director-video', `El revisor final ha vetado el vídeo ${id}. Lee anuncio/out/${id}-revision.json y corrige el plan anuncio/planes/${id}.json aplicando sus arreglos (si hace falta otra toma, cámbiala en "tomas" y borra el clip viejo de anuncio/public/ para que se grabe de nuevo). Si un arreglo afecta al texto, ajusta también "texto" y "pantalla" (mismo número de palabras). No toques la web. Responde con 3 líneas.`, `Corrige ${id}`);
+        r[id] = revisar(id, 2);
+      }
+      latido({ actor: 'revisor-final', tipo: r[id].publicar === false ? 'recado' : 'nota', texto: r[id].publicar === false ? `He vetado ${id} dos veces: ${(r[id].motivos ?? []).join('; ').slice(0, 300)}` : `${id}: aprobado para publicar`, dia });
     }
+    const vetados = ids.filter((id) => r[id].publicar === false);
+    if (vetados.length === ids.length) throw new Error(`El revisor vetó los dos vídeos dos veces. Motivos: ${vetados.map((id) => `${id}: ${(r[id].motivos ?? []).join('; ')}`).join(' | ').slice(0, 600)}`);
     return r;
-  }, 'Revisa los dos vídeos antes de publicar');
-
-  // 7 · render 1080p60
-  await paso('render', () => {
-    for (const id of ids) if (estado.pasos.revision.dato[id]?.publicar !== false) {
-      latido({ actor: 'render', tipo: 'nota', texto: `Funde ${id} a 1080p60`, dia });
-      node('anuncio/scripts/producir.mjs', `planes/${id}.json`, '--render');
-    }
-    return true;
-  }, 'Renderiza los vídeos aprobados');
+  }, 'Renderiza y revisa los dos vídeos antes de publicar');
+  await paso('render', () => true, 'Render hecho en la revisión');
 
   // 8 · publicar (Instagram y TikTok por Buffer, Facebook por la API de Meta; todo queda programado en origen)
   if (!args.includes('--sin-publicar')) {

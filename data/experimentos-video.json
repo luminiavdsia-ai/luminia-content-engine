@@ -36,7 +36,7 @@
    "voz": "Álex",
    "musica": "Better Times are Coming",
    "bpm": 120,
-   "duracion": 18.0
+   "duracion": 18
   },
   {
    "id": "cierzo-suave",
@@ -135,6 +135,46 @@
    "duracion": 25.139,
    "precio_en_voz": true,
    "web_estilo": "Inmersivo 3D"
+  },
+  {
+   "id": "2026-12-17-A",
+   "estado": "publicado",
+   "publicado": "2026-12-17",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Azulete",
+   "gancho_tipo": "imagina",
+   "gancho": "Imagina que tu residencia tuviera esta web.",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": "David Martín",
+   "musica": "mixkit-tauro-596",
+   "mixkit": "mixkit-tauro-596",
+   "bpm": 120,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Editorial cinético"
+  },
+  {
+   "id": "2026-12-17-B",
+   "estado": "publicado",
+   "publicado": "2026-12-17",
+   "franja": "B",
+   "metricas": null,
+   "formato": "detalle",
+   "negocio": "Azulete",
+   "gancho_tipo": "dato",
+   "gancho": "Veintiocho residentes. Veintiocho macetas con su nombre.",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": "Álex",
+   "musica": "mixkit-minimal-emotion-160",
+   "mixkit": "mixkit-minimal-emotion-160",
+   "bpm": 128,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Editorial cinético"
   }
  ]
 }

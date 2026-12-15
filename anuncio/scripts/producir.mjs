@@ -5,8 +5,8 @@
 // 3. Coloca cada plano en el compás de la música y cada frase al inicio de su plano.
 // 4. Mezcla música, voz y efectos (mezcla.mjs) → public/audio-<id>.wav.
 // 5. Fotogramas de prueba y/o render a 4K60 (out/<id>.mp4) y envío a Telegram.
-import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { execFileSync, spawnSync } from "node:child_process";
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -126,5 +126,50 @@ if (opt("--render")) {
   const escala = opt("--4k") ? "2" : "1";
   run(NPX, ["remotion", "render", bundle, "Video", salida, `--props=${props}`, `--scale=${escala}`, "--crf=15", "--color-space=bt709", "--audio-bitrate=320k", "--concurrency=4", "--log=error"]);
   console.log(`· vídeo: ${salida}`);
+  informe(salida);
   if (opt("--telegram")) process.stdout.write(run(NODE, ["scripts/telegram-video.mjs", salida, String(opt("--telegram"))], RAIZ));
+}
+
+// Informe técnico del vídeo renderizado y 8 fotogramas repartidos por los planos (el último, en el cierre).
+// Es lo que mira el revisor final: out/<id>-informe.json y out/<id>-fotos/*.jpg.
+function informe(video) {
+  const ff = existsSync("/opt/homebrew/bin/ffmpeg") ? "/opt/homebrew/bin/ffmpeg" : "ffmpeg";
+  const fp = existsSync("/opt/homebrew/bin/ffprobe") ? "/opt/homebrew/bin/ffprobe" : "ffprobe";
+  const sonda = JSON.parse(execFileSync(fp, ["-v", "error", "-show_entries", "stream=codec_type,width,height,r_frame_rate:format=duration,size", "-of", "json", video]).toString());
+  const v = sonda.streams.find((x) => x.codec_type === "video");
+  const err = (args) => { const r = spawnSync(ff, args, { encoding: "utf8", maxBuffer: 64 << 20 }); return r.stderr || ""; };
+  const negros = (err(["-hide_banner", "-i", video, "-vf", "blackdetect=d=0.3:pic_th=0.97", "-an", "-f", "null", "-"]).match(/black_start/g) || []).length;
+  const congelados = (err(["-hide_banner", "-i", video, "-vf", "freezedetect=n=0.001:d=2", "-an", "-f", "null", "-"]).match(/freeze_start/g) || []).length;
+  const lufsSalida = err(["-hide_banner", "-i", video, "-af", "ebur128", "-f", "null", "-"]);
+  // ebur128 imprime líneas de progreso (I: -70.0) antes del resumen: vale el bloque «Integrated loudness»
+  const lufs = /Integrated loudness:\s*I:\s+(-?[\d.]+) LUFS/.exec(lufsSalida)?.[1];
+  const cierre = plan.planos.find((x) => x.tipo === "cierre");
+  const duracion = Number(sonda.format.duration);
+  const voz = plan.planos.flatMap((x) => [x.frase, x.pregunta, x.cta]).filter(Boolean).map((f) => f.texto).join(" ");
+  const inf = {
+    video: plan.id, duracion: Math.round(duracion * 10) / 10, resolucion: `${v.width}x${v.height}`, fps: v.r_frame_rate, peso_mb: Math.round(Number(sonda.format.size) / 1e5) / 10,
+    tramos_negros: negros, tramos_congelados_2s: congelados, volumen_lufs: lufs ? Number(lufs) : null,
+    cierre: cierre ? { desde: cierre.inicio, pregunta: cierre.pregunta?.texto, llamada: cierre.cta?.texto, url_en_pantalla: "luminiadesign.com (botón del cierre)", etiquetas: plan.etiquetas } : null,
+    etiqueta_concepto: `«Concepto de diseño · ${plan.negocio}» en todos los planos de la web`,
+    voz_completa: voz,
+    controles: {
+      duracion_ok: duracion >= 12 && duracion <= 40,
+      formato_ok: v.width * 16 === v.height * 9,
+      sin_negros: negros === 0,
+      volumen_ok: lufs ? Math.abs(Number(lufs) + 14) <= 1.5 : false,
+      cierre_con_llamada: !!cierre && /web/i.test(cierre.cta?.texto ?? ""),
+    },
+  };
+  inf.aprobado_tecnico = Object.values(inf.controles).every(Boolean);
+  writeFileSync(join(AQUI, "out", `${plan.id}-informe.json`), JSON.stringify(inf, null, 1));
+  // fotogramas: inicio de cada plano + medio segundo antes del final
+  const dir = join(AQUI, "out", `${plan.id}-fotos`);
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  let tiempos = plan.planos.map((x) => Math.min(x.inicio + 1.4, (x.inicio + x.fin) / 2));
+  if (cierre) tiempos.push(duracion - 0.5);
+  while (tiempos.length < 8) tiempos.push((tiempos.at(-2) + tiempos.at(-1)) / 2);
+  tiempos = [...new Set(tiempos.map((x) => Math.round(Math.min(x, duracion - 0.2) * 10) / 10))].sort((a, b) => a - b).slice(-8);
+  for (const tt of tiempos) execFileSync(ff, ["-loglevel", "error", "-y", "-ss", String(tt), "-i", video, "-frames:v", "1", "-vf", "scale=540:-2", join(dir, `${String(Math.round(tt * 60)).padStart(5, "0")}.jpg`)]);
+  console.log(`· informe técnico: ${inf.aprobado_tecnico ? "correcto" : "con avisos"} (${JSON.stringify(inf.controles)})`);
 }

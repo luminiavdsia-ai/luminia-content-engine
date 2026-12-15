@@ -22,5 +22,21 @@
   "ciudad": "Valencia",
   "estilo": "Inmersivo 3D",
   "web": "sites/2026-12-17-a"
+ },
+ {
+  "dia": "2026-12-17",
+  "sector": "residencia-mayores",
+  "grupo": "servicios",
+  "ciudad": "Córdoba",
+  "estilo": "Editorial cinético",
+  "web": "sites/2026-12-17-b"
+ },
+ {
+  "dia": "2026-12-17",
+  "sector": "residencia-mayores",
+  "grupo": "servicios",
+  "ciudad": "Córdoba",
+  "estilo": "Editorial cinético",
+  "web": "sites/2026-12-17-b"
  }
 ]
