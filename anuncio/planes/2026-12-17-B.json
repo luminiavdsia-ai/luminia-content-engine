@@ -1,0 +1,244 @@
+{
+  "id": "2026-12-17-B",
+  "formato": "detalle",
+  "negocio": "Azulete",
+  "url": "concepto-azulete.luminiadesign.com",
+  "webOscura": false,
+  "intensidad": "intensa",
+  "tema": "claro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.0,
+      "style": 0.6
+    },
+    "etiqueta": "confident"
+  },
+  "musica": {
+    "archivo": "music/mixkit-minimal-emotion-160.mp3",
+    "desde": 2.29,
+    "bpm": 128,
+    "titulo": "Minimal Emotion",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "tomas": [
+    {
+      "archivo": "clips/azulete/maceta.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-b",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 5,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 6950
+          },
+          {
+            "t": 3.6,
+            "y": 7632,
+            "curva": "suave"
+          },
+          {
+            "t": 5,
+            "y": 7632
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/macro/azulete-maceta-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-b",
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "fps": 60,
+        "duracion": 4.2,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 7632
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/azulete/hero-b.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-b",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 6.2,
+        "inicio": 0.6,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.4,
+            "y": 0
+          },
+          {
+            "t": 5.2,
+            "y": 2300,
+            "curva": "suave"
+          },
+          {
+            "t": 6.2,
+            "y": 2330,
+            "curva": "suave"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/azulete/visita-movil.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-b",
+        "dispositivo": "movil",
+        "escala": 3,
+        "fps": 60,
+        "duracion": 5.2,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": "#maceta",
+            "desfase": 300
+          },
+          {
+            "t": 1.8,
+            "y": "#visita",
+            "desfase": 20,
+            "curva": "suave"
+          }
+        ],
+        "acciones": [
+          {
+            "t": 2.2,
+            "tipo": "click",
+            "selector": ".fichas[data-grupo=\"dia\"] label:nth-child(4)"
+          },
+          {
+            "t": 3.1,
+            "tipo": "click",
+            "selector": ".fichas[data-grupo=\"hora\"] label:nth-child(2)"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/azulete/maceta.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b1",
+        "tono": "gancho",
+        "etiqueta": "confident",
+        "texto": "Veintiocho residentes. Veintiocho macetas con su nombre.",
+        "pantalla": "28 residentes. \n 28 macetas \n con su nombre.",
+        "grad": [
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "clip": "clips/macro/azulete-maceta-4x.mp4",
+      "recorte": 0,
+      "toque": 1,
+      "pieza": {
+        "w": 280,
+        "h": 140,
+        "x": 0.708,
+        "y": 0.5
+      },
+      "frase": {
+        "id": "b2",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Un nombre pintado a mano. Las familias lo recuerdan.",
+        "pantalla": "Un nombre pintado \n a mano. Las familias \n lo recuerdan.",
+        "grad": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 3,
+      "clip": "clips/azulete/hero-b.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b3",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Tu web se abre al bajar, como el patio. Nada de plantilla.",
+        "pantalla": "Tu web se abre \n al bajar, como el patio. \n Nada de plantilla.",
+        "grad": [
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 2,
+      "clip": "clips/azulete/visita-movil.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b4",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Reservan la visita desde el móvil, en dos toques.",
+        "pantalla": "Reservan la visita \n desde el móvil, \n en dos toques.",
+        "grad": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "b5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Tu web enseña algo así?",
+        "pantalla": "¿Tu web enseña \n algo así?",
+        "grad": [
+          4
+        ]
+      },
+      "cta": {
+        "id": "b6",
+        "tono": "cierre",
+        "etiqueta": "confident",
+        "texto": "Escríbenos «web». La primera llamada es gratis.",
+        "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+        "grad": [
+          6
+        ]
+      }
+    }
+  ]
+}

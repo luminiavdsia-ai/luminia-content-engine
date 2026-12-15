@@ -1,0 +1,237 @@
+{
+  "id": "2026-12-17-A",
+  "formato": "sector",
+  "negocio": "Azulete",
+  "url": "concepto-azulete.luminiadesign.com",
+  "webOscura": false,
+  "intensidad": "suave",
+  "tema": "oscuro",
+  "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.6,
+      "style": 0.3
+    },
+    "etiqueta": "warmly"
+  },
+  "musica": {
+    "archivo": "music/mixkit-tauro-596.mp3",
+    "desde": 0,
+    "bpm": 120,
+    "titulo": "Tauro",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "tomas": [
+    {
+      "archivo": "clips/azulete/hero.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-b",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 6.5,
+        "inicio": 0.6,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 1.0,
+            "y": 0
+          },
+          {
+            "t": 5.6,
+            "y": 2300,
+            "curva": "suave"
+          },
+          {
+            "t": 6.5,
+            "y": 2330,
+            "curva": "suave"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/azulete/taller.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-b",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 4.6,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 2350
+          },
+          {
+            "t": 4.6,
+            "y": 3050,
+            "curva": "suave"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/azulete/dia.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-b",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 4.6,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 4000
+          },
+          {
+            "t": 4.3,
+            "y": 5612,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 5612
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/azulete/reserva-movil.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-17-b",
+        "dispositivo": "movil",
+        "escala": 3,
+        "fps": 60,
+        "duracion": 4.5,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": "#visita",
+            "desfase": 20
+          }
+        ],
+        "acciones": [
+          {
+            "t": 0.9,
+            "tipo": "click",
+            "selector": ".fichas[data-grupo=\"dia\"] label:nth-child(4)"
+          },
+          {
+            "t": 2.0,
+            "tipo": "click",
+            "selector": ".fichas[data-grupo=\"hora\"] label:nth-child(2)"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 3,
+      "clip": "clips/azulete/hero.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "a1",
+        "tono": "gancho",
+        "etiqueta": "warmly",
+        "texto": "Imagina que tu residencia tuviera esta web.",
+        "pantalla": "Imagina que tu \n residencia tuviera \n esta web.",
+        "grad": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/azulete/taller.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "a2",
+        "tono": "cuerpo",
+        "etiqueta": "calm",
+        "texto": "La familia entiende tu taller de patio al momento.",
+        "pantalla": "La familia entiende \n tu taller de patio \n al momento.",
+        "grad": [
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/azulete/dia.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "a3",
+        "tono": "cuerpo",
+        "etiqueta": "warmly",
+        "texto": "Ve un día entero, hora a hora, y se fía.",
+        "pantalla": "Ve un día entero, \n hora a hora, \n y se fía.",
+        "grad": [
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 2,
+      "clip": "clips/azulete/reserva-movil.mp4",
+      "recorte": 0.4,
+      "frase": {
+        "id": "a4",
+        "tono": "cuerpo",
+        "etiqueta": "warmly",
+        "texto": "Te piden visita desde el móvil, mientras duermes.",
+        "pantalla": "Te piden visita \n desde el móvil, \n mientras duermes.",
+        "grad": [
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "a5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿La quieres para tu residencia?",
+        "pantalla": "¿La quieres \n para tu residencia?",
+        "grad": [
+          4
+        ]
+      },
+      "cta": {
+        "id": "a6",
+        "tono": "cierre",
+        "etiqueta": "warmly",
+        "texto": "Escríbenos «web» y hablamos. La primera llamada es gratis.",
+        "pantalla": "Escríbenos «WEB» \n y hablamos. La primera \n llamada es gratis.",
+        "grad": [
+          8
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ronda": 2,
+  "web": "Azulete · residencia de mayores en Córdoba (concepto)",
+  "aprobada": true,
+  "media": 8.1,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 8,
+    "coherencia_imagenes": 8,
+    "version_movil": 8,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 9
+  },
+  "errores_detector": [],
+  "avisos_detector": [],
+  "veredicto": "Aprobada. Se han resuelto los seis cambios de la ronda 1. La maceta ya es una foto real en una pared encalada, con el nombre pintado sobre la panza y tapado en parte por el geranio, así que el detalle que vende aguanta el primer plano. La jarra ya no se solapa en móvil. El hero de 390 px llena el ancho con «patio» y tiene el H1 y los dos botones a la vista. Los huecos muertos han desaparecido y la plaza y la reserva tienen ahora un gesto propio: líneas que se dibujan e indicador que se desliza. La «e» del pie usa un azulete de noche documentado en DESIGN.md (4,7:1). En la grabación nueva a 30 fps se ve el editorial cinético con más de dos técnicas reales: calado que crece desde la «i», día fijado con reloj y galería horizontal, manifiesto que se enfoca con el scroll e imagen que se abre con clip-path. Lleva la etiqueta «Concepto de diseño». No se parece a los conceptos de Luminia ni a las huellas recientes, y no salen marcas, personas reales ni textos de relleno. Quedan detalles de pulido que no bloquean.",
+  "cambios": [
+    "Opcional: en el hero de móvil, la «t» de «patio» cae sobre la pared blanca de la foto y casi no se lee. Desplaza el object-position de la foto del calado (unos 15–20 % en horizontal) para que la «t» enseñe flores o la puerta.",
+    "Opcional: la maceta de la foto es azul celeste y el azulete de la paleta es #1F45B5. Aplica a la capa de la maceta un ajuste de tono y saturación suave (filter hue-rotate/saturate solo sobre esa zona) o menciona en el pie de foto que el tono cambia con la cal, para que el acento de marca y la maceta encajen.",
+    "Opcional: en «Un día en Azulete», la escena de las 21:30 (dormitorio de catálogo con sofá) es la foto más genérica de la web. Cámbiala por una ventana o una puerta de habitación que dé al patio de noche, con licencia, para que siga la línea de cal y azulete."
+  ]
+}

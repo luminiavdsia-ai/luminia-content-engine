@@ -71,6 +71,29 @@
    "dato": {
     "carpeta": "sites/2026-12-17-b"
    }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-14T23:35:15.268Z",
+   "dato": {
+    "ronda": 2,
+    "media": 8.1
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-14T23:37:08.542Z",
+   "dato": {
+    "ids": [
+     "2026-12-17-A",
+     "2026-12-17-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-14T23:38:44.574Z",
+   "dato": true
   }
  },
  "uso": [
@@ -110,6 +133,43 @@
    "entrada": 70,
    "salida": 23464,
    "cache": 1903376
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-14T23:35:15.268Z",
+   "turnos": 26,
+   "coste_usd": 0.5171944,
+   "entrada": 36,
+   "salida": 6677,
+   "cache": 401752
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-14T23:37:08.542Z",
+   "turnos": 20,
+   "coste_usd": 0.35355010000000003,
+   "entrada": 20,
+   "salida": 14493,
+   "cache": 237521
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-14T23:38:44.573Z",
+   "turnos": 21,
+   "coste_usd": 0.33352380000000004,
+   "entrada": 16,
+   "salida": 16827,
+   "cache": 146778
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-14T23:51:41.549Z",
+   "turnos": 1,
+   "coste_usd": 0,
+   "entrada": 0,
+   "salida": 0,
+   "cache": 0,
+   "error": ""
   }
  ]
 }

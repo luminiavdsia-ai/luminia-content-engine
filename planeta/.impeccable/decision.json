@@ -1,0 +1,121 @@
+{
+  "title": "Elige el aspecto del Planeta Luminia",
+  "question": "Tres caminos para rehacer el planeta y su interfaz. Elige uno, pide otra tanda o escribe un cambio.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Plano ilustrado",
+      "kicker": "EL SORTEO",
+      "lineage": "planos ilustrados de pueblos y mapas de libros infantiles: gouache plana, contornos de tinta, leyenda numerada",
+      "thesis": "El planeta como un plano ilustrado de pueblo, con la ruta del día dibujada de casa en casa.",
+      "palette": ["#1d3f8f", "#f7f8fb", "#14213d", "#e8452c", "#f2b134", "#3f9b57"],
+      "materials": ["gouache plana", "contorno de tinta", "trama de olas", "cartela con doble filete"],
+      "viewport": "El planeta flota en un mar azul de imprenta. Una ruta discontinua une las diez casas en orden: el tramo hecho va entintado, el de ahora se dibuja en bermellón. Arriba, la cartela con el día y «paso 4 de 10». Abajo, la leyenda numerada (las diez paradas con su habitante) como hoja que se despliega en el móvil.",
+      "risk": "Si las ilustraciones quedan tímidas, puede parecer un juego infantil más que un mapa bien impreso.",
+      "raised": [
+        {"from": "challenger-shareware", "raise": "La ruta avanza a saltos, parada a parada, nunca como una barra de porcentaje que se llena."},
+        {"from": "challenger-portal", "raise": "Un solo color reservado para «ahora» (bermellón): el tramo en curso y el plátano. Nada más lo usa."},
+        {"from": "challenger-nixie", "raise": "Las cifras (hora, paso, coste) en posiciones fijas con números tabulares; cambiar una es un acontecimiento visible."},
+        {"from": "challenger-pulp", "raise": "Cada ficha de habitante tiene tres pisos fijos: quién, qué hace ahora, desde cuándo."},
+        {"from": "challenger-understory", "raise": "El estado se lee en la luz: las casas que duermen se apagan, la que trabaja se enciende."},
+        {"from": "challenger-disk", "raise": "Los nombres cuelgan en el borde del planeta con líneas guía, como los rótulos al margen de un plano."}
+      ]
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Juego de la Oca",
+      "kicker": "LA QUE YO ELEGIRÍA",
+      "lineage": "tableros de la Oca: espiral de casillas numeradas, tintas planas rojas, verdes y amarillas",
+      "thesis": "El día como un tablero de la Oca: diez casillas en espiral alrededor del planeta y los monitos avanzando por ellas.",
+      "palette": ["#c8102e", "#ffcd00", "#00843d", "#0b3d91", "#fff8e7", "#111111"],
+      "materials": ["cartón impreso", "casillas numeradas", "tinta plana"],
+      "viewport": "Una espiral de diez casillas rodea el planeta; la ficha del día está en la casilla en curso. Arriba, el número de casilla grande; abajo, la tirada de hoy como lista de casillas.",
+      "risk": "Es la idea más reconocible y la más fácil de entender, pero un tablero invita a pensar en «jugar», que es justo lo que no quieres."
+    },
+    {
+      "id": "challenger-shareware",
+      "kind": "challenger",
+      "catalogId": "digital-design-canon-shareware-installer-screens",
+      "label": "Instalador de los 90",
+      "verdict": "declined",
+      "lineage": "asistentes de instalación de shareware",
+      "palette": ["#c0c0c0", "#000080", "#ffffff"],
+      "materials": ["biseles de sistema", "barra por bloques"],
+      "case": "Se entiende bien como secuencia, pero no es tu mundo y no le pegan los monitos.",
+      "kept": "Avance a saltos, parada a parada."
+    },
+    {
+      "id": "challenger-portal",
+      "kind": "challenger",
+      "catalogId": "webgl-shader-portal",
+      "label": "Portal de shader",
+      "verdict": "declined",
+      "lineage": "portadas de estudios experimentales con WebGL",
+      "palette": ["#0b0b12", "#ff6a3d"],
+      "materials": ["shader a pantalla completa", "grano"],
+      "case": "Bonito pero no dice cómo va el día.",
+      "kept": "Un único color encendido reservado para lo activo."
+    },
+    {
+      "id": "challenger-nixie",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-nixie-laboratory-counter",
+      "label": "Contador nixie",
+      "verdict": "declined",
+      "lineage": "contadores de laboratorio con tubos nixie",
+      "palette": ["#0e0e0e", "#ff7a1a"],
+      "materials": ["vidrio", "dígitos encendidos"],
+      "case": "Convierte el día en cifras y pierde el mundo de los habitantes.",
+      "kept": "Cifras en posiciones fijas."
+    },
+    {
+      "id": "challenger-pulp",
+      "kind": "challenger",
+      "catalogId": "posters-covers-sleeves-pulp-rack",
+      "label": "Expositor de novelas pulp",
+      "verdict": "declined",
+      "lineage": "portadas pulp en expositor giratorio",
+      "palette": ["#14213d", "#f6c600", "#d7263d"],
+      "materials": ["portada pintada", "papel barato"],
+      "case": "Dramático y ajeno a un sistema que va bien casi siempre.",
+      "kept": "Jerarquía de tres pisos fija."
+    },
+    {
+      "id": "challenger-understory",
+      "kind": "challenger",
+      "catalogId": "dream-surreal-impossible-worlds-luminescent-alien-understory",
+      "label": "Bosque luminoso",
+      "verdict": "declined",
+      "lineage": "sotobosque alienígena bioluminiscente",
+      "palette": ["#050806", "#41f0d9", "#c39bff"],
+      "materials": ["brillo aditivo", "esporas"],
+      "case": "Precioso de noche, ilegible para saber en qué paso va el día, y tira a lila.",
+      "kept": "El estado se lee en la luz."
+    },
+    {
+      "id": "challenger-disk",
+      "kind": "challenger",
+      "catalogId": "galaxies-nebulae-deep-time-accretion-disk-threshold",
+      "label": "Disco de acreción",
+      "verdict": "declined",
+      "lineage": "agujero negro con anillos",
+      "palette": ["#000000", "#ffd27a", "#ff5a36"],
+      "materials": ["anillos de luz"],
+      "case": "Grandioso y frío; nada que ver con monitos ni con tu día.",
+      "kept": "Rótulos colgados en el borde del planeta."
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "Lo de siempre",
+    "thesis": "Un centro de control oscuro: lista de agentes con puntos de estado, paneles translúcidos y un color neón.",
+    "palette": ["#0b1220", "#162033", "#e6edf7", "#3ddc97"],
+    "materials": ["paneles translúcidos", "rejilla de datos"],
+    "viewport": "El planeta en el centro con paneles oscuros alrededor: lista de agentes a la izquierda, barra de progreso arriba.",
+    "risk": "Es lo que hace cualquier panel de agentes; funciona, pero se parece a todos."
+  }
+}

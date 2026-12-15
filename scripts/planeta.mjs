@@ -15,7 +15,7 @@ const PUERTO = Number(process.argv[2] ?? 4330);
 const REPO = 'luminiavdsia-ai/luminia-content-engine';
 const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.avif': 'image/avif', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.woff': 'font/woff', '.mp4': 'video/mp4' };
 // Solo se sirve lo que el planeta necesita: su página, three.js y las webs para abrirlas desde su casita.
-const PERMITIDO = [/^\/planeta\//, /^\/node_modules\/three\//, /^\/sites\//, /^\/anuncio\/out\/[^/]+-fotos\//, /^\/brand\//];
+const PERMITIDO = [/^\/planeta\/(?:$|[\w-]+\.(?:html|js|css)$|assets\/fonts\/[\w-]+\.woff2$)/, /^\/node_modules\/three\//, /^\/sites\//, /^\/anuncio\/out\/[^/]+-fotos\//, /^\/brand\//];
 
 const NOMBRES = { eleccion: 'Elección', musica: 'Música', web: 'Web', critica: 'Crítica', planes: 'Storyboard', guion: 'Guion', revision: 'Revisión', render: 'Render', publicar: 'Publicar', registro: 'Registro' };
 const madrid = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid' }).format(d);

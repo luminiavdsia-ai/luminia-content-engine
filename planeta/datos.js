@@ -8,29 +8,29 @@ export const NOMBRE_PASO = {
 
 // color: cuerpo del monito · casa: modelo de su casita · gorro: accesorio
 export const ACTORES = [
-  { id: 'elector', nombre: 'Ruli', rol: 'Sorteo del día', casa: 'ruleta', color: '#ff9f6e', gorro: 'helice', pasos: ['eleccion'], tipo: 'script',
+  { id: 'elector', nombre: 'Ruli', rol: 'Sorteo del día', casa: 'ruleta', color: '#f28c28', gorro: 'helice', pasos: ['eleccion'], tipo: 'script',
     lema: 'Gira la ruleta cada madrugada: sector, ciudad y estilo de la web del día.', script: 'scripts/elegir-dia.mjs' },
-  { id: 'dj', nombre: 'DJ Bongo', rol: 'Música', casa: 'musica', color: '#7ad7c4', gorro: 'cascos', pasos: ['musica'], tipo: 'script',
+  { id: 'dj', nombre: 'DJ Bongo', rol: 'Música', casa: 'musica', color: '#22a699', gorro: 'cascos', pasos: ['musica'], tipo: 'script',
     lema: 'Busca dos temas con licencia, mide su BPM y encuentra el mejor arranque.', script: 'pelicula/scripts/sfx.mjs' },
-  { id: 'disenador-web', nombre: 'Pixi', rol: 'Diseño web', casa: 'estudio', color: '#b59cff', gorro: 'boina', pasos: ['web'], tipo: 'agente',
+  { id: 'disenador-web', nombre: 'Pixi', rol: 'Diseño web', casa: 'estudio', color: '#e8679f', gorro: 'boina', pasos: ['web'], tipo: 'agente',
     lema: 'Inventa una empresa y le construye una web carísima, con su momento «guau».' },
-  { id: 'critico-diseno', nombre: 'Lupo', rol: 'Crítica de diseño', casa: 'torre', color: '#6fa8ff', gorro: 'gafas', pasos: ['critica'], tipo: 'agente',
+  { id: 'critico-diseno', nombre: 'Lupo', rol: 'Crítica de diseño', casa: 'torre', color: '#3a78d6', gorro: 'gafas', pasos: ['critica'], tipo: 'agente',
     lema: 'Mira cada web con lupa, le pone nota del 0 al 10 y la aprueba o pide cambios.' },
-  { id: 'director-video', nombre: 'Clack', rol: 'Dirección de vídeo', casa: 'cine', color: '#ff7b9c', gorro: 'gorra', pasos: ['planes'], tipo: 'agente',
+  { id: 'director-video', nombre: 'Clack', rol: 'Dirección de vídeo', casa: 'cine', color: '#a33a5b', gorro: 'gorra', pasos: ['planes'], tipo: 'agente',
     lema: 'Convierte la web aprobada en un storyboard vertical, toma a toma.' },
-  { id: 'guionista', nombre: 'Pluma', rol: 'Guion', casa: 'pluma', color: '#ffd166', gorro: 'lazo', pasos: ['guion'], tipo: 'agente',
+  { id: 'guionista', nombre: 'Pluma', rol: 'Guion', casa: 'pluma', color: '#f2b134', gorro: 'lazo', pasos: ['guion'], tipo: 'agente',
     lema: 'Escribe lo que dice la voz, los textos en pantalla y los pies de cada red.' },
-  { id: 'revisor-final', nombre: 'Sello', rol: 'Revisión final', casa: 'aduana', color: '#8bd17c', gorro: 'visera', pasos: ['revision'], tipo: 'agente',
+  { id: 'revisor-final', nombre: 'Sello', rol: 'Revisión final', casa: 'aduana', color: '#6aa84f', gorro: 'visera', pasos: ['revision'], tipo: 'agente',
     lema: 'Última barrera: mira 8 fotogramas y decide si el vídeo sale o se rehace.' },
-  { id: 'render', nombre: 'Forja', rol: 'Render', casa: 'fabrica', color: '#ff8a5b', gorro: 'casco', pasos: ['render'], tipo: 'script',
+  { id: 'render', nombre: 'Forja', rol: 'Render', casa: 'fabrica', color: '#c8553d', gorro: 'casco', pasos: ['render'], tipo: 'script',
     lema: 'Funde los vídeos a 1080p y 60 fotogramas en su fábrica de humo rosa.', script: 'anuncio/scripts/producir.mjs' },
-  { id: 'cartero', nombre: 'Buzi', rol: 'Publicación', casa: 'correos', color: '#5ec8f2', gorro: 'cartero', pasos: ['publicar'], tipo: 'script',
+  { id: 'cartero', nombre: 'Buzi', rol: 'Publicación', casa: 'correos', color: '#29a3d6', gorro: 'cartero', pasos: ['publicar'], tipo: 'script',
     lema: 'Lleva cada vídeo en cohete a Instagram, TikTok y Facebook a su hora.', script: 'scripts/publicar.mjs' },
-  { id: 'archivera', nombre: 'Nota', rol: 'Registro', casa: 'biblioteca', color: '#d69cf0', gorro: 'moño', pasos: ['registro'], tipo: 'script',
+  { id: 'archivera', nombre: 'Nota', rol: 'Registro', casa: 'biblioteca', color: '#8d6e63', gorro: 'moño', pasos: ['registro'], tipo: 'script',
     lema: 'Apunta todo lo publicado para que el sistema aprenda qué funciona.' },
-  { id: 'vigia', nombre: 'Faro', rol: 'Control diario', casa: 'faro', color: '#f6a5c0', gorro: 'antena', pasos: [], tipo: 'script',
+  { id: 'vigia', nombre: 'Faro', rol: 'Control diario', casa: 'faro', color: '#d94040', gorro: 'antena', pasos: [], tipo: 'script',
     lema: 'A las 13:07 comprueba que todo está programado. Si no, te llama.', script: 'scripts/control-diario.mjs' },
-  { id: 'estratega', nombre: 'Estrella', rol: 'Estrategia', casa: 'observatorio', color: '#9aa6ff', gorro: 'estrella', pasos: [], tipo: 'agente',
+  { id: 'estratega', nombre: 'Estrella', rol: 'Estrategia', casa: 'observatorio', color: '#2d6a4f', gorro: 'estrella', pasos: [], tipo: 'agente',
     lema: 'Mira las estrellas (y las métricas) y planifica la semana de vídeos.' },
 ];
 export const ACTOR = Object.fromEntries(ACTORES.map((a) => [a.id, a]));
@@ -76,7 +76,7 @@ export function estadoDe(a, f, ctx) {
   }
   if (a.pasos.length && a.pasos.every((p) => est?.pasos?.[p]?.hecho)) {
     const cuando = est.pasos[a.pasos.at(-1)].cuando;
-    return { estado: 'hecho', texto: `Terminó «${NOMBRE_PASO[a.pasos[0]]}» del ${ctx.dia.slice(8)}/${ctx.dia.slice(5, 7)} a las ${hhmm(cuando)}` };
+    return { estado: 'hecho', texto: `Ha terminado «${NOMBRE_PASO[a.pasos[0]]}» del ${ctx.dia.slice(8)}/${ctx.dia.slice(5, 7)}`, desde: cuando };
   }
   if ((act || ctx.enCurso) && a.pasos.length) return { estado: 'espera', texto: 'Espera su turno en la cadena' };
   if (ctx.noche) return { estado: 'duerme', texto: 'Duerme hasta la próxima producción' };
