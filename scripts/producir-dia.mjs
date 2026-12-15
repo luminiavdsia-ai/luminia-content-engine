@@ -150,7 +150,7 @@ try {
     agente('revisor-final', `Revisa el vídeo ${id} (intento ${intento}). Tienes: el informe técnico en anuncio/out/${id}-informe.json (duración, formato, negros, volumen, cierre, voz completa), 8 fotogramas del vídeo renderizado en anuncio/out/${id}-fotos/ (el último es el cierre, con la URL luminiadesign.com en el botón), el plan en anuncio/planes/${id}.json y los pies de cada red en data/cola/${dia}-${franja}.json. La web de los vídeos de hoy es ${web.carpeta} (concepto ficticio; la variedad ya la comprobó scripts/variedad.mjs al registrarla). La URL basta con que esté escrita en el botón del cierre; en voz se dice «Escríbenos web». Escribe anuncio/out/${id}-revision.json con {"publicar": true|false, "motivos": [...], "arreglos": [...]} (veta solo por problemas reales que vea un espectador o que incumplan la checklist) y responde con 3 líneas.`, `Revisa ${id} antes de publicar`);
     return JSON.parse(readFileSync(join(RAIZ, 'anuncio', 'out', `${id}-revision.json`), 'utf8'));
   };
-  await paso('revision', () => {
+  await paso('revision', async () => {
     const r = {};
     for (const id of ids) {
       r[id] = revisar(id, 1);
@@ -159,6 +159,9 @@ try {
         agente('director-video', `El revisor final ha vetado el vídeo ${id}. Lee anuncio/out/${id}-revision.json y corrige el plan anuncio/planes/${id}.json aplicando sus arreglos (si hace falta otra toma, cámbiala en "tomas" y borra el clip viejo de anuncio/public/ para que se grabe de nuevo). Si un arreglo afecta al texto, ajusta también "texto" y "pantalla" (mismo número de palabras). No toques la web. Responde con 3 líneas.`, `Corrige ${id}`);
         r[id] = revisar(id, 2);
       }
+      // Cada vídeo llega a Telegram en cuanto está aprobado (Luminia, 16-12-2026), sin esperar al final del día.
+      const mp4 = join(RAIZ, 'anuncio', 'out', `${id}.mp4`);
+      if (r[id].publicar !== false && existsSync(mp4)) await tg.video(mp4, `🎬 <b>${tg.escapar(id)}</b> listo y aprobado · ${tg.escapar(web.sector)} en ${tg.escapar(web.ciudad)}`).catch((e) => log(`Telegram: ${e.message}`));
       latido({ actor: 'revisor-final', tipo: r[id].publicar === false ? 'recado' : 'nota', texto: r[id].publicar === false ? `He vetado ${id} dos veces: ${(r[id].motivos ?? []).join('; ').slice(0, 300)}` : `${id}: aprobado para publicar`, dia });
     }
     const vetados = ids.filter((id) => r[id].publicar === false);
@@ -200,7 +203,7 @@ try {
 
   const p = estado.pasos.publicar?.dato ?? {};
   await tg.mensaje([`✅ <b>Producción del ${dia}</b>`, `Web: ${tg.escapar(web.sector)} en ${tg.escapar(web.ciudad)} · ${tg.escapar(web.estilo)}`, ...el.videos.map((v) => `• Franja ${v.franja}: ${v.formato}, ${v.intensidad}, ${v.voz.nombre} → ${p[v.franja] ?? 'sin publicar'}`)].join('\n'));
-  for (const id of ids) if (existsSync(join(RAIZ, 'anuncio', 'out', `${id}.mp4`))) await tg.video(join(RAIZ, 'anuncio', 'out', `${id}.mp4`), `Vídeo ${tg.escapar(id)} (aviso previo: /vetar lo cambia)`).catch(() => {});
+  // los vídeos ya se enviaron uno a uno al aprobarse
 } catch (e) {
   console.error(e);
   latido({ actor: PASO_ACTOR[pasoActual] ?? 'vigia', tipo: 'recado', texto: `Me he parado en «${pasoActual || 'inicio'}»: ${String(e.message).slice(0, 260)}. Se reanuda desde aquí en el siguiente intento.`, dia, nivel: 'urgente' });
