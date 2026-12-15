@@ -37,7 +37,8 @@ const VO = join(AQUI, "scripts", "vo");
 const voFile = (f) => `${plan.id}-${f.id}`;
 const vigente = (f) => {
   const j = join(VO, `${voFile(f)}.json`);
-  if (!existsSync(j)) return false;
+  // hace falta el audio, no solo sus tiempos (los .wav no van a git: en GitHub se regeneran)
+  if (!existsSync(j) || !existsSync(join(VO, `${voFile(f)}.wav`))) return false;
   const d = JSON.parse(readFileSync(j, "utf8"));
   return d.texto === f.texto && d.voz === plan.voz.id;
 };

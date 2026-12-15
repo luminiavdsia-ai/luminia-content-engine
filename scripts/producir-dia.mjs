@@ -77,17 +77,24 @@ try {
   const web = el.web;
 
   // 2 · música con licencia (Mixkit) para cada vídeo
+  const traerMusica = (v) => {
+    const salida = execFileSync(process.execPath, ['scripts/sfx.mjs', 'music', v.mixkit, '--as', v.mixkit], { cwd: join(RAIZ, 'pelicula'), encoding: 'utf8' });
+    mkdirSync(join(RAIZ, 'anuncio', 'music'), { recursive: true });
+    copyFileSync(join(RAIZ, 'pelicula', 'public', 'music', `${v.mixkit}.mp3`), join(RAIZ, 'anuncio', 'music', `${v.mixkit}.mp3`));
+    return salida;
+  };
   const musica = await paso('musica', () => {
     const datos = {};
     for (const v of el.videos) {
-      const salida = execFileSync(process.execPath, ['scripts/sfx.mjs', 'music', v.mixkit, '--as', v.mixkit], { cwd: join(RAIZ, 'pelicula'), encoding: 'utf8' });
+      const salida = traerMusica(v);
       const m = /startFrom=\{([\d.]+)\}.*?\(([\d.]+) BPM/s.exec(salida);
-      mkdirSync(join(RAIZ, 'anuncio', 'music'), { recursive: true });
-      copyFileSync(join(RAIZ, 'pelicula', 'public', 'music', `${v.mixkit}.mp3`), join(RAIZ, 'anuncio', 'music', `${v.mixkit}.mp3`));
       datos[v.franja] = { archivo: `music/${v.mixkit}.mp3`, desde: m ? +m[1] : 0, bpm: m ? Math.round(+m[2]) : 120, mixkit: v.mixkit };
     }
     return datos;
   }, 'Busca música con licencia para los dos vídeos');
+
+  // Al reanudar en otra máquina (GitHub), la música no está en git: se vuelve a descargar.
+  for (const v of el.videos) if (!existsSync(join(RAIZ, 'anuncio', 'music', `${v.mixkit}.mp3`))) { log(`descargando de nuevo ${v.mixkit}`); traerMusica(v); }
 
   // 3 · la web
   await paso('web', () => {
