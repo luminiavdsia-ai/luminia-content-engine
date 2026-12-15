@@ -4,18 +4,20 @@ import { basename, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { leerEnv } from './lib/env.mjs';
+import { existsSync } from 'node:fs';
+const bin = (n) => (existsSync(`/opt/homebrew/bin/${n}`) ? `/opt/homebrew/bin/${n}` : n);
 
 const [archivo, texto = ''] = process.argv.slice(2);
 if (!archivo) { console.error('Uso: node scripts/telegram-video.mjs <video.mp4> "<texto>"'); process.exit(1); }
 const env = await leerEnv();
 // Telegram necesita ancho, alto y duración: sin ellos puede mostrar el vídeo deformado.
 // Si el vídeo pasa de 1080 de ancho, se envía una copia 1080×1920 (Telegram lo recomprimiría igual).
-const sonda = (f) => execFileSync('/opt/homebrew/bin/ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height:format=duration', '-of', 'json', f]).toString();
+const sonda = (f) => execFileSync(bin('ffprobe'), ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height:format=duration', '-of', 'json', f]).toString();
 let info = JSON.parse(sonda(archivo));
 let envio = archivo;
 if (info.streams[0].width > 1080) {
   envio = join(tmpdir(), `telegram-${Date.now()}.mp4`);
-  execFileSync('/opt/homebrew/bin/ffmpeg', ['-loglevel', 'error', '-y', '-i', archivo, '-vf', 'scale=1080:-2:flags=lanczos', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', envio]);
+  execFileSync(bin('ffmpeg'), ['-loglevel', 'error', '-y', '-i', archivo, '-vf', 'scale=1080:-2:flags=lanczos', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', envio]);
   info = JSON.parse(sonda(envio));
 }
 const datos = await readFile(envio);

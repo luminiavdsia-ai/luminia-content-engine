@@ -6,6 +6,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { Bus, SR, bell, convolve, makeIR, noise, readWav, riser, tone, whoosh } from "./dsp.mjs";
 import { mixdown, voiceBus } from "./mix.mjs";
+const bin = (n) => (fs.existsSync(`/opt/homebrew/bin/${n}`) ? `/opt/homebrew/bin/${n}` : n);
 
 const [nombre, efectosArchivo] = process.argv.slice(2);
 const TL = JSON.parse(fs.readFileSync(new URL(`../src/timeline/${nombre}.json`, import.meta.url)));
@@ -15,7 +16,7 @@ const N = Math.ceil((TOTAL + 0.2) * SR);
 
 // música: mp3 → wav 44,1 kHz y recorte desde musicFrom, con salida suave en el último segundo y medio
 const wav = `/tmp/musica-${nombre}.wav`;
-execFileSync("/opt/homebrew/bin/ffmpeg", ["-loglevel", "error", "-y", "-ss", String(TL.musicFrom), "-i", fileURLToPath(new URL(`../${TL.music}`, import.meta.url)), "-t", String(TOTAL + 0.3), "-ar", String(SR), "-ac", "2", "-c:a", "pcm_s16le", wav]);
+execFileSync(bin('ffmpeg'), ["-loglevel", "error", "-y", "-ss", String(TL.musicFrom), "-i", fileURLToPath(new URL(`../${TL.music}`, import.meta.url)), "-t", String(TOTAL + 0.3), "-ar", String(SR), "-ac", "2", "-c:a", "pcm_s16le", wav]);
 const m = readWav(wav);
 const music = new Bus(N);
 for (let i = 0; i < Math.min(N, m.n); i++) {

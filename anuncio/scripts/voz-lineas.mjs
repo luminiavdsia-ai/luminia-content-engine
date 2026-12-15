@@ -3,9 +3,10 @@
 // Uso: node scripts/voz-lineas.mjs <guion.json>   guion: { "modelo"?: "eleven_v3", "lineas": [{ "id", "texto", "tono"? }] }
 // Tonos (ajustes de voz): gancho (más intención), cuerpo (tranquilo), pregunta (subida al final), cierre (cercano).
 import { execFileSync } from 'node:child_process';
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+const bin = (n) => (existsSync(`/opt/homebrew/bin/${n}`) ? `/opt/homebrew/bin/${n}` : n);
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const RAIZ = join(AQUI, '..', '..');
@@ -40,7 +41,7 @@ for (const l of guion.lineas) {
   }
   const mp3 = join(OUT, `${l.id}.mp3`);
   writeFileSync(mp3, Buffer.from(d.audio_base64, 'base64'));
-  execFileSync('/opt/homebrew/bin/ffmpeg', ['-loglevel', 'error', '-y', '-i', mp3, '-ar', '44100', '-ac', '2', '-c:a', 'pcm_s16le', join(OUT, `${l.id}.wav`)]);
+  execFileSync(bin('ffmpeg'), ['-loglevel', 'error', '-y', '-i', mp3, '-ar', '44100', '-ac', '2', '-c:a', 'pcm_s16le', join(OUT, `${l.id}.wav`)]);
   // caracteres → palabras
   const a = d.alignment;
   const words = [];
