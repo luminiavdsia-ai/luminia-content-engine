@@ -73,12 +73,15 @@ jobs:
           [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
           node scripts/producir-dia.mjs "$DIA"
 
-      - name: Guardar vídeos (7 días)
+      - name: Guardar vídeos, fotogramas y revisión (7 días)
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: videos-${{ github.run_id }}
-          path: anuncio/out/*.mp4
+          path: |
+            anuncio/out/*.mp4
+            anuncio/out/*-revision.json
+            anuncio/out/*-fotos/*.jpg
           retention-days: 7
           if-no-files-found: ignore
 
@@ -87,6 +90,7 @@ jobs:
         run: |
           git config user.name "luminia-bot"
           git config user.email "luminia-bot@users.noreply.github.com"
-          git add sites data anuncio/planes || true
+          git add sites data anuncio/planes anuncio/src/timeline || true
           git diff --cached --quiet || git commit -m "Producción $(TZ=Europe/Madrid date +%F)"
-          git pull --rebase -q && git push -q
+          git checkout -- . 2>/dev/null || true
+          git pull --rebase --autostash -q && git push -q
