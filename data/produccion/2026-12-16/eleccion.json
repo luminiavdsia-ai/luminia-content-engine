@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-16",
+ "web": {
+  "id": "2026-12-16-b",
+  "carpeta": "sites/2026-12-16-b",
+  "sector": "Consulta de psicología",
+  "sector_id": "psicologia",
+  "grupo": "salud",
+  "ciudad": "Vitoria",
+  "estilo": "Cristal y luz"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-16-A",
+   "formato": "antes-despues",
+   "gancho_tipo": "contraste",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-before-the-dawn-619",
+   "precio_en_voz": true
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-16-B",
+   "formato": "detalle",
+   "gancho_tipo": "pov",
+   "gancho_intensidad": "media",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-silver-lining-1191",
+   "precio_en_voz": false
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oskarbi · Psicología en Vitoria-Gasteiz, en consulta o caminando por el Anillo Verde</title>
+<meta name="description" content="Consulta de psicología en Vitoria-Gasteiz. Terapia en consulta, online o caminando por el Anillo Verde. Primera conversación de 20 minutos sin coste. Concepto de diseño.">
+<meta name="theme-color" content="#E8ECE8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/node_modules/lenis/dist/lenis.css">
+<link rel="stylesheet" href="estilos.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<a class="saltar" href="#hablar">Saltar al contenido</a>
+
+<header class="cabecera" id="cabecera">
+  <a class="logo" href="#" aria-label="Oskarbi, inicio">oskarbi<i>.</i></a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#hablar">Dónde hablamos</a>
+    <a href="#tramos">Tramos</a>
+    <a href="#temas">Qué tratamos</a>
+    <a href="#empezar">Tarifas</a>
+  </nav>
+  <div class="cabecera-acciones">
+    <a class="tel" href="tel:+34945000000">945 000 000</a>
+    <a class="boton boton-tinta boton-mini" href="#reservar">Reservar</a>
+  </div>
+</header>
+
+<main>
+  <!-- 1 · Hero: escena fija con scrub; el cristal se desempaña -->
+  <section class="hero" id="hero" aria-label="Presentación">
+    <div class="hero-fijo">
+      <canvas class="vaho" id="vaho" aria-hidden="true"></canvas>
+      <img class="hero-respaldo" src="img/pixabay-3130988.jpg" alt="" aria-hidden="true">
+      <div class="hero-antes" id="antes">
+        <p class="hero-lugar">Psicología · Vitoria-Gasteiz</p>
+        <h1 class="hero-titular" id="titular1">Hay días en que todo se&nbsp;ve <em>empañado</em>.</h1>
+        <p class="hero-pista" id="pista"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1.5a1.5 1.5 0 0 1 3 0V11m0-1a1.5 1.5 0 0 1 3 0v4.5A5.5 5.5 0 0 1 12.5 20h-1.2a5 5 0 0 1-3.9-1.9L4.6 14.6a1.5 1.5 0 0 1 2.2-2l2.2 2"/></svg>Pasa el dedo por el cristal o baja despacio</p>
+      </div>
+      <div class="hero-despues" id="despues">
+        <p class="hero-titular hero-titular-claro" id="titular2" aria-hidden="true">Se aclara hablando.<br>A&nbsp;veces, <em>caminando</em>.</p>
+        <div class="hero-panel cristal" id="panel">
+          <p>Terapia para adultos y adolescentes en el centro de Vitoria-Gasteiz, online o andando por el Anillo Verde. Empezamos con una conversación de 20&nbsp;minutos, sin coste.</p>
+          <div class="hero-botones">
+            <a class="boton boton-ambar" href="#reservar">Pedir la primera conversación</a>
+            <a class="enlace" href="#tramos">Ver los tramos</a>
+          </div>
+        </div>
+      </div>
+      <p class="hero-foto-pie" id="piefoto">Zabalgana, un martes de noviembre a las 9:40</p>
+    </div>
+  </section>
+
+  <!-- 2 · Dónde hablamos -->
+  <section class="hablar" id="hablar">
+    <div class="hablar-texto">
+      <h2 class="titulo">Tres sitios para hablar. Tú eliges cada semana.</h2>
+      <p class="entradilla">No todo se cuenta igual sentado frente a alguien. Por eso en Oskarbi la sesión puede cambiar de sitio según lo que necesites ese día.</p>
+    </div>
+    <ol class="sitios">
+      <li>
+        <h3>En consulta</h3>
+        <p>Una sala pequeña con luz de patio en la calle Fueros, a cinco minutos de la Virgen Blanca. Sillón, té y la puerta cerrada.</p>
+        <span class="dato">50 min · 60 €</span>
+      </li>
+      <li>
+        <h3>Caminando</h3>
+        <p>Quedamos en el arranque de un tramo del Anillo Verde y hablamos andando, a tu ritmo, en paralelo y sin mesa de por medio.</p>
+        <span class="dato">50 min · 65 €</span>
+      </li>
+      <li>
+        <h3>Online</h3>
+        <p>Por videollamada cuando viajas, cuando llueve de lado o cuando salir de casa es justo lo que cuesta. Enlace privado, sin descargar nada.</p>
+        <span class="dato">50 min · 60 €</span>
+      </li>
+    </ol>
+    <figure class="hablar-foto">
+      <img src="img/pixabay-5727263.jpg" alt="Sillón de terciopelo verde con una manta de rayas junto a una ventana con cortina blanca y una planta trepadora" loading="lazy" width="1280" height="852">
+      <figcaption>La sala de la calle Fueros</figcaption>
+    </figure>
+  </section>
+
+  <!-- 3 · Imagen que se expande -->
+  <section class="expande" id="caminar" aria-label="Sesiones caminando">
+    <div class="expande-fijo">
+      <div class="marco" id="marco">
+        <img src="img/pixabay-4685238.jpg" alt="Paseo de tierra con bancos de madera entre plátanos de sombra, un día de niebla" loading="lazy" width="1280" height="960">
+      </div>
+      <blockquote class="expande-frase" id="frase">
+        <p><span><i>Hay cosas que se dicen mejor</i></span><span><i>andando al lado</i></span><span><i>que sentados enfrente.</i></span></p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- 4 · Tramos: galería horizontal fijada -->
+  <section class="tramos" id="tramos">
+    <div class="tramos-fijo">
+      <div class="tramos-cabeza">
+        <h2 class="titulo">Cinco tramos que ya conocemos paso a paso.</h2>
+        <p>Elegidos por lo llanos, por los bancos para parar si hace falta y porque a primera hora casi no pasa nadie. Si llueve fuerte, pasamos a la sala sin coste.</p>
+      </div>
+      <div class="pista" id="pistaTramos">
+        <figure class="tramo">
+          <div class="tramo-foto"><img src="img/pixabay-1789903.jpg" alt="Camino de tierra en un bosque con rayos de sol entre la niebla" loading="lazy"></div>
+          <figcaption><h3>Armentia</h3><p>Bosque de quejigos, sombra en verano. Pista ancha y blanda.</p><span class="dato">3,8 km · llano · 50 min</span></figcaption>
+        </figure>
+        <figure class="tramo">
+          <div class="tramo-foto"><img src="img/pixabay-4257170.jpg" alt="Paseo junto al agua con una farola y un árbol de hojas rojizas en un día de niebla" loading="lazy"></div>
+          <figcaption><h3>Salburua</h3><p>Pasarelas junto a las balsas. Se oye a las aves antes de verlas.</p><span class="dato">4,2 km · llano · 55 min</span></figcaption>
+        </figure>
+        <figure class="tramo">
+          <div class="tramo-foto"><img src="img/pixabay-7589934.jpg" alt="Senda cubierta de hojas secas a la orilla de un río con árboles otoñales" loading="lazy"></div>
+          <figcaption><h3>Río Zadorra</h3><p>La senda de la orilla, de Abetxuko hacia Gamarra. Ruido de agua todo el rato.</p><span class="dato">4,0 km · llano · 50 min</span></figcaption>
+        </figure>
+        <figure class="tramo">
+          <div class="tramo-foto"><img src="img/pixabay-1547273.jpg" alt="Bosque de coníferas con niebla y luz de sol filtrándose entre los troncos" loading="lazy"></div>
+          <figcaption><h3>Zabalgana</h3><p>Pinar y pradera al oeste. El tramo para los días de mucha cabeza.</p><span class="dato">3,5 km · repecho suave · 50 min</span></figcaption>
+        </figure>
+        <figure class="tramo">
+          <div class="tramo-foto"><img src="img/pixabay-4685230.jpg" alt="Bancos de madera junto a un muro de piedra en un paseo cubierto de hojas" loading="lazy"></div>
+          <figcaption><h3>La Florida</h3><p>Vuelta corta por el parque del centro, para quien prefiere no alejarse.</p><span class="dato">1,6 km · llano · 45 min</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · Qué tratamos -->
+  <section class="temas" id="temas">
+    <div class="temas-lado">
+      <h2 class="titulo">Lo que más nos traen a&nbsp;consulta.</h2>
+      <p class="temas-pie">Enfoque cognitivo-conductual y de aceptación y compromiso. Si lo tuyo necesita otra especialidad, te lo decimos en la primera conversación y te orientamos.</p>
+      <a class="enlace" href="#reservar">Cuéntanos lo tuyo en 20 minutos</a>
+    </div>
+    <ul class="lista-temas" id="listaTemas">
+      <li><span class="tema">Ansiedad y ataques de pánico</span><span class="tema-nota">Respiración, exposición gradual y entender qué la dispara.</span></li>
+      <li><span class="tema">Duelo y pérdidas</span><span class="tema-nota">También las que no tienen nombre: un trabajo, una ciudad, una amistad.</span></li>
+      <li><span class="tema">Desgaste en el trabajo</span><span class="tema-nota">Cuando el domingo por la tarde ya pesa como un lunes.</span></li>
+      <li><span class="tema">Insomnio y rumiación</span><span class="tema-nota">Pensamientos en bucle a las tres de la mañana.</span></li>
+      <li><span class="tema">Cambios de etapa</span><span class="tema-nota">Separación, mudanza, maternidad o paternidad, jubilación.</span></li>
+      <li><span class="tema">Adolescentes desde 15 años</span><span class="tema-nota">Solo en consulta u online, con una sesión aparte para la familia.</span></li>
+    </ul>
+  </section>
+
+  <!-- 6 · Cómo empezamos y tarifas -->
+  <section class="empezar" id="empezar">
+    <h2 class="titulo">Cómo empezamos.</h2>
+    <ol class="pasos">
+      <li><span class="paso-n">Hoy</span><div><h3>Nos escribes o llamas</h3><p>Con el formulario de abajo o al 945 000 000. Te llamamos antes de 24 horas laborables.</p></div></li>
+      <li><span class="paso-n">20 min</span><div><h3>Primera conversación, sin coste</h3><p>Por teléfono. Nos cuentas qué te trae y te decimos con franqueza si podemos ayudarte.</p></div></li>
+      <li><span class="paso-n">Semana 1</span><div><h3>Primera sesión, donde prefieras</h3><p>En la sala, online o en un tramo. A partir de ahí, puedes cambiar de sitio cada semana.</p></div></li>
+    </ol>
+    <dl class="tarifas">
+      <div><dt>Primera conversación por teléfono</dt><dd>Sin coste</dd></div>
+      <div><dt>Sesión en consulta u online, 50 min</dt><dd>60 €</dd></div>
+      <div><dt>Sesión caminando, 50 min</dt><dd>65 €</dd></div>
+      <div><dt>Bono de cuatro sesiones</dt><dd>220 €</dd></div>
+    </dl>
+  </section>
+
+  <!-- 7 · Reservar -->
+  <section class="reservar" id="reservar">
+    <img class="reservar-fondo" src="img/pixabay-4685230.jpg" alt="" aria-hidden="true" loading="lazy">
+    <div class="reservar-caja cristal" id="caja">
+      <form class="formulario" id="formulario" novalidate>
+        <h2 class="titulo">Pide la primera conversación.</h2>
+        <fieldset>
+          <legend>¿Dónde te gustaría empezar?</legend>
+          <div class="segmento" id="segmento">
+          <span class="segmento-luz" aria-hidden="true"></span>
+          <label><input type="radio" name="sitio" value="consulta" checked><span>En consulta</span></label>
+          <label><input type="radio" name="sitio" value="caminando"><span>Caminando</span></label>
+          <label><input type="radio" name="sitio" value="online"><span>Online</span></label>
+          </div>
+        </fieldset>
+        <p class="segmento-detalle" id="detalle" aria-live="polite">Calle Fueros, Vitoria-Gasteiz · 50 min · 60 €</p>
+        <fieldset class="franjas">
+          <legend>¿Cuándo te viene mejor?</legend>
+          <label><input type="radio" name="franja" value="manana" checked><span>Mañanas</span></label>
+          <label><input type="radio" name="franja" value="tarde"><span>Tardes</span></label>
+          <label><input type="radio" name="franja" value="sabado"><span>Sábado por la mañana</span></label>
+        </fieldset>
+        <div class="campos">
+          <label class="campo"><span>Nombre</span><input name="nombre" autocomplete="given-name" required placeholder="Cómo quieres que te llamemos"></label>
+          <label class="campo"><span>Teléfono</span><input name="telefono" type="tel" inputmode="tel" autocomplete="tel" required placeholder="600 000 000"></label>
+        </div>
+        <p class="error" id="error" role="alert" hidden>Falta tu nombre o un teléfono de 9 cifras para poder llamarte.</p>
+        <button class="boton boton-ambar boton-grande" type="submit" id="enviar"><span>Pedir la llamada</span></button>
+        <p class="formulario-pie">Solo usamos tu teléfono para esta llamada. Secreto profesional desde el primer minuto.</p>
+      </form>
+      <div class="enviado" id="enviado" hidden tabindex="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+        <h2 class="titulo">Recibido.</h2>
+        <p>Te llamamos antes de 24 horas laborables desde el <strong>945 000 000</strong>. Si no puedes coger, te dejamos un mensaje y volvemos a probar.</p>
+        <button class="enlace" type="button" id="otra">Volver al formulario</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="pie-marca">
+    <p class="logo logo-grande">oskarbi<i>.</i></p>
+    <p>En euskera, cielo despejado.</p>
+  </div>
+  <div class="pie-datos">
+    <p>Calle Fueros, primer piso<br>01005 Vitoria-Gasteiz</p>
+    <p><a href="tel:+34945000000">945 000 000</a><br><a href="mailto:hola@oskarbi.example">hola@oskarbi.example</a></p>
+    <p>Lunes a viernes, 8:30 a 20:30<br>Sábados, 9:00 a 13:00</p>
+  </div>
+  <p class="pie-legal"><span class="concepto">Concepto de diseño</span> de Luminia. Oskarbi es una consulta ficticia; los datos de contacto son inventados. Fotos de Pixabay.</p>
+</footer>
+
+<div class="barra-movil" id="barraMovil">
+  <a class="boton boton-claro" href="tel:+34945000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Llamar</a>
+  <a class="boton boton-ambar" href="#reservar">Pedir conversación</a>
+</div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

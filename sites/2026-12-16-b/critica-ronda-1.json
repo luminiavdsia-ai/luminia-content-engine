@@ -1,0 +1,26 @@
+{
+  "aprobada": false,
+  "media": 6.9,
+  "puntuaciones": {
+    "jerarquia": 7,
+    "tipografia": 8,
+    "color_y_contraste": 7,
+    "espaciado": 6,
+    "coherencia_imagenes": 6,
+    "version_movil": 6,
+    "factor_quiero_esto": 7,
+    "nivel_premium_en_movimiento": 8
+  },
+  "errores_detector": [
+    "No se ha podido ejecutar `npx impeccable detect`: el paquete impeccable@4.13.16 no está instalado y el brief no trae su salida. Hay que ejecutarlo en la ronda 2."
+  ],
+  "veredicto": "Buen concepto (terapia caminando por el Anillo Verde, cristal empañado que se aclara) con un sistema tipográfico serio (Newsreader + Hanken) y movimiento de verdad: shader de vaho con scrub, imagen que se expande y galería horizontal fijada, que se ven bien en la grabación. No se parece a Brasa, Olea, Vértice, Marea ni Alba, lleva la etiqueta «Concepto de diseño» y no hay personas, marcas, opiniones ni texto de relleno. No se aprueba por cuatro motivos. Las gotas del hero parecen canicas 3D con puntos rojizos y tapan el menú. El paso de empañado a nítido se ve de golpe en los fotogramas y no como una limpieza desde el centro. La foto otoñal naranja saturada del hero choca con la paleta niebla y musgo y se repite en la reserva. «Qué tratamos» y «Tres sitios» tienen mucho hueco muerto. Faltan las capturas a 390 px y la salida del detector, así que el móvil no se ha podido comprobar.",
+  "cambios": [
+    "Hero: rehacer las gotas del shader para que sean condensación plana y translúcida: más pequeñas (la mayoría por debajo de 6 px a 1440), sin sombra esférica ni el núcleo rojizo, que solo refracten la foto. Detrás del menú (los 96 px de arriba), poner una franja con la niebla sin gotas o un fondo de cristal, para que «Tramos» y «Qué tratamos» no queden tapados por gotas.",
+    "Hero: hacer que la limpieza se lea en la grabación. Entre el 10 % y el 70 % del recorrido de 340 vh, el claro irregular tiene que crecer de forma progresiva desde el centro. En la hoja de fotogramas debe haber al menos dos fotogramas intermedios con el centro nítido y los bordes todavía empañados, y no un salto de todo empañado a todo nítido.",
+    "Imágenes: bajar la saturación y la calidez de la foto del sendero (pixabay-3130988) en el shader y en CSS, como filtro hacia la niebla (saturación ~0,7 y un velo verde grisáceo), para que encaje con #E8ECE8, #1B2621 y #9A4F1C. Usar otra foto distinta como fondo de #reservar, por ejemplo pixabay-4685230 tratada igual, para no repetir la del hero.",
+    "Hero: el texto pequeño bajo el titular (pista o entradilla) no se lee sobre el vaho en el fotograma inicial. Subirlo a 17-18 px con color --tinta y ponerlo sobre una pastilla de cristal o un velo, para que llegue a un contraste de 4,5:1 medido sobre la zona más clara de la niebla.",
+    "Espaciado: en «Qué tratamos» y «Tres sitios para hablar», reducir el hueco vertical muerto (la columna izquierda queda vacía en gran parte de la sección). O se fija el título con position: sticky mientras pasa la lista, o se recorta el padding de sección a un máximo de 160 px arriba y abajo a 1440. Ninguna pantalla de 1440×900 debe quedar con más del 40 % sin contenido.",
+    "Móvil y detector: generar las capturas a 390 px (node scripts/capturar.mjs) y la salida de impeccable detect, y comprobar lo siguiente. El titular del hero cabe en 3 líneas como máximo, sin cortar palabras. La galería de tramos no deja huecos ni desborda. La barra inferior de cristal (Llamar / Pedir conversación) tiene botones de 48 px o más y no tapa el botón #enviar. Los chips del selector y las franjas no se salen de la caja. El detector termina sin errores."
+  ]
+}

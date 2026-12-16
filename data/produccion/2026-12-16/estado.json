@@ -1,0 +1,157 @@
+{
+ "dia": "2026-12-16",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-16T12:37:06.189Z",
+   "dato": {
+    "dia": "2026-12-16",
+    "web": {
+     "id": "2026-12-16-b",
+     "carpeta": "sites/2026-12-16-b",
+     "sector": "Consulta de psicología",
+     "sector_id": "psicologia",
+     "grupo": "salud",
+     "ciudad": "Vitoria",
+     "estilo": "Cristal y luz"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-16-A",
+      "formato": "antes-despues",
+      "gancho_tipo": "contraste",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-before-the-dawn-619",
+      "precio_en_voz": true
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-16-B",
+      "formato": "detalle",
+      "gancho_tipo": "pov",
+      "gancho_intensidad": "media",
+      "intensidad": "suave",
+      "tema": "oscuro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-silver-lining-1191",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-16T12:37:09.201Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-before-the-dawn-619.mp3",
+     "desde": 2.11,
+     "bpm": 115,
+     "mixkit": "mixkit-before-the-dawn-619"
+    },
+    "B": {
+     "archivo": "music/mixkit-silver-lining-1191.mp3",
+     "desde": 12,
+     "bpm": 100,
+     "mixkit": "mixkit-silver-lining-1191"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-16T13:43:30.690Z",
+   "dato": {
+    "carpeta": "sites/2026-12-16-b"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-16T14:43:55.638Z",
+   "dato": {
+    "ronda": 2,
+    "media": 8
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-16T14:46:13.127Z",
+   "dato": {
+    "ids": [
+     "2026-12-16-A",
+     "2026-12-16-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-16T14:47:37.762Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-16T13:43:29.262Z",
+   "turnos": 66,
+   "coste_usd": 2.9263412,
+   "entrada": 110,
+   "salida": 57555,
+   "cache": 4018646
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-16T13:46:48.703Z",
+   "turnos": 15,
+   "coste_usd": 0.3153194,
+   "entrada": 22,
+   "salida": 4556,
+   "cache": 148557
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-16T14:29:41.746Z",
+   "turnos": 63,
+   "coste_usd": 1.5892503999999996,
+   "entrada": 84,
+   "salida": 20415,
+   "cache": 2444672
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-16T14:43:54.260Z",
+   "turnos": 31,
+   "coste_usd": 0.48671400000000004,
+   "entrada": 46,
+   "salida": 6680,
+   "cache": 391010
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-16T14:46:11.881Z",
+   "turnos": 18,
+   "coste_usd": 0.392182,
+   "entrada": 22,
+   "salida": 16745,
+   "cache": 266520
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-16T14:47:36.303Z",
+   "turnos": 18,
+   "coste_usd": 0.2807767,
+   "entrada": 10,
+   "salida": 13344,
+   "cache": 65527
+  }
+ ]
+}

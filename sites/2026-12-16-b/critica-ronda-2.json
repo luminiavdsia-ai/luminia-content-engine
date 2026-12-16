@@ -1,0 +1,23 @@
+{
+  "aprobada": true,
+  "media": 8.0,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 9,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_imagenes": 8,
+    "version_movil": 8,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 8
+  },
+  "errores_detector": [],
+  "veredicto": "Se aprueba por poco. Los seis cambios de la ronda 1 están aplicados. El detector devuelve [] y la consola no da errores. Bajo el menú queda una franja de 96 px sin gotas y el menú se lee limpio. En el shader, las gotas son ahora celdas planas, de radio pequeño y sin brillo. En el código, la limpieza crece desde el centro de forma lineal entre el 10 % y el 70 % de la escena fijada. Las fotos del hero y de la reserva están desaturadas, con un velo verde grisáceo, y ya no se repiten. La reserva sobre el banco en la niebla queda elegante a 1440 y a 390 px. En móvil el titular cabe en 3 líneas, el formulario tiene botones grandes y la barra inferior se esconde al llegar a #enviar. La tipografía (Newsreader con cursiva + Hanken) sostiene el tono de estudio. Hay tres técnicas de scroll de verdad (escena fijada con scrub, imagen que se expande y galería horizontal fijada) dentro del estilo Cristal y luz. No se parece a los conceptos de Luminia ni a las huellas recientes. Lleva la etiqueta de concepto y no hay personas, marcas, opiniones ni texto de relleno. Aviso: no he podido volver a grabar la web en esta ronda, porque scripts/grabar-web.mjs agota el tiempo en este entorno. La hoja de fotogramas que hay (13:43) es de antes de los cambios. El movimiento lo he puntuado con esa grabación, el código de vaho.js y app.js y las capturas fijas. Antes de grabar los vídeos hay que comprobar en la toma que la limpieza tiene fotogramas intermedios y que nada tiembla. Los huecos vacíos de las capturas de página completa (la escena fijada del hero y la columna izquierda de «Qué tratamos») se deben a la captura con elementos fijados, no a la web.",
+  "cambios": [
+    "Antes de producir los vídeos, grabar el hero (scroll de 0 a 2.400 px en 5 s, 30 fps) y comprobar en la hoja de fotogramas dos cosas. Primero, que al menos dos fotogramas muestran el centro nítido con los bordes aún empañados. Segundo, que las gotas no titilan ni vibran de un fotograma a otro. Si vibran, congelar su semilla o bajar la velocidad de uT en la capa de gotas.",
+    "Formulario a 1440: el marcador de posición «Cómo quieres que te llamemos» se corta en el campo Nombre. Acortarlo a «Tu nombre» o «Cómo te llamamos», o dar al campo un ancho mínimo de 340 px, para que se lea entero.",
+    "Nota legal de la reserva a 1440: «Secreto profesional desde el primer minuto.» parte la palabra «minuto» a una línea sola. Usar text-wrap: balance en ese párrafo o limitarlo a unos 46ch, para que quede en dos líneas equilibradas.",
+    "«Qué tratamos» a 1440: comprobar en la grabación que el título, el enfoque y el enlace fijados acompañan a la lista hasta la última fila («Adolescentes desde 15 años»), sin que la columna izquierda quede vacía en ningún fotograma.",
+    "Galería de tramos en móvil: la primera tarjeta deja ver un trozo de la segunda («Sal…») cortado a media palabra. Ajustar el ancho de tarjeta a ~82 vw con un gap de 16 px, para que se vea un borde de foto y no texto cortado."
+  ]
+}

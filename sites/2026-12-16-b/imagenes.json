@@ -1,0 +1,11 @@
+{
+  "fuente": "Pixabay (node scripts/stock.mjs)",
+  "busquedas": [
+    { "busqueda": "foggy forest path", "orientacion": "horizontal", "usadas": ["pixabay-3130988.jpg (hero, desaturada hacia la niebla)", "pixabay-1789903.jpg (Armentia)", "pixabay-1547273.jpg (Zabalgana)"] },
+    { "busqueda": "misty park path autumn", "orientacion": "horizontal", "usadas": ["pixabay-4685238.jpg (imagen que se expande)", "pixabay-4685230.jpg (La Florida y fondo de reserva, desaturada)", "pixabay-4257170.jpg (Salburua)"] },
+    { "busqueda": "armchair plant window interior", "orientacion": "horizontal", "usadas": ["pixabay-5727263.jpg (sala de consulta)"] },
+    { "busqueda": "rain drops window glass", "orientacion": "horizontal", "usadas": [] }
+  ],
+  "descartadas": ["pixabay-1835482.jpg", "pixabay-2685521.jpg", "pixabay-3940580.jpg", "pixabay-7600461.jpg"],
+  "nota": "El río Zadorra usa pixabay-7589934.jpg (búsqueda «foggy forest path»). Ninguna foto muestra personas ni marcas. Las gotas del hero se generan en un shader; no hay foto de gotas."
+}

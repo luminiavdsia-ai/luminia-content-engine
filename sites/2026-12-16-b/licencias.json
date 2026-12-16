@@ -1,0 +1,35 @@
+{
+  "imagenes": "img/licencias.json (Pixabay Content License)",
+  "tipografias": [
+    {
+      "familia": "Newsreader",
+      "fuente": "Google Fonts",
+      "licencia": "SIL Open Font License 1.1"
+    },
+    {
+      "familia": "Hanken Grotesk",
+      "fuente": "Google Fonts",
+      "licencia": "SIL Open Font License 1.1"
+    }
+  ],
+  "iconos": [
+    {
+      "origen": "Trazos SVG propios dibujados a mano (teléfono, mano, check), al estilo de Lucide",
+      "licencia": "propios"
+    }
+  ],
+  "librerias": [
+    {
+      "nombre": "GSAP + ScrollTrigger + SplitText",
+      "licencia": "licencia estándar de GSAP, gratuita"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    },
+    {
+      "nombre": "three.js",
+      "licencia": "MIT"
+    }
+  ]
+}

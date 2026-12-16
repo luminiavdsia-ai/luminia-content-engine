@@ -134,5 +134,32 @@
     "movimiento": "alta",
     "efecto": "liquido",
     "registrada": "2026-12-16T00:01:54.739Z"
+  },
+  {
+    "id": "2026-12-16-b",
+    "nombre": "Oskarbi",
+    "sector": "psicologia",
+    "ciudad": "Vitoria",
+    "funcion": "reservar una primera conversación y elegir terapia en consulta o caminando por el Anillo Verde",
+    "estructura": "foto-a-sangre",
+    "paleta": {
+      "familia": "niebla-musgo-ambar",
+      "modo": "claro",
+      "colores": [
+        "#E8ECE8",
+        "#C9D3CD",
+        "#1B2621",
+        "#B4652A"
+      ]
+    },
+    "tipografias": {
+      "titulos": "Newsreader",
+      "texto": "Hanken Grotesk"
+    },
+    "imagen": "foto",
+    "hero": "cristal empañado en shader que se desempaña con el scroll y el dedo hasta dejar ver un sendero del Anillo Verde",
+    "movimiento": "alta",
+    "efecto": "vaho",
+    "registrada": "2026-12-16T13:43:23.325Z"
   }
 ]

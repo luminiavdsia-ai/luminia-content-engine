@@ -1,0 +1,255 @@
+{
+  "id": "2026-12-16-B",
+  "formato": "detalle",
+  "negocio": "Oskarbi",
+  "url": "concepto-oskarbi.luminiadesign.com",
+  "webOscura": false,
+  "intensidad": "suave",
+  "tema": "oscuro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.6,
+      "style": 0.3
+    },
+    "etiqueta": "calm"
+  },
+  "musica": {
+    "archivo": "music/mixkit-silver-lining-1191.mp3",
+    "desde": 12,
+    "bpm": 100,
+    "titulo": "Silver Lining",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "tomas": [
+    {
+      "archivo": "clips/oskarbi/hero-b.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-16-b",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 5.4,
+        "inicio": 0.8,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.8,
+            "y": 0
+          },
+          {
+            "t": 5.0,
+            "y": 2160,
+            "curva": "suave"
+          },
+          {
+            "t": 5.4,
+            "y": 2160
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/oskarbi/tramos.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-16-b",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 5.2,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 6750
+          },
+          {
+            "t": 0.4,
+            "y": 6750
+          },
+          {
+            "t": 4.8,
+            "y": 7800,
+            "curva": "suave"
+          },
+          {
+            "t": 5.2,
+            "y": 7800
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/oskarbi/macro-segmento-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-16-b",
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "fps": 60,
+        "duracion": 4.4,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 10175
+          }
+        ],
+        "acciones": [
+          {
+            "t": 1.6,
+            "tipo": "click",
+            "selector": "#segmento label:nth-of-type(2)"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/oskarbi/hero-movil.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-16-b",
+        "dispositivo": "movil",
+        "escala": 3,
+        "fps": 60,
+        "duracion": 7.6,
+        "inicio": 0.8,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.6,
+            "y": 0
+          },
+          {
+            "t": 4.2,
+            "y": 1688,
+            "curva": "suave"
+          },
+          {
+            "t": 7.6,
+            "y": 1688
+          }
+        ],
+        "acciones": [
+          {
+            "t": 5.2,
+            "tipo": "click",
+            "selector": "#hero .boton-ambar"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/oskarbi/hero-b.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b1",
+        "tono": "gancho",
+        "etiqueta": "curious",
+        "texto": "POV: tu cliente duda de noche. Tu web contesta.",
+        "pantalla": "POV: tu cliente duda \n de noche. Tu web contesta.",
+        "grad": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/oskarbi/tramos.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b2",
+        "tono": "cuerpo",
+        "etiqueta": "calm",
+        "texto": "Y ve cómo trabajas antes de llamarte.",
+        "pantalla": "Y ve cómo trabajas \n antes de llamarte.",
+        "grad": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "clip": "clips/oskarbi/macro-segmento-4x.mp4",
+      "recorte": 0.4,
+      "toque": 6,
+      "pieza": {
+        "w": 1160,
+        "h": 170,
+        "x": 0.5,
+        "y": 0.5
+      },
+      "frase": {
+        "id": "b3",
+        "tono": "cuerpo",
+        "etiqueta": "warmly",
+        "texto": "Elige cómo empezar con un solo toque.",
+        "pantalla": "Elige cómo empezar \n con un solo toque.",
+        "grad": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 3,
+      "clip": "clips/oskarbi/hero-movil.mp4",
+      "recorte": 0.6,
+      "frase": {
+        "id": "b4",
+        "tono": "cuerpo",
+        "etiqueta": "warmly",
+        "texto": "Y desde el móvil te piden cita, sin llamar.",
+        "pantalla": "Y desde el móvil te piden \n cita, sin llamar.",
+        "grad": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "b5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Te hacemos una así, a medida?",
+        "pantalla": "¿Te hacemos una así, \n a medida?",
+        "grad": [
+          5
+        ]
+      },
+      "cta": {
+        "id": "b6",
+        "tono": "cierre",
+        "etiqueta": "warmly",
+        "texto": "Escríbenos «web» y hablamos. La primera llamada es gratis.",
+        "pantalla": "Escríbenos «WEB» \n y hablamos. La primera \n llamada es gratis.",
+        "grad": [
+          1
+        ]
+      }
+    }
+  ]
+}

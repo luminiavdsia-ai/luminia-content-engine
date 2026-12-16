@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-16-A",
+  "formato": "antes-despues",
+  "negocio": "Oskarbi",
+  "url": "concepto-oskarbi.luminiadesign.com",
+  "webOscura": false,
+  "intensidad": "intensa",
+  "tema": "claro",
+  "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.0,
+      "style": 0.6
+    },
+    "etiqueta": "excited"
+  },
+  "musica": {
+    "archivo": "music/mixkit-before-the-dawn-619.mp3",
+    "desde": 2.11,
+    "bpm": 115,
+    "titulo": "Before the Dawn",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "tomas": [
+    {
+      "archivo": "clips/oskarbi/hero.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-16-b",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 9,
+        "inicio": 0.8,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 1.0,
+            "y": 0
+          },
+          {
+            "t": 8.0,
+            "y": 2160,
+            "curva": "suave"
+          },
+          {
+            "t": 9,
+            "y": 2160
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/oskarbi/macro-boton-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-16-b",
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "fps": 60,
+        "duracion": 4.4,
+        "inicio": 0.8,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 2160
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/oskarbi/reserva-movil.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-16-b",
+        "dispositivo": "movil",
+        "escala": 3,
+        "fps": 60,
+        "duracion": 5.2,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 11000
+          },
+          {
+            "t": 1.8,
+            "y": "#segmento",
+            "curva": "suave",
+            "desfase": -250
+          }
+        ],
+        "acciones": [
+          {
+            "t": 2.6,
+            "tipo": "click",
+            "selector": "#segmento label:nth-of-type(2)"
+          },
+          {
+            "t": 3.7,
+            "tipo": "click",
+            "selector": ".franjas label:nth-of-type(2)"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "antes-despues",
+      "compases": 2,
+      "antes": "clips/antes/oskarbi-2012.png",
+      "clip": "clips/oskarbi/hero.mp4",
+      "recorte": 0.3,
+      "cambio": 1.9,
+      "frase": {
+        "id": "a1",
+        "tono": "gancho",
+        "etiqueta": "confident",
+        "texto": "Tu web hoy. Y la que atrae clientes.",
+        "pantalla": "Tu web hoy. \n Y la que atrae clientes.",
+        "grad": [
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/oskarbi/hero.mp4",
+      "recorte": 4.4,
+      "frase": {
+        "id": "a2",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Tu cliente baja y el cristal se aclara. Se queda.",
+        "pantalla": "Tu cliente baja y el cristal \n se aclara. Se queda.",
+        "grad": [
+          8,
+          9
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "clip": "clips/oskarbi/macro-boton-4x.mp4",
+      "recorte": 0.6,
+      "toque": 6,
+      "pieza": {
+        "w": 600,
+        "h": 150,
+        "x": 0.1625,
+        "y": 0.918
+      },
+      "frase": {
+        "id": "a3",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Y un botón que invita a escribirte.",
+        "pantalla": "Y un botón \n que invita a escribirte.",
+        "grad": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 2,
+      "clip": "clips/oskarbi/reserva-movil.mp4",
+      "recorte": 0.8,
+      "frase": {
+        "id": "a4",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Y te reservan con el pulgar, aunque duermas.",
+        "pantalla": "Y te reservan con el pulgar, \n aunque duermas.",
+        "grad": [
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "a5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Y si tu web trabajara así?",
+        "pantalla": "¿Y si tu web \n trabajara así?",
+        "grad": [
+          4
+        ]
+      },
+      "cta": {
+        "id": "a6",
+        "tono": "cierre",
+        "etiqueta": "confident",
+        "texto": "Webs desde seiscientos euros más IVA. Escríbenos «web».",
+        "pantalla": "Webs desde 600 € + IVA. \n Escríbenos «WEB».",
+        "grad": [
+          7
+        ]
+      }
+    }
+  ]
+}
