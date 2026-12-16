@@ -47,36 +47,8 @@
 
   const pintarHero = () => {
     const t = reloj();
-    // Entrada (16-12-2026, sustituye a la «respiración» que cambiaba el grosor de cada letra y hacía temblar la
-    // palabra): cada letra sube desde la línea base revelándose con una máscara, escalonada y con final suave.
-    // Después la palabra queda quieta y nítida; lo que vive es la foto del patio dentro de las letras.
-    letras.forEach((l, i) => {
-      const e = clamp(entrada * 1.45 - i * 0.09);
-      const sube = 1 - (1 - e) ** 4;
-      l.style.transform = `translateY(${((1 - sube) * 38).toFixed(2)}%)`;
-      l.style.clipPath = `inset(${((1 - sube) * 100).toFixed(2)}% 0 -10% 0)`;
-      l.style.opacity = clamp(e * 2.2).toFixed(3);
-    });
-
-    // Zoom desde la i: el punto del tallo viaja al centro de la pantalla mientras crece.
-    const z = clamp((prog - 0.05) / 0.66);
-    const s = 1 + z ** 3 * 70;
-    const m = 1 - (1 - z) ** 2;
-    const px = pivote.offsetLeft + pivote.offsetWidth / 2;
-    const py = pivote.offsetTop + pivote.offsetHeight * 0.66;
-    const Px = palabra.offsetLeft + px;
-    const Py = palabra.offsetTop + py;
-    const cx = calado.clientWidth / 2;
-    const cy = calado.clientHeight / 2;
-    const tx = px + (cx - Px) * m - px * s;
-    const ty = py + (cy - Py) * m - py * s;
-    palabra.style.transform = `translate(${tx.toFixed(2)}px, ${ty.toFixed(2)}px) scale(${s.toFixed(4)})`;
-
-    calado.style.opacity = (1 - clamp((prog - 0.68) / 0.08)).toFixed(3);
-    // La foto dentro de las letras se desplaza despacio, como un plano de cámara (solo en reposo, se apaga al bajar).
-    const vida = reducido ? 0 : 1 - clamp(prog / 0.1);
-    const px2 = Math.sin(t * 0.22) * 1.6 * vida, py2 = Math.cos(t * 0.17) * 1.1 * vida;
-    foto.style.transform = `translate(${px2.toFixed(3)}%, ${py2.toFixed(3)}%) scale(${(1.12 - 0.12 * clamp(prog / 0.82)).toFixed(4)})`;
+    // Pared de azulejos (muro.js): cascada de entrada, volteo desde el centro y avance de cámara al centro.
+    window.muroAzulete?.pintar(prog, entrada, t);
     const fuera = clamp(prog / 0.06);
     heroTexto.style.opacity = heroPie.style.opacity = (1 - fuera).toFixed(3);
     heroTexto.style.transform = `translateY(${(-fuera * 40).toFixed(1)}px)`;

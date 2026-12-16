@@ -34,7 +34,7 @@
       "toma": {
         "carpeta": "sites/2026-12-17-b",
         "dispositivo": "escritorio",
-        "escala": 2,
+        "escala": 1.5,
         "fps": 60,
         "duracion": 6.5,
         "inicio": 0.6,

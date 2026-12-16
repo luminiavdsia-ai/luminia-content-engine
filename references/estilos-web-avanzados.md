@@ -28,13 +28,16 @@ Luminia quiere que las webs de los vídeos parezcan carísimas, futuristas y hec
 7. **Imagen que se expande:** `clip-path: inset(20% 30% round 24px)` → `inset(0 round 0)` con scrub, y la foto de dentro con `scale: 1.3 → 1`.
 8. **Cámara 3D con el scroll:** Three.js con la cámara sobre una `CatmullRomCurve3` según el progreso del scroll; se renderiza solo cuando cambia y se compila el shader antes de que aparezca.
 9. **Secuencia de imágenes:** el progreso del scroll elige el fotograma (`idx += (objetivo - idx) * 0.12`). Se precargan en bloques con `img.decode()`.
-10. **Microinteracciones premium:** botón magnético (se desplaza hasta 8 px hacia el cursor), cursor propio solo en escritorio, subrayados que se dibujan y contadores con `tabular-nums`.
+10. **Pared de piezas en 3D que se voltean (Azulete, 16-12-2026):** una malla instanciada de Three.js con N×M piezas (azulejos, baldosas, teclas, fichas…) con el motivo de la marca por delante y un trozo de la foto por detrás. Caen en cascada desde el centro al cargar; con el scroll, una onda desde el centro las voltea hasta montar la foto, y la cámara avanza recta al centro. Código: `sites/2026-12-17-b/muro.js`.
+11. **Microinteracciones premium:** botón magnético (se desplaza hasta 8 px hacia el cursor), cursor propio solo en escritorio, subrayados que se dibujan y contadores con `tabular-nums`.
 
 ## Lo que delata a la IA (prohibido)
 
 - Degradados morados genéricos, brillos de neón sin motivo y emojis.
 - Tarjetas idénticas en rejilla de tres y titulares centrados en todas las secciones.
 - Iconos de librería en círculos de color y sombras grandes en todo.
+- **Texto que «respira» o tiembla:** nunca animes en cada fotograma el grosor, el ancho o el tamaño de letras sueltas dentro de una palabra. Cambia el ancho de cada letra, las demás se empujan y la palabra tiembla (le pasó a Azulete y a Luminia le pareció un fallo).
+- **Zoom hacia un punto descentrado:** los acercamientos de cámara van recto al centro de la pantalla, no a una letra o un rincón.
 - Animaciones de «aparecer al hacer scroll» iguales para todos los bloques (fundido y subida de 20 px): cada sección debe moverse con su propia lógica.
 - Texto de relleno o con fórmulas: «Descubre», «Experiencia única», «Lleva tu negocio al siguiente nivel».
 
