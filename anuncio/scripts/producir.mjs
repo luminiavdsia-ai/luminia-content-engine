@@ -115,7 +115,7 @@ if (opt("--fotos")) {
   mkdirSync(dir, { recursive: true });
   for (const s of String(opt("--fotos")).split(",")) {
     const f = Math.round(Number(s) * 60);
-    run(NPX, ["remotion", "still", bundle, "Video", join(dir, `${String(f).padStart(5, "0")}.jpg`), `--frame=${f}`, `--props=${props}`, "--scale=0.3", "--image-format=jpeg", "--log=error"]);
+    run(NPX, ["remotion", "still", bundle, "Video", join(dir, `${String(f).padStart(5, "0")}.jpg`), `--frame=${f}`, `--props=${props}`, "--scale=0.3", "--image-format=jpeg", "--timeout=180000", "--log=error"]);
   }
   console.log(`· fotos en ${dir}`);
 }
@@ -124,7 +124,7 @@ if (opt("--render")) {
   // Redes: Instagram, Facebook y TikTok reproducen como máximo 1080×1920, así que el render por defecto es 1080p60
   // con calidad alta (4 veces más rápido que 4K). --4k solo para YouTube o anuncios.
   const escala = opt("--4k") ? "2" : "1";
-  run(NPX, ["remotion", "render", bundle, "Video", salida, `--props=${props}`, `--scale=${escala}`, "--crf=15", "--color-space=bt709", "--audio-bitrate=320k", "--concurrency=4", "--log=error"]);
+  run(NPX, ["remotion", "render", bundle, "Video", salida, `--props=${props}`, `--scale=${escala}`, "--crf=15", "--color-space=bt709", "--audio-bitrate=320k", "--concurrency=4", "--timeout=180000", "--log=error"]);
   console.log(`· vídeo: ${salida}`);
   informe(salida);
   if (opt("--telegram")) process.stdout.write(run(NODE, ["scripts/telegram-video.mjs", salida, String(opt("--telegram"))], RAIZ));
