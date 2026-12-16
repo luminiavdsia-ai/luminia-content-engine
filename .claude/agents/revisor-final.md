@@ -18,6 +18,10 @@ Brief JSON con: rutas de los 8 fotogramas clave, informe técnico, guion, pies d
 
 Aplica la skill `checklist-publicacion` punto por punto. Mira cada fotograma.
 
+## Temblores
+
+Mira los fotogramas seguidos de cada plano: si algo tiembla, se mece o vibra (sobre todo en los planos macro, que amplían la web), veta el vídeo y pide cambiar la toma por una zona quieta de la web.
+
 ## Salida
 
 `<carpeta>/revision-final.json` con el formato de la skill.
