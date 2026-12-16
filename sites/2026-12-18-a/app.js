@@ -53,42 +53,39 @@ let dibujar = () => {
   let i = Math.round(idx);
   while (i > 0 && !(fotos[i].complete && fotos[i].naturalWidth)) i--;
   const im = fotos[i];
-  // recogida final en una ventana redondeada a la derecha (abajo en móvil), con el fondo pasando a claro
-  const e = suave(Math.min(1, Math.max(0, (estado.p - 0.74) / 0.14)));
-  const escritorio = w > 900;
-  const fw = escritorio ? Math.min(w * 0.42, h * 0.9) : w * 0.84;
-  const fh = escritorio ? fw : fw * 0.86;
-  const dx = escritorio ? w * 0.93 - fw : (w - fw) / 2;
-  const dy = escritorio ? (h - fh) / 2 : h - fh - 40;
-  const x = mezcla(0, dx, e), y = mezcla(0, dy, e), ww = mezcla(w, fw, e), hh = mezcla(h, fh, e), r = mezcla(0, 32, e);
+  // Final (16-12-2026): la cámara entra en el corazón. El corazón se desliza al centro, la cámara avanza recta hacia
+  // él con un desenfoque de movimiento y la espuma se funde en el crema de la página: la leche se vuelve la web.
+  const e = suave(Math.min(1, Math.max(0, (estado.p - 0.72) / 0.18)));
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  const c = oscuro.map((v, k) => Math.round(mezcla(v, claro[k], e)));
-  ctx.fillStyle = `rgb(${c})`;
+  ctx.fillStyle = '#2B170C';
   ctx.fillRect(0, 0, w, h);
   if (!im || !im.naturalWidth) return;
+  const HX = 0.54, HY = 0.56; // centro blanco del corazón en el fotograma final
+  const zoom0 = 1.12 - 0.1 * Math.min(1, estado.p / 0.72);
+  const esc0 = Math.max(w / im.naturalWidth, h / im.naturalHeight) * zoom0;
+  const iw0 = im.naturalWidth * esc0, ih0 = im.naturalHeight * esc0;
+  const ox0 = (w - iw0) / 2, oy0 = (h - ih0) * 0.42;
+  const z = Math.exp(Math.log(9) * e * e); // acercamiento exponencial, recto al centro
+  const mover = suave(Math.min(1, e * 1.7));
+  const px = mezcla(ox0 + HX * iw0, w / 2, mover), py = mezcla(oy0 + HY * ih0, h / 2, mover);
+  const iw = iw0 * z, ih = ih0 * z;
   ctx.save();
-  if (e > 0.001) { ctx.shadowColor = `rgba(42, 27, 19, ${0.35 * e})`; ctx.shadowBlur = 60 * e; ctx.shadowOffsetY = 30 * e; }
-  ctx.beginPath();
-  ctx.roundRect(x, y, ww, hh, r);
-  ctx.fillStyle = '#2B170C';
-  ctx.fill();
-  ctx.shadowColor = 'transparent';
-  ctx.clip();
-  // cubrir el hueco y acercar muy despacio (la cámara entra en la taza mientras se dibuja el corazón)
-  const zoom = 1.12 - 0.1 * Math.min(1, estado.p / 0.76);
-  const esc = Math.max(ww / im.naturalWidth, hh / im.naturalHeight) * zoom;
-  const iw = im.naturalWidth * esc, ih = im.naturalHeight * esc;
-  ctx.drawImage(im, x + (ww - iw) / 2, y + (hh - ih) * 0.42, iw, ih);
+  if (e > 0.02) ctx.filter = `blur(${(e * e * 16).toFixed(1)}px)`;
+  ctx.drawImage(im, px - HX * iw, py - HY * ih, iw, ih);
+  ctx.restore();
   // velo para que el titular se lea sobre la espuma; se va con el titular
   const velo = 1 - Math.min(1, Math.max(0, (estado.p - 0.04) / 0.12));
   if (velo > 0.001) {
+    const escritorio = w > 900;
     const g = ctx.createLinearGradient(0, 0, escritorio ? w * 0.62 : 0, escritorio ? 0 : h);
     if (escritorio) { g.addColorStop(0, `rgba(30, 17, 9, ${0.78 * velo})`); g.addColorStop(0.55, `rgba(30, 17, 9, ${0.45 * velo})`); g.addColorStop(1, 'rgba(30, 17, 9, 0)'); }
     else { g.addColorStop(0, 'rgba(30, 17, 9, 0)'); g.addColorStop(0.45, `rgba(30, 17, 9, ${0.35 * velo})`); g.addColorStop(1, `rgba(30, 17, 9, ${0.82 * velo})`); }
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, w, h);
   }
-  ctx.restore();
+  // la espuma se vuelve el fondo crema de la página
+  const crema = Math.min(1, Math.max(0, (e - 0.5) / 0.4));
+  if (crema > 0) { ctx.fillStyle = `rgba(243, 234, 219, ${crema})`; ctx.fillRect(0, 0, w, h); }
 };
 addEventListener('resize', () => { medir(); dibujar(); });
 fotos[0].addEventListener('load', () => dibujar());
