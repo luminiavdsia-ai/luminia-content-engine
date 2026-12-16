@@ -1,5 +1,5 @@
 // Publica (o simula, en modo prueba) el vídeo de una franja en las redes.
-//   node scripts/publicar.mjs <AAAA-MM-DD> <A|B> [--redes instagram,facebook,tiktok] [--prueba] [--forzar]
+//   node scripts/publicar.mjs <AAAA-MM-DD> <A|B> [--redes instagram,facebook,tiktok] [--prueba] [--forzar] [--reemplazar]
 // Lee el vídeo y los pies de data/cola/<dia>-<franja>.json:
 //   { "video": "p7-clarea-sector", "archivo": "anuncio/out/p7-clarea-sector.mp4", "pies": { "instagram": "…", "facebook": "…", "tiktok": "…" } }
 // - Facebook y TikTok quedan programados en origen (se pueden lanzar horas antes).
@@ -11,7 +11,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { RAIZ } from './lib/env.mjs';
 import { horarios, horasDe } from './calendario.mjs';
-import { ADAPTADORES } from './lib/redes.mjs';
+import { ADAPTADORES, retirar } from './lib/redes.mjs';
 import * as tg from './lib/telegram.mjs';
 
 const args = process.argv.slice(2);
@@ -23,7 +23,8 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(dia ?? '') || !['A', 'B'].includes(franja)) {
 const opt = (k) => { const i = args.indexOf(k); return i < 0 ? undefined : args[i + 1]; };
 const cfg = horarios();
 const prueba = args.includes('--prueba') || process.env.DRY_RUN === 'true' || (process.env.DRY_RUN !== 'false' && cfg.modo.DRY_RUN);
-const forzar = args.includes('--forzar');
+const forzar = args.includes('--forzar') || args.includes('--reemplazar');
+const reemplazar = args.includes('--reemplazar');
 const clave = `${dia}-${franja}`;
 
 const rutaCola = join(RAIZ, 'data', 'cola', `${clave}.json`);
@@ -57,6 +58,18 @@ if (prueba) {
   guardar();
   console.log(`${clave}: modo prueba enviado a Telegram (${pendientes.join(', ')})`);
   process.exit(0);
+}
+
+// --reemplazar: retira lo que ya estaba programado en cada red antes de volver a programar el vídeo nuevo.
+if (reemplazar) {
+  for (const r of pendientes) {
+    const prev = entrada.redes[r];
+    if (!['programado'].includes(prev?.estado) || !prev.id) continue;
+    await retirar(r, cfg.redes[r]?.via ?? 'meta', prev.id);
+    console.log(`${clave} ${r}: retirado ${prev.id}`);
+    entrada.redes[r] = { estado: 'retirado', id_anterior: prev.id, cuando: new Date().toISOString() };
+    guardar();
+  }
 }
 
 const ESPERAS = [0, 5, 15].map((m) => m * 60000); // tres intentos en unos 20-30 minutos

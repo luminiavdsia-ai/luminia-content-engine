@@ -102,3 +102,19 @@ export const instagramBuffer = (o) => porBuffer({ ...o, canal: 'BUFFER_INSTAGRAM
 // Cada red usa la vía de config/horarios.json → redes.<red>.via ("meta" o "buffer").
 export const ADAPTADORES = { instagram: { meta: instagram, buffer: instagramBuffer }, facebook: { meta: facebook }, tiktok: { buffer: tiktok } };
 export const REDES = { instagram, facebook, tiktok };
+
+// Retira una publicación programada (para sustituir un vídeo ya programado).
+export async function retirar(red, via, id) {
+  const env = leerEnv();
+  if (via === 'buffer') {
+    const d = await buffer('mutation Borrar($input: DeletePostInput!) { deletePost(input: $input) { __typename } }', { input: { id } }, env);
+    return d.deletePost?.__typename;
+  }
+  if (red === 'facebook') {
+    const r = await fetch(`https://graph.facebook.com/${GRAPH}/${id}?access_token=${encodeURIComponent(env.FACEBOOK_PAGE_TOKEN)}`, { method: 'DELETE', signal: AbortSignal.timeout(60000) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || d.error) throw new Error(`Facebook no retiró ${id}: ${d.error?.message ?? `HTTP ${r.status}`}`);
+    return 'retirado';
+  }
+  throw new Error(`No sé retirar de ${red} por ${via} (Instagram por la API de Meta publica al momento)`);
+}
