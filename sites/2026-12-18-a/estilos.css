@@ -231,3 +231,4 @@ form legend { font: 400 24px/1.2 var(--serif); margin-bottom: 16px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+.hero-datos { text-shadow: 0 1px 12px rgba(20, 11, 6, .85), 0 0 2px rgba(20, 11, 6, .6); }

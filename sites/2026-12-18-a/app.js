@@ -1,6 +1,5 @@
 // Zurrut · concepto de diseño de Luminia (cafetería ficticia).
-// Hero: superficie de café en shader que se remueve con el cursor; al hacer scroll cae la leche,
-// se dibuja un corazón de latte art y la pantalla se encoge hasta ser una taza.
+// Hero: vertido real de latte art (vídeo) que avanza con el scroll y se recoge en una ventana.
 import * as THREE from 'three';
 
 const { gsap, ScrollTrigger } = window;
@@ -24,166 +23,78 @@ document.querySelectorAll('a[href^="#"]').forEach((a) => a.addEventListener('cli
   if (lenis) lenis.scrollTo(destino, { duration: 1.4 }); else destino.scrollIntoView({ behavior: reducido ? 'auto' : 'smooth' });
 }));
 
-/* ---------- 1 · Hero: café en shader ---------- */
+/* ---------- 1 · Hero: vertido real de latte art que avanza con el scroll ----------
+   Luminia (16-12-2026) pidió más realismo: el café en shader parecía dibujado. Ahora es una secuencia de 96
+   fotogramas de un vídeo real (Pixabay 307249, licencia en licencias.json). Al bajar, la leche dibuja el corazón;
+   al final, el plano se recoge en una ventana redondeada a la derecha sobre el fondo claro y entra «Mismo grano». */
 const lienzo = document.getElementById('cafe');
+const ctx = lienzo.getContext('2d');
 const estado = { p: 0 };
-let dibujar = () => {};
-try {
-  const renderer = new THREE.WebGLRenderer({ canvas: lienzo, antialias: false, powerPreference: 'high-performance' });
-  const dpr = Math.min(devicePixelRatio, 1.5);
-  renderer.setPixelRatio(dpr);
-  const escena = new THREE.Scene();
-  const camara = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
-  const u = {
-    uRes: { value: new THREE.Vector2(1, 1) }, uDpr: { value: dpr }, uT: { value: 0 }, uP: { value: 0 },
-    uM: { value: new THREE.Vector2(0, 0) }, uMS: { value: 0 }, uMov: { value: 0 },
-  };
-  const mat = new THREE.ShaderMaterial({
-    uniforms: u,
-    vertexShader: 'void main(){ gl_Position = vec4(position.xy, 0., 1.); }',
-    fragmentShader: /* glsl */`
-      precision highp float;
-      uniform vec2 uRes, uM; uniform float uDpr, uT, uP, uMS, uMov;
-      float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
-      float noise(vec2 p){ vec2 i = floor(p), f = fract(p); vec2 w = f*f*(3.-2.*f);
-        return mix(mix(hash(i), hash(i+vec2(1,0)), w.x), mix(hash(i+vec2(0,1)), hash(i+vec2(1,1)), w.x), w.y); }
-      float fbm(vec2 p){ float v = 0., a = .5; for (int i = 0; i < 4; i++){ v += a*noise(p); p = p*2.03 + 1.7; a *= .5; } return v; }
-      float dot2(vec2 v){ return dot(v, v); }
-      float sdHeart(vec2 p){ p.x = abs(p.x);
-        if (p.y + p.x > 1.) return sqrt(dot2(p - vec2(.25, .75))) - sqrt(2.)/4.;
-        return sqrt(min(dot2(p - vec2(0., 1.)), dot2(p - .5*max(p.x + p.y, 0.)))) * sign(p.x - p.y); }
-      float sdSeg(vec2 p, vec2 a, vec2 b){ vec2 pa = p-a, ba = b-a; float h = clamp(dot(pa,ba)/dot(ba,ba), 0., 1.); return length(pa - ba*h); }
-      mat2 rot(float a){ float c = cos(a), s = sin(a); return mat2(c, -s, s, c); }
-      void main(){
-        vec2 res = uRes;
-        vec2 fc = gl_FragCoord.xy / uDpr;
-        float a = smoothstep(.10, .30, uP), b = smoothstep(.22, .60, uP), c = smoothstep(.62, .94, uP);
-        vec2 C0 = res*.5;
-        vec2 C1 = uMov > .5 ? vec2(res.x*.5, res.y*.66) : vec2(res.x*.68, res.y*.46);
-        vec2 C = mix(C0, C1, c);
-        float R0 = length(res)*.78, R1 = min(res.y*.29, res.x*.36);
-        float R = exp(mix(log(R0), log(R1), c));
-        float hS = min(.50*res.y, .58*res.x);
-        float hpx = mix(hS, R1*1.02, c);
-        vec2 q = (fc - C)/hpx;
-        // la cucharilla: remolino alrededor del cursor
-        vec2 mq = (uM - C)/hpx;
-        float dm = length(q - mq);
-        q = mq + rot(uMS*2.4*exp(-dm*dm*4.))*(q - mq);
-        // remolino mientras cae la leche
-        q = rot(a*(1.-b)*2.4*exp(-length(q)*1.1))*q;
-        float t = uT;
-        // crema
-        vec2 w = q*2.3;
-        w += .42*vec2(fbm(w*1.2 + vec2(t*.04, 0.)), fbm(w*1.2 + vec2(5.2, -t*.03)));
-        float n = fbm(w*2.2 + 3.);
-        float spk = noise(q*26.);
-        vec3 crema = mix(vec3(.24,.12,.055), vec3(.46,.26,.12), smoothstep(.2, .6, n));
-        crema = mix(crema, vec3(.69,.46,.26), smoothstep(.5, .82, n)*.7);
-        crema *= .93 + .12*spk;
-        // leche: gota que se abre y se asienta en corazón
-        vec2 hp = q + vec2(0., .58);
-        hp += (vec2(fbm(q*2.6 + t*.12), fbm(q*2.6 + 9. - t*.1)) - .5)*.38*(1. - b*.88);
-        float sd = mix(length(q + vec2(0., .05)) - mix(.02, .42, a), sdHeart(hp), b);
-        // la cola que deja el corte al final del vertido
-        float cola = 1. - smoothstep(.004, max(.008, .006 + .012*(q.y + .86)), sdSeg(q, vec2(0., -.56), vec2(0., -.86)));
-        // borde de espuma: difuminado de ~8 px, irregular por la microburbuja
-        float px = 1./hpx;
-        float borde = sd + (noise(q*48.) - .5)*2.5*px*b;
-        float vis = smoothstep(.08, .14, uP);
-        float milk = max(1. - smoothstep(-4.*px, 4.*px, borde), cola*b*smoothstep(.5, .7, uP))*vis;
-        // microespuma: burbujas finas y algún poro más grande
-        float mb = noise(q*150.)*.55 + noise(q*62. + 7.)*.45;
-        vec2 cel = floor(q*hpx/3.);
-        float poro = step(.965, hash(cel))*(1. - b*.4);
-        vec3 milkC = vec3(.955, .918, .852)*(.955 + .07*mb);
-        milkC = mix(milkC, vec3(.86, .76, .63), poro*.35);
-        // la leche se tiñe de café hacia el borde, como al verterla
-        milkC = mix(milkC, vec3(.84, .69, .51), smoothstep(-14.*px, 0., sd)*.42);
-        milkC = mix(milkC, vec3(.9, .82, .7), (1. - smoothstep(.0, .35, fbm(q*5. + 2.)))*.18*b);
-        // halo de crema marrón claro de ~10 px entre leche y café
-        float halo = (1. - smoothstep(0., 11.*px, borde))*smoothstep(-4.*px, 2.*px, borde)*vis;
-        crema = mix(crema, vec3(.66, .46, .27)*(.94 + .1*mb), halo*.8);
-        vec3 col = mix(crema, milkC, milk);
-        // luz de ventana sobre el líquido
-        float h = n*.5 + milk*.25;
-        vec3 nrm = normalize(vec3(-dFdx(h)*hpx*.09, -dFdy(h)*hpx*.09, 1.));
-        vec3 L = normalize(vec3(-.45, .55, 1.));
-        col *= .93 + .12*dot(nrm, L);
-        col += pow(max(dot(reflect(-L, nrm), vec3(0., 0., 1.)), 0.), 60.)*.10*(1. - milk*.6);
-        vec2 wq = (fc - C)/R;
-        col += smoothstep(.13, .07, abs(wq.x + .42))*smoothstep(.10, .05, abs(wq.y - .46))*.07*c*(1. - milk);
-        // sombra para leer el titular
-        vec2 sp = fc/res;
-        float zona = uMov > .5 ? smoothstep(.62, .0, sp.y) : smoothstep(.8, .0, length((sp - vec2(.2, .22))*vec2(1., 1.3)));
-        float sombra = 1. - smoothstep(.06, .2, uP);
-        col *= 1. - sombra*(.22 + .38*zona);
-        // taza vista desde arriba
-        float d = length(fc - C);
-        col *= 1. - .38*smoothstep(R*.78, R, d);
-        float liquido = 1. - smoothstep(R - 1., R + 1., d);
-        float rimR = R*1.17;
-        vec2 hd = fc - C;
-        vec2 dirA = normalize(vec2(.82, -.57));
-        float asa = sdSeg(hd, dirA*R*1.08, dirA*R*1.52) - R*.1;
-        float ceram = max(1. - smoothstep(rimR - 1., rimR + 1., d), 1. - smoothstep(-1., 1., asa));
-        vec3 ceramC = vec3(.97, .965, .945)*(.94 + .06*dot(normalize(hd + 1e-3), normalize(vec2(-.6, .8))));
-        ceramC *= mix(.84, 1., smoothstep(R, R*1.05, d));
-        vec3 fondo = vec3(.827, .839, .710);
-        float ds = length(fc - C - vec2(R*.07, -R*.1));
-        fondo *= 1. - .2*smoothstep(rimR*1.3, rimR*.95, ds);
-        float dsA = sdSeg(hd - vec2(R*.07, -R*.1), dirA*R*1.08, dirA*R*1.52) - R*.1;
-        fondo *= 1. - .14*smoothstep(R*.12, 0., dsA);
-        col = mix(mix(fondo, ceramC, ceram), col, liquido);
-        gl_FragColor = vec4(col, 1.);
-      }`,
-  });
-  escena.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), mat));
-
-  let w = 0, h = 0;
-  const medir = () => {
-    w = lienzo.clientWidth; h = lienzo.clientHeight;
-    renderer.setSize(w, h, false);
-    u.uRes.value.set(w, h);
-    u.uMov.value = w < h ? 1 : 0;
-  };
-  medir();
-  addEventListener('resize', medir);
-
-  // puntero: posición suavizada y fuerza según la velocidad
-  const m = { x: 0, y: 0, tx: 0, ty: 0, f: 0, movido: false };
-  addEventListener('pointermove', (e) => {
-    const nx = e.clientX, ny = h - e.clientY;
-    if (m.movido) m.f = Math.min(1, m.f + Math.hypot(nx - m.tx, ny - m.ty) * 0.006);
-    else { m.x = nx; m.y = ny; }
-    m.tx = nx; m.ty = ny; m.movido = true;
-  });
-
-  const inicio = performance.now();
-  let visible = true;
-  new IntersectionObserver(([en]) => { visible = en.isIntersecting; }).observe(lienzo);
-  dibujar = () => {
-    const t = reducido ? 4 : (performance.now() - inicio) / 1000;
-    if (!m.movido) {
-      // sin ratón (móvil o grabación): una cucharilla imaginaria da vueltas despacio
-      m.x = w * 0.5 + Math.cos(t * 0.5) * w * 0.22;
-      m.y = h * 0.5 + Math.sin(t * 0.5) * h * 0.2;
-      m.f = reducido ? 0 : 0.2;
-    } else {
-      m.x += (m.tx - m.x) * 0.12; m.y += (m.ty - m.y) * 0.12;
-      m.f *= 0.965;
-    }
-    u.uT.value = t; u.uP.value = estado.p;
-    u.uM.value.set(m.x, m.y); u.uMS.value = m.f;
-    renderer.render(escena, camara);
-  };
-  renderer.compile(escena, camara);
-  lienzo.style.background = 'none';
-  const bucle = () => { if (visible) dibujar(); requestAnimationFrame(bucle); };
-  bucle();
-} catch (err) {
-  console.warn('WebGL no disponible; se queda la foto de respaldo.', err);
-}
+const N = 96;
+const fotos = Array.from({ length: N }, (_, i) => {
+  const im = new Image();
+  im.decoding = 'async';
+  im.src = `img/vertido/f${String(i + 1).padStart(3, '0')}.jpg`;
+  return im;
+});
+let w = 0, h = 0;
+const dpr = Math.min(devicePixelRatio, 2);
+const medir = () => { w = lienzo.clientWidth; h = lienzo.clientHeight; lienzo.width = Math.round(w * dpr); lienzo.height = Math.round(h * dpr); };
+medir();
+const mezcla = (a, b, k) => a + (b - a) * k;
+const suave = (k) => (k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2);
+const hexRgb = (hx) => [1, 3, 5].map((o) => parseInt(hx.slice(o, o + 2), 16));
+const oscuro = hexRgb('#2B170C'), claro = hexRgb('#D3D6B5');
+let idx = 0;
+let dibujar = () => {
+  // fotograma: el corazón se forma entre el 4 % y el 76 % del recorrido de la portada
+  const objetivo = Math.min(N - 1, Math.max(0, ((estado.p - 0.04) / 0.72) * (N - 1)));
+  idx += (objetivo - idx) * (navigator.webdriver || reducido ? 1 : 0.35);
+  let i = Math.round(idx);
+  while (i > 0 && !(fotos[i].complete && fotos[i].naturalWidth)) i--;
+  const im = fotos[i];
+  // recogida final en una ventana redondeada a la derecha (abajo en móvil), con el fondo pasando a claro
+  const e = suave(Math.min(1, Math.max(0, (estado.p - 0.74) / 0.14)));
+  const escritorio = w > 900;
+  const fw = escritorio ? Math.min(w * 0.42, h * 0.9) : w * 0.84;
+  const fh = escritorio ? fw : fw * 0.86;
+  const dx = escritorio ? w * 0.93 - fw : (w - fw) / 2;
+  const dy = escritorio ? (h - fh) / 2 : h - fh - 40;
+  const x = mezcla(0, dx, e), y = mezcla(0, dy, e), ww = mezcla(w, fw, e), hh = mezcla(h, fh, e), r = mezcla(0, 32, e);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const c = oscuro.map((v, k) => Math.round(mezcla(v, claro[k], e)));
+  ctx.fillStyle = `rgb(${c})`;
+  ctx.fillRect(0, 0, w, h);
+  if (!im || !im.naturalWidth) return;
+  ctx.save();
+  if (e > 0.001) { ctx.shadowColor = `rgba(42, 27, 19, ${0.35 * e})`; ctx.shadowBlur = 60 * e; ctx.shadowOffsetY = 30 * e; }
+  ctx.beginPath();
+  ctx.roundRect(x, y, ww, hh, r);
+  ctx.fillStyle = '#2B170C';
+  ctx.fill();
+  ctx.shadowColor = 'transparent';
+  ctx.clip();
+  // cubrir el hueco y acercar muy despacio (la cámara entra en la taza mientras se dibuja el corazón)
+  const zoom = 1.12 - 0.1 * Math.min(1, estado.p / 0.76);
+  const esc = Math.max(ww / im.naturalWidth, hh / im.naturalHeight) * zoom;
+  const iw = im.naturalWidth * esc, ih = im.naturalHeight * esc;
+  ctx.drawImage(im, x + (ww - iw) / 2, y + (hh - ih) * 0.42, iw, ih);
+  // velo para que el titular se lea sobre la espuma; se va con el titular
+  const velo = 1 - Math.min(1, Math.max(0, (estado.p - 0.04) / 0.12));
+  if (velo > 0.001) {
+    const g = ctx.createLinearGradient(0, 0, escritorio ? w * 0.62 : 0, escritorio ? 0 : h);
+    if (escritorio) { g.addColorStop(0, `rgba(30, 17, 9, ${0.78 * velo})`); g.addColorStop(0.55, `rgba(30, 17, 9, ${0.45 * velo})`); g.addColorStop(1, 'rgba(30, 17, 9, 0)'); }
+    else { g.addColorStop(0, 'rgba(30, 17, 9, 0)'); g.addColorStop(0.45, `rgba(30, 17, 9, ${0.35 * velo})`); g.addColorStop(1, `rgba(30, 17, 9, ${0.82 * velo})`); }
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+  }
+  ctx.restore();
+};
+addEventListener('resize', () => { medir(); dibujar(); });
+fotos[0].addEventListener('load', () => dibujar());
+lienzo.style.background = 'none';
+const bucle = () => { dibujar(); requestAnimationFrame(bucle); };
+bucle();
 
 const tlHero = gsap.timeline({ scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom bottom', scrub: reducido ? true : 0.3 } });
 tlHero

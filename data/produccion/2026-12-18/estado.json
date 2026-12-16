@@ -168,6 +168,15 @@
    "entrada": 6,
    "salida": 1727,
    "cache": 26473
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-16T00:35:30.742Z",
+   "turnos": 16,
+   "coste_usd": 0.0929214,
+   "entrada": 8,
+   "salida": 2857,
+   "cache": 32314
   }
  ]
 }

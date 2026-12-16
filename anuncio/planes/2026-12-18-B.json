@@ -107,7 +107,7 @@
       "toma": {
         "carpeta": "sites/2026-12-18-a",
         "dispositivo": "movil",
-        "escala": 3,
+        "escala": 1.5,
         "fps": 60,
         "duracion": 6.0,
         "inicio": 1.0,
