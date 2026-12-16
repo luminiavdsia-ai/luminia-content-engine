@@ -70,6 +70,13 @@ export function estadoDe(a, f, ctx) {
   // Producción en GitHub sin latido (versión antigua del script): se adivina quién trabaja por el primer paso pendiente.
   if (!act && ctx.enCurso && ctx.pendiente && a.pasos.includes(ctx.pendiente)) return { estado: 'trabaja', texto: `Trabaja en «${NOMBRE_PASO[ctx.pendiente]}» del ${ctx.dia.slice(8)}/${ctx.dia.slice(5, 7)}` };
   const est = f.estados[ctx.dia];
+  // La cadena se quedó parada justo en su parada: se dice con lo que dejó su última sesión.
+  if (!ctx.enCurso && ctx.pendiente && a.pasos.includes(ctx.pendiente) && est && PASOS.some((p) => est.pasos?.[p]?.hecho)) {
+    const u = (est.uso ?? []).filter((x) => x.agente === a.id).at(-1);
+    const fecha = `${ctx.dia.slice(8)}/${ctx.dia.slice(5, 7)}`;
+    const detalle = u?.error ? `: ${String(u.error).slice(-140)}` : u ? ` (su última sesión duró ${u.turnos ?? 0} ${u.turnos === 1 ? 'turno' : 'turnos'})` : '';
+    return { estado: 'parado', texto: `La producción del ${fecha} se paró en su parada${detalle}. Se reanuda en el siguiente intento.`, desde: u?.cuando ?? est.modificado };
+  }
   if (a.id === 'vigia') {
     const c = f.github?.ejecuciones?.control;
     if (c && madrid(new Date(c.createdAt)) === f.hoy && c.conclusion === 'success') return { estado: 'hecho', texto: 'Ronda de control hecha: todo en orden' };

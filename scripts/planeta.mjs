@@ -112,7 +112,7 @@ function construir() {
       const tokens = (u.entrada ?? 0) + (u.salida ?? 0);
       sinteticos.push(u.error
         ? { t: u.cuando, actor: u.agente, tipo: 'falla', texto: `Sesión fallida: ${String(u.error).slice(-140)}`, dia }
-        : { t: u.cuando, actor: u.agente, tipo: 'nota', texto: `Sesión de Claude terminada: ${u.turnos ?? 0} turnos, ${tokens.toLocaleString('es-ES')} tokens`, dia });
+        : { t: u.cuando, actor: u.agente, tipo: 'nota', texto: `Sesión de Claude terminada: ${u.turnos ?? 0} ${u.turnos === 1 ? "turno" : "turnos"}, ${tokens.toLocaleString('es-ES')} tokens`, dia });
     }
   }
   if (sinteticos.length) vivo.eventos = [...vivo.eventos, ...sinteticos].sort((a, b) => a.t.localeCompare(b.t)).slice(-400);

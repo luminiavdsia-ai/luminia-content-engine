@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1d3f8f">
+  <meta name="theme-color" content="#4fb3f2">
   <title>Planeta Luminia</title>
-  <link rel="preload" href="assets/fonts/anybody-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="estilo.css">
   <script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
 </head>
 <body>
   <canvas id="lienzo" aria-label="Plano del Planeta Luminia: arrastra para girarlo y toca una casa para verla"></canvas>
   <div id="rotulos" aria-hidden="true"></div>
+  <p class="sin-dibujo">Este navegador no puede dibujar el planeta en 3D. La cartela, la leyenda y el informe funcionan igual.</p>
 
   <header class="cartela" id="cartela">
     <div class="cartela-cabeza">
@@ -20,16 +21,19 @@
       <p class="senal" id="senal">conectando</p>
     </div>
     <p class="fecha" id="fecha"></p>
-    <ol class="paradas" id="paradas" aria-label="Paradas del día"></ol>
-    <p class="ahora" id="ahora"></p>
+    <div class="marcador">
+      <p class="cuenta" id="cuenta" aria-label="Paradas hechas"></p>
+      <ol class="paradas" id="paradas" aria-label="Paradas del día"></ol>
+    </div>
+    <p class="estado-dia" id="ahora">Leyendo cómo va el día…</p>
     <button class="llamada" id="llamada" hidden></button>
   </header>
 
   <aside class="hoja" id="hoja" data-vista="leyenda" aria-label="Leyenda del plano">
     <div class="hoja-asa">
       <button class="boton" id="btnVolver" hidden></button>
-      <button class="boton" id="btnLeyenda" aria-expanded="false"></button>
-      <button class="boton" id="btnInforme"></button>
+      <button class="boton" id="btnLeyenda" aria-expanded="false">Leyenda</button>
+      <button class="boton" id="btnInforme">Informe</button>
     </div>
     <div class="hoja-cuerpo" id="cuerpo"></div>
   </aside>

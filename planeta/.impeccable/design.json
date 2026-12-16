@@ -1,0 +1,222 @@
+{
+ "schemaVersion": 2,
+ "generatedAt": "2026-12-15T11:10:24.362408Z",
+ "title": "Design System: Planeta Luminia",
+ "extensions": {
+  "colorMeta": {
+   "tinta": {
+    "role": "primary",
+    "displayName": "Tinta azul noche",
+    "canonical": "#14213d",
+    "tonalRamp": [
+     "#0c1426",
+     "#14213d",
+     "#24345a",
+     "#36487a",
+     "#4f6399",
+     "#7486b4",
+     "#a3b0d0",
+     "#d6dcea"
+    ]
+   },
+   "ahora": {
+    "role": "primary",
+    "displayName": "Bermellón de ahora",
+    "canonical": "#e8452c",
+    "tonalRamp": [
+     "#4a1209",
+     "#7d1e10",
+     "#b8301b",
+     "#e8452c",
+     "#ee6a55",
+     "#f39183",
+     "#f8bab1",
+     "#fce3df"
+    ]
+   },
+   "platano": {
+    "role": "secondary",
+    "displayName": "Amarillo plátano",
+    "canonical": "#f2b134",
+    "tonalRamp": [
+     "#4d3405",
+     "#7d560a",
+     "#b07a10",
+     "#f2b134",
+     "#f5c25e",
+     "#f8d38b",
+     "#fbe4b8",
+     "#fdf3e0"
+    ]
+   },
+   "mar": {
+    "role": "neutral",
+    "displayName": "Mar de imprenta",
+    "canonical": "#1d3f8f",
+    "tonalRamp": [
+     "#0a1838",
+     "#102a66",
+     "#1d3f8f",
+     "#2a52a6",
+     "#4b71bf",
+     "#7894d1",
+     "#a9bbe2",
+     "#dbe3f3"
+    ]
+   },
+   "papel": {
+    "role": "neutral",
+    "displayName": "Papel frío",
+    "canonical": "#f7f8fb",
+    "tonalRamp": [
+     "#2b2f38",
+     "#4a505e",
+     "#6c7383",
+     "#959cab",
+     "#bcc2ce",
+     "#dde1e9",
+     "#eceff5",
+     "#f7f8fb"
+    ]
+   }
+  },
+  "typographyMeta": {
+   "rotulo": {
+    "displayName": "Rótulo",
+    "purpose": "Título de la cartela y nombres del plano."
+   },
+   "titulo": {
+    "displayName": "Título de hoja",
+    "purpose": "Nombre del habitante o del informe."
+   },
+   "seccion": {
+    "displayName": "Sección",
+    "purpose": "Cabeceras de bloque, botones y etiquetas."
+   },
+   "cuenta": {
+    "displayName": "Cuenta",
+    "purpose": "La cuenta n/10 de la cartela."
+   },
+   "texto": {
+    "displayName": "Texto",
+    "purpose": "Cuerpo y datos, con cifras tabulares."
+   }
+  },
+  "shadows": [
+   {
+    "name": "filete-doble",
+    "value": "inset 0 0 0 3px #f7f8fb, inset 0 0 0 4px #14213d",
+    "purpose": "Borde de cartela y hoja; no es una sombra difusa."
+   }
+  ],
+  "motion": [
+   {
+    "name": "hoja",
+    "value": "transform .5s cubic-bezier(.16, 1, .3, 1)",
+    "purpose": "Desplegar la hoja."
+   },
+   {
+    "name": "sonar",
+    "value": "1.6s rotación ±10°",
+    "purpose": "El plátano-teléfono vibra."
+   }
+  ],
+  "breakpoints": [
+   {
+    "name": "escritorio",
+    "value": "900px"
+   },
+   {
+    "name": "estrecho",
+    "value": "420px"
+   }
+  ]
+ },
+ "components": [
+  {
+   "name": "Botón",
+   "kind": "button",
+   "refersTo": "boton",
+   "description": "Acción de la hoja (Leyenda, Informe, Visto).",
+   "html": "<button class=\"ds-boton\">INFORME</button>",
+   "css": ".ds-boton{min-height:44px;padding:0 14px;background:#f7f8fb;color:#14213d;border:2px solid #14213d;border-radius:3px;font:800 12px/1 Anybody,sans-serif;font-stretch:130%;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;transition:background-color .15s,transform .1s}.ds-boton:hover{background:#eceff5}.ds-boton:active{transform:translateY(1px)}.ds-boton:focus-visible{outline:3px solid #f2b134;outline-offset:2px}"
+  },
+  {
+   "name": "Disco de parada",
+   "kind": "chip",
+   "refersTo": "disco-hecho",
+   "description": "Parada numerada: hecha, ahora o pendiente.",
+   "html": "<span class=\"ds-disco ds-hecho\">6</span><span class=\"ds-disco ds-ahora\">7</span><span class=\"ds-disco\">8</span>",
+   "css": ".ds-disco{display:inline-grid;place-items:center;width:21px;height:21px;margin:0 6px;border-radius:50%;border:1.5px solid #14213d;background:#f7f8fb;color:#14213d;font:800 10.5px/1 Anybody,sans-serif}.ds-hecho{background:#14213d;color:#f7f8fb}.ds-ahora{border:2.5px solid #e8452c;box-shadow:0 0 0 2px #f7f8fb,0 0 0 3.5px #e8452c}"
+  },
+  {
+   "name": "Cartela",
+   "kind": "card",
+   "refersTo": "cartela",
+   "description": "Caja del título del plano con el estado del día.",
+   "html": "<div class=\"ds-cartela\"><b>PLANETA LUMINIA</b><p>15 de diciembre · 12:03</p><p><b>REVISIÓN</b> · Sello trabaja desde las 11:54</p></div>",
+   "css": ".ds-cartela{background:#f7f8fb;color:#14213d;border:2px solid #14213d;border-radius:3px;box-shadow:inset 0 0 0 3px #f7f8fb,inset 0 0 0 4px #14213d;padding:12px 14px;font:400 14px/1.4 Onest,sans-serif}.ds-cartela b{font-family:Anybody,sans-serif;font-weight:800;font-stretch:130%}.ds-cartela p{margin:4px 0 0}"
+  },
+  {
+   "name": "Llamada (plátano-teléfono)",
+   "kind": "custom",
+   "refersTo": "llamada",
+   "description": "Alguien te necesita.",
+   "html": "<div class=\"ds-llamada\"><b>Faro te llama.</b> Falta programar la franja B en TikTok.</div>",
+   "css": ".ds-llamada{background:#f2b134;color:#14213d;border:2px solid #14213d;border-radius:3px;padding:10px 12px;font:400 14px/1.35 Onest,sans-serif}"
+  },
+  {
+   "name": "Rótulo del planeta",
+   "kind": "custom",
+   "refersTo": "boton",
+   "description": "Placa con línea guía sobre una casa.",
+   "html": "<span class=\"ds-rotulo\">SELLO</span>",
+   "css": ".ds-rotulo{display:inline-block;background:#f7f8fb;color:#14213d;border:1.5px solid #14213d;border-radius:2px;padding:3px 5px 2px;font:800 12px/1 Anybody,sans-serif;font-stretch:135%;letter-spacing:.05em}"
+  }
+ ],
+ "narrative": {
+  "northStar": "El plano del pueblo",
+  "overview": "El planeta es un plano ilustrado de pueblo impreso: un mar de imprenta, tierra en gouache plana, casas y monitos con contorno de tinta, y la ruta del día dibujada de casa en casa. Saber cómo va el día es leer hasta dónde llega la tinta.",
+  "keyCharacteristics": [
+   "Mar ultramar con trama de olas; nunca degradados ni halos.",
+   "Tinta azul noche para contornos, filetes, texto y lo terminado.",
+   "Un único bermellón para «ahora» y un único amarillo para el plátano-teléfono.",
+   "Rótulos anchos de caja alta (Anybody) y texto en Onest, siempre con cifras tabulares.",
+   "Sombreado en tres tonos planos (toon) en el 3D, sin brillos ni reflejos."
+  ],
+  "rules": [
+   {
+    "name": "The Un Solo Ahora Rule",
+    "body": "El bermellón marca una sola cosa: lo que está pasando ahora. Si dos elementos lo llevan, uno sobra.",
+    "section": "colors"
+   },
+   {
+    "name": "The Plátano Rule",
+    "body": "El amarillo plátano solo aparece cuando alguien te llama. Fuera de eso no se usa.",
+    "section": "colors"
+   },
+   {
+    "name": "The Cifras Quietas Rule",
+    "body": "Toda cifra (hora, paso, coste) va en números tabulares y en una posición fija; cambiar una no mueve nada alrededor.",
+    "section": "typography"
+   },
+   {
+    "name": "The Papel No Flota Rule",
+    "body": "Ninguna pieza de la interfaz lleva sombra con desenfoque; se separa del mar por su borde de tinta.",
+    "section": "elevation"
+   }
+  ],
+  "dos": [
+   "Do dibujar los iconos a trazo (2,2px, extremos redondos) o en el 3D como formas; nunca usar caracteres ni emojis como icono.",
+   "Do mostrar las cifras como filas tabulares (dl.datos), no como número grande con etiqueta pequeña.",
+   "Do orientar el planeta hacia el borde de la tinta (la parada en curso o la parada parada) cuando cambia.",
+   "Do mantener los diez discos visibles en la cartela también con una ficha abierta."
+  ],
+  "donts": [
+   "Don't usar crema, pastel, lila ni violeta, ni en la interfaz ni en el planeta.",
+   "Don't usar sombras difusas, cristal, degradados de fondo ni halos de atmósfera.",
+   "Don't usar el bermellón ni el amarillo plátano para nada que no sea «ahora» y «te llama».",
+   "Don't usar fuentes redonditas ni la fuente del sistema como voz de rótulo."
+  ]
+ }
+}

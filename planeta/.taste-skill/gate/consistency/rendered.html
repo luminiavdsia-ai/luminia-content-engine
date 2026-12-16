@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4fb3f2">
+  <title>Planeta Luminia</title>
+  <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js", "three/addons/": "/node_modules/three/examples/jsm/" } }</script>
+</head>
+<body>
+  <canvas id="lienzo" aria-label="Plano del Planeta Luminia: arrastra para girarlo y toca una casa para verla" data-engine="three.js r187" width="1440" height="900"></canvas>
+  <div id="rotulos" aria-hidden="true"><div class="rotulo hecho" style="opacity: 0; visibility: hidden; --dx: 0.0px; transform: translate(955.946px, 275.687px) translate(-50%, -100%); z-index: 270;"><div class="linea"><span class="disco hecho">1</span><span class="nombre">Ruli</span></div><div class="nota" hidden=""></div></div><div class="rotulo hecho" style="opacity: 0; visibility: hidden; --dx: 100.1px; transform: translate(976.5px, 356.551px) translate(-50%, -100%); z-index: 339;"><div class="linea"><span class="disco hecho">2</span><span class="nombre">DJ Bongo</span></div><div class="nota" hidden=""></div></div><div class="rotulo hecho" style="opacity: 1; visibility: visible; --dx: 77.8px; transform: translate(996px, 438.858px) translate(-50%, -100%); z-index: 409;"><div class="linea"><span class="disco hecho">3</span><span class="nombre">Pixi</span></div><div class="nota" hidden=""></div></div><div class="rotulo hecho" style="opacity: 1; visibility: visible; --dx: 0.0px; transform: translate(902.981px, 433.772px) translate(-50%, -100%); z-index: 475;"><div class="linea"><span class="disco hecho">4</span><span class="nombre">Lupo</span></div><div class="nota" hidden=""></div></div><div class="rotulo hecho" style="opacity: 1; visibility: visible; --dx: 0.0px; transform: translate(606.841px, 464.749px) translate(-50%, -100%); z-index: 484;"><div class="linea"><span class="disco hecho">5</span><span class="nombre">Clack</span></div><div class="nota" hidden=""></div></div><div class="rotulo hecho" style="opacity: 1; visibility: visible; --dx: 0.0px; transform: translate(412.928px, 448.973px) translate(-50%, -100%); z-index: 440;"><div class="linea"><span class="disco hecho">6</span><span class="nombre">Pluma</span></div><div class="nota" hidden=""></div></div><div class="rotulo llama" style="opacity: 0; visibility: hidden; --dx: 0.0px; transform: translate(355.417px, 437.731px) translate(-50%, -100%); z-index: 332;"><div class="linea"><span class="disco mal">7</span><span class="icono-platano"><svg viewBox="0 0 30 36" width="16" height="20" aria-hidden="true">
+  <path d="M7 3c11 4 17 13 12 30" fill="none" stroke="#e0a800" stroke-width="10.5" stroke-linecap="round"></path>
+  <path d="M7 3c11 4 17 13 12 30" fill="none" stroke="#ffe066" stroke-width="7" stroke-linecap="round"></path>
+  <circle cx="7" cy="3" r="2.6" fill="#8a5a1f"></circle><circle cx="19" cy="33" r="2.4" fill="#8a5a1f"></circle>
+  <rect x="13.5" y="13" width="6" height="10" rx="1.6" fill="#2b3a4d" transform="rotate(-10 16.5 18)"></rect>
+  <rect x="14.8" y="14.6" width="3.4" height="6.6" rx=".6" fill="#7ff0ff" transform="rotate(-10 16.5 18)"></rect></svg></span><span class="nombre">Sello</span></div><div class="nota">te llama</div></div><div class="rotulo libre" style="opacity: 0; visibility: hidden; --dx: 0.0px; transform: translate(448.359px, 458.555px) translate(-50%, -100%); z-index: 258;"><div class="linea"><span class="disco pendiente">8</span><span class="nombre">Forja</span></div><div class="nota" hidden=""></div></div><div class="rotulo libre lejos" style="opacity: 0; visibility: hidden; --dx: 0.0px; transform: translate(601.984px, 506.304px) translate(-50%, -100%); z-index: 213;"><div class="linea"><span class="disco pendiente">9</span><span class="nombre">Buzi</span></div><div class="nota" hidden=""></div></div><div class="rotulo libre lejos" style="opacity: 0; visibility: hidden; --dx: 0.0px; transform: translate(767.973px, 540.661px) translate(-50%, -100%); z-index: 208;"><div class="linea"><span class="disco pendiente">10</span><span class="nombre">Nota</span></div><div class="nota" hidden=""></div></div><div class="rotulo libre" style="opacity: 0; visibility: hidden; --dx: 0.0px; transform: translate(546.894px, 782.247px) translate(-50%, -100%); z-index: 369;"><div class="linea"><span class="nombre">Faro</span></div><div class="nota" hidden=""></div></div><div class="rotulo libre" style="opacity: 0; visibility: hidden; --dx: 0.0px; transform: translate(473.324px, 217.754px) translate(-50%, -100%); z-index: 302;"><div class="linea"><span class="nombre">Estrella</span></div><div class="nota" hidden=""></div></div><div class="rotulo " style="opacity: 0; visibility: hidden; --dx: 0.0px; transform: translate(778.292px, 167.547px) translate(-50%, -100%); z-index: 264;"><div class="linea"><span class="nombre">Informe</span></div><div class="nota" hidden=""></div></div></div>
+  <p class="sin-dibujo">Este navegador no puede dibujar el planeta en 3D. La cartela, la leyenda y el informe funcionan igual.</p>
+
+  <header class="cartela" id="cartela">
+    <div class="cartela-cabeza">
+      <h1>Planeta Luminia</h1>
+      <p class="senal " id="senal">solo datos locales</p>
+    </div>
+    <p class="fecha" id="fecha">15 de diciembre · 13:07 · producción del día 17</p>
+    <div class="marcador">
+      <p class="cuenta" id="cuenta" aria-label="Paradas hechas">6<small>/10</small></p>
+      <ol class="paradas" id="paradas" aria-label="Paradas del día"><li title="Elección"><span class="disco hecho">1</span></li><li title="Música"><span class="disco hecho">2</span></li><li title="Web"><span class="disco hecho">3</span></li><li title="Crítica"><span class="disco hecho">4</span></li><li title="Storyboard"><span class="disco hecho">5</span></li><li title="Guion"><span class="disco hecho">6</span></li><li title="Revisión"><span class="disco mal">7</span></li><li title="Render"><span class="disco pendiente">8</span></li><li title="Publicar"><span class="disco pendiente">9</span></li><li title="Registro"><span class="disco pendiente">10</span></li></ol>
+    </div>
+    <p class="estado-dia" id="ahora"><span class="mal">Parado en Revisión</span> · se reanuda en el siguiente intento</p>
+    <button class="llamada" id="llamada"><svg viewBox="0 0 30 36" width="30" height="36" aria-hidden="true">
+  <path d="M7 3c11 4 17 13 12 30" fill="none" stroke="#e0a800" stroke-width="10.5" stroke-linecap="round"></path>
+  <path d="M7 3c11 4 17 13 12 30" fill="none" stroke="#ffe066" stroke-width="7" stroke-linecap="round"></path>
+  <circle cx="7" cy="3" r="2.6" fill="#8a5a1f"></circle><circle cx="19" cy="33" r="2.4" fill="#8a5a1f"></circle>
+  <rect x="13.5" y="13" width="6" height="10" rx="1.6" fill="#2b3a4d" transform="rotate(-10 16.5 18)"></rect>
+  <rect x="14.8" y="14.6" width="3.4" height="6.6" rx=".6" fill="#7ff0ff" transform="rotate(-10 16.5 18)"></rect></svg><span><b>Sello te llama y 1 más.</b> Me he parado en Revisión: ha fallado el script al sacar las fotos de prueba del vídeo. S…</span></button>
+  </header>
+
+  <aside class="hoja abierta" id="hoja" data-vista="leyenda" aria-label="Leyenda del plano">
+    <div class="hoja-asa">
+      <button class="boton" id="btnVolver" hidden=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg> Leyenda</button>
+      <button class="boton" id="btnLeyenda" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="7" r="1.6"></circle><circle cx="5" cy="12" r="1.6"></circle><circle cx="5" cy="17" r="1.6"></circle><path d="M10 7h10M10 12h10M10 17h10"></path></svg> Leyenda</button>
+      <button class="boton" id="btnInforme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"></path><path d="M9 11h7M9 15h7M9 19h4" stroke-linecap="round"></path></svg> Informe</button>
+    </div>
+    <div class="hoja-cuerpo" id="cuerpo"><h2 class="sec">La ruta del jueves 17</h2>
+    <ol class="lista"><li><button class="fila hecho" data-id="elector"><span class="disco hecho">1</span><span class="que"><b>Elección</b><span>Ruli · hecho</span></span><span class="cuando">00:09</span></button></li><li><button class="fila hecho" data-id="dj"><span class="disco hecho">2</span><span class="que"><b>Música</b><span>DJ Bongo · hecho</span></span><span class="cuando">00:09</span></button></li><li><button class="fila hecho" data-id="disenador-web"><span class="disco hecho">3</span><span class="que"><b>Web</b><span>Pixi · hecho</span></span><span class="cuando">00:23</span></button></li><li><button class="fila hecho" data-id="critico-diseno"><span class="disco hecho">4</span><span class="que"><b>Crítica</b><span>Lupo · hecho</span></span><span class="cuando">00:35</span></button></li><li><button class="fila hecho" data-id="director-video"><span class="disco hecho">5</span><span class="que"><b>Storyboard</b><span>Clack · hecho</span></span><span class="cuando">00:37</span></button></li><li><button class="fila hecho" data-id="guionista"><span class="disco hecho">6</span><span class="que"><b>Guion</b><span>Pluma · hecho</span></span><span class="cuando">00:38</span></button></li><li><button class="fila mal" data-id="revisor-final"><span class="disco mal">7</span><span class="que"><b>Revisión</b><span>Sello · parado aquí</span></span><span class="cuando">—</span></button></li><li><button class="fila pendiente" data-id="render"><span class="disco pendiente">8</span><span class="que"><b>Render</b><span>Forja · libre</span></span><span class="cuando">—</span></button></li><li><button class="fila pendiente" data-id="cartero"><span class="disco pendiente">9</span><span class="que"><b>Publicar</b><span>Buzi · libre</span></span><span class="cuando">—</span></button></li><li><button class="fila pendiente" data-id="archivera"><span class="disco pendiente">10</span><span class="que"><b>Registro</b><span>Nota · libre</span></span><span class="cuando">—</span></button></li></ol>
+    <h2 class="sec">Fuera de la ruta</h2>
+    <ul class="lista"><li><button class="fila" data-id="vigia"><span class="simbolo"><svg class="cara" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+    <circle cx="12" cy="25" r="6.5" fill="#d94040"></circle><circle cx="52" cy="25" r="6.5" fill="#d94040"></circle>
+    <ellipse cx="32" cy="36" rx="21" ry="21" fill="#d94040"></ellipse>
+    <ellipse cx="32" cy="44" rx="13" ry="10" fill="#fff" opacity=".35"></ellipse>
+    <circle cx="24" cy="32" r="5.6" fill="#fff"></circle><circle cx="40" cy="32" r="5.6" fill="#fff"></circle>
+    <circle cx="24.6" cy="33" r="3.2" fill="#2b2a3a"></circle><circle cx="40.6" cy="33" r="3.2" fill="#2b2a3a"></circle>
+    <circle cx="25.7" cy="31.8" r="1.1" fill="#fff"></circle><circle cx="41.7" cy="31.8" r="1.1" fill="#fff"></circle>
+    <ellipse cx="17" cy="39" rx="3.4" ry="2" fill="#ff9aa2"></ellipse><ellipse cx="47" cy="39" rx="3.4" ry="2" fill="#ff9aa2"></ellipse>
+    <path d="M28.5 41q3.5 3.2 7 0" stroke="#2b2a3a" stroke-width="2.2" fill="none" stroke-linecap="round"></path>
+  </svg></span><span class="que"><b>Faro</b><span>Control diario · libre</span></span><span class="cuando"></span></button></li><li><button class="fila" data-id="estratega"><span class="simbolo"><svg class="cara" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true">
+    <circle cx="12" cy="25" r="6.5" fill="#2d6a4f"></circle><circle cx="52" cy="25" r="6.5" fill="#2d6a4f"></circle>
+    <ellipse cx="32" cy="36" rx="21" ry="21" fill="#2d6a4f"></ellipse>
+    <ellipse cx="32" cy="44" rx="13" ry="10" fill="#fff" opacity=".35"></ellipse>
+    <circle cx="24" cy="32" r="5.6" fill="#fff"></circle><circle cx="40" cy="32" r="5.6" fill="#fff"></circle>
+    <circle cx="24.6" cy="33" r="3.2" fill="#2b2a3a"></circle><circle cx="40.6" cy="33" r="3.2" fill="#2b2a3a"></circle>
+    <circle cx="25.7" cy="31.8" r="1.1" fill="#fff"></circle><circle cx="41.7" cy="31.8" r="1.1" fill="#fff"></circle>
+    <ellipse cx="17" cy="39" rx="3.4" ry="2" fill="#ff9aa2"></ellipse><ellipse cx="47" cy="39" rx="3.4" ry="2" fill="#ff9aa2"></ellipse>
+    <path d="M28.5 41q3.5 3.2 7 0" stroke="#2b2a3a" stroke-width="2.2" fill="none" stroke-linecap="round"></path>
+  </svg></span><span class="que"><b>Estrella</b><span>Estrategia · libre</span></span><span class="cuando"></span></button></li><li><button class="fila" data-informe=""><span class="simbolo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"></path><path d="M9 11h7M9 15h7M9 19h4" stroke-linecap="round"></path></svg></span><span class="que"><b>La Lámpara</b><span>El informe del día</span></span><span class="cuando"></span></button></li></ul></div>
+  </aside>
+
+  <div class="papelitos" id="papelitos" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+
+
+</body></html>

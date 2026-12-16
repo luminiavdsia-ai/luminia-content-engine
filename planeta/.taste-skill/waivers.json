@@ -1,0 +1,7 @@
+[
+ {"check": "shader-lint", "target": "build/three.module.js \"common\"", "reason": "Es código interno de la librería three.js (#include <common> de su preprocesador), no un shader de la página; three lo resuelve antes de compilar."},
+ {"check": "shader-lint", "target": "build/three.module.js \"gl_DrawID\"", "reason": "Es un #define interno de three.js para multi-draw; no lo escribe la página y three lo compila bien en WebGL2."},
+ {"check": "shader-lint", "target": "build/three.module.js \"sampler3D\"", "reason": "sampler3D es un tipo de GLSL ES 3.00 que usa three.js en su propio código de sondas de luz; la página no lo declara."},
+ {"check": "shader-lint", "target": "build/three.module.js \"sampler2DShadow\"", "reason": "sampler2DShadow es un tipo de GLSL ES 3.00 de las sombras internas de three.js; no es un nombre reservado mal usado."},
+ {"check": "gl-fallback", "target": "(the page)", "reason": "La página ya tiene un estado sin 3D: si WebGL falla o se pierde el contexto, se oculta el lienzo y aparece un aviso mientras cartela, leyenda e informe siguen funcionando."}
+]

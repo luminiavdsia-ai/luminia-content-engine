@@ -1,0 +1,393 @@
+{
+ "start": "2026-12-14T23:40:25.206Z",
+ "round": 2,
+ "idle": 0,
+ "errors": 1,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-12-15T11:02:18.479Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 12,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "12 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-15T11:06:46.599Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 19,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "19 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-15T11:09:12.282Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 16,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-15T11:10:48.234Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 16,
+   "round": 1,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "nothing changed since round 1 of 3, and 16 FAILs remain. Finishing again without a fix is blocked 1 more time, then counted as a round:"
+  },
+  {
+   "at": "2026-12-15T11:10:50.140Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 16,
+   "round": 1,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
+  },
+  {
+   "at": "2026-12-15T11:21:38.287Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 17,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "round 2 of 3: 17 FAILs remain:"
+  },
+  {
+   "at": "2026-12-15T12:17:07.894Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "block",
+   "reason": "the checks could not run (the checks ran past 9.5 minutes), so the page was not fully checked. Do not rerun them: put \"GATE: ERROR (the checks ran past 9.5 minu",
+   "stopHookActive": true
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "dir": "/Users/manuel/Luminia content engine/planeta",
+  "kind": "gaming",
+  "start": "2026-12-14T23:40:25.206Z",
+  "by": "start.mjs",
+  "url": "http://localhost:4330/planeta/",
+  "category": "visor interno del sistema de producción de Luminia",
+  "primary": "Ver el informe del día"
+ },
+ "roundKey": "630dfb3ff28bd146:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": "630dfb3ff28bd146:da39a3ee",
+ "fp": "dc470cae1a83eaab",
+ "page": "http://localhost:4330/planeta/",
+ "found": {
+  "fails": [],
+  "warns": [],
+  "crashed": [
+   "the checks ran past 9.5 minutes"
+  ],
+  "seconds": {}
+ },
+ "open": [
+  {
+   "check": "shader-lint",
+   "where": "build/three.module.js \"common\"",
+   "msg": "a shader uses \"common\" as a name (line 7: #include <common>): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+   "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "shader-lint"
+   ],
+   "wheres": [
+    "build/three.module.js \"common\""
+   ]
+  },
+  {
+   "check": "shader-lint",
+   "where": "build/three.module.js \"gl_DrawID\"",
+   "msg": "a shader uses \"gl_DrawID\" as a name (line 3: \\t#define gl_DrawID _gl_DrawID): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+   "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "shader-lint"
+   ],
+   "wheres": [
+    "build/three.module.js \"gl_DrawID\""
+   ]
+  },
+  {
+   "check": "shader-lint",
+   "where": "build/three.module.js \"sampler3D\"",
+   "msg": "a shader uses \"sampler3D\" as a name (line 2: uniform highp sampler3D probesSH[ NUM_LIGHT_PROBE_GRIDS ];): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+   "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "shader-lint"
+   ],
+   "wheres": [
+    "build/three.module.js \"sampler3D\""
+   ]
+  },
+  {
+   "check": "shader-lint",
+   "where": "build/three.module.js \"sampler2DShadow\"",
+   "msg": "a shader uses \"sampler2DShadow\" as a name (line 11: \\t\\t\\tuniform sampler2DShadow sunShadowMap[ NUM_SUN_LIGHT_SHADOWS ];): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+   "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "shader-lint"
+   ],
+   "wheres": [
+    "build/three.module.js \"sampler2DShadow\""
+   ]
+  },
+  {
+   "check": "copy-fact",
+   "where": "header#cartela > div.cartela-cabeza > h1 \"Planeta Luminia\"",
+   "msg": "the first screen holds no number, price, date, place, platform or genre",
+   "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-fact"
+   ],
+   "wheres": [
+    "header#cartela > div.cartela-cabeza > h1 \"Planeta Luminia\""
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a gaming page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page gaming) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "gl-fallback",
+   "where": "(the page) \"6 Pluma 7 Sello te llama 8 Forja 9 Buzi \"",
+   "msg": "with its shader rejected (as a strict GPU rejects a reserved word) the WebGL picture shows only the ground its stylesheet gives it (the same pixels with the canvas taken away): it needs a still fallback picture, not a bare gradient",
+   "fix": "give the WebGL piece a still fallback (a picture or a CSS ground) that shows when its shader fails to compile or link",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "gl-fallback"
+   ],
+   "wheres": [
+    "(the page) \"6 Pluma 7 Sello te llama 8 Forja 9 Buzi \""
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "body",
+   "msg": "no sections found: nothing in <main>, or at the top of the page, to measure (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh) with its content between the nav and 24px above the fold",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "body"
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "body",
+   "msg": "no sections found: nothing in <main>, or at the top of the page, to measure (SR-2)",
+   "fix": "set every section after the hero to one screen or two (height: calc(var(--h,1) * 100vh)) and fit its content above --padb",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "body"
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "body",
+   "msg": "no sections found: nothing in <main>, or at the top of the page, to measure (SR-3)",
+   "fix": "keep 128-480px of air between sections (--padt, --padb), fill each section to 55% or merge it into the one above, and drop divider rules",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "body"
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "body",
+   "msg": "no sections found: nothing in <main>, or at the top of the page, to measure (SR-4)",
+   "fix": "make each section exactly one or two screens so a screen shows one section; every block of <main> a <section>, no bands inside one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "body"
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "body",
+   "msg": "no sections found: nothing in <main>, or at the top of the page, to measure (SR-5)",
+   "fix": "give each section one h2, first in its .wrap, and the hero only its h1, so headings sit a screen apart",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "body"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "body",
+   "msg": "no sections found: nothing in <main>, or at the top of the page, to measure (SR-6)",
+   "fix": "put everything on one .wrap: the same margin left and right (64-120px, 16-24px on a phone), text on its left line or the one split line",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "body"
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "body",
+   "msg": "no sections found: nothing in <main>, or at the top of the page, to measure (SR-7)",
+   "fix": "start a row's first item on the container's left line and end its last on the right line, all one height, nothing scrolling sideways",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "body"
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "body",
+   "msg": "no sections found: nothing in <main>, or at the top of the page, to measure (SR-8)",
+   "fix": "top-align every split, text left and visual right, the right column on one shared line, edge to edge on the container",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "body"
+   ]
+  },
+  {
+   "check": "nav",
+   "where": "button#llamada \"Sello te llama. Me he parado en «revisio\"",
+   "msg": "nav link wraps to a second line",
+   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "nav"
+   ],
+   "wheres": [
+    "button#llamada \"Sello te llama. Me he parado en «revisio\""
+   ]
+  },
+  {
+   "check": "container",
+   "where": "page",
+   "msg": "no .wrap",
+   "fix": "put the content in one .wrap",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "container"
+   ],
+   "wheres": [
+    "page"
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 9,
+ "at": "2026-12-15T12:17:07.895Z",
+ "session": "ae47a81b-59b6-4264-a6e8-0d5f76901bb6",
+ "manual": true,
+ "note": "the checks ran past 9.5 minutes",
+ "errorTold": true
+}

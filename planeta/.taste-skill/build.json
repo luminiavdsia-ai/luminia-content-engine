@@ -3,5 +3,8 @@
  "dir": "/Users/manuel/Luminia content engine/planeta",
  "kind": "gaming",
  "start": "2026-12-14T23:40:25.206Z",
- "by": "start.mjs"
+ "by": "start.mjs",
+ "url": "http://localhost:4330/planeta/",
+ "category": "visor interno del sistema de producción de Luminia",
+ "primary": "Ver el informe del día"
 }

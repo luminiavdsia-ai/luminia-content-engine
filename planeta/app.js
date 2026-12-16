@@ -7,8 +7,8 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const num = (n) => new Intl.NumberFormat('es-ES').format(Math.round(n || 0));
 const dinero = (n) => new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'USD', maximumFractionDigits: 2 }).format(n || 0);
 const diaCorto = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric' });
-const SEDE = { id: 'sede', nombre: 'La Lámpara', rol: 'Informe del día', color: '#f2b134' };
-const ESTADO = { trabaja: 'trabajando', llama: 'te llama', hecho: 'hecho', espera: 'espera su turno', duerme: 'durmiendo', libre: 'libre' };
+const SEDE = { id: 'sede', nombre: 'La Lámpara', rol: 'Informe del día', color: '#ffd23f' };
+const ESTADO = { trabaja: 'trabajando', llama: 'te llama', hecho: 'hecho', espera: 'espera su turno', parado: 'parado aquí', duerme: 'durmiendo', libre: 'libre' };
 const numeroDe = (id) => PASOS.findIndex((p) => PASOS_A_ACTOR[p] === id) + 1;
 const escritorio = () => matchMedia('(min-width: 900px)').matches;
 
@@ -21,25 +21,46 @@ const I = {
   bajar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
 };
 const platano = (w = 30, h = 36) => `<svg viewBox="0 0 30 36" width="${w}" height="${h}" aria-hidden="true">
-  <path d="M7 3c11 4 17 13 12 30" fill="none" stroke="#14213d" stroke-width="10.5" stroke-linecap="round"/>
-  <path d="M7 3c11 4 17 13 12 30" fill="none" stroke="#ffd84a" stroke-width="6.5" stroke-linecap="round"/>
-  <rect x="13.5" y="13" width="6" height="10" rx="1.2" fill="#14213d" transform="rotate(-10 16.5 18)"/>
+  <path d="M7 3c11 4 17 13 12 30" fill="none" stroke="#e0a800" stroke-width="10.5" stroke-linecap="round"/>
+  <path d="M7 3c11 4 17 13 12 30" fill="none" stroke="#ffe066" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="7" cy="3" r="2.6" fill="#8a5a1f"/><circle cx="19" cy="33" r="2.4" fill="#8a5a1f"/>
+  <rect x="13.5" y="13" width="6" height="10" rx="1.6" fill="#2b3a4d" transform="rotate(-10 16.5 18)"/>
   <rect x="14.8" y="14.6" width="3.4" height="6.6" rx=".6" fill="#7ff0ff" transform="rotate(-10 16.5 18)"/></svg>`;
 // El monito, en plano y con contorno de tinta
 function cara(a, w = 56) {
   return `<svg class="cara" viewBox="0 0 64 64" width="${w}" height="${w}" aria-hidden="true">
-    <g stroke="#14213d" stroke-width="2.6">
-      <circle cx="12" cy="25" r="6.5" fill="${a.color}"/><circle cx="52" cy="25" r="6.5" fill="${a.color}"/>
-      <ellipse cx="32" cy="36" rx="21" ry="21" fill="${a.color}"/>
-      <circle cx="24" cy="32" r="5.6" fill="#fff"/><circle cx="40" cy="32" r="5.6" fill="#fff"/>
-    </g>
-    <circle cx="24.6" cy="33" r="3.1" fill="#14213d"/><circle cx="40.6" cy="33" r="3.1" fill="#14213d"/>
-    <path d="M28.5 41q3.5 3.2 7 0" stroke="#14213d" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="12" cy="25" r="6.5" fill="${a.color}"/><circle cx="52" cy="25" r="6.5" fill="${a.color}"/>
+    <ellipse cx="32" cy="36" rx="21" ry="21" fill="${a.color}"/>
+    <ellipse cx="32" cy="44" rx="13" ry="10" fill="#fff" opacity=".35"/>
+    <circle cx="24" cy="32" r="5.6" fill="#fff"/><circle cx="40" cy="32" r="5.6" fill="#fff"/>
+    <circle cx="24.6" cy="33" r="3.2" fill="#2b2a3a"/><circle cx="40.6" cy="33" r="3.2" fill="#2b2a3a"/>
+    <circle cx="25.7" cy="31.8" r="1.1" fill="#fff"/><circle cx="41.7" cy="31.8" r="1.1" fill="#fff"/>
+    <ellipse cx="17" cy="39" rx="3.4" ry="2" fill="#ff9aa2"/><ellipse cx="47" cy="39" rx="3.4" ry="2" fill="#ff9aa2"/>
+    <path d="M28.5 41q3.5 3.2 7 0" stroke="#2b2a3a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
   </svg>`;
 }
 const disco = (n, clase) => `<span class="disco ${clase}">${n}</span>`;
+function enClaro(texto = '') {
+  const m = /^Me he parado en «([^»]+)»: (.*?)\.? Se reanuda desde aquí en el siguiente intento\.?$/s.exec(texto);
+  if (!m) return { claro: texto, detalle: '' };
+  const paso = NOMBRE_PASO[m[1]] ?? m[1];
+  const tecnico = m[2];
+  let causa = 'algo ha fallado';
+  if (/command failed/i.test(tecnico)) causa = /--fotos/.test(tecnico) ? 'ha fallado el script al sacar las fotos de prueba del vídeo' : /--render/.test(tecnico) ? 'ha fallado el render del vídeo' : 'ha fallado un script';
+  else if (/agente .* falló/i.test(tecnico)) causa = 'el agente de Claude no terminó su trabajo';
+  else if (/no aprueba/i.test(tecnico)) causa = 'la web no ha aprobado la crítica';
+  return { claro: `Me he parado en ${paso}: ${causa}. Se reanuda solo en el siguiente intento.`, detalle: tecnico };
+}
 
-const mundo = crearMundo($('#lienzo'));
+// Si el navegador no puede dibujar el 3D, la cartela, la leyenda y el informe siguen funcionando.
+function sinMundo() {
+  document.body.classList.add('sin-3d');
+  const nada = () => {};
+  return new Proxy({ foco: null }, { get: (o, k) => (k in o ? o[k] : nada) });
+}
+let mundo;
+try { mundo = crearMundo($('#lienzo')); } catch { mundo = sinMundo(); }
+$('#lienzo').addEventListener('webglcontextlost', () => document.body.classList.add('sin-3d'));
 const demo = new URLSearchParams(location.search).has('demo');
 let foto = null; let ctx = null; let vistosEventos = null;
 let vista = 'leyenda'; let abierta = false; let abiertaAntes = false;
@@ -51,7 +72,7 @@ function estadoParadas() {
   const parado = !actual && !ctx.enCurso && ctx.pendiente && est && PASOS.some((p) => est.pasos?.[p]?.hecho);
   return Object.fromEntries(PASOS.map((p, i) => {
     if (est?.pasos?.[p]?.hecho) return [i, 'hecho'];
-    if (p === pasoAhora) return [i, 'ahora'];
+    if (p === pasoAhora) return [i, ctx.estados[PASOS_A_ACTOR[p]]?.estado === 'llama' ? 'mal' : 'ahora'];
     if (parado && p === ctx.pendiente) return [i, 'mal'];
     return [i, 'pendiente'];
   }));
@@ -60,19 +81,21 @@ function estadoParadas() {
 // ——— Cartela ———
 function pintarCartela() {
   const ep = estadoParadas();
-  $('#fecha').textContent = `${fechaLarga(madrid())} · ${new Date().toLocaleTimeString('es-ES', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit' })}`;
+  const hora = new Date().toLocaleTimeString('es-ES', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit' });
+  const dHoy = new Date(`${foto.hoy}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
+  $('#fecha').textContent = `${dHoy} · ${hora}${ctx.dia !== foto.hoy ? ` · producción del día ${+ctx.dia.slice(8)}` : ''}`;
   $('#paradas').innerHTML = PASOS.map((p, i) => `<li title="${NOMBRE_PASO[p]}">${disco(i + 1, ep[i])}</li>`).join('');
   const hechos = PASOS.filter((p) => ctx.est?.pasos?.[p]?.hecho).length;
+  $('#cuenta').innerHTML = `${hechos}<small>/10</small>`;
   const iAhora = Object.values(ep).indexOf('ahora'); const iMal = Object.values(ep).indexOf('mal');
-  const delDia = ctx.dia === foto.hoy ? 'de hoy' : `del ${diaCorto(ctx.dia)}`;
   let linea;
-  if (!ctx.est) linea = `Sin producción ${delDia}. La siguiente arranca a las 04:17.`;
-  else if (hechos === PASOS.length) linea = `<b>Día completo</b> · producción ${delDia} terminada.`;
+  if (!ctx.est) linea = 'Sin producción hoy. La siguiente arranca a las 04:17.';
+  else if (hechos === PASOS.length) linea = '<b>Día completo</b> · web, vídeos y publicaciones listos.';
   else if (iAhora >= 0) {
     const a = ACTOR[PASOS_A_ACTOR[PASOS[iAhora]]]; const e = ctx.estados[a.id];
-    linea = `<b>${NOMBRE_PASO[PASOS[iAhora]]}</b> · ${esc(a.nombre)} trabaja${e.desde ? ` desde las <time>${hhmm(e.desde)}</time>` : ''} · ${hechos} de 10 ${delDia}`;
-  } else if (iMal >= 0) linea = `<span class="mal">Parado en ${NOMBRE_PASO[PASOS[iMal]]}</span> · ${hechos} de 10 ${delDia}`;
-  else linea = `${hechos} de 10 paradas ${delDia}`;
+    linea = `<b>${NOMBRE_PASO[PASOS[iAhora]]}</b> · ${esc(a.nombre)} trabaja${e.desde ? ` desde las <time>${hhmm(e.desde)}</time>` : ''}`;
+  } else if (iMal >= 0) linea = `<span class="mal">Parado en ${NOMBRE_PASO[PASOS[iMal]]}</span> · se reanuda en el siguiente intento`;
+  else linea = `Siguiente parada: <b>${NOMBRE_PASO[PASOS[hechos] ?? PASOS[0]]}</b>`;
   $('#ahora').innerHTML = linea;
 
   const r = ctx.recados.at(-1); const b = $('#llamada');
@@ -80,7 +103,8 @@ function pintarCartela() {
   if (r) {
     const a = ACTOR[r.actor];
     const mas = ctx.recados.length > 1 ? ` y ${ctx.recados.length - 1} más` : '';
-    b.innerHTML = `${platano()}<span><b>${esc(a?.nombre ?? r.actor)} te llama${mas}.</b> ${esc(r.texto.length > 70 ? `${r.texto.slice(0, 68)}…` : r.texto)}</span>`;
+    const { claro } = enClaro(r.texto);
+    b.innerHTML = `${platano()}<span><b>${esc(a?.nombre ?? r.actor)} te llama${mas}.</b> ${esc(claro.length > 90 ? `${claro.slice(0, 88)}…` : claro)}</span>`;
     b.onclick = () => abrirFicha(r.actor);
   }
 }
@@ -100,9 +124,10 @@ function pintarRotulos() {
   for (const a of [...ACTORES, SEDE]) {
     const el = rotulos[a.id]; const e = ctx.estados[a.id]; const n = numeroDe(a.id);
     el.className = `rotulo ${e?.estado ?? ''}`;
+    el._ancho = 0;
     el.querySelector('.linea').innerHTML = `${n ? disco(n, ep[n - 1]) : ''}${e?.estado === 'llama' ? `<span class="icono-platano">${platano(16, 20)}</span>` : ''}<span class="nombre">${esc(a.id === 'sede' ? 'Informe' : a.nombre)}</span>`;
     const nota = el.querySelector('.nota');
-    const texto = e?.estado === 'llama' ? 'te llama' : e?.estado === 'trabaja' ? e.texto : '';
+    const texto = e?.estado === 'llama' ? 'te llama' : e?.estado === 'parado' ? 'la cadena se paró aquí' : e?.estado === 'trabaja' ? e.texto : '';
     nota.hidden = !texto; nota.textContent = texto.length > 60 ? `${texto.slice(0, 58)}…` : texto;
   }
 }
@@ -111,11 +136,15 @@ mundo.al({
   volver: () => volver(),
   etiquetas(lista) {
     const foco = vista.startsWith('ficha:') ? vista.slice(6) : null;
+    const W = innerWidth; const derecha = escritorio() ? W - 412 : W - 8;
     for (const l of lista) {
       const el = rotulos[l.id]; if (!el) continue;
-      const o = foco === l.id ? 0 : Math.max(0, Math.min(1, (l.visible - 0.15) * 4));
-      el.style.opacity = o; el.style.visibility = o < 0.02 ? 'hidden' : 'visible';
-      el.style.transform = `translate(${l.x}px, ${l.y}px) translate(-50%, -100%)`;
+      const o = foco === l.id || l.visible < 0.22 ? 0 : 1;
+      el.style.opacity = o; el.style.visibility = o ? 'visible' : 'hidden';
+      const media = (el._ancho ||= el.offsetWidth || 90) / 2;
+      const x = Math.min(Math.max(l.x, 8 + media), derecha - media);
+      el.style.setProperty('--dx', `${(l.x - x).toFixed(1)}px`);
+      el.style.transform = `translate(${x}px, ${l.y}px) translate(-50%, -100%)`;
       el.style.zIndex = String(Math.round(1000 - l.distancia * 10));
       el.classList.toggle('lejos', l.distancia > 75 && !el.classList.contains('llama'));
     }
@@ -134,9 +163,9 @@ function vistaLeyenda() {
     const a = ACTOR[id]; const e = ctx.estados[id];
     return `<li><button class="fila" data-id="${id}"><span class="simbolo">${cara(a, 26)}</span><span class="que"><b>${esc(a.nombre)}</b><span>${esc(a.rol)} · ${ESTADO[e.estado]}</span></span><span class="cuando"></span></button></li>`;
   }).join('');
-  return `<h3>La ruta ${ctx.dia === foto.hoy ? 'de hoy' : `del ${diaCorto(ctx.dia)}`}</h3>
+  return `<h2 class="sec">La ruta ${ctx.dia === foto.hoy ? 'de hoy' : `del ${diaCorto(ctx.dia)}`}</h2>
     <ol class="lista">${PASOS.map((p, i) => filaParada(p, i, ep)).join('')}</ol>
-    <h3>Fuera de la ruta</h3>
+    <h2 class="sec">Fuera de la ruta</h2>
     <ul class="lista">${fuera}<li><button class="fila" data-informe><span class="simbolo">${I.informe}</span><span class="que"><b>La Lámpara</b><span>El informe del día</span></span><span class="cuando"></span></button></li></ul>`;
 }
 
@@ -153,8 +182,7 @@ function tablaPublicaciones(pubs) {
   return `<table class="tabla"><thead><tr><th>Vídeo</th>${redes.map((r) => `<th>${r === 'tiktok' ? 'TikTok' : r[0].toUpperCase() + r.slice(1)}</th>`).join('')}</tr></thead><tbody>
     ${pubs.map((p) => `<tr><td><b>${esc(p.dia.slice(8))}/${esc(p.dia.slice(5, 7))} ${esc(p.franja)}</b></td>${redes.map((r) => {
       const x = p.redes?.[r]; if (!x) return '<td>—</td>';
-      const cls = x.estado === 'publicado' ? 'ok' : x.estado === 'programado' ? 'pend' : 'mal';
-      return `<td>${sello(cls, x.estado)}<small>${x.hora ? hhmm(x.hora) : ''}</small></td>`;
+      return `<td class="${['publicado', 'programado'].includes(x.estado) ? '' : 'mal'}"><b>${x.hora ? hhmm(x.hora) : '—'}</b><small>${esc(x.estado)}</small></td>`;
     }).join('')}</tr>`).join('')}</tbody></table>`;
 }
 function extraDe(a) {
@@ -200,18 +228,20 @@ function vistaFicha(id) {
   const a = ACTOR[id]; const e = ctx.estados[id]; const n = numeroDe(id);
   const cifras = cifrasHoy(foto, id);
   const evs = eventosHoy(foto, id).slice(-12).reverse();
-  const telefono = e.estado === 'llama' ? `<div class="telefono">${platano(44, 56)}<div><small>${esc(a.nombre)} · ${hhmm(e.recado.t)}</small><p>${esc(e.texto)}</p>
+  const rc = e.estado === 'llama' ? enClaro(e.texto) : null;
+  const telefono = e.estado === 'llama' ? `<div class="telefono">${platano(44, 56)}<div><small>${esc(a.nombre)} · ${hhmm(e.recado.t)}</small><p>${esc(rc.claro)}</p>${rc.detalle ? `<details><summary>Ver detalle</summary><code>${esc(rc.detalle)}</code></details>` : ''}
     <button class="boton" data-visto="${esc(e.recado.id)}">Visto, cuelga</button></div></div>` : '';
+  if (e.estado === 'llama') e.desde = e.recado.t;
   const desde = e.desde ? `las ${hhmm(e.desde)}${madrid(new Date(e.desde)) !== foto.hoy ? ` del ${diaCorto(madrid(new Date(e.desde)))}` : ''}` : '—';
   return `<div class="ficha">${cara(a)}<h2>${esc(a.nombre)}</h2><p class="rol">${n ? `Parada ${n} · ` : ''}${esc(a.rol)}</p></div>
     ${telefono}
     <dl class="pisos">
-      <dt>Ahora</dt><dd class="${e.estado === 'trabaja' ? 'trabaja' : ''}">${esc(e.estado === 'llama' ? 'Te está llamando' : e.texto)}</dd>
+      <dt>Ahora</dt><dd class="${['trabaja', 'parado'].includes(e.estado) ? 'trabaja' : ''}">${esc(e.estado === 'llama' ? 'Te está llamando' : enClaro(e.texto).claro)}</dd>
       <dt>${e.estado === 'hecho' ? 'A las' : 'Desde'}</dt><dd>${desde.replace(/^las /, e.estado === 'hecho' ? '' : 'las ')}</dd>
       <dt>Es</dt><dd>${a.tipo === 'agente' ? 'Un agente de Claude' : 'Un script, sin tokens'}</dd>
     </dl>
     <p class="lema">${esc(a.lema)}</p>
-    ${a.tipo === 'agente' ? `<h3>Gasto de hoy</h3><div class="cifras"><div><b>${num(cifras.turnos)}</b><span>turnos</span></div><div><b>${num(cifras.tokens)}</b><span>tokens</span></div><div><b>${dinero(cifras.coste)}</b><span>coste</span></div></div>` : ''}
+    ${a.tipo === 'agente' ? `<h3>Gasto de hoy</h3><dl class="datos">${dato('Turnos', num(cifras.turnos))}${dato('Tokens', num(cifras.tokens))}${dato('Coste', dinero(cifras.coste))}</dl>` : ''}
     <h3>Lo de hoy</h3>${evs.length ? `<ol class="bitacora">${evs.map((x) => `<li class="${x.tipo}"><time>${hhmm(x.t)}</time><span>${esc(x.texto)}</span></li>`).join('')}</ol>` : '<p class="vacio">Nada todavía hoy.</p>'}
     ${extraDe(a)}`;
 }
@@ -234,12 +264,12 @@ function vistaInforme() {
   const evs = (foto.vivo?.eventos ?? []).filter((e) => madrid(new Date(e.t)) === foto.hoy).slice(-14).reverse();
   return `<h2>Informe del ${diaCorto(foto.hoy)}</h2>
     <p class="sub">Producción del ${diaCorto(ctx.dia)}: ${hechos} de 10 paradas${run ? ` · GitHub ${chipRun(run)}` : ''}</p>
-    ${ctx.recados.length ? `<h3>Te llaman</h3>${ctx.recados.map((r) => `<div class="telefono">${platano(44, 56)}<div><small>${esc(ACTOR[r.actor]?.nombre ?? r.actor)} · ${hhmm(r.t)}</small><p>${esc(r.texto)}</p></div></div>`).join('')}` : ''}
+    ${ctx.recados.length ? `<h3>Te llaman</h3>${ctx.recados.map((r) => { const rc = enClaro(r.texto); return `<div class="telefono">${platano(44, 56)}<div><small>${esc(ACTOR[r.actor]?.nombre ?? r.actor)} · ${hhmm(r.t)}</small><p>${esc(rc.claro)}</p>${rc.detalle ? `<details><summary>Ver detalle</summary><code>${esc(rc.detalle)}</code></details>` : ''}</div></div>`; }).join('')}` : ''}
     <h3>La web</h3>${web ? `<dl class="datos">${dato('Negocio', `${esc(web.sector)} en ${esc(web.ciudad)}`)}${dato('Estilo', esc(web.estilo))}${foto.criticas[web.id] ? dato('Nota del crítico', `${foto.criticas[web.id].media} de 10`) : ''}</dl>
       ${foto.sitios.includes(web.id) ? `<a class="enlace" href="/${esc(web.carpeta)}/" target="_blank" rel="noopener">Abrir la web ${I.externo}</a>` : ''}` : '<p class="vacio">Aún no se ha elegido.</p>'}
     <h3>Los vídeos</h3>${el ? `<table class="tabla"><thead><tr><th>Franja</th><th>Formato</th><th>Voz</th><th>Revisión</th></tr></thead><tbody>${el.videos.map((v) => { const r = foto.revisiones[v.id]; return `<tr><td><b>${esc(v.franja)}</b></td><td>${esc(v.formato)}<small>${esc(v.intensidad)}</small></td><td>${esc(v.voz?.nombre)}</td><td>${r ? sello(r.publicar ? 'ok' : 'mal', r.publicar ? 'sale' : 'vetado') : sello('pend', 'pendiente')}</td></tr>`; }).join('')}</tbody></table>` : '<p class="vacio">Aún no hay vídeos.</p>'}
     <h3>Publicaciones de hoy</h3>${pubsHoy.length ? tablaPublicaciones(pubsHoy) : '<p class="vacio">Nada programado para hoy.</p>'}
-    <h3>Claude hoy</h3><div class="cifras"><div><b>${num(total.sesiones)}</b><span>encargos</span></div><div><b>${num(total.tokens)}</b><span>tokens</span></div><div><b>${dinero(total.coste)}</b><span>coste</span></div></div>
+    <h3>Claude hoy</h3><dl class="datos">${dato('Encargos', num(total.sesiones))}${dato('Tokens', num(total.tokens))}${dato('Coste', dinero(total.coste))}</dl>
     <h3>Quién ha gastado más</h3><div class="barras">${porAgente.map(({ a, c }) => `<span>${esc(a.nombre)}</span><i style="--p:${(c.tokens / max) * 100}%"></i><span>${num(c.tokens)}</span>`).join('')}</div>
     <h3>La semana</h3><div class="semana">${semana.map((d) => { const h = foto.historial.find((x) => x.dia === d); return `<div class="${d === foto.hoy ? 'hoy' : ''}"><b>${new Date(`${d}T12:00:00Z`).toLocaleDateString('es-ES', { weekday: 'short', day: 'numeric' })}</b>${h ? `${esc(h.sector)}<br>${esc(h.ciudad)}` : '—'}</div>`; }).join('')}</div>
     <h3>Bitácora</h3>${evs.length ? `<ol class="bitacora">${evs.map((e) => `<li class="${e.tipo}"><time>${hhmm(e.t)}</time><span>${textoEvento(e)}</span></li>`).join('')}</ol>` : '<p class="vacio">Hoy todavía no ha pasado nada.</p>'}
@@ -265,11 +295,13 @@ function pintarHoja() {
   const inf = $('#btnInforme');
   inf.hidden = vista === 'informe'; inf.innerHTML = `${I.informe} Informe`;
   $('#hoja').classList.toggle('abierta', abierta || escritorio());
+  document.body.classList.toggle('detalle', !enLeyenda);
   hueco();
 }
 function hueco() {
   // deja la casa enfocada en el hueco libre entre la cartela y la hoja (móvil) o a la izquierda de la columna (escritorio)
-  if (escritorio()) { mundo.ponerHueco(205, 0); return; }
+  mundo.ponerMargen(escritorio() ? 412 : 0);
+  if (escritorio()) { mundo.ponerHueco(205, 0, 0); return; }
   const arriba = $('#cartela').getBoundingClientRect().bottom;
   const abajo = $('#hoja').classList.contains('abierta') ? $('#hoja').offsetHeight : 64;
   mundo.ponerHueco(0, (abajo - arriba) / 2);
@@ -297,7 +329,7 @@ addEventListener('resize', () => { if (foto) pintarHoja(); });
 
 // ——— Papelitos y efectos con cada latido nuevo ———
 function papelito(a, html) {
-  const el = document.createElement('div'); el.className = 'papelito'; el.style.setProperty('--c', a?.color ?? '#f2b134');
+  const el = document.createElement('div'); el.className = 'papelito'; el.style.setProperty('--c', a?.color ?? '#ffd23f');
   el.innerHTML = `<i></i><span>${html}</span>`;
   $('#papelitos').append(el); setTimeout(() => el.remove(), 5200);
 }
@@ -308,10 +340,10 @@ function novedades(f) {
   for (const e of ev) {
     const k = clave(e); if (vistosEventos.has(k)) continue; vistosEventos.add(k);
     if (e.tipo === 'termina') { mundo.chispas(e.actor); mundo.estrellaFugaz(); }
-    if (e.tipo === 'empieza') mundo.chispas(e.actor, ['#ffffff', '#f2b134'], 10, 0.5);
+    if (e.tipo === 'empieza') mundo.chispas(e.actor, ['#ffffff', '#ffd23f'], 10, 0.5);
     if (e.cohete) mundo.lanzarCohete();
     if (e.tipo === 'dia-completo') { mundo.confeti(); mundo.estrellaFugaz(); }
-    if (e.tipo === 'recado') mundo.chispas(e.actor, ['#f2b134', '#ffd84a'], 20, 0.8);
+    if (e.tipo === 'recado') mundo.chispas(e.actor, ['#ffd23f', '#ffe066'], 20, 0.8);
     if (['empieza', 'termina', 'recado', 'dia-completo', 'falla'].includes(e.tipo)) papelito(ACTOR[e.actor], textoEvento(e));
   }
 }
@@ -320,6 +352,7 @@ function novedades(f) {
 function reloj() {
   const h = horaMadrid();
   document.body.classList.toggle('noche', h >= 20.5 || h < 7.5);
+  document.body.classList.toggle('tarde', (h >= 18 && h < 20.5) || (h >= 7.5 && h < 9));
   mundo.ponerHora(h);
   if (ctx) pintarCartela();
 }
@@ -331,7 +364,24 @@ function refrescar() {
   mundo.ponerRuta(Object.fromEntries(Object.entries(ep).map(([i, e]) => [+i, e])));
   pintarCartela(); pintarRotulos(); pintarHoja();
 }
-function recibir(f) { foto = f; novedades(f); refrescar(); }
+// Enlace directo: ?ver=informe o ?ver=<habitante> (por nombre o id) abre el plano ahí.
+let pendienteVer = new URLSearchParams(location.search).get('ver');
+function abrirPedido() {
+  if (!pendienteVer) return;
+  const v = pendienteVer.toLowerCase(); pendienteVer = null;
+  if (v === 'informe') return abrirInforme();
+  const a = ACTORES.find((x) => x.id === v || x.nombre.toLowerCase().replace(/\s+/g, '-') === v);
+  if (a) abrirFicha(a.id);
+}
+let paradaMirada = null;
+function seguirRuta() {
+  // el plano mira donde se acaba la tinta: la parada en curso, la parada parada o la siguiente pendiente
+  const ep = Object.values(estadoParadas());
+  let i = ep.indexOf('ahora'); if (i < 0) i = ep.indexOf('mal'); if (i < 0) i = Math.min(ep.lastIndexOf('hecho') + 1, PASOS.length - 1);
+  const id = PASOS_A_ACTOR[PASOS[Math.max(0, i)]];
+  if (id !== paradaMirada && !mundo.foco) { paradaMirada = id; mundo.orientar(id); }
+}
+function recibir(f) { foto = f; novedades(f); refrescar(); seguirRuta(); abrirPedido(); }
 
 function senal(clase, texto) { const s = $('#senal'); s.className = `senal ${clase}`; s.textContent = texto; }
 let baseDemo = null;
@@ -339,7 +389,7 @@ function conectar() {
   const fuente = new EventSource('/api/directo');
   fuente.addEventListener('estado', (m) => {
     const f = JSON.parse(m.data);
-    if (demo) { baseDemo = f; return; }
+    if (demo) { const primera = !baseDemo; baseDemo = f; if (primera) recibir(fotoDemo(f, Date.now() - t0Demo, t0Demo)); return; }
     const gh = f.github?.conexion;
     const produce = f.github?.ejecuciones?.producir?.status && f.github.ejecuciones.producir.status !== 'completed';
     senal(gh !== 'ok' ? '' : produce ? 'produce' : 'vivo', gh !== 'ok' ? 'solo datos locales' : produce ? 'produciendo en GitHub' : 'en directo');
@@ -347,10 +397,10 @@ function conectar() {
   });
   fuente.onerror = () => senal('', 'reconectando');
 }
+const t0Demo = Date.now();
 if (demo) {
   senal('produce', 'demostración');
-  const t0 = Date.now();
-  setInterval(() => { if (baseDemo) recibir(fotoDemo(baseDemo, Date.now() - t0, t0)); }, 1000);
+  setInterval(() => { if (baseDemo) recibir(fotoDemo(baseDemo, Date.now() - t0Demo, t0Demo)); }, 1000);
 }
 reloj(); setInterval(reloj, 15000);
 setInterval(refrescar, 30000);
