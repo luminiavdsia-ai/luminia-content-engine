@@ -25,7 +25,7 @@ Brief JSON con: carpeta de la web, capturas (1440 y 390 px, página completa y p
    - Nivel premium en movimiento: la web aplica un estilo de `references/estilos-web-avanzados.md` y al menos dos técnicas de scroll del catálogo que funcionan de verdad.
    - Para comprobarlo, grábala con `node scripts/grabar-web.mjs` (scroll de arriba abajo, 30 fps) y mira una hoja de fotogramas.
    - Si todas las secciones solo aparecen con un fundido y una subida, o si parece una plantilla bonita pero quieta, este criterio no pasa de 5.
-   - **Temblores:** si algo se mece, respira u oscila sin parar (recortes de foto, letras, iconos) y en la grabación parece temblar, la web no aprueba hasta quitarlo. Luminia los detecta enseguida.
+   - **Temblores:** un movimiento continuo hecho a propósito y bien (lento, amplio, suave) suma. Uno que en la grabación parece vibrar o temblar, como si estuviera mal hecho, resta: pide que se arregle o se quite. Usa el criterio: no se trata de prohibir el movimiento.
 3. Comprueba que la web no se parece a los conceptos de Luminia y que no hay marcas, personas reales ni textos de relleno.
 4. Se aprueba con una media de 8 o más, ningún criterio por debajo de 7 y sin errores del detector.
 

@@ -37,7 +37,7 @@ Luminia quiere que las webs de los vídeos parezcan carísimas, futuristas y hec
 - Tarjetas idénticas en rejilla de tres y titulares centrados en todas las secciones.
 - Iconos de librería en círculos de color y sombras grandes en todo.
 - **Texto que «respira» o tiembla:** nunca animes en cada fotograma el grosor, el ancho o el tamaño de letras sueltas dentro de una palabra. Cambia el ancho de cada letra, las demás se empujan y la palabra tiembla (le pasó a Azulete y a Luminia le pareció un fallo).
-- **Nada que se mezca, respire u oscile sin parar:** recortes de foto que se balancean, letras que cambian de grosor, iconos que flotan en bucle… Ampliados en el vídeo se ven como temblores (le pasó a la maceta de Azulete). El movimiento continuo solo vale si es lento, amplio y en una sola dirección (una cámara que avanza, un brillo que barre); el resto se mueve solo por el scroll o el cursor.
+- **Movimiento que parece un fallo:** que algo se meza, respire o flote está bien si se ve hecho a propósito: lento, amplio, suave y con intención. Si es tan pequeño o rápido que parece que vibra o tiembla (como la maceta de Azulete ampliada en el vídeo), parece mal hecho: hazlo bien o quítalo. Mira siempre la grabación, porque el vídeo amplía estos defectos.
 - **Zoom hacia un punto descentrado:** los acercamientos de cámara van recto al centro de la pantalla, no a una letra o un rincón.
 - Animaciones de «aparecer al hacer scroll» iguales para todos los bloques (fundido y subida de 20 px): cada sección debe moverse con su propia lógica.
 - Texto de relleno o con fórmulas: «Descubre», «Experiencia única», «Lleva tu negocio al siguiente nivel».

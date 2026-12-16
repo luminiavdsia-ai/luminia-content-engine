@@ -20,7 +20,7 @@ Aplica la skill `checklist-publicacion` punto por punto. Mira cada fotograma.
 
 ## Temblores
 
-Mira los fotogramas seguidos de cada plano: si algo tiembla, se mece o vibra (sobre todo en los planos macro, que amplían la web), veta el vídeo y pide cambiar la toma por una zona quieta de la web.
+Mira los fotogramas seguidos de cada plano, sobre todo los macro, que amplían la web. Un movimiento intencionado y suave está bien. Si algo parece vibrar o temblar sin querer, como si estuviera mal hecho, pide cambiar esa toma; si se ve feo, veta el vídeo. Usa el criterio, sin normas rígidas.
 
 ## Salida
 
