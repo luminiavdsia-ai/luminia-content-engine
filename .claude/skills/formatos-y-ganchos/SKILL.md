@@ -29,39 +29,35 @@ Luminia duda de que una web bonita baste para convencer. Por eso cada guion:
 
 ## Reglas del gancho (0 a 1,5 s)
 
-- Voz y texto en pantalla desde el primer fotograma; la web ya visible o entrando.
-- Menos de 8 palabras. Nombra al espectador o su problema.
-- Movimiento desde el inicio: nada de títulos estáticos.
+- **El gancho vende webs (Luminia, 16-12-2026).** Le habla al dueño de un negocio de su web, de sus clientes o de su competencia. El negocio ficticio del vídeo es solo el ejemplo: **nunca anuncies el negocio ficticio** («Veintiocho residentes, veintiocho macetas» vende una residencia, no una web).
+- **Original:** nada de fórmulas gastadas. Cada gancho tiene que poder leerse en el móvil y hacer que el dueño piense «eso me pasa a mí» o «quiero ver eso».
+- **Intensidad:** al menos uno de cada tres vídeos lleva un gancho intenso (provocación, reto, contraste u opinión impopular), sin insultar ni prometer cifras.
+- Voz y texto en pantalla desde el primer fotograma; la web ya visible o entrando. Menos de 10 palabras.
 - El mensaje principal se entiende antes de los 3 segundos.
-- Nunca: «Hola, somos Luminia», preguntas genéricas («¿Sabías que…?»), promesas medibles.
+- Nunca: «Hola, somos Luminia», «¿Sabías que…?», promesas medibles («+300 % de reservas»), hashtags o emojis en la voz.
 
-## Banco de ganchos por formato
+## Banco de tipos de gancho
 
-Plantillas; sustituye `[sector]`, `[negocio]` y `[ciudad]`. No repitas la misma plantilla en 7 días.
+El elector del día (`scripts/elegir-dia.mjs`) elige el **tipo** probando los que menos se han usado y, cuando haya datos (fase 7), explotando los que mejor funcionan. El guionista escribe la frase concreta. Las plantillas son ejemplos, no textos fijos: escribe uno nuevo cada vez.
 
-**sector**
-- «¿Tienes un [negocio]? Mira esta web.»
-- «Así se ve la web de un [negocio] en 2026.»
-- «La web que tu [negocio] se merece.»
-- «Si tu [negocio] tuviera esta web…»
-- «Diseñamos la web de un [negocio] desde cero.»
+| Tipo | Intensidad | Idea | Ejemplos |
+| --- | --- | --- | --- |
+| `llamada-al-publico` | media | Nombra al dueño | «¿Tienes una [negocio]? Mira esta web.» |
+| `imagina` | suave | Su negocio con esta web | «Si tu [negocio] tuviera esta web…» |
+| `afirmacion` | media | Frase rotunda sobre la web | «Esto no es una plantilla.» · «Una web así no se compra hecha.» |
+| `problema-solucion` | media | Un dolor real del dueño | «Tus clientes te buscan a las once de la noche. Tu web no contesta.» |
+| `lista` | media | Errores o claves numeradas | «3 cosas que tu web hace mal sin que lo sepas.» |
+| `provocacion` | intensa | Toca el orgullo | «Tu web te está costando clientes.» · «Tu competencia ya tiene esto.» |
+| `reto` | intensa | Desafía al espectador | «Apuesto a que tu web no hace esto.» |
+| `contraste` | intensa | Antes y ahora en una frase | «Web de 2015. Web de 2026.» |
+| `opinion-impopular` | intensa | Va contra lo habitual | «Opinión impopular: tu web no necesita más texto.» |
+| `pov` | media | Escena desde el cliente | «POV: buscas un [negocio] y encuentras esta web.» |
+| `curiosidad` | media | Deja algo pendiente | «Mira lo que pasa cuando bajas.» · «Nadie hace webs así para un [negocio].» |
+| `cuenta-atras` | media | Tiempo que da el cliente | «Tienes tres segundos. Tu web también.» |
+| `dato` | media | Un hecho cierto y comprobable, sin inventar cifras | «Casi todos tus clientes te ven primero en el móvil.» |
+| `interrupcion` | intensa | Empieza en el momento «guau» con dos palabras | «Mira esto.» · «Espera.» |
 
-**antes-despues**
-- «¿Tu web sigue pareciendo de 2015?»
-- «Misma [clínica], otra web.»
-- «Esta web perdía clientes. Ahora no.»
-- «De web anticuada a esto.»
-
-**detalle**
-- «Este botón trae más reservas.»
-- «Casi todos tus clientes entran desde el móvil.»
-- «Tu hero tiene 3 segundos.»
-- «Una web lenta pierde clientes.»
-
-**errores**
-- «3 errores que espantan clientes de tu [negocio].»
-- «Si tu web hace esto, pierdes reservas.»
-- «Tu web de [sector] tiene este problema.»
+Los formatos limitan el tipo: `errores` usa `lista`, `provocacion` o `reto`; `antes-despues` usa `contraste`, `provocacion` o `afirmacion`; `detalle` y `sector`, cualquiera.
 
 ## Variedad
 

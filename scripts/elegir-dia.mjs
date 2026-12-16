@@ -44,15 +44,46 @@ const estilo = elegir(ESTILOS.filter((e) => !estilosRecientes.includes(e)));
 // Reparto de formatos (formatos-y-ganchos): sector 40 %, errores 25 %, antes-despues 20 %, detalle 15 %.
 const formatoA = azar() < 40 / 60 ? 'sector' : 'antes-despues';
 const formatoB = azar() < 25 / 40 ? 'errores' : 'detalle';
-const GANCHOS = { sector: ['llamada-al-publico', 'imagina', 'afirmacion', 'problema-solucion'], 'antes-despues': ['provocacion', 'afirmacion'], errores: ['lista'], detalle: ['afirmacion', 'dato', 'problema-solucion'] };
+// Tipos de gancho (banco en .claude/skills/formatos-y-ganchos/SKILL.md) y su intensidad.
+const TIPOS = {
+  'llamada-al-publico': 'media', imagina: 'suave', afirmacion: 'media', 'problema-solucion': 'media', lista: 'media',
+  provocacion: 'intensa', reto: 'intensa', contraste: 'intensa', 'opinion-impopular': 'intensa', pov: 'media',
+  curiosidad: 'media', 'cuenta-atras': 'media', dato: 'media', interrupcion: 'intensa',
+};
+const TODOS = Object.keys(TIPOS);
+const GANCHOS = { sector: TODOS, detalle: TODOS, errores: ['lista', 'provocacion', 'reto'], 'antes-despues': ['contraste', 'provocacion', 'afirmacion'] };
+
+// Explorar y explotar: sin datos suficientes, prueba los tipos menos usados; con datos (fase 7: guardados, compartidos
+// y mensajes por alcance), 3 de cada 4 vídeos usan el tipo que mejor funciona y el cuarto sigue explorando.
+const puntuacion = (v) => { const m = v.metricas; if (!m || !m.alcance) return null; return ((m.guardados ?? 0) + 1.5 * (m.compartidos ?? 0) + 3 * (m.mensajes ?? 0)) / m.alcance; };
+function elegirGancho(formato, evitar = []) {
+  const cand = GANCHOS[formato].filter((g) => !evitar.includes(g) && !exper.slice(-2).some((v) => v.gancho_tipo === g));
+  const pool = cand.length ? cand : GANCHOS[formato];
+  const usos = (g) => exper.filter((v) => v.gancho_tipo === g).length;
+  const medias = pool.map((g) => { const xs = exper.filter((v) => v.gancho_tipo === g).map(puntuacion).filter((x) => x !== null); return { g, n: xs.length, media: xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null }; });
+  const conDatos = medias.filter((m) => m.n >= 3);
+  if (conDatos.length >= 2 && azar() < 0.75) return conDatos.sort((a, b) => b.media - a.media)[0].g; // explotar
+  const minimo = Math.min(...pool.map(usos));
+  return elegir(pool.filter((g) => usos(g) === minimo)); // explorar
+}
 const ultimos = exper.slice(-2);
 const sinRepetir = (opciones, campo) => { const r = opciones.filter((o) => !ultimos.some((v) => v[campo] === o)); return r.length ? r : opciones; };
 
 const VOCES = [{ id: '7ilYbYb99yBZGMUUKSaf', nombre: 'Álex' }, { id: 'Nh2zY9kknu6z4pZy6FhD', nombre: 'David Martín' }];
 const vozA = elegir(VOCES);
 const vozB = VOCES.find((v) => v.id !== vozA.id);
-const intA = elegir(sinRepetir(['intensa', 'media', 'suave'], 'intensidad'));
-const intB = elegir(['intensa', 'media', 'suave'].filter((i) => i !== intA));
+// Ganchos del día (distintos entre sí) y al menos uno intenso de cada tres vídeos.
+const ganchoA = elegirGancho(formatoA);
+let ganchoB = elegirGancho(formatoB, [ganchoA]);
+const intenso = (g) => TIPOS[g] === 'intensa';
+if (!intenso(ganchoA) && !intenso(ganchoB) && !exper.slice(-1).some((v) => intenso(v.gancho_tipo))) {
+  const intensos = GANCHOS[formatoB].filter((g) => intenso(g) && g !== ganchoA);
+  if (intensos.length) ganchoB = elegir(intensos);
+}
+// La intensidad del vídeo acompaña al gancho: un gancho intenso va con montaje intenso.
+let intA = intenso(ganchoA) ? 'intensa' : elegir(sinRepetir(['intensa', 'media', 'suave'], 'intensidad'));
+let intB = intenso(ganchoB) ? 'intensa' : elegir(['intensa', 'media', 'suave'].filter((i) => i !== intA));
+if (intA === intB) intB = intA === 'intensa' ? 'media' : 'intensa';
 const temaA = elegir(['claro', 'oscuro']);
 const temaB = temaA === 'claro' ? 'oscuro' : 'claro';
 
@@ -77,8 +108,8 @@ const eleccion = {
   dia,
   web: { id, carpeta: `sites/${id}`, sector: sector.nombre, sector_id: sector.id, grupo: sector.grupo, ciudad, estilo },
   videos: [
-    { franja: 'A', id: `${dia}-A`, formato: formatoA, gancho_tipo: elegir(sinRepetir(GANCHOS[formatoA], 'gancho_tipo')), intensidad: intA, tema: temaA, voz: vozA, mixkit: musA, precio_en_voz: precioEn === 'A' },
-    { franja: 'B', id: `${dia}-B`, formato: formatoB, gancho_tipo: elegir(sinRepetir(GANCHOS[formatoB], 'gancho_tipo')), intensidad: intB, tema: temaB, voz: vozB, mixkit: musB, precio_en_voz: precioEn === 'B' },
+    { franja: 'A', id: `${dia}-A`, formato: formatoA, gancho_tipo: ganchoA, gancho_intensidad: TIPOS[ganchoA], intensidad: intA, tema: temaA, voz: vozA, mixkit: musA, precio_en_voz: precioEn === 'A' },
+    { franja: 'B', id: `${dia}-B`, formato: formatoB, gancho_tipo: ganchoB, gancho_intensidad: TIPOS[ganchoB], intensidad: intB, tema: temaB, voz: vozB, mixkit: musB, precio_en_voz: precioEn === 'B' },
   ],
 };
 mkdirSync(join(RAIZ, 'data', 'produccion', dia), { recursive: true });
