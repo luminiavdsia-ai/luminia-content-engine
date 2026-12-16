@@ -106,5 +106,32 @@
     "movimiento": "alta",
     "efecto": "tipografia-cinetica",
     "registrada": "2026-12-14T23:23:44.767Z"
+  },
+  {
+    "id": "2026-12-18-a",
+    "nombre": "Zurrut",
+    "sector": "cafeteria-especialidad",
+    "ciudad": "Pamplona",
+    "funcion": "reservar una bolsa de café de tueste semanal molida para la cafetera de casa y recogerla en barra",
+    "estructura": "editorial",
+    "paleta": {
+      "familia": "grano-verde-cereza-espresso",
+      "modo": "claro",
+      "colores": [
+        "#D3D6B5",
+        "#2A1B13",
+        "#8E1F2F",
+        "#F3EADB"
+      ]
+    },
+    "tipografias": {
+      "titulos": "Young Serif",
+      "texto": "Figtree"
+    },
+    "imagen": "textura",
+    "hero": "superficie de un café visto desde arriba en shader, que el cursor remueve y donde la leche dibuja un corazón de latte art al hacer scroll",
+    "movimiento": "alta",
+    "efecto": "liquido",
+    "registrada": "2026-12-16T00:01:54.739Z"
   }
 ]

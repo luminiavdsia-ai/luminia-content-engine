@@ -1,0 +1,44 @@
+{
+ "busquedas": [
+  {
+   "q": "latte art top view",
+   "orientacion": "horizontal",
+   "cantidad": 4
+  },
+  {
+   "q": "coffee beans roasted macro",
+   "orientacion": "horizontal",
+   "cantidad": 4
+  },
+  {
+   "q": "pour over coffee dripper",
+   "orientacion": "horizontal",
+   "cantidad": 4
+  },
+  {
+   "q": "coffee grinder ground coffee",
+   "orientacion": "horizontal",
+   "cantidad": 4
+  },
+  {
+   "q": "cafe interior wood counter",
+   "orientacion": "horizontal",
+   "cantidad": 4
+  }
+ ],
+ "usadas": [
+  {
+   "archivo": "pixabay-6632524.jpg",
+   "uso": "descartada en ronda 2: sustituida por textura generativa de granos (canvas #granos)"
+  },
+  {
+   "archivo": "pixabay-2616777.jpg",
+   "uso": "usada: sección Cómo funciona, con duotono espresso #2A1B13 / hueso #F3EADB (filtro SVG #duotono)"
+  },
+  {
+   "archivo": "pixabay-1866758.jpg",
+   "uso": "usada: respaldo del hero si no hay WebGL"
+  }
+ ],
+ "criterio": "El servicio (la molienda) no tiene fotos dignas en Pixabay: se resuelve con un shader de café y texturas generativas de partículas; las fotos solo apoyan el tueste y el proceso."
+}

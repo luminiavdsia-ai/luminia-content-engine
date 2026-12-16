@@ -1,0 +1,173 @@
+{
+ "dia": "2026-12-18",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-15T23:44:59.068Z",
+   "dato": {
+    "dia": "2026-12-18",
+    "web": {
+     "id": "2026-12-18-a",
+     "carpeta": "sites/2026-12-18-a",
+     "sector": "Cafetería de especialidad",
+     "sector_id": "cafeteria-especialidad",
+     "grupo": "restauracion",
+     "ciudad": "Pamplona",
+     "estilo": "Orgánico táctil"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-18-A",
+      "formato": "antes-despues",
+      "gancho_tipo": "afirmacion",
+      "intensidad": "media",
+      "tema": "claro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-deep-urban-623",
+      "precio_en_voz": true
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-18-B",
+      "formato": "errores",
+      "gancho_tipo": "lista",
+      "intensidad": "intensa",
+      "tema": "oscuro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-be-happy-942",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-15T23:45:01.621Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-deep-urban-623.mp3",
+     "desde": 15.96,
+     "bpm": 124,
+     "mixkit": "mixkit-deep-urban-623"
+    },
+    "B": {
+     "archivo": "music/mixkit-be-happy-942.mp3",
+     "desde": 2,
+     "bpm": 120,
+     "mixkit": "mixkit-be-happy-942"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-16T00:01:59.811Z",
+   "dato": {
+    "carpeta": "sites/2026-12-18-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-16T00:10:43.858Z",
+   "dato": {
+    "ronda": 2,
+    "media": 8
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-16T00:13:30.917Z",
+   "dato": {
+    "ids": [
+     "2026-12-18-A",
+     "2026-12-18-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-16T00:14:42.109Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-16T00:01:59.809Z",
+   "turnos": 70,
+   "coste_usd": 4.191172999999999,
+   "entrada": 132,
+   "salida": 80029,
+   "cache": 6472605
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-16T00:04:04.558Z",
+   "turnos": 23,
+   "coste_usd": 0.48180839999999997,
+   "entrada": 34,
+   "salida": 5628,
+   "cache": 279562
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-16T00:08:17.922Z",
+   "turnos": 29,
+   "coste_usd": 0.9725594000000003,
+   "entrada": 40,
+   "salida": 12864,
+   "cache": 924517
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-16T00:10:43.856Z",
+   "turnos": 29,
+   "coste_usd": 0.6045172,
+   "entrada": 42,
+   "salida": 5876,
+   "cache": 506346
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-16T00:13:30.907Z",
+   "turnos": 24,
+   "coste_usd": 0.43145029999999995,
+   "entrada": 30,
+   "salida": 18129,
+   "cache": 442163
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-16T00:14:42.105Z",
+   "turnos": 16,
+   "coste_usd": 0.2416426,
+   "entrada": 10,
+   "salida": 11896,
+   "cache": 55866
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-16T00:24:40.595Z",
+   "turnos": 16,
+   "coste_usd": 0.0972189,
+   "entrada": 8,
+   "salida": 2949,
+   "cache": 31489
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-16T00:24:55.495Z",
+   "turnos": 4,
+   "coste_usd": 0.045997300000000005,
+   "entrada": 6,
+   "salida": 1727,
+   "cache": 26473
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "dia": "2026-12-18",
+ "web": {
+  "id": "2026-12-18-a",
+  "carpeta": "sites/2026-12-18-a",
+  "sector": "Cafetería de especialidad",
+  "sector_id": "cafeteria-especialidad",
+  "grupo": "restauracion",
+  "ciudad": "Pamplona",
+  "estilo": "Orgánico táctil"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-18-A",
+   "formato": "antes-despues",
+   "gancho_tipo": "afirmacion",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-deep-urban-623",
+   "precio_en_voz": true
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-18-B",
+   "formato": "errores",
+   "gancho_tipo": "lista",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-be-happy-942",
+   "precio_en_voz": false
+  }
+ ]
+}

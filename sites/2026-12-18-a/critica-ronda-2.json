@@ -1,0 +1,26 @@
+{
+  "aprobada": true,
+  "ronda": 2,
+  "media": 8.0,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_imagenes": 8,
+    "version_movil": 8,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 9
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "Se analizaron estilos.css y app.js solo con expresiones regulares: sin hallazgos. El aviso de bounce-easing de la ronda 1 ha desaparecido (ahora --muelle es cubic-bezier(.22, 1, .36, 1))."
+  ],
+  "veredicto": "Aprobada. Se han corregido los cinco puntos clave de la ronda 1. Lo he comprobado en una grabación a 30 fps de 24 s y en una hoja de fotogramas. El corazón de latte art ya parece espuma: tiene el borde difuminado, microburbuja y un halo de crema, y no hay trazos concéntricos. El tueste usa ahora un lienzo generativo de granos de la misma familia que las moliendas. El gotero lleva duotono espresso y hueso dentro de la mancha. «zurrut» cabe entero en el pie a 390 px, y el easing ya no rebota. El movimiento es de nivel premium y aplica el estilo Orgánico táctil. Lo forman una escena fija con scrub (café que se remueve, leche que se asienta en un corazón y pantalla que se encoge hasta ser una taza), una galería horizontal fijada con las siete moliendas, una imagen que se expande con un titular por líneas y unos días que se encienden al leerlos. El móvil está bien resuelto: barra fija con Reservar y Llamar, y formulario real. No se parece a los conceptos de Luminia y lleva la etiqueta «Concepto de diseño». Los datos son ficticios y no hay testimonios, personas ni marcas reales. Aún quedan huecos verticales de más en escritorio, pero no impiden aprobar.",
+  "cambios": [
+    "Espaciado (escritorio 1440): antes de «Y cada martes, la tostadora.» quedan casi 900 px de fondo verde vacío (capturas/escritorio-seccion-04.png y fotogramas 10–11 de la grabación). Recorta el pin o el padding de #tueste hasta que el titular entre en pantalla como mucho 1 viewport después de que acabe la galería de moliendas.",
+    "Tueste: en el tramo en que se expande, el titular «Tostado el martes, molido el miércoles.» pasa por debajo de la cabecera flotante y se tapa a medias. Añade un scroll-margin o retrasa el desplazamiento del titular para que nunca coincida con los 96 px superiores mientras la cabecera esté visible.",
+    "Hero: la cola del corazón termina en una línea fina de 1–2 px que baja casi hasta el borde de la taza y parece un trazo vectorial. Acórtala a un 40 % de su longitud y difumínala con el mismo smoothstep que el borde del corazón.",
+    "#semana (escritorio): el último día y la tarjeta «Y mientras, en barra» dejan unos 200 px de espacio muerto bajo la tarjeta. Reduce el padding-bottom de #semana de 160 px a 96 px."
+  ]
+}

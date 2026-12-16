@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zurrut · Café de especialidad molido para tu cafetera · Pamplona</title>
+<meta name="description" content="Cafetería de especialidad en el Casco Viejo de Pamplona. Tostamos cada martes y molemos tu bolsa para la cafetera que tienes en casa. Reserva y recoge en barra.">
+<meta name="theme-color" content="#2A1B13">
+<!-- Concepto de diseño de Luminia: Zurrut es una cafetería ficticia. Fotos de Pixabay (img/licencias.json). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/node_modules/lenis/dist/lenis.css">
+<link rel="stylesheet" href="estilos.css">
+<script type="importmap">{ "imports": { "three": "/node_modules/three/build/three.module.js" } }</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="duotono" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".3 .59 .11 0 0 .3 .59 .11 0 0 .3 .59 .11 0 0 0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues=".165 .32 .953"/><feFuncG type="table" tableValues=".106 .2 .918"/><feFuncB type="table" tableValues=".075 .14 .859"/></feComponentTransfer></filter>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></symbol>
+</svg>
+
+<header class="cabecera">
+  <a class="marca" href="#hero" aria-label="Zurrut, inicio"><b>zurrut</b><span>Concepto de diseño</span></a>
+  <nav aria-label="Principal"><a href="#moliendas">Moliendas</a><a href="#origenes">Esta semana</a><a href="#semana">Cómo funciona</a></nav>
+  <a class="boton boton--teja magnetico" href="#reservar">Reservar bolsa</a>
+</header>
+
+<main>
+<section id="hero" aria-label="Portada">
+  <div class="fijo">
+    <canvas id="cafe" aria-hidden="true"></canvas>
+    <div class="hero-a" id="heroA">
+      <h1 class="serif">Café molido para la cafetera que tienes en casa.</h1>
+      <p>Tostamos cada martes en el Casco Viejo de Pamplona. Nos dices si usas moka, prensa, V60 o espresso, y molemos tu bolsa para esa cafetera y no para otra.</p>
+      <div class="acciones">
+        <a class="boton boton--crema magnetico" href="#reservar">Reservar mi bolsa <svg class="icono"><use href="#i-flecha"/></svg></a>
+        <a class="enlace" href="#moliendas">Ver las siete moliendas</a>
+      </div>
+    </div>
+    <div class="hero-datos" id="heroDatos">
+      <div><svg class="icono"><use href="#i-reloj"/></svg><span>Abierto hoy de 8:00 a 20:00</span></div>
+      <div><svg class="icono"><use href="#i-pin"/></svg><span>Calle Curia, Casco Viejo</span></div>
+      <span class="pista">Mueve el cursor: el café se remueve</span>
+    </div>
+    <div class="hero-b" id="heroB">
+      <h2 class="serif">Mismo grano, siete moliendas.</h2>
+      <p>Casi todo el café que amarga en casa no está mal tostado: está mal molido. Una moka pide sal fina; una prensa, sal gorda. Por eso empezamos preguntándote qué cafetera tienes.</p>
+      <a class="enlace" href="#moliendas">Busca la tuya <svg class="icono"><use href="#i-flecha"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section id="moliendas" aria-label="Moliendas por cafetera">
+  <div class="pista-h" id="pistaH">
+    <div class="intro-h">
+      <h2 class="serif">Siete cafeteras, siete moliendas.</h2>
+      <p>Del polvo casi harina del espresso a la pimienta en grano del cold brew. Cada bolsa sale de la muela ajustada a tu cafetera, con la receta impresa en la etiqueta.</p>
+      <p>¿No sabes cuál tienes? Tráela un día a la barra y te la miramos.</p>
+    </div>
+    <article class="molienda" data-r="0.9"><div class="grano"></div><h3 class="serif">Espresso</h3><p class="como">Fina, como azúcar glas</p><div class="escala" data-n="1"></div><dl><dt>Dosis</dt><dd class="num">18 g · 36 g en taza</dd><dt>Tiempo</dt><dd class="num">26–30 s</dd></dl></article>
+    <article class="molienda" data-r="1.5"><div class="grano"></div><h3 class="serif">Moka italiana</h3><p class="como">Fina-media, como sal fina</p><div class="escala" data-n="2"></div><dl><dt>Dosis</dt><dd class="num">15 g, sin apretar</dd><dt>Truco</dt><dd>Agua caliente abajo y fuego medio</dd></dl></article>
+    <article class="molienda" data-r="2.1"><div class="grano"></div><h3 class="serif">Aeropress</h3><p class="como">Media-fina, como arena de playa</p><div class="escala" data-n="3"></div><dl><dt>Dosis</dt><dd class="num">15 g · 230 ml</dd><dt>Tiempo</dt><dd class="num">2 min</dd></dl></article>
+    <article class="molienda" data-r="2.8"><div class="grano"></div><h3 class="serif">V60</h3><p class="como">Media, como azúcar moreno</p><div class="escala" data-n="4"></div><dl><dt>Dosis</dt><dd class="num">15 g · 250 ml</dd><dt>Tiempo</dt><dd class="num">2:45–3:15</dd></dl></article>
+    <article class="molienda" data-r="3.6"><div class="grano"></div><h3 class="serif">Chemex</h3><p class="como">Media-gruesa, como sal en escamas</p><div class="escala" data-n="5"></div><dl><dt>Dosis</dt><dd class="num">30 g · 500 ml</dd><dt>Tiempo</dt><dd class="num">4:00–4:30</dd></dl></article>
+    <article class="molienda" data-r="4.6"><div class="grano"></div><h3 class="serif">Prensa francesa</h3><p class="como">Gruesa, como sal gorda</p><div class="escala" data-n="6"></div><dl><dt>Dosis</dt><dd class="num">30 g · 500 ml</dd><dt>Tiempo</dt><dd class="num">4 min y bajar despacio</dd></dl></article>
+    <article class="molienda" data-r="6"><div class="grano"></div><h3 class="serif">Cold brew</h3><p class="como">Muy gruesa, como pimienta en grano</p><div class="escala" data-n="7"></div><dl><dt>Dosis</dt><dd class="num">100 g · 1 l de agua fría</dd><dt>Tiempo</dt><dd class="num">14 h en la nevera</dd></dl></article>
+  </div>
+</section>
+
+<section id="tueste" aria-label="El tueste de esta semana">
+  <div class="fijo">
+    <p class="tueste-previo serif" id="tuestePrevio">Y cada martes, la tostadora.</p>
+    <div class="marco" id="marco"><canvas id="granos" role="img" aria-label="Granos de café recién tostados, de cerca"></canvas>
+    <div class="tueste-texto">
+      <h2 class="serif"><span><i>Tostado el martes,</i></span><span><i>molido el miércoles.</i></span></h2>
+      <p id="tuesteP">Doce kilos por tanda, nunca más. Lo que no se reserva para la semana se queda en la barra como café del día.</p>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="origenes" aria-label="Cafés de esta semana">
+  <header>
+    <h2 class="serif">Esta semana en la tostadora</h2>
+    <p>Dos orígenes y la mezcla de la casa. Cambian cada mes según lo que llega del importador; la mezcla se queda.</p>
+  </header>
+  <div class="origen"><h3 class="serif">Huila, Colombia<small>Lavado · finca de altura, 1.700 m</small></h3><p class="notas">Panela, naranja sanguina, cacao</p><p class="tueste">Tueste medio. Va bien en moka y en espresso.</p><p class="precio num">12,90 €<small>250 g</small></p></div>
+  <div class="origen"><h3 class="serif">Sidamo, Etiopía<small>Natural · secado en camas africanas</small></h3><p class="notas">Melocotón de viña, bergamota, té negro</p><p class="tueste">Tueste claro. Para V60, Chemex y Aeropress.</p><p class="precio num">14,50 €<small>250 g</small></p></div>
+  <div class="origen"><h3 class="serif">Mezcla de la casa<small>Brasil y Huila</small></h3><p class="notas">Avellana tostada, chocolate con leche</p><p class="tueste">Tueste medio-alto. La que pide el café con leche.</p><p class="precio num">10,90 €<small>250 g</small></p></div>
+</section>
+
+<section id="semana" aria-label="Cómo funciona la reserva">
+  <div class="semana-foto"><img src="img/pixabay-2616777.jpg" alt="Gotero de filtro sobre la jarra, a contraluz" loading="lazy"></div>
+  <div class="semana-texto">
+    <h2 class="serif">Una bolsa a tu medida, en tres días.</h2>
+    <div class="dia"><h3 class="serif"><em>Martes</em>, tostamos.</h3><p>Tandas pequeñas por la mañana, antes de abrir. El café reposa un día para soltar el gas del tueste.</p></div>
+    <div class="dia"><h3 class="serif"><em>Miércoles</em>, molemos.</h3><p>Una bolsa cada vez, con la muela ajustada a tu cafetera. Bolsa con válvula y la receta en la etiqueta: gramos, agua y tiempo.</p></div>
+    <div class="dia"><h3 class="serif"><em>Jueves a sábado</em>, a la barra.</h3><p>La recoges cuando te venga bien y pagas allí. Si la molienda no te convence, la próxima te la ajustamos sin cobrarte.</p></div>
+    <div class="barra">
+      <h3 class="serif">Y mientras, en barra</h3>
+      <ul class="num">
+        <li><span>Espresso</span><b>1,60 €</b></li>
+        <li><span>Cortado</span><b>1,80 €</b></li>
+        <li><span>Café con leche</span><b>2,20 €</b></li>
+        <li><span>V60 del origen de la semana</span><b>3,20 €</b></li>
+        <li><span>Cold brew con piel de naranja</span><b>3,50 €</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="reservar" aria-label="Reservar una bolsa">
+  <div class="reservar-in">
+    <div>
+      <h2 class="serif">Reserva tu bolsa.</h2>
+      <p>Elige cafetera, café y día. Te la tenemos molida en la barra de la calle Curia y pagas al recogerla.</p>
+      <a class="llamar" href="tel:+34948000000"><svg class="icono"><use href="#i-tel"/></svg><span class="num">948 000 000</span></a>
+    </div>
+    <div id="zonaReserva">
+      <form id="formReserva" novalidate>
+        <fieldset id="fsCafetera">
+          <legend>¿Qué cafetera tienes?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="cafetera" value="espresso"><span>Espresso</span></label>
+            <label class="chip"><input type="radio" name="cafetera" value="moka"><span>Moka italiana</span></label>
+            <label class="chip"><input type="radio" name="cafetera" value="aeropress"><span>Aeropress</span></label>
+            <label class="chip"><input type="radio" name="cafetera" value="V60"><span>V60</span></label>
+            <label class="chip"><input type="radio" name="cafetera" value="Chemex"><span>Chemex</span></label>
+            <label class="chip"><input type="radio" name="cafetera" value="prensa francesa"><span>Prensa francesa</span></label>
+            <label class="chip"><input type="radio" name="cafetera" value="cold brew"><span>Cold brew</span></label>
+          </div>
+          <p class="error" role="alert">Elige tu cafetera: sin ella no sabemos cómo molerlo.</p>
+        </fieldset>
+        <fieldset>
+          <legend>¿Qué café?</legend>
+          <div class="cafes">
+            <label class="chip"><input type="radio" name="cafe" value="Huila" data-p="12.90" checked><span><span>Huila, Colombia<em>Panela, naranja sanguina</em></span><small class="num">12,90 €</small></span></label>
+            <label class="chip"><input type="radio" name="cafe" value="Sidamo" data-p="14.50"><span><span>Sidamo, Etiopía<em>Melocotón, bergamota</em></span><small class="num">14,50 €</small></span></label>
+            <label class="chip"><input type="radio" name="cafe" value="la mezcla de la casa" data-p="10.90"><span><span>Mezcla de la casa<em>Avellana, chocolate con leche</em></span><small class="num">10,90 €</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>¿Cuánto y cuándo?</legend>
+          <div class="chips" style="margin-bottom:12px">
+            <label class="chip"><input type="radio" name="peso" value="250" checked><span>250 g</span></label>
+            <label class="chip"><input type="radio" name="peso" value="500"><span>500 g</span></label>
+          </div>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="dia" value="jueves" checked><span>Jueves</span></label>
+            <label class="chip"><input type="radio" name="dia" value="viernes"><span>Viernes</span></label>
+            <label class="chip"><input type="radio" name="dia" value="sábado"><span>Sábado <small>hasta las 14:00</small></span></label>
+          </div>
+        </fieldset>
+        <div class="resumen">
+          <p>Pagas al recoger<b class="num" id="total">12,90 €</b></p>
+          <button class="boton boton--teja magnetico" type="submit" id="btnReservar">Reservar mi bolsa <svg class="icono"><use href="#i-flecha"/></svg></button>
+        </div>
+      </form>
+      <div class="hecho" id="hecho" role="status" aria-live="polite">
+        <svg class="icono"><use href="#i-check"/></svg>
+        <h3 class="serif">Bolsa reservada.</h3>
+        <p id="hechoTexto">Huila molido para moka, 250 g. Te esperamos el jueves a partir de las 8:00 en la calle Curia. Pagas al recogerla.</p>
+        <a class="enlace" href="#reservar" id="otra">Reservar otra bolsa</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="pie-in">
+    <div><h3>Dónde</h3><p>Calle Curia, Casco Viejo<br>31001 Pamplona</p></div>
+    <div><h3>Cuándo</h3><p class="num">Lunes a viernes, 8:00–20:00<br>Sábados, 9:00–14:00<br>Domingos, cerrado</p></div>
+    <div><h3>Hablamos</h3><p><a href="tel:+34948000000" class="num">948 000 000</a><br><a href="mailto:hola@zurrut-cafe.example">hola@zurrut-cafe.example</a></p></div>
+  </div>
+  <p class="pie-marca" aria-hidden="true">zurrut</p>
+  <div class="pie-legal"><span>Concepto de diseño de Luminia. Zurrut es una cafetería ficticia; teléfono, correo y precios son de ejemplo.</span><span>Fotos: Pixabay</span></div>
+</footer>
+
+<nav class="barra-movil" id="barraMovil" aria-label="Acciones rápidas">
+  <a class="boton boton--teja" href="#reservar">Reservar bolsa</a>
+  <a class="tel" href="tel:+34948000000" aria-label="Llamar al 948 000 000"><svg class="icono"><use href="#i-tel"/></svg></a>
+</nav>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

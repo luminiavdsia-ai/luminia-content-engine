@@ -1,0 +1,28 @@
+{
+  "aprobada": false,
+  "ronda": 1,
+  "media": 7.75,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_imagenes": 7,
+    "version_movil": 7,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 9
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "estilos.css línea 16: bounce-easing cubic-bezier(.34, 1.56, .64, 1) (aviso, no cuenta como error)"
+  ],
+  "veredicto": "Muy cerca. El movimiento es de nivel premium: comprobado en una grabación a 30 fps de 22 s. Tiene un hero con shader de café que se remueve, leche que cae y se asienta en un corazón, la pantalla que se encoge hasta ser una taza, una galería horizontal fijada con las siete moliendas generativas y una imagen que se expande con el titular «Tostado el martes, molido el miércoles». Cumple el estilo Orgánico táctil y el servicio diferencial se entiende enseguida. No aprueba por tres puntos flojos. El corazón de latte art parece una pegatina vectorial, con contornos concéntricos planos y no espuma. Las dos fotos de stock (granos tostados y gotero) son genéricas y rompen con las texturas generativas. Y hay huecos verticales y un pie con el logotipo cortado en el móvil. No se parece a los conceptos de Luminia, lleva la etiqueta «Concepto de diseño», no tiene testimonios y los datos son ficticios (teléfono 948 000 000, dominio .example). Las licencias están documentadas.",
+  "cambios": [
+    "Hero (shader): sustituye los contornos concéntricos del corazón por espuma creíble. Pon el borde difuminado (smoothstep de 6–10 px), un ruido de microburbuja en la leche y un halo marrón claro (crema) de 8–12 px entre leche y café. Comprueba en un fotograma al 55 % del scroll del hero que el corazón no tenga líneas de trazo uniforme.",
+    "Tueste: cambia img/pixabay-6632524.jpg (granos tostados de stock) por una textura generativa de granos o por un primer plano de grano con la misma gradación de color que las manchas de molienda. La imagen que se expande debe parecer de la misma familia que la galería de moliendas, no de un banco de fotos.",
+    "Cómo funciona: sustituye o trata img/pixabay-2616777.jpg (gotero con fondo de ventana borroso). Aplica un duotono espresso #2A1B13 / hueso #F3EADB, o recórtalo sobre el fondo verde, para que no parezca foto de stock dentro de una mancha. Reduce a la mitad el hueco vertical entre la mancha y «Una bolsa a tu medida, en tres días.» en escritorio.",
+    "Espaciado: en escritorio, reduce el padding superior de #semana (unos 280 px sobre el titular a 1440) a unos 160 px. Sube «Y cada martes, la tostadora.» a un tamaño de título de sección (como mínimo el de «Esta semana en la tostadora»), porque ahora flota pequeño sobre la imagen.",
+    "Móvil 390 px: el logotipo gigante «zurrut» del pie se corta («zurru»). Ajusta el font-size con clamp sobre el ancho del contenedor (por ejemplo, 26vw con letter-spacing negativo) para que la palabra entera quepa sin desbordar, y revisa que no haya scroll horizontal en ninguna sección.",
+    "Easing: cambia cubic-bezier(.34, 1.56, .64, 1) de estilos.css línea 16 por un muelle con poco rebote o por ease-out-quint en chips y botones magnéticos, para quitar el aviso del detector y el aire de juguete."
+  ]
+}

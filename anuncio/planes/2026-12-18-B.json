@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-18-B",
+  "formato": "errores",
+  "negocio": "Zurrut",
+  "url": "concepto-zurrut.luminiadesign.com",
+  "webOscura": false,
+  "intensidad": "intensa",
+  "tema": "oscuro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.3,
+      "style": 0.6
+    },
+    "etiqueta": "excited"
+  },
+  "musica": {
+    "archivo": "music/mixkit-be-happy-942.mp3",
+    "desde": 2,
+    "bpm": 120,
+    "titulo": "Be Happy",
+    "licencia": "Mixkit Free License"
+  },
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "tomas": [
+    {
+      "archivo": "clips/zurrut/hero-b.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-18-a",
+        "dispositivo": "escritorio",
+        "escala": 1.5,
+        "fps": 60,
+        "duracion": 4.6,
+        "inicio": 0.6,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.8,
+            "y": 0
+          },
+          {
+            "t": 4.4,
+            "y": 1500,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 1500
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/zurrut/carta.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-18-a",
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "fps": 60,
+        "duracion": 4.6,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 8450
+          },
+          {
+            "t": 4.2,
+            "y": 9050,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 9050
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/macro/zurrut-horario-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-18-a",
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "fps": 60,
+        "duracion": 4.2,
+        "inicio": 1.2,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/zurrut/barra-movil.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-18-a",
+        "dispositivo": "movil",
+        "escala": 3,
+        "fps": 60,
+        "duracion": 6.0,
+        "inicio": 1.0,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.4,
+            "y": 0
+          },
+          {
+            "t": 3.4,
+            "y": 3300,
+            "curva": "suave"
+          },
+          {
+            "t": 6.0,
+            "y": 3300
+          }
+        ],
+        "acciones": [
+          {
+            "t": 4.2,
+            "tipo": "click",
+            "selector": ".barra-movil .boton"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/zurrut/hero-b.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b1",
+        "tono": "gancho",
+        "etiqueta": "excited",
+        "texto": "Tres errores que te cuestan clientes.",
+        "pantalla": "3 errores que te \n cuestan clientes.",
+        "grad": [
+          1
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "numero": "1",
+      "clip": "clips/zurrut/carta.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b2",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Tu carta, en un PDF. Aquí, texto real con precio.",
+        "pantalla": "Tu carta, en un PDF. \n Aquí, texto real \n con precio.",
+        "grad": [
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "numero": "2",
+      "clip": "clips/macro/zurrut-horario-4x.mp4",
+      "recorte": 0,
+      "toque": 4,
+      "pieza": {
+        "w": 520,
+        "h": 210,
+        "x": 0.865,
+        "y": 0.83
+      },
+      "frase": {
+        "id": "b3",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "El horario, al fondo. Aquí, en la primera pantalla.",
+        "pantalla": "El horario, al fondo. \n Aquí, en la primera \n pantalla.",
+        "grad": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 3,
+      "numero": "3",
+      "clip": "clips/zurrut/barra-movil.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "b4",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Un botón escondido. Aquí, siempre a un pulgar.",
+        "pantalla": "Un botón escondido. \n Aquí, siempre \n a un pulgar.",
+        "grad": [
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "b5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Te suena alguno?",
+        "pantalla": "¿Te suena \n alguno?",
+        "grad": [
+          2
+        ]
+      },
+      "cta": {
+        "id": "b6",
+        "tono": "cierre",
+        "etiqueta": "confident",
+        "texto": "Escríbenos «web». La primera llamada es gratis.",
+        "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+        "grad": [
+          1
+        ]
+      }
+    }
+  ]
+}

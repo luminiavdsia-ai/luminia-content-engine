@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-18-a",
+ "carpeta": "sites/2026-12-18-a",
+ "sector": "Cafetería de especialidad",
+ "ciudad": "Pamplona",
+ "negocio": {
+  "nombre": "elige tú un nombre corto y propio (ficticio, que no exista como marca)",
+  "ciudad": "Pamplona",
+  "propuesta": "Un negocio de cafetería de especialidad en Pamplona con un servicio diferencial concreto que tú defines y que la web hace evidente."
+ },
+ "estilo": "Orgánico táctil (references/estilos-web-avanzados.md)",
+ "formatos_video": [
+  "antes-despues",
+  "errores"
+ ],
+ "momentos_video": [
+  "un momento «guau» en el hero que se vea al hacer scroll",
+  "la acción principal del negocio (reservar, pedir, llamar) en móvil con botones reales",
+  "tres decisiones de diseño que corrigen errores típicos de las webs del sector"
+ ],
+ "huellas_recientes": [
+  "Vereda Reformas: pantalla-partida, cal-almagra-albero, Gloock, hero titular serif sobre muro encalado con zócalo de almagra y la",
+  "Veterinaria Cierzo: rejilla-asimetrica, carbon-verdoso-hueso-azafran, Archivo expandida, hero gato que se forma de partículas arrastradas por el viento, c",
+  "Clarea: otra, grafito-papel-bermellon, Funnel Display, hero gafas de cristal en 3d que refractan el titular y lo enfocan",
+  "Azulete: tipografica, cal-azulete-tinta, Bricolage Grotesque, hero palabra gigante «patio» calada en el papel que deja ver la f"
+ ],
+ "nota": "Web de demostración para los vídeos de Luminia: carísima, futurista y de estudio premiado, nada que parezca hecho con IA. Respeta el modo grabación (sin Lenis si navigator.webdriver). Escenas WebGL: que funcionen grabadas a escala 1,5."
+}
