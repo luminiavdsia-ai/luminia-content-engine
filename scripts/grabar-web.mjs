@@ -34,7 +34,8 @@ export async function grabar(toma, salida) {
   const fps = toma.fps ?? 30;
   const total = Math.round((toma.duracion ?? 5) * fps);
   const viewport = toma.dispositivo === 'movil' ? { width: 390, height: 844 } : { width: 1440, height: 900 };
-  const escala = toma.escala ?? (toma.dispositivo === 'movil' ? 2 : 1.5);
+  // el lado largo no pasa de 4096 px: más grande, el codificador H.264 no lo admite (falló así en GitHub el 16-12)
+  const escala = Math.min(toma.escala ?? (toma.dispositivo === 'movil' ? 2 : 1.5), 4096 / Math.max(viewport.width, viewport.height));
   const puerto = 4500 + Math.floor(Math.random() * 400);
   const servidor = await servir(puerto);
   const navegador = await chromium.launch({ args: ['--use-gl=angle', '--enable-gpu-rasterization', '--ignore-gpu-blocklist'] });

@@ -1,12 +1,16 @@
 # Producción diaria de Luminia: una web nueva y sus dos vídeos, programados en Instagram, Facebook y TikTok.
 # Corre de madrugada en un minuto raro (03:17 UTC) para no coincidir con la alta demanda de los cron de GitHub,
-# y con un segundo intento a las 05:47 UTC por si el primero falla (el orquestador reanuda desde el último paso).
+# con reintentos a las 05:47, 08:17, 10:47 y 13:17 UTC: GitHub a veces lanza tarde o se salta un cron (16-12),
+# y el orquestador reanuda desde el último paso, así que un intento de más no duplica nada.
 name: producir
 
 on:
   schedule:
     - cron: "17 3 * * *"
     - cron: "47 5 * * *"
+    - cron: "17 8 * * *"
+    - cron: "47 10 * * *"
+    - cron: "17 13 * * *"
   workflow_dispatch:
     inputs:
       dia:

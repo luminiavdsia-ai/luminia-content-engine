@@ -36,14 +36,36 @@ function entornoClaude() {
 }
 
 // Lanza un agente de .claude/agents sin interfaz y registra lo que gasta.
+// «resets 5:30pm (UTC)» → segundos hasta esa hora (+3 min); sin hora legible, 60 min. Como mucho 4 h 50 min.
+function esperaHastaRenovar(texto) {
+  const m = /resets\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)?/i.exec(texto);
+  if (!m) return 3600;
+  let hora = Number(m[1]) % 12 + (/pm/i.test(m[3] ?? '') ? 12 : 0);
+  if (!m[3]) hora = Number(m[1]);
+  const ahora = new Date();
+  const fin = new Date(Date.UTC(ahora.getUTCFullYear(), ahora.getUTCMonth(), ahora.getUTCDate(), hora, Number(m[2] ?? 0)));
+  if (fin <= ahora) fin.setUTCDate(fin.getUTCDate() + 1);
+  return Math.min(Math.round((fin - ahora) / 1000) + 180, 17400);
+}
+
 function agente(nombre, prompt, que = '') {
   log(`agente ${nombre}…`);
   latido({ actor: nombre, tipo: 'empieza', paso: pasoActual, texto: que || `Trabaja en «${pasoActual}»`, dia });
-  const r = spawnSync('claude', ['-p', prompt, '--agent', nombre, '--output-format', 'json', '--permission-mode', 'acceptEdits', '--allowedTools', 'Bash,Read,Write,Edit,Glob,Grep'], {
+  const lanzar = () => spawnSync('claude', ['-p', prompt, '--agent', nombre, '--output-format', 'json', '--permission-mode', 'acceptEdits', '--allowedTools', 'Bash,Read,Write,Edit,Glob,Grep'], {
     cwd: RAIZ, encoding: 'utf8', timeout: 90 * 60 * 1000, maxBuffer: 64 << 20, env: entornoClaude(),
   });
+  let r = lanzar();
   let res = {};
   try { res = JSON.parse(r.stdout); } catch { /* salida no JSON */ }
+  // Límite de uso de la suscripción (pasó el 16-12): esperar a que se renueve y seguir, en vez de perder el día.
+  for (let intento = 0; intento < 2 && /hit your .*limit|usage limit|rate limit/i.test(`${res.result ?? ''} ${r.stderr ?? ''} ${r.stdout ?? ''}`); intento++) {
+    const espera = esperaHastaRenovar(`${res.result ?? ''} ${r.stderr ?? ''}`);
+    log(`límite de uso de Claude: espero ${Math.round(espera / 60)} min y sigo`);
+    latido({ actor: nombre, tipo: 'nota', paso: pasoActual, texto: `Límite de uso: espera ${Math.round(espera / 60)} min`, dia });
+    spawnSync('sleep', [String(espera)]);
+    r = lanzar(); res = {};
+    try { res = JSON.parse(r.stdout); } catch { /* salida no JSON */ }
+  }
   estado.uso.push({ agente: nombre, cuando: new Date().toISOString(), turnos: res.num_turns, coste_usd: res.total_cost_usd, entrada: res.usage?.input_tokens, salida: res.usage?.output_tokens, cache: res.usage?.cache_read_input_tokens, error: r.status !== 0 ? (r.stderr || '').slice(-400) : undefined });
   guardar();
   if (r.status !== 0 || res.is_error) {

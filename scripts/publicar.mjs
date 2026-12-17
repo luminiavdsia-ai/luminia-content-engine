@@ -35,6 +35,14 @@ if (!existsSync(rutaCola)) {
 const cola = JSON.parse(readFileSync(rutaCola, 'utf8'));
 const archivo = join(RAIZ, cola.archivo);
 const { horas, local } = horasDe(dia, franja, cfg);
+// Vídeo que llega tarde a su hora (16-12): hasta 3 h de retraso sale en 10 min, con el mismo escalonado entre redes;
+// con más retraso no se publica (chocaría con la franja siguiente) y el control diario lo avisa.
+{
+  const primera = Math.min(...Object.values(horas).map((h) => new Date(h).getTime()));
+  const retraso = Date.now() + 5 * 60000 - primera;
+  if (retraso > 3 * 3600000) { console.error(`${dia} ${franja}: su hora pasó hace más de 3 h; no se publica`); process.exit(3); }
+  if (retraso > 0) for (const r of Object.keys(horas)) horas[r] = new Date(new Date(horas[r]).getTime() + retraso + 5 * 60000).toISOString();
+}
 const redes = (opt('--redes') ?? Object.keys(horas).join(',')).split(',').filter((r) => horas[r]);
 
 const rutaReg = join(RAIZ, 'data', 'publicaciones.json');
