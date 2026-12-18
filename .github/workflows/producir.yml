@@ -74,8 +74,11 @@ jobs:
       - name: Producir
         run: |
           DIA="${{ steps.dia.outputs.dia }}"
-          [ -z "$DIA" ] && DIA=$(TZ=Europe/Madrid date +%F)
-          node scripts/producir-dia.mjs "$DIA"
+          if [ -n "$DIA" ]; then node scripts/producir-dia.mjs "$DIA"; exit; fi
+          # Sin día fijado: hoy y, si hoy ya está, mañana. Así cada vídeo queda programado con un día de margen
+          # y un cron que GitHub se salte o un fallo puntual no deja hueco en las redes.
+          node scripts/producir-dia.mjs "$(TZ=Europe/Madrid date +%F)"
+          node scripts/producir-dia.mjs "$(TZ=Europe/Madrid date -d tomorrow +%F)"
 
       - name: Guardar vídeos, fotogramas y revisión (7 días)
         if: always()
