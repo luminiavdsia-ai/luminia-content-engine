@@ -118,7 +118,7 @@ const PlanoMovil: React.FC<{ t: number; pl: Plano; c: Ctx; primero: boolean }> =
         </PantallaMovil>
       </Place>
       {(pl.fichas ?? []).map((f, i) => <Ficha key={i} t={t} f={f} base={at} hasta={hasta} />)}
-      <Etiqueta t={t} at={at + 0.4} hasta={hasta} top={1730} c={c} />
+      <Etiqueta t={t} at={at + 0.4} hasta={hasta} top={1430} c={c} />
     </>
   );
 };

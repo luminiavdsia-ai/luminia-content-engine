@@ -86,27 +86,6 @@
       }
     },
     {
-      "archivo": "clips/zurrut/horario.mp4",
-      "toma": {
-        "carpeta": "sites/2026-12-18-a",
-        "dispositivo": "escritorio",
-        "escala": 2,
-        "fps": 60,
-        "duracion": 4.2,
-        "inicio": 1.0,
-        "scroll": [
-          {
-            "t": 0,
-            "y": 0
-          },
-          {
-            "t": 4.2,
-            "y": 0
-          }
-        ]
-      }
-    },
-    {
       "archivo": "clips/zurrut/barra-movil.mp4",
       "toma": {
         "carpeta": "sites/2026-12-18-a",
@@ -139,6 +118,23 @@
             "t": 4.2,
             "tipo": "click",
             "selector": ".barra-movil .boton"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/macro/zurrut-horario-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-18-a",
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "fps": 60,
+        "duracion": 4.2,
+        "inicio": 1.2,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
           }
         ]
       }
@@ -180,11 +176,18 @@
       }
     },
     {
-      "tipo": "navegador",
+      "tipo": "macro",
       "compases": 2,
       "numero": "2",
-      "clip": "clips/zurrut/horario.mp4",
+      "clip": "clips/macro/zurrut-horario-4x.mp4",
       "recorte": 0,
+      "toque": 4,
+      "pieza": {
+        "w": 520,
+        "h": 210,
+        "x": 0.865,
+        "y": 0.83
+      },
       "frase": {
         "id": "b3",
         "tono": "cuerpo",
