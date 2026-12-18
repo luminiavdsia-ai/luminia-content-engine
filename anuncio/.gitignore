@@ -11,6 +11,5 @@ public/audio-*.wav
 public/clips/*
 !public/clips/antes/
 scripts/vo/*.wav
-scripts/vo/*.mp3
 # Música con licencia de Mixkit: se descarga con pelicula/scripts/sfx.mjs (ver planes/*.json)
 music/*.mp3
