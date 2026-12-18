@@ -44,17 +44,29 @@
             "y": 0
           },
           {
-            "t": 1.0,
+            "t": 3.2,
             "y": 0
           },
           {
-            "t": 7.8,
+            "t": 7.9,
             "y": 2330,
             "curva": "suave"
           },
           {
             "t": 8.4,
             "y": 2330
+          }
+        ],
+        "acciones": [
+          {
+            "t": 1.2,
+            "tipo": "hover",
+            "selector": "#cafe"
+          },
+          {
+            "t": 2.4,
+            "tipo": "hover",
+            "selector": "#heroDatos"
           }
         ]
       }
@@ -66,7 +78,7 @@
         "dispositivo": "escritorio",
         "escala": 4,
         "fps": 60,
-        "duracion": 4.2,
+        "duracion": 6.2,
         "inicio": 0.5,
         "scroll": [
           {
@@ -83,7 +95,7 @@
         "dispositivo": "movil",
         "escala": 3,
         "fps": 60,
-        "duracion": 5.6,
+        "duracion": 7.2,
         "inicio": 1.0,
         "scroll": [
           {
@@ -141,7 +153,7 @@
       "tipo": "navegador",
       "compases": 2,
       "clip": "clips/zurrut/hero.mp4",
-      "recorte": 4.4,
+      "recorte": 1.0,
       "frase": {
         "id": "a2",
         "tono": "cuerpo",
@@ -155,7 +167,7 @@
     },
     {
       "tipo": "macro",
-      "compases": 2,
+      "compases": 3,
       "clip": "clips/macro/zurrut-molienda-4x.mp4",
       "recorte": 0,
       "toque": 3,
@@ -163,7 +175,7 @@
         "w": 680,
         "h": 840,
         "x": 0.504,
-        "y": 0.45
+        "y": 0.42
       },
       "frase": {
         "id": "a3",
@@ -178,7 +190,7 @@
     },
     {
       "tipo": "movil",
-      "compases": 2,
+      "compases": 3,
       "clip": "clips/zurrut/reserva-movil.mp4",
       "recorte": 0.3,
       "frase": {
