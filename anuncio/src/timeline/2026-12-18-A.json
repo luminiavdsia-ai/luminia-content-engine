@@ -1,5 +1,5 @@
 {
- "total": 24.484,
+ "total": 24.324,
  "bpm": 124,
  "music": "music/mixkit-deep-urban-623.mp3",
  "musicFrom": 15.96,
@@ -42,7 +42,7 @@
   {
    "id": "a6",
    "file": "2026-12-18-A-a6",
-   "at": 17.544,
+   "at": 17.464,
    "from": 0,
    "to": 99
   }
