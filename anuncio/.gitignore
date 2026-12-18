@@ -8,7 +8,7 @@ out
 
 # Pesado o regenerable (scripts/producir.mjs lo vuelve a crear)
 public/audio-*.wav
-public/clips/
+public/clips/*
 !public/clips/antes/
 scripts/vo/*.wav
 scripts/vo/*.mp3
