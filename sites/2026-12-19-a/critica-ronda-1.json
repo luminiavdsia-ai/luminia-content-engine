@@ -1,0 +1,25 @@
+{
+  "aprobada": false,
+  "media": 7.5,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 7,
+    "espaciado": 8,
+    "coherencia_de_imagenes": 6,
+    "version_movil": 7,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 8
+  },
+  "errores_detector": [],
+  "veredicto": "Garbí tiene un concepto fuerte y propio: el salón en termografía que se enfría desde el techo con el scroll, con la sonda que marca los grados, es un momento «guau» de verdad. Además está bien atado al servicio que la diferencia: medir la casa siete días antes de dar presupuesto. Hay cuatro técnicas de scroll y todas funcionan: el hero fijo con scrub, la galería horizontal fijada con las curvas que se dibujan solas, las tarjetas apiladas y la imagen que se expande. El estilo de galería cinética se reconoce y no he visto temblores. La reserva de tres toques con el precio en el botón y el teléfono siempre a mano corrige los errores típicos del sector. Lo que la frena son las fotos: interiores de stock de estilo americano, un «despacho» que es una oficina corporativa con tele, el local desenfocado y una foto de producto del split en blanco puro. Nada de eso parece una casa de Alicante, y rompe la promesa de «tu casa, tus grados». También hay dos fallos de acabado en el hero: el último titular se monta sobre el logotipo al salir, y en el móvil la sonda pasa por encima del texto. El detector no da errores, pero solo ha podido analizar el CSS y el JS con expresiones regulares, así que el contraste no lo ha comprobado. No se parece a ningún concepto de Luminia, lleva la etiqueta «Concepto de diseño» y no tiene marcas ni personas reales. No se aprueba porque las imágenes se quedan en 6 y la media no llega a 8.",
+  "cambios": [
+    "Imágenes de la galería #estudio: sustituye el despacho (pixabay-6605966 u otra oficina corporativa con tele) por un despacho de casa pequeño y con luz natural, y el local desenfocado por una foto nítida de un local a pie de calle. Unifica el tratamiento de las cinco fotos (misma temperatura cálida y mediterránea, paredes blancas y luz de tarde, por ejemplo con un filtro CSS común o un etalonado igual) para que parezcan la misma ciudad y la misma sesión. Ninguna foto puede tener un aspecto de catálogo americano.",
+    "Tarjeta «Revisión anual»: quita la foto de producto del split sobre fondo blanco puro (parece de catálogo de fabricante, justo el error que la web dice corregir). Pon en su lugar un detalle de manos limpiando un filtro o una rejilla con la marca tapada, o una ilustración de línea coherente con el plano de conductos.",
+    "Salida del hero (#termo): el titular de la fase 3 («24 °C en todo el salón…») y la media de la estancia se montan sobre el logotipo y la navegación cuando la escena sube. Haz un fundido de .termo-fase-final y .hud-abajo a opacidad 0 en el último 8 % del scrub, o pasa la cabecera a papel translúcido (.clara) en cuanto el hero empiece a salir, para que nunca se crucen textos con la cabecera.",
+    "Contraste en la transición a la foto real (fase 3, hacia el 70–85 % del hero): el titular en crema queda gris sobre la pared beige y la niebla verde, por debajo de 4,5:1. Pon un degradado oscuro abajo a la izquierda detrás de los textos (por ejemplo, de rgba(14,23,25,.55) a transparente) o cambia el texto a tinta mientras el fondo sea claro. Comprueba el contraste en un fotograma de esa fase.",
+    "Sonda en móvil y en modo automático: limita su recorrido a la mitad superior derecha (por encima del titular y fuera de su caja), para que la etiqueta de grados no tape nunca el titular, la entradilla ni el botón «Reservar el estudio térmico». Ahora pasa por encima de «Así no te da en la nuca» y de la entradilla.",
+    "Final de la galería horizontal en escritorio: la última tarjeta («Local a pie de calle») se corta contra el borde derecho (la etiqueta 24° y el texto llegan al filo). Añade un padding derecho igual al margen izquierdo (unos 64 px) al final de la pista o súmalo al cálculo del end del pin. En móvil, pon la foto de cada habitación antes de su nombre y su curva, para que no parezca que la foto es de la habitación siguiente."
+  ],
+  "notas_revision": "Grabación con scripts/grabar-web.mjs a 30 fps: el shader WebGL renderizado por software solo dio para 2,5 s (el hero entero) en 400 s, y esa parte la revisé en una hoja de fotogramas. El resto del recorrido lo revisé con 16 fotogramas de scroll real en escritorio (1440x900) y otros 16 en móvil (390x844), en modo webdriver (sin Lenis). Conviene comprobar que la grabación del vídeo final a escala 1,5 termina a tiempo en GitHub. Las capturas estáticas de página completa salen vacías en las secciones fijadas: es un efecto de la captura, no un fallo de la web."
+}

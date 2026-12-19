@@ -1,0 +1,23 @@
+{
+  "aprobada": true,
+  "media": 8.0,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 8,
+    "coherencia_de_imagenes": 7,
+    "version_movil": 8,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 9
+  },
+  "errores_detector": [],
+  "veredicto": "Garbí corrige lo que se pidió en la ronda 1 y queda aprobada. El hero en termografía, que se enfría desde el techo con el scroll, sigue siendo un momento «guau» de verdad y está atado al servicio diferencial: medir la casa siete días antes de dar presupuesto. Ahora la salida es limpia: los textos, las lecturas y la sonda se apagan antes de cruzarse con la cabecera, y el titular de la fase 3 se lee bien sobre el velo oscuro. En el móvil, la sonda se queda entre la cabecera y el titular, y ya no tapa ni el texto ni el botón. En la galería, el despacho de casa y el local de la puerta azul con el escalón de mármol tienen ese aire mediterráneo que antes faltaba, las cinco fotos comparten etalonado y la última tarjeta ya no se corta. La foto del split de catálogo ha dado paso a una ilustración de línea coherente con el plano de conductos. Las cuatro técnicas de scroll funcionan en los fotogramas y no hay temblores: escena fija con scrub, galería horizontal fijada con las curvas que se dibujan, tarjetas apiladas e imagen que se expande. La reserva de tres toques, el precio en el botón y la barra de Llamar/Reservar en el móvil cumplen con la acción principal. Las imágenes son lo más flojo: el salón, el dormitorio y la cocina siguen pareciendo de stock anglosajón, por eso se quedan en 7. No se parece a otros conceptos de Luminia, lleva el aviso de concepto ficticio y no tiene marcas ni personas reales (en el local sale un gato, no una persona). El detector no da errores. Solo hay dos avisos de rebote que vienen del tema base de Tailwind.",
+  "cambios": [
+    "Si se toca antes del vídeo: cambia las fotos del salón (pixabay-1560788) y del dormitorio (pixabay-1872196) por estancias de suelo de baldosa o terrazo, paredes encaladas y persiana o contraventana, para que las cinco habitaciones parezcan pisos de Alicante como el despacho y el local.",
+    "Móvil, entre «Cómo trabajamos» y el bloque «Reserva el estudio térmico»: reduce el hueco vacío que queda tras el paso 4 (ahora pasa de 120 px) a lo mismo que el espacio entre las demás secciones.",
+    "Sección #expande en móvil: mientras el titular «En la costa, el calor de agosto llega con humedad» entra sobre la foto, añade un degradado oscuro bajo el texto para que el crema no pierda contraste sobre la arena clara.",
+    "Quita de estilos.css la utilidad animate-bounce de Tailwind si no se usa (el detector la marca como aviso) o confirma que ningún elemento la lleva."
+  ],
+  "notas_revision": "Revisé 21 fotogramas de scroll real en escritorio (1440x900) y otros 21 en móvil (390x844) en hojas de contacto, con WebGL por ANGLE y sin errores de consola. No usé la grabación completa con scripts/grabar-web.mjs porque en la ronda 1 el shader por software solo dio 2,5 s en 400 s. Conviene comprobar que la grabación final a escala 1,5 termina a tiempo en GitHub. El detector solo ha analizado el CSS y el JS con expresiones regulares, así que no ha comprobado el contraste del HTML renderizado."
+}

@@ -1,0 +1,268 @@
+{
+  "id": "2026-12-19-A",
+  "formato": "sector",
+  "negocio": "Garbí",
+  "url": "concepto-garbi.luminiadesign.com",
+  "webOscura": false,
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "intensidad": "intensa",
+  "tema": "claro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.3,
+      "style": 0.6
+    },
+    "etiqueta": "excited"
+  },
+  "musica": {
+    "archivo": "music/mixkit-be-happy-942.mp3",
+    "desde": 2,
+    "bpm": 120,
+    "titulo": "Be Happy",
+    "licencia": "Mixkit Free License"
+  },
+  "tomas": [
+    {
+      "archivo": "clips/garbi/hero.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-19-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 0.6,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 1,
+            "y": 0
+          },
+          {
+            "t": 4.4,
+            "y": 1500,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 1500
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/garbi/galeria.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-19-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 1,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 3240
+          },
+          {
+            "t": 0.3,
+            "y": 3240
+          },
+          {
+            "t": 4.4,
+            "y": 6000,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 6000
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/macro/garbi-media-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-19-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "duracion": 4.6,
+        "inicio": 2.2,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 900
+          },
+          {
+            "t": 4.2,
+            "y": 2050,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 2050
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/garbi/reserva-movil.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-19-a",
+        "fps": 60,
+        "dispositivo": "movil",
+        "escala": 3,
+        "duracion": 7,
+        "inicio": 1,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 14250
+          },
+          {
+            "t": 3,
+            "y": 14250
+          },
+          {
+            "t": 4.6,
+            "y": 14600,
+            "curva": "suave"
+          },
+          {
+            "t": 7,
+            "y": 14600
+          }
+        ],
+        "acciones": [
+          {
+            "t": 0.9,
+            "tipo": "click",
+            "selector": "input[name=\"zona\"][value=\"Playa de San Juan\"] + span"
+          },
+          {
+            "t": 1.7,
+            "tipo": "click",
+            "selector": "input[name=\"tipo\"][value=\"Ático\"] + span"
+          },
+          {
+            "t": 2.5,
+            "tipo": "click",
+            "selector": "input[name=\"semana\"][value=\"18 ene\"] + span"
+          },
+          {
+            "t": 5.2,
+            "tipo": "hover",
+            "selector": "#enviar"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/garbi/hero.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "a1",
+        "tono": "gancho",
+        "etiqueta": "excited",
+        "texto": "Opinión impopular: una web bonita no basta.",
+        "pantalla": "Opinión impopular: \n una web bonita \n no basta.",
+        "grad": [
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/garbi/galeria.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "a2",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "El cliente entiende su casa antes de llamarte.",
+        "pantalla": "El cliente entiende \n su casa \n antes de llamarte.",
+        "grad": [
+          2
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "clip": "clips/macro/garbi-media-4x.mp4",
+      "recorte": 0,
+      "toque": 3,
+      "pieza": {
+        "w": 420,
+        "h": 240,
+        "x": 0.099,
+        "y": 0.932
+      },
+      "frase": {
+        "id": "a3",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Paga solo el equipo que tu casa necesita.",
+        "pantalla": "Paga solo el equipo \n que tu casa \n necesita.",
+        "grad": [
+          3
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 3,
+      "clip": "clips/garbi/reserva-movil.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "a4",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Y te reservan el estudio desde el móvil, a cualquier hora.",
+        "pantalla": "Y te reservan el estudio \n desde el móvil, \n a cualquier hora.",
+        "grad": [
+          2
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 4,
+      "pregunta": {
+        "id": "a5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Quieres una web así para tu negocio?",
+        "pantalla": "¿Quieres una web así \n para tu negocio?",
+        "grad": [
+          4
+        ]
+      },
+      "cta": {
+        "id": "a6",
+        "tono": "cierre",
+        "etiqueta": "warmly",
+        "texto": "Webs desde seiscientos euros más IVA. Escríbenos «web»: primera llamada gratis.",
+        "pantalla": "Webs desde 600 € + IVA. \n Escríbenos «WEB»: \n primera llamada gratis.",
+        "grad": [
+          2
+        ]
+      }
+    }
+  ]
+}

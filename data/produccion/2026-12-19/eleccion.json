@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-19",
+ "web": {
+  "id": "2026-12-19-a",
+  "carpeta": "sites/2026-12-19-a",
+  "sector": "Climatización e instalaciones",
+  "sector_id": "climatizacion",
+  "grupo": "oficios",
+  "ciudad": "Alicante",
+  "estilo": "Galería cinética"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-19-A",
+   "formato": "sector",
+   "gancho_tipo": "opinion-impopular",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-be-happy-942",
+   "precio_en_voz": true
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-19-B",
+   "formato": "errores",
+   "gancho_tipo": "reto",
+   "gancho_intensidad": "intensa",
+   "intensidad": "media",
+   "tema": "oscuro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-pop-track-03-729",
+   "precio_en_voz": false
+  }
+ ]
+}

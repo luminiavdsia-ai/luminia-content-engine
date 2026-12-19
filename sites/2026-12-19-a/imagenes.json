@@ -1,0 +1,78 @@
+{
+  "proveedor": "Pixabay (scripts/stock.mjs)",
+  "busquedas": [
+    {
+      "busqueda": "living room interior sunlight",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-1560788.jpg",
+        "pixabay-2155353.jpg"
+      ]
+    },
+    {
+      "busqueda": "bright bedroom interior",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-1872196.jpg"
+      ]
+    },
+    {
+      "busqueda": "mediterranean house interior white",
+      "orientacion": "horizontal",
+      "usadas": []
+    },
+    {
+      "busqueda": "modern kitchen interior",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-2165756.jpg"
+      ]
+    },
+    {
+      "busqueda": "office interior empty",
+      "orientacion": "horizontal",
+      "usadas": []
+    },
+    {
+      "busqueda": "air conditioner indoor unit",
+      "orientacion": "all",
+      "usadas": [
+        "pixabay-6778193.jpg"
+      ]
+    },
+    {
+      "busqueda": "terrace sea view",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-8068017.jpg"
+      ]
+    },
+    {
+      "busqueda": "empty room sunlight window",
+      "orientacion": "horizontal",
+      "usadas": []
+    },
+    {
+      "busqueda": "small home office natural light",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-5517744.jpg"
+      ]
+    },
+    {
+      "busqueda": "shop front street mediterranean",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-3439500.jpg"
+      ]
+    },
+    {
+      "busqueda": "air conditioner filter cleaning",
+      "orientacion": "all",
+      "usadas": [],
+      "nota": "solo fotos de catálogo o con personas; la revisión anual pasa a ilustración de línea"
+    }
+  ],
+  "criterio": "Habitaciones reales con luz natural (lo que se climatiza), sin personas ni marcas. El hero no depende de la calidad de la foto: se ve como termografía en shader.",
+  "tratamiento": "Las cinco fotos de la galería llevan el mismo etalonado CSS (cálido, contraste suave) para que parezcan de la misma sesión."
+}

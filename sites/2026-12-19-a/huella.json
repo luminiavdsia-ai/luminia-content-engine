@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-a",
+  "nombre": "Garbí",
+  "sector": "climatizacion",
+  "ciudad": "Alicante",
+  "funcion": "reservar el estudio térmico de siete días con sensores en casa y llamar para instalar o revisar el equipo",
+  "estructura": "otra",
+  "paleta": {
+    "familia": "salitre-tinta-coral",
+    "modo": "claro",
+    "colores": ["#EEF0EB", "#0E1719", "#1F5E63", "#D9481F"]
+  },
+  "tipografias": { "titulos": "Familjen Grotesk", "texto": "Albert Sans" },
+  "imagen": "foto",
+  "hero": "salón vacío visto con cámara térmica en shader que se enfría desde el techo al hacer scroll, con un punto de medida que sigue al cursor y marca los grados",
+  "movimiento": "alta",
+  "efecto": "termografia"
+}

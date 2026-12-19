@@ -1,0 +1,245 @@
+{
+  "id": "2026-12-19-B",
+  "formato": "errores",
+  "negocio": "Garbí",
+  "url": "concepto-garbi.luminiadesign.com",
+  "webOscura": false,
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "intensidad": "media",
+  "tema": "oscuro",
+  "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.4,
+      "style": 0.4
+    },
+    "etiqueta": "confident"
+  },
+  "musica": {
+    "archivo": "music/mixkit-pop-track-03-729.mp3",
+    "desde": 6.66,
+    "bpm": 109,
+    "titulo": "Pop Track 03",
+    "licencia": "Mixkit Free License"
+  },
+  "tomas": [
+    {
+      "archivo": "clips/garbi/hero-b.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-19-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 0.6,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.8,
+            "y": 0
+          },
+          {
+            "t": 4.4,
+            "y": 1000,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 1000
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/garbi/hero-b2.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-19-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 1.5,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 1250
+          },
+          {
+            "t": 4.2,
+            "y": 2050,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 2050
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/macro/garbi-reserva-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-19-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "duracion": 4.2,
+        "inicio": 1.2,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 14638
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/garbi/barra-movil.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-19-a",
+        "fps": 60,
+        "dispositivo": "movil",
+        "escala": 3,
+        "duracion": 6.4,
+        "inicio": 1,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.4,
+            "y": 0
+          },
+          {
+            "t": 3.4,
+            "y": 1700,
+            "curva": "suave"
+          },
+          {
+            "t": 6.4,
+            "y": 1700
+          }
+        ],
+        "acciones": [
+          {
+            "t": 4.2,
+            "tipo": "hover",
+            "selector": ".barra-movil a:nth-child(1)"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/garbi/hero-b.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b1",
+        "tono": "gancho",
+        "etiqueta": "excited",
+        "texto": "Te reto: busca estos tres fallos en tu web.",
+        "pantalla": "Te reto: busca \n estos 3 fallos \n en tu web.",
+        "grad": [
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "numero": "1",
+      "clip": "clips/garbi/hero-b2.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b2",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Portada de aparatos. Aquí, tu cliente ve su casa.",
+        "pantalla": "Portada de aparatos. \n Aquí, tu cliente \n ve su casa.",
+        "grad": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "numero": "2",
+      "clip": "clips/macro/garbi-reserva-4x.mp4",
+      "recorte": 0,
+      "toque": 3,
+      "pieza": {
+        "w": 1100,
+        "h": 240,
+        "x": 0.698,
+        "y": 0.476
+      },
+      "frase": {
+        "id": "b3",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Precio escondido. Aquí, el cliente sabe lo que paga.",
+        "pantalla": "Precio escondido. \n Aquí, el cliente \n sabe lo que paga.",
+        "grad": [
+          1,
+          8
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 3,
+      "numero": "3",
+      "clip": "clips/garbi/barra-movil.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "b4",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Teléfono escondido. Aquí, te llaman con un solo toque.",
+        "pantalla": "Teléfono escondido. \n Aquí, te llaman \n con un solo toque.",
+        "grad": [
+          4
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "b5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Cuántos tiene tu web?",
+        "pantalla": "¿Cuántos tiene \n tu web?",
+        "grad": [
+          0
+        ]
+      },
+      "cta": {
+        "id": "b6",
+        "tono": "cierre",
+        "etiqueta": "confident",
+        "texto": "Escríbenos «web». La primera llamada es gratis.",
+        "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+        "grad": [
+          1
+        ]
+      }
+    }
+  ]
+}

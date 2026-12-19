@@ -1,0 +1,157 @@
+{
+ "dia": "2026-12-19",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-19T09:21:41.142Z",
+   "dato": {
+    "dia": "2026-12-19",
+    "web": {
+     "id": "2026-12-19-a",
+     "carpeta": "sites/2026-12-19-a",
+     "sector": "Climatización e instalaciones",
+     "sector_id": "climatizacion",
+     "grupo": "oficios",
+     "ciudad": "Alicante",
+     "estilo": "Galería cinética"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-19-A",
+      "formato": "sector",
+      "gancho_tipo": "opinion-impopular",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-be-happy-942",
+      "precio_en_voz": true
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-19-B",
+      "formato": "errores",
+      "gancho_tipo": "reto",
+      "gancho_intensidad": "intensa",
+      "intensidad": "media",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-pop-track-03-729",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-19T09:21:43.708Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-be-happy-942.mp3",
+     "desde": 2,
+     "bpm": 120,
+     "mixkit": "mixkit-be-happy-942"
+    },
+    "B": {
+     "archivo": "music/mixkit-pop-track-03-729.mp3",
+     "desde": 6.66,
+     "bpm": 109,
+     "mixkit": "mixkit-pop-track-03-729"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-19T10:04:43.783Z",
+   "dato": {
+    "carpeta": "sites/2026-12-19-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-19T10:32:43.663Z",
+   "dato": {
+    "ronda": 2,
+    "media": 8
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-19T10:36:12.525Z",
+   "dato": {
+    "ids": [
+     "2026-12-19-A",
+     "2026-12-19-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-19T10:37:24.797Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-19T10:04:42.651Z",
+   "turnos": 76,
+   "coste_usd": 3.6024737999999994,
+   "entrada": 128,
+   "salida": 68513,
+   "cache": 5443189
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-19T10:14:06.386Z",
+   "turnos": 42,
+   "coste_usd": 0.793167,
+   "entrada": 56,
+   "salida": 10016,
+   "cache": 736475
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-19T10:29:28.993Z",
+   "turnos": 55,
+   "coste_usd": 1.6980697999999999,
+   "entrada": 82,
+   "salida": 22213,
+   "cache": 2555849
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-19T10:32:42.478Z",
+   "turnos": 16,
+   "coste_usd": 0.4074026,
+   "entrada": 26,
+   "salida": 5465,
+   "cache": 225993
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-19T10:36:11.404Z",
+   "turnos": 25,
+   "coste_usd": 0.4809603,
+   "entrada": 28,
+   "salida": 19139,
+   "cache": 478743
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-19T10:37:23.725Z",
+   "turnos": 14,
+   "coste_usd": 0.2524571,
+   "entrada": 10,
+   "salida": 12194,
+   "cache": 62491
+  }
+ ]
+}

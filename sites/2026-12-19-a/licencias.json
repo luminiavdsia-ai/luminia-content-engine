@@ -1,0 +1,345 @@
+{
+  "imagenes": [
+    {
+      "archivo": "pixabay-8557308.jpg",
+      "fuente": "Pixabay",
+      "id": 8557308,
+      "autor": "Rattakarn_",
+      "pagina": "https://pixabay.com/photos/living-room-pillows-sofa-room-8557308/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "living room interior sunlight",
+      "ancho": 3888,
+      "alto": 2592,
+      "fecha": "2026-12-19",
+      "nota": "descartada: interior oscuro sin relación con el servicio"
+    },
+    {
+      "archivo": "pixabay-406901.jpg",
+      "fuente": "Pixabay",
+      "id": 406901,
+      "autor": "Life-Of-Pix",
+      "pagina": "https://pixabay.com/photos/apartment-accommodation-flat-loft-406901/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "living room interior sunlight",
+      "ancho": 5616,
+      "alto": 3744,
+      "fecha": "2026-12-19",
+      "nota": "descartada: loft con chimenea encendida, contradice el mensaje"
+    },
+    {
+      "archivo": "pixabay-1560788.jpg",
+      "fuente": "Pixabay",
+      "id": 1560788,
+      "autor": "PIRO4D",
+      "pagina": "https://pixabay.com/photos/light-space-architecture-reside-1560788/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "living room interior sunlight",
+      "ancho": 1957,
+      "alto": 1054,
+      "fecha": "2026-12-19",
+      "uso": "hero (termografía y foto final)"
+    },
+    {
+      "archivo": "pixabay-2155353.jpg",
+      "fuente": "Pixabay",
+      "id": 2155353,
+      "autor": "ErikaWittlieb",
+      "pagina": "https://pixabay.com/photos/living-room-condo-house-apartment-2155353/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "living room interior sunlight",
+      "ancho": 5637,
+      "alto": 3886,
+      "fecha": "2026-12-19",
+      "uso": "estudio · salón"
+    },
+    {
+      "archivo": "pixabay-1872196.jpg",
+      "fuente": "Pixabay",
+      "id": 1872196,
+      "autor": "manbob86",
+      "pagina": "https://pixabay.com/photos/bedroom-cupboard-bed-room-sofa-1872196/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "bright bedroom interior",
+      "ancho": 4573,
+      "alto": 3465,
+      "fecha": "2026-12-19",
+      "uso": "estudio · dormitorio"
+    },
+    {
+      "archivo": "pixabay-1839183.jpg",
+      "fuente": "Pixabay",
+      "id": 1839183,
+      "autor": "Pexels",
+      "pagina": "https://pixabay.com/photos/bed-bedroom-carpet-curtains-1839183/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "bright bedroom interior",
+      "ancho": 2270,
+      "alto": 1498,
+      "fecha": "2026-12-19",
+      "nota": "descartada: repetía dormitorio"
+    },
+    {
+      "archivo": "pixabay-1834327.jpg",
+      "fuente": "Pixabay",
+      "id": 1834327,
+      "autor": "Pexels",
+      "pagina": "https://pixabay.com/photos/bed-bedroom-chairs-computer-1834327/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "bright bedroom interior",
+      "ancho": 5184,
+      "alto": 3456,
+      "fecha": "2026-12-19",
+      "nota": "descartada: cojín con texto y ordenador de marca reconocible"
+    },
+    {
+      "archivo": "pixabay-2823096.jpg",
+      "fuente": "Pixabay",
+      "id": 2823096,
+      "autor": "lecreusois",
+      "pagina": "https://pixabay.com/photos/painting-perspective-support-door-2823096/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "mediterranean house interior white",
+      "ancho": 6016,
+      "alto": 4000,
+      "fecha": "2026-12-19",
+      "nota": "descartada: incluye un cuadro con obra de un tercero"
+    },
+    {
+      "archivo": "pixabay-2096367.jpg",
+      "fuente": "Pixabay",
+      "id": 2096367,
+      "autor": "dimitrisvetsikas1969",
+      "pagina": "https://pixabay.com/photos/door-window-wooden-blue-entrance-2096367/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "mediterranean house interior white",
+      "ancho": 5636,
+      "alto": 3843,
+      "fecha": "2026-12-19",
+      "nota": "descartada: puertas de estilo griego, no cuentan Alicante"
+    },
+    {
+      "archivo": "pixabay-7662965.jpg",
+      "fuente": "Pixabay",
+      "id": 7662965,
+      "autor": "Laney5569",
+      "pagina": "https://pixabay.com/photos/cat-city-roof-look-at-watch-7662965/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "mediterranean house interior white",
+      "ancho": 4318,
+      "alto": 2879,
+      "fecha": "2026-12-19",
+      "nota": "descartada: gatos en primer plano, no aporta"
+    },
+    {
+      "archivo": "pixabay-2165756.jpg",
+      "fuente": "Pixabay",
+      "id": 2165756,
+      "autor": "ClickerHappy",
+      "pagina": "https://pixabay.com/photos/kitchen-home-interior-modern-room-2165756/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "modern kitchen interior",
+      "ancho": 4596,
+      "alto": 3044,
+      "fecha": "2026-12-19",
+      "uso": "estudio · cocina"
+    },
+    {
+      "archivo": "pixabay-1940174.jpg",
+      "fuente": "Pixabay",
+      "id": 1940174,
+      "autor": "shadowfirearts",
+      "pagina": "https://pixabay.com/photos/kitchen-interior-design-room-home-1940174/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "modern kitchen interior",
+      "ancho": 3000,
+      "alto": 2000,
+      "fecha": "2026-12-19",
+      "nota": "descartada: cocina recargada con lámparas protagonistas"
+    },
+    {
+      "archivo": "pixabay-730681.jpg",
+      "fuente": "Pixabay",
+      "id": 730681,
+      "autor": "MagicDesk",
+      "pagina": "https://pixabay.com/photos/office-sitting-room-executive-730681/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "office interior empty",
+      "ancho": 5669,
+      "alto": 3785,
+      "fecha": "2026-12-19",
+      "uso": "estudio · despacho"
+    },
+    {
+      "archivo": "pixabay-2181920.jpg",
+      "fuente": "Pixabay",
+      "id": 2181920,
+      "autor": "Pexels",
+      "pagina": "https://pixabay.com/photos/bricks-chairs-classroom-empty-2181920/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "office interior empty",
+      "ancho": 5722,
+      "alto": 3815,
+      "fecha": "2026-12-19",
+      "nota": "descartada: no se usa (oficina con pizarras / split repetido en otro ángulo)"
+    },
+    {
+      "archivo": "pixabay-6605973.jpg",
+      "fuente": "Pixabay",
+      "id": 6605973,
+      "autor": "AlfLucio",
+      "pagina": "https://pixabay.com/photos/air-conditioner-air-conditioning-unit-6605973/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "air conditioner indoor unit",
+      "ancho": 3889,
+      "alto": 2592,
+      "fecha": "2026-12-19",
+      "nota": "descartada: no se usa (oficina con pizarras / split repetido en otro ángulo)"
+    },
+    {
+      "archivo": "pixabay-6605966.jpg",
+      "fuente": "Pixabay",
+      "id": 6605966,
+      "autor": "AlfLucio",
+      "pagina": "https://pixabay.com/photos/air-conditioner-6605966/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "air conditioner indoor unit",
+      "ancho": 3885,
+      "alto": 2555,
+      "fecha": "2026-12-19",
+      "uso": "servicios · revisión"
+    },
+    {
+      "archivo": "pixabay-6778193.jpg",
+      "fuente": "Pixabay",
+      "id": 6778193,
+      "autor": "23555986",
+      "pagina": "https://pixabay.com/photos/bedroom-interior-design-furniture-6778193/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "air conditioner indoor unit",
+      "ancho": 6000,
+      "alto": 4000,
+      "fecha": "2026-12-19",
+      "uso": "servicios · split"
+    },
+    {
+      "archivo": "pixabay-8068017.jpg",
+      "fuente": "Pixabay",
+      "id": 8068017,
+      "autor": "Tho-Ge",
+      "pagina": "https://pixabay.com/photos/tavern-greece-white-table-8068017/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "terrace sea view",
+      "ancho": 6000,
+      "alto": 4000,
+      "fecha": "2026-12-19",
+      "uso": "imagen que se expande"
+    },
+    {
+      "archivo": "pixabay-10519593.jpg",
+      "fuente": "Pixabay",
+      "id": 10519593,
+      "autor": "GraphixMade",
+      "pagina": "https://pixabay.com/photos/luxury-interior-bedroom-with-sea-view-10519593/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "terrace sea view",
+      "ancho": 4800,
+      "alto": 3200,
+      "fecha": "2026-12-19",
+      "nota": "descartada: parece una imagen generada y un lujo que no cuenta el negocio"
+    },
+    {
+      "archivo": "pixabay-1838776.jpg",
+      "fuente": "Pixabay",
+      "id": 1838776,
+      "autor": "Pexels",
+      "pagina": "https://pixabay.com/photos/chairs-desks-windows-empty-1838776/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "empty room sunlight window",
+      "ancho": 5184,
+      "alto": 3456,
+      "fecha": "2026-12-19",
+      "uso": "estudio · local"
+    },
+    {
+      "archivo": "pixabay-4779953.jpg",
+      "fuente": "Pixabay",
+      "id": 4779953,
+      "autor": "Tama66",
+      "pagina": "https://pixabay.com/photos/room-space-parquet-salon-4779953/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "empty room sunlight window",
+      "ancho": 6048,
+      "alto": 4024,
+      "fecha": "2026-12-19",
+      "nota": "descartada: palacete, no encaja con viviendas de Alicante"
+    },
+    {
+      "archivo": "pixabay-4161418.jpg",
+      "fuente": "Pixabay",
+      "id": 4161418,
+      "autor": "Tama66",
+      "pagina": "https://pixabay.com/photos/space-window-tower-round-4161418/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "empty room sunlight window",
+      "ancho": 6033,
+      "alto": 4014,
+      "fecha": "2026-12-19",
+      "nota": "descartada: bóveda oscura, no encaja"
+    },
+    {
+      "archivo": "pixabay-4231458.jpg",
+      "fuente": "Pixabay",
+      "id": 4231458,
+      "autor": "Tama66",
+      "pagina": "https://pixabay.com/photos/salon-space-room-interior-style-4231458/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "empty room sunlight window",
+      "ancho": 6016,
+      "alto": 4003,
+      "fecha": "2026-12-19",
+      "nota": "descartada: palacio abandonado, no encaja"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Familjen Grotesk",
+      "fuente": "Google Fonts",
+      "licencia": "SIL Open Font License 1.1",
+      "uso": "títulos y logotipo"
+    },
+    {
+      "nombre": "Albert Sans",
+      "fuente": "Google Fonts",
+      "licencia": "SIL Open Font License 1.1",
+      "uso": "texto"
+    },
+    {
+      "nombre": "Spline Sans Mono",
+      "fuente": "Google Fonts",
+      "licencia": "SIL Open Font License 1.1",
+      "uso": "lecturas de temperatura, teléfonos y precios"
+    }
+  ],
+  "iconos": [
+    {
+      "nombre": "Lucide (icono phone, trazado copiado en línea)",
+      "licencia": "ISC",
+      "url": "https://lucide.dev"
+    }
+  ],
+  "librerias": [
+    {
+      "nombre": "GSAP + ScrollTrigger + SplitText",
+      "licencia": "Licencia estándar de GSAP (gratuita)"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    },
+    {
+      "nombre": "Tailwind CSS",
+      "licencia": "MIT"
+    }
+  ],
+  "nota": "Garbí es un negocio ficticio. Concepto de diseño de Luminia."
+}

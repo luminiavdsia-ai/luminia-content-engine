@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garbí · Climatización en Alicante que empieza midiendo tu casa</title>
+<meta name="description" content="Garbí instala aire acondicionado, conductos y aerotermia en Alicante después de medir tu casa siete días con sensores. Concepto de diseño de un negocio ficticio.">
+<meta name="theme-color" content="#0E1719">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600&family=Albert+Sans:wght@400;500&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/pixabay-1560788.jpg">
+<link rel="stylesheet" href="/node_modules/lenis/dist/lenis.css">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#reserva">Ir a reservar el estudio</a>
+
+<header class="cabecera" id="cabecera">
+  <a class="logo" href="#" aria-label="Garbí, inicio">garb<span class="logo-i">ı<i></i></span></a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#estudio">El estudio</a>
+    <a href="#servicios">Servicios y precios</a>
+    <a href="#reserva">Reservar</a>
+  </nav>
+  <a class="cab-tel" href="tel:+34965000000">965 000 000</a>
+</header>
+
+<main>
+  <!-- 1 · Hero: termografía que se enfría con el scroll -->
+  <section class="termo" id="termo" aria-label="Tu salón visto con cámara térmica">
+    <div class="termo-fijo">
+      <canvas id="lienzo" aria-hidden="true"></canvas>
+      <img class="termo-respaldo" src="img/pixabay-1560788.jpg" alt="Salón vacío con suelo de madera y una ventana grande por la que entra el sol de la tarde">
+
+      <div class="sonda" id="sonda" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="64" height="64"><path d="M32 6v16M32 42v16M6 32h16M42 32h16" /><circle cx="32" cy="32" r="3" /></svg>
+        <span class="sonda-lectura" id="lectura">31,4 °C</span>
+      </div>
+
+      <div class="hud hud-arriba" aria-hidden="true">
+        <span>Salón · 28 m² · orientación oeste</span>
+        <span id="hora">18:40 · agosto</span>
+      </div>
+
+      <div class="termo-texto" id="fase1">
+        <h1 class="titular">Antes de instalar nada, medimos tu casa siete días</h1>
+        <p class="entradilla">Climatización en Alicante a partir de datos de tu casa: seis sensores, una semana y el equipo justo para cada habitación.</p>
+        <div class="acciones">
+          <a class="boton boton-claro" href="#reserva">Reservar el estudio térmico</a>
+          <a class="boton boton-linea" href="tel:+34965000000"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>965 000 000</a>
+        </div>
+      </div>
+
+      <h2 class="termo-fase" id="fase2">El aire frío sale pegado al techo y cae despacio por la pared. Así no te da en la nuca cuando estás en el sofá.</h2>
+      <h2 class="termo-fase termo-fase-final" id="fase3">24 °C en todo el salón, con un split de 3,5 kW. Te ofrecían uno de 5.</h2>
+
+      <div class="hud hud-abajo" aria-hidden="true">
+        <div class="media"><span>Media de la estancia</span><b id="media">30,8 °C</b></div>
+        <div class="escala"><span>18 °C</span><i></i><span>34 °C</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · El estudio de siete días: galería horizontal fijada -->
+  <section class="estudio" id="estudio">
+    <div class="pista" id="pista">
+      <div class="estudio-intro">
+        <h2>Cada habitación pide una cosa distinta</h2>
+        <p>Dejamos seis sensores del tamaño de una moneda durante una semana. Miden temperatura y humedad cada diez minutos. Con eso decidimos dónde va el aparato, de cuánta potencia y si hace falta.</p>
+        <p class="estudio-precio">El estudio cuesta 49 € y se descuenta si instalas con nosotros.</p>
+      </div>
+
+      <article class="sala" data-pico="18.7" data-max="31.6" data-min="25.9">
+        <div class="sala-foto"><img src="img/pixabay-2155353.jpg" alt="Salón luminoso con sofá gris y ventanales" loading="lazy"></div>
+        <div class="sala-datos">
+          <h3>Salón</h3>
+          <p class="sala-ficha">28 m² · oeste · 3.º piso</p>
+          <svg class="curva" viewBox="-4 -8 272 116" aria-hidden="true"><path class="curva-linea" /></svg>
+          <p class="sala-pico"><b>31,6 °C</b> a las 18:40</p>
+          <p class="sala-reco">Split de 3,5 kW en la pared corta, soplando a lo largo. Con 5 kW pagabas potencia que no usarías.</p>
+        </div>
+      </article>
+
+      <article class="sala" data-pico="1" data-max="27.2" data-min="25.1">
+        <div class="sala-foto"><img src="img/pixabay-1872196.jpg" alt="Dormitorio blanco con cama de rayas y ventana grande" loading="lazy"></div>
+        <div class="sala-datos">
+          <h3>Dormitorio</h3>
+          <p class="sala-ficha">11 m² · sur · bajo cubierta</p>
+          <svg class="curva" viewBox="-4 -8 272 116" aria-hidden="true"><path class="curva-linea" /></svg>
+          <p class="sala-pico"><b>27,2 °C</b> a la 01:00</p>
+          <p class="sala-reco">La pared suelta de noche el calor del día. Rejilla de conductos lejos del cabecero y modo noche desde las 23:00.</p>
+        </div>
+      </article>
+
+      <article class="sala" data-pico="14.2" data-max="29.8" data-min="24.4">
+        <div class="sala-foto"><img src="img/pixabay-2165756.jpg" alt="Cocina blanca alargada con encimera y ventana al jardín" loading="lazy"></div>
+        <div class="sala-datos">
+          <h3>Cocina</h3>
+          <p class="sala-ficha">14 m² · este · abierta al pasillo</p>
+          <svg class="curva" viewBox="-4 -8 272 116" aria-hidden="true"><path class="curva-linea" /></svg>
+          <p class="sala-pico"><b>29,8 °C</b> a las 14:10</p>
+          <p class="sala-reco">No necesita aparato propio. Basta con una rejilla de retorno en el pasillo para que le llegue el aire del salón.</p>
+        </div>
+      </article>
+
+      <article class="sala" data-pico="16" data-max="26.1" data-min="23.8">
+        <div class="sala-foto"><img src="img/pixabay-5517744.jpg" alt="Despacho pequeño en casa, con mesa en L, pared blanca y suelo de baldosa" loading="lazy"></div>
+        <div class="sala-datos">
+          <h3>Despacho</h3>
+          <p class="sala-ficha">16 m² · norte · 5.º piso</p>
+          <svg class="curva" viewBox="-4 -8 272 116" aria-hidden="true"><path class="curva-linea" /></svg>
+          <p class="sala-pico"><b>26,1 °C</b> a las 16:00</p>
+          <p class="sala-reco">Aquí te ahorras el equipo. Ventilador de techo y bajar la persiana a las 15:00. Te lo decimos igual.</p>
+        </div>
+      </article>
+
+      <article class="sala" data-pico="17.3" data-max="33" data-min="26.4">
+        <div class="sala-foto sala-foto-local"><img src="img/pixabay-3439500.jpg" alt="Entrada de un local a pie de calle con puerta azul y escalón de mármol, con un gato sentado en el umbral" loading="lazy"></div>
+        <div class="sala-datos">
+          <h3>Local a pie de calle</h3>
+          <p class="sala-ficha">60 m² · escaparate al sur</p>
+          <svg class="curva" viewBox="-4 -8 272 116" aria-hidden="true"><path class="curva-linea" /></svg>
+          <p class="sala-pico"><b>33,0 °C</b> a las 17:20</p>
+          <p class="sala-reco">Cassette de techo de 7 kW y cortina de aire en la puerta, que se abre doscientas veces al día.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 · Servicios: tarjetas apiladas -->
+  <section class="servicios" id="servicios">
+    <div class="servicios-cab">
+      <h2>Lo que instalamos y lo que cuesta</h2>
+      <p>Precios orientativos con instalación estándar en Alicante y alrededores, IVA incluido. Después del estudio te damos un presupuesto cerrado.</p>
+    </div>
+
+    <div class="pila">
+      <article class="tarjeta tarjeta-foto">
+        <div class="tarjeta-texto">
+          <div><h3>Split y multisplit</h3>
+          <p>Para pisos sin falso techo. Línea frigorífica por canaleta del color de la pared o empotrada si hay reforma. Lona en el suelo y aspirador al acabar.</p></div>
+          <dl class="precios">
+            <div><dt>Split 1×1 de 3,5 kW</dt><dd>desde 1.190 €</dd></div>
+            <div><dt>Multisplit 2×1</dt><dd>desde 2.350 €</dd></div>
+          </dl>
+        </div>
+        <div class="tarjeta-img"><img src="img/pixabay-6778193.jpg" alt="Dormitorio con un split blanco instalado sobre la pared, encima de un cuadro" loading="lazy"></div>
+      </article>
+
+      <article class="tarjeta tarjeta-plano">
+        <div class="tarjeta-texto">
+          <div><h3>Conductos</h3>
+          <p>Una máquina escondida en el falso techo del baño y una rejilla en cada habitación. Sin aparatos a la vista, con termostato por estancia si lo quieres.</p></div>
+          <dl class="precios">
+            <div><dt>Piso de 3 dormitorios</dt><dd>desde 4.600 €</dd></div>
+            <div><dt>Zonificación por estancia</dt><dd>desde 980 €</dd></div>
+          </dl>
+        </div>
+        <svg class="plano" viewBox="0 0 420 300" role="img" aria-label="Plano de un piso con el recorrido de los conductos hasta cada habitación">
+          <rect class="muro" x="10" y="10" width="400" height="280" />
+          <path class="muro" d="M180 10v120M180 170v120M10 150h120M240 150h170M300 10v80" />
+          <rect class="maquina" x="190" y="20" width="70" height="26" rx="3" />
+          <path class="conducto" d="M225 46v60H95v-36M225 106h120v-46M225 106v104H95M225 210h120v40" />
+          <g class="rejillas"><rect x="80" y="58" width="30" height="8" /><rect x="330" y="50" width="30" height="8" /><rect x="80" y="214" width="30" height="8" /><rect x="330" y="254" width="30" height="8" /></g>
+          <g class="rotulos"><text x="30" y="40">Dormitorio</text><text x="320" y="128">Salón</text><text x="30" y="280">Dormitorio</text><text x="196" y="66">Máquina</text></g>
+        </svg>
+      </article>
+
+      <article class="tarjeta tarjeta-oscura">
+        <div class="tarjeta-texto">
+          <div><h3>Aerotermia</h3>
+          <p>Frío en verano, calefacción en invierno y agua caliente con un mismo equipo. Encaja con suelo radiante o con radiadores de baja temperatura. Te decimos si hay ayudas vigentes y las tramitamos.</p></div>
+          <dl class="precios">
+            <div><dt>Equipo con depósito de 200 l</dt><dd>desde 7.900 €</dd></div>
+          </dl>
+        </div>
+        <div class="tarjeta-cifra" aria-hidden="true"><span>Un equipo</span><b>3</b><span>usos</span></div>
+      </article>
+
+      <article class="tarjeta tarjeta-plano tarjeta-revision">
+        <div class="tarjeta-texto">
+          <div><h3>Revisión anual</h3>
+          <p>Limpieza de filtros, bandeja y desagüe, medición de presiones y del salto térmico. Mejor en abril o en octubre, antes de que haga falta.</p></div>
+          <dl class="precios">
+            <div><dt>Primer equipo</dt><dd>79 €</dd></div>
+            <div><dt>Cada equipo más</dt><dd>35 €</dd></div>
+          </dl>
+        </div>
+        <svg class="plano revision" viewBox="0 0 420 300" role="img" aria-label="Dibujo de una unidad interior abierta con el filtro fuera, la bandeja y el desagüe señalados">
+          <path class="muro" d="M10 40h400" />
+          <rect class="equipo" x="60" y="62" width="300" height="86" rx="14" />
+          <path class="equipo-linea" d="M60 126h300M84 140h252" />
+          <g class="filtro">
+            <rect x="96" y="176" width="228" height="50" rx="4" />
+            <path d="M110 176v50M128 176v50M146 176v50M164 176v50M182 176v50M200 176v50M218 176v50M236 176v50M254 176v50M272 176v50M290 176v50M308 176v50" />
+          </g>
+          <path class="flecha" d="M210 150v18M203 161l7 7 7-7" />
+          <path class="conducto desague" d="M352 148v40q0 14 14 14h30" />
+          <g class="rejillas"><circle cx="96" cy="250" r="4" /><circle cx="352" cy="148" r="4" /><circle cx="314" cy="96" r="4" /></g>
+          <g class="rotulos"><text x="108" y="256">Filtro</text><text x="338" y="228">Desagüe</text><text x="218" y="101">Presiones</text></g>
+        </svg>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 · Cómo trabajamos: imagen que se expande -->
+  <section class="expande" id="expande">
+    <div class="expande-fijo">
+      <div class="marco" id="marco"><img src="img/pixabay-8068017.jpg" alt="Mesa y sillas blancas de madera frente al mar azul" loading="lazy"></div>
+      <div class="expande-texto">
+        <h2 id="expande-tit">En la costa, el calor de agosto llega con humedad</h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="metodo" aria-labelledby="metodo-tit">
+    <h2 id="metodo-tit" class="metodo-tit">Cómo trabajamos</h2>
+    <ol class="pasos">
+      <li><b>Visita de 20 minutos</b><span>Colocamos los sensores y miramos dónde podría ir cada máquina.</span></li>
+      <li><b>Siete días midiendo</b><span>Tú haces vida normal. Si quieres, ves las lecturas en el móvil.</span></li>
+      <li><b>Presupuesto cerrado</b><span>Un PDF con el mapa de tu casa, el equipo y el precio final. Sin «a partir de».</span></li>
+      <li><b>Instalación en un día</b><span>Lona, aspirador y prueba de funcionamiento contigo delante.</span></li>
+    </ol>
+  </section>
+
+  <!-- 5 · Reserva -->
+  <section class="reserva" id="reserva" aria-labelledby="reserva-tit">
+    <div class="reserva-cab">
+      <h2 id="reserva-tit">Reserva el estudio térmico</h2>
+      <p>49 €, que se descuentan si instalas con nosotros. Las semanas de enero son las más tranquilas para medir con calma la calefacción.</p>
+      <p class="aviso">¿Se te ha parado el aparato? No esperes al formulario: <a href="tel:+34965000000">llama al 965 000 000</a>, de lunes a sábado de 8:00 a 20:00.</p>
+    </div>
+
+    <form class="formulario" id="formulario" novalidate>
+      <fieldset>
+        <legend>Zona</legend>
+        <div class="chips">
+          <label><input type="radio" name="zona" value="Centro" checked><span>Centro</span></label>
+          <label><input type="radio" name="zona" value="Playa de San Juan"><span>Playa de San Juan</span></label>
+          <label><input type="radio" name="zona" value="Cabo de las Huertas"><span>Cabo de las Huertas</span></label>
+          <label><input type="radio" name="zona" value="San Vicente"><span>San Vicente</span></label>
+          <label><input type="radio" name="zona" value="El Campello"><span>El Campello</span></label>
+          <label><input type="radio" name="zona" value="Otra"><span>Otra</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Vivienda</legend>
+        <div class="chips">
+          <label><input type="radio" name="tipo" value="Piso" checked><span>Piso</span></label>
+          <label><input type="radio" name="tipo" value="Ático"><span>Ático</span></label>
+          <label><input type="radio" name="tipo" value="Adosado"><span>Adosado</span></label>
+          <label><input type="radio" name="tipo" value="Local"><span>Local</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Semana para dejar los sensores</legend>
+        <div class="chips chips-semana">
+          <label><input type="radio" name="semana" value="11 ene" checked><span>Del 11 al 17 de enero</span></label>
+          <label><input type="radio" name="semana" value="18 ene"><span>Del 18 al 24 de enero</span></label>
+          <label><input type="radio" name="semana" value="25 ene" disabled><span>Del 25 al 31 de enero <em>completa</em></span></label>
+        </div>
+      </fieldset>
+      <div class="campo">
+        <label for="tel">Teléfono</label>
+        <input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="600 000 000">
+        <p class="error" id="error" role="alert" hidden>Falta el teléfono. Lo usamos solo para acordar la hora de la visita.</p>
+      </div>
+      <button class="boton boton-oscuro" type="submit" id="enviar">Reservar el estudio · 49 €</button>
+      <div class="hecho" id="hecho" hidden role="status">
+        <h3>Reserva hecha</h3>
+        <p id="hecho-texto">Te llamamos hoy para fijar la hora de la visita.</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="pie-marca">
+    <span class="logo">garb<span class="logo-i">ı<i></i></span></span>
+    <p>Climatización e instalaciones en Alicante</p>
+  </div>
+  <div class="pie-datos">
+    <p>Calle de las Salinas, Alicante</p>
+    <p><a href="tel:+34965000000">965 000 000</a> · <a href="mailto:hola@garbi-clima.ejemplo">hola@garbi-clima.ejemplo</a></p>
+    <p>Instaladores frigoristas habilitados</p>
+  </div>
+  <p class="pie-concepto">Concepto de diseño. Garbí es un negocio ficticio y sus datos son de ejemplo.</p>
+</footer>
+
+<div class="barra-movil" aria-label="Acciones rápidas">
+  <a class="boton boton-linea-osc" href="tel:+34965000000"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Llamar</a>
+  <a class="boton boton-oscuro" href="#reserva">Reservar estudio</a>
+</div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
