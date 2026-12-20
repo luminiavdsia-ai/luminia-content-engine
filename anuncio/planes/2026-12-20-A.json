@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-20-A",
+  "formato": "sector",
+  "negocio": "Leuna",
+  "url": "concepto-leuna.luminiadesign.com",
+  "webOscura": true,
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "intensidad": "media",
+  "tema": "oscuro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.4,
+      "style": 0.4
+    },
+    "etiqueta": "confident"
+  },
+  "musica": {
+    "archivo": "music/mixkit-dub-techno-groove-133.mp3",
+    "desde": 2.04,
+    "bpm": 123,
+    "titulo": "Dub Techno Groove",
+    "licencia": "Mixkit Free License"
+  },
+  "tomas": [
+    {
+      "archivo": "clips/leuna/hero-a.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-20-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 0.6,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.8,
+            "y": 0
+          },
+          {
+            "t": 4.4,
+            "y": 1000,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 1000
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/leuna/carillas-a.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-20-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 1,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 2100
+          },
+          {
+            "t": 0.3,
+            "y": 2100
+          },
+          {
+            "t": 4.4,
+            "y": 3300,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 3300
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/macro/leuna-dial-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-20-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "duracion": 4.6,
+        "inicio": 1.5,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 1400
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/leuna/cita-movil-a.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-20-a",
+        "fps": 60,
+        "dispositivo": "movil",
+        "escala": 3,
+        "duracion": 7,
+        "inicio": 1,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 8940
+          },
+          {
+            "t": 3,
+            "y": 8940
+          },
+          {
+            "t": 4.6,
+            "y": 9170,
+            "curva": "suave"
+          },
+          {
+            "t": 7,
+            "y": 9170
+          }
+        ],
+        "acciones": [
+          {
+            "t": 0.9,
+            "tipo": "click",
+            "selector": "#motivos .chip:nth-child(2)"
+          },
+          {
+            "t": 1.7,
+            "tipo": "click",
+            "selector": "#dias .dia:nth-child(3)"
+          },
+          {
+            "t": 2.5,
+            "tipo": "click",
+            "selector": "#horas .hora:nth-child(3)"
+          },
+          {
+            "t": 5.2,
+            "tipo": "hover",
+            "selector": "#enviar"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/leuna/hero-a.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "a1",
+        "tono": "gancho",
+        "etiqueta": "confident",
+        "texto": "Tres segundos tiene tu web para convencer.",
+        "pantalla": "3 segundos tiene \n tu web para \n convencer.",
+        "grad": [
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/leuna/carillas-a.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "a2",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Un scroll basta para que vean lo que haces.",
+        "pantalla": "Un scroll basta \n para que vean \n lo que haces.",
+        "grad": [
+          1
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "clip": "clips/macro/leuna-dial-4x.mp4",
+      "recorte": 0,
+      "toque": 5,
+      "pieza": {
+        "w": 1000,
+        "h": 1080,
+        "x": 0.51,
+        "y": 0.5
+      },
+      "frase": {
+        "id": "a3",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Enseña lo que te hace distinto, no una foto de banco.",
+        "pantalla": "Enseña lo que \n te hace distinto, \n no una foto de banco.",
+        "grad": [
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 3,
+      "clip": "clips/leuna/cita-movil-a.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "a4",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Y que te pidan cita desde el móvil, mientras duermes.",
+        "pantalla": "Y que te pidan \n cita desde el móvil, \n mientras duermes.",
+        "grad": [
+          4
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "a5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Y si tu web hiciera esto por ti?",
+        "pantalla": "¿Y si tu web \n hiciera esto \n por ti?",
+        "grad": [
+          3
+        ]
+      },
+      "cta": {
+        "id": "a6",
+        "tono": "cierre",
+        "etiqueta": "warmly",
+        "texto": "Webs desde seiscientos euros más IVA. Escríbenos «web»: primera llamada gratis.",
+        "pantalla": "Webs desde 600 € + IVA. \n Escríbenos «WEB»: \n primera llamada gratis.",
+        "grad": [
+          2
+        ]
+      }
+    }
+  ]
+}

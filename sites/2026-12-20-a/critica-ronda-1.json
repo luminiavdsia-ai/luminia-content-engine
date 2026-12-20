@@ -1,0 +1,25 @@
+{
+  "aprobada": true,
+  "ronda": 1,
+  "media": 8.1,
+  "puntuaciones": {
+    "jerarquia": 8.5,
+    "tipografia": 8.5,
+    "color_y_contraste": 8,
+    "espaciado": 8,
+    "coherencia_imagenes": 7,
+    "version_movil": 7.5,
+    "factor_quiero_esto": 8.5,
+    "nivel_premium_en_movimiento": 9
+  },
+  "errores_detector": [],
+  "veredicto": "Leuna se aprueba. Aplica bien la galería cinética: vitrina negra y piezas tratadas como obras. La guía de porcelana se abre en abanico, gira como un dial hasta dejar la A2 vertical y da paso a las carillas sobre negro. Le siguen una galería horizontal fijada con barra de progreso y unas tarjetas apiladas. Las tres técnicas funcionan en la grabación (escritorio, 30 fps), con movimiento lento y sin temblores. Gloock y Public Sans tienen nivel editorial. El diferencial (laboratorio una planta más arriba) se entiende desde el titular. Las tres decisiones que corrigen errores del sector (precio a la vista, barra de Llamar y Pedir cita, cita con hueco real) se ven y se pueden grabar. Los puntos débiles son dos. Las fotos de stock de la clínica (sillón y gabinete claros, fríos y genéricos) rompen la estética de vitrina. Y en móvil el hero pierde gran parte del efecto. El detector no da errores: el análisis del HTML estático no devolvió hallazgos. No hay marcas, personas reales ni textos de relleno. La paleta oscura con acento rojizo recuerda un poco a Clarea (grafito, papel y bermellón), pero la tipografía, el hero y la estructura la diferencian lo suficiente.",
+  "cambios": [
+    "Imágenes: sustituir o tratar las fotos de sillón y gabinete (pixabay-2530983, pixabay-2584260, pixabay-2589771) para que encajen en la vitrina negra. Deben quedar en grado oscuro y cálido, con fondo bajado a #0F0F0E o recortadas como pieza. Ninguna tarjeta de #tratamientos ni de la galería debe tener un fondo más claro que #ECE6DA al 70 %.",
+    "Móvil: comprobar con una grabación a 390×844 que el abanico se abre y la A2 se convierte en las carillas igual que en escritorio. Si se simplifica, el hero debe mantener al menos el giro del dial y la transición a las carillas, sin un tramo negro vacío de más de una pantalla.",
+    "Tarjetas apiladas (#tratamientos): que el contenido no dependa solo de la animación para verse. Sin JS o en una captura estática, las cuatro tarjetas deben aparecer visibles (opacidad 1). En la captura movil-seccion-04 salen en negro.",
+    "Contraste: en el apilado, los títulos y textos de las tarjetas que quedan detrás (p. ej. «Coronas e incrustaciones» atenuado) deben bajar a opacidad ≤ 0,15 o taparse del todo, para que no se lean a medias. Los textos de pie de foto de la galería deben tener ≥ 4,5:1 sobre el negro.",
+    "Tarifa (#precios): subir los nombres de tratamiento y los importes a ≥ 16 px en escritorio y alinear los importes en cifras tabulares (font-variant-numeric: tabular-nums), para que la tabla se lea a la primera en el vídeo.",
+    "Diferenciar la paleta de Clarea: llevar el acento #E0563A hacia el rojo del papel de articular (más carmín, p. ej. #D8344A) o reforzar el tono porcelana como color protagonista, para que no se confunda con el grafito y bermellón del concepto anterior."
+  ]
+}

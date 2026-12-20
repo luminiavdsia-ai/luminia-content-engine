@@ -1,0 +1,193 @@
+{
+ "dia": "2026-12-20",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-20T09:30:04.943Z",
+   "dato": {
+    "dia": "2026-12-20",
+    "web": {
+     "id": "2026-12-20-a",
+     "carpeta": "sites/2026-12-20-a",
+     "sector": "Clínica dental",
+     "sector_id": "clinica-dental",
+     "grupo": "salud",
+     "ciudad": "Vitoria",
+     "estilo": "Galería cinética"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-20-A",
+      "formato": "sector",
+      "gancho_tipo": "cuenta-atras",
+      "gancho_intensidad": "media",
+      "intensidad": "media",
+      "tema": "oscuro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-dub-techno-groove-133",
+      "precio_en_voz": true
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-20-B",
+      "formato": "errores",
+      "gancho_tipo": "reto",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-be-happy-942",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-20T09:30:07.667Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-dub-techno-groove-133.mp3",
+     "desde": 2.04,
+     "bpm": 123,
+     "mixkit": "mixkit-dub-techno-groove-133"
+    },
+    "B": {
+     "archivo": "music/mixkit-be-happy-942.mp3",
+     "desde": 2,
+     "bpm": 120,
+     "mixkit": "mixkit-be-happy-942"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-20T09:46:36.140Z",
+   "dato": {
+    "carpeta": "sites/2026-12-20-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-20T09:50:21.209Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8.1
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-20T09:52:05.959Z",
+   "dato": {
+    "ids": [
+     "2026-12-20-A",
+     "2026-12-20-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-20T09:53:10.667Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-20T09:46:35.105Z",
+   "turnos": 58,
+   "coste_usd": 3.0303848,
+   "entrada": 112,
+   "salida": 60178,
+   "cache": 3814964
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-20T09:50:20.168Z",
+   "turnos": 18,
+   "coste_usd": 0.32770520000000003,
+   "entrada": 30,
+   "salida": 5226,
+   "cache": 172886
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-20T09:52:04.780Z",
+   "turnos": 13,
+   "coste_usd": 0.309335,
+   "entrada": 18,
+   "salida": 11484,
+   "cache": 189230
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-20T09:53:09.643Z",
+   "turnos": 17,
+   "coste_usd": 0.24252250000000003,
+   "entrada": 12,
+   "salida": 11345,
+   "cache": 86645
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-20T10:26:01.716Z",
+   "turnos": 16,
+   "coste_usd": 0.0937433,
+   "entrada": 8,
+   "salida": 2376,
+   "cache": 28393
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-20T10:26:20.908Z",
+   "turnos": 10,
+   "coste_usd": 0.07601440000000001,
+   "entrada": 14,
+   "salida": 2045,
+   "cache": 87124
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-20T10:47:34.150Z",
+   "turnos": 16,
+   "coste_usd": 0.08795569999999998,
+   "entrada": 8,
+   "salida": 2661,
+   "cache": 30857
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-20T11:21:07.379Z",
+   "turnos": 16,
+   "coste_usd": 0.08553820000000001,
+   "entrada": 8,
+   "salida": 2468,
+   "cache": 30822
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-20T11:21:36.212Z",
+   "turnos": 12,
+   "coste_usd": 0.09482269999999998,
+   "entrada": 18,
+   "salida": 3125,
+   "cache": 121927
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-20T11:46:32.619Z",
+   "turnos": 16,
+   "coste_usd": 0.1128149,
+   "entrada": 8,
+   "salida": 4443,
+   "cache": 30769
+  }
+ ]
+}

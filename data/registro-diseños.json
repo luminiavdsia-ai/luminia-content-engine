@@ -188,5 +188,32 @@
     "movimiento": "alta",
     "efecto": "termografia",
     "registrada": "2026-12-19T10:04:38.040Z"
+  },
+  {
+    "id": "2026-12-20-a",
+    "nombre": "Leuna",
+    "sector": "clinica-dental",
+    "ciudad": "Vitoria",
+    "funcion": "pedir una primera visita y probar la carilla o corona hecha en el laboratorio de la propia clínica, con el color tomado por el ceramista junto a la ventana",
+    "estructura": "tarjetas",
+    "paleta": {
+      "familia": "porcelana-carbon-papel-articular",
+      "modo": "oscuro",
+      "colores": [
+        "#0F0F0E",
+        "#1A1A18",
+        "#ECE6DA",
+        "#E0563A"
+      ]
+    },
+    "tipografias": {
+      "titulos": "Gloock",
+      "texto": "Public Sans"
+    },
+    "imagen": "foto",
+    "hero": "guía de colores de porcelana que se abre en abanico al hacer scroll; la muestra A2 avanza y se convierte en las carillas a pantalla completa",
+    "movimiento": "alta",
+    "efecto": "abanico-3d",
+    "registrada": "2026-12-20T09:45:44.892Z"
   }
 ]

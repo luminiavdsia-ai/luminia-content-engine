@@ -1,0 +1,12 @@
+{
+  "fuente": "Pixabay (node scripts/stock.mjs)",
+  "busquedas": [
+    {"busqueda": "dental ceramic crown", "usadas": ["pixabay-2036941.jpg", "pixabay-3532981.jpg", "pixabay-759929.jpg"], "uso": "hero (carillas a pantalla completa), tarjetas y galería"},
+    {"busqueda": "dental laboratory", "usadas": ["pixabay-10510072.jpg", "pixabay-10510114.jpg"], "uso": "galería horizontal del laboratorio"},
+    {"busqueda": "dental technician tools", "usadas": ["pixabay-10510104.jpg", "pixabay-3826791.jpg"], "uso": "galería horizontal"},
+    {"busqueda": "dental clinic interior", "usadas": ["pixabay-2530983.jpg", "pixabay-2584260.jpg"], "uso": "galería y tarjeta de implantes"},
+    {"busqueda": "dental chair", "usadas": ["pixabay-2589771.jpg"], "uso": "tarjeta de revisión e higiene"},
+    {"busqueda": "vitoria gasteiz", "usadas": ["pixabay-3441335.jpg"], "uso": "ficha de dirección (Casco Viejo)"}
+  ],
+  "descartadas": "Fotos con pacientes o dentistas reconocibles (p. ej. 10184708, 428645, 428646, 682373, 7660684), la lámpara con marca visible (428650) y los modelos con manos (3532980). Se revisaron también 'dentist office empty', 'teeth model', 'porcelain texture white' y 'milling machine dental' sin usar ninguna."
+}

@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-20",
+ "web": {
+  "id": "2026-12-20-a",
+  "carpeta": "sites/2026-12-20-a",
+  "sector": "Clínica dental",
+  "sector_id": "clinica-dental",
+  "grupo": "salud",
+  "ciudad": "Vitoria",
+  "estilo": "Galería cinética"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-20-A",
+   "formato": "sector",
+   "gancho_tipo": "cuenta-atras",
+   "gancho_intensidad": "media",
+   "intensidad": "media",
+   "tema": "oscuro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-dub-techno-groove-133",
+   "precio_en_voz": true
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-20-B",
+   "formato": "errores",
+   "gancho_tipo": "reto",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-be-happy-942",
+   "precio_en_voz": false
+  }
+ ]
+}

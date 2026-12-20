@@ -1,0 +1,13 @@
+{
+  "imagenes": "Ver img/licencias.json (Pixabay Content License, una entrada por archivo). Todas revisadas: sin personas reconocibles, marcas ni logotipos.",
+  "tipografias": [
+    {"familia": "Gloock", "licencia": "SIL Open Font License 1.1", "fuente": "Google Fonts"},
+    {"familia": "Public Sans", "licencia": "SIL Open Font License 1.1", "fuente": "Google Fonts"}
+  ],
+  "iconos": [{"set": "Lucide (arrow-right, phone, check, calendar)", "licencia": "ISC", "fuente": "lucide.dev, SVG en línea"}],
+  "librerias": [
+    {"nombre": "GSAP + ScrollTrigger", "licencia": "GSAP Standard License (gratuita)"},
+    {"nombre": "Lenis", "licencia": "MIT"}
+  ],
+  "guia_de_colores": "Muestras dibujadas en CSS con códigos A1–D4 genéricos; sin marca de fabricante."
+}

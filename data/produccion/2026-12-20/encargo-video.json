@@ -1,0 +1,48 @@
+[
+ {
+  "franja": "A",
+  "id": "2026-12-20-A",
+  "formato": "sector",
+  "gancho_tipo": "cuenta-atras",
+  "gancho_intensidad": "media",
+  "intensidad": "media",
+  "tema": "oscuro",
+  "voz": {
+   "id": "7ilYbYb99yBZGMUUKSaf",
+   "nombre": "Álex"
+  },
+  "mixkit": "mixkit-dub-techno-groove-133",
+  "precio_en_voz": true,
+  "plan": "anuncio/planes/2026-12-20-A.json",
+  "musica": {
+   "archivo": "music/mixkit-dub-techno-groove-133.mp3",
+   "desde": 2.04,
+   "bpm": 123,
+   "mixkit": "mixkit-dub-techno-groove-133"
+  },
+  "negocio_web": "sites/2026-12-20-a"
+ },
+ {
+  "franja": "B",
+  "id": "2026-12-20-B",
+  "formato": "errores",
+  "gancho_tipo": "reto",
+  "gancho_intensidad": "intensa",
+  "intensidad": "intensa",
+  "tema": "claro",
+  "voz": {
+   "id": "Nh2zY9kknu6z4pZy6FhD",
+   "nombre": "David Martín"
+  },
+  "mixkit": "mixkit-be-happy-942",
+  "precio_en_voz": false,
+  "plan": "anuncio/planes/2026-12-20-B.json",
+  "musica": {
+   "archivo": "music/mixkit-be-happy-942.mp3",
+   "desde": 2,
+   "bpm": 120,
+   "mixkit": "mixkit-be-happy-942"
+  },
+  "negocio_web": "sites/2026-12-20-a"
+ }
+]
