@@ -175,6 +175,46 @@
    "duracion": null,
    "precio_en_voz": false,
    "web_estilo": "Editorial cinético"
+  },
+  {
+   "id": "2026-12-21-A",
+   "estado": "publicado",
+   "publicado": "2026-12-21",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Garita",
+   "gancho_tipo": "interrupcion",
+   "gancho": "Espera. Tu web no puede ser un cartel.",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": "Álex",
+   "musica": "mixkit-before-the-dawn-619",
+   "mixkit": "mixkit-before-the-dawn-619",
+   "bpm": 115,
+   "duracion": null,
+   "precio_en_voz": true,
+   "web_estilo": "Brutalismo pulido"
+  },
+  {
+   "id": "2026-12-21-B",
+   "estado": "publicado",
+   "publicado": "2026-12-21",
+   "franja": "B",
+   "metricas": null,
+   "formato": "errores",
+   "negocio": "Garita",
+   "gancho_tipo": "reto",
+   "gancho": "Tu web comete estos tres fallos. Niégalo.",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": "David Martín",
+   "musica": "mixkit-dub-techno-groove-133",
+   "mixkit": "mixkit-dub-techno-groove-133",
+   "bpm": 123,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Brutalismo pulido"
   }
  ]
 }

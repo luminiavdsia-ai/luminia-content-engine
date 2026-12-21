@@ -1,0 +1,24 @@
+{
+  "aprobada": true,
+  "media": 8.0,
+  "puntuaciones": {
+    "jerarquia": 8,
+    "tipografia": 8.5,
+    "color_y_contraste": 8.5,
+    "espaciado": 7.5,
+    "coherencia_imagenes": 7,
+    "version_movil": 8,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 8.5
+  },
+  "errores_detector": [],
+  "veredicto": "Aprobada en ronda 1. Garita aplica bien el brutalismo pulido: rejilla de 1 px a la vista, Archivo ancho, DM Mono solo en las medidas y un único acento verde persiana. El porteo de maletas se entiende sin leer y el formulario de reserva (ático, noches −/+, porteo y total al instante) es lo que un dueño querría para su negocio. En la grabación de escritorio (30 fps, scroll completo) funcionan tres técnicas del catálogo: la persiana de lamas que se abre con scrub sobre las azoteas y la cúpula (el momento «guau»), la escena fija de la escalera con el contador de 0 a 72 y la galería horizontal fijada de los cuatro áticos. La marquesina es lenta y no tiembla. No se parece a Brasa, Olea, Vértice, Marea ni Alba, ni a las huellas recientes. No hay texto de relleno, testimonios ni marcas reales, y los datos ficticios están señalados. Los puntos flojos son las fotos de interior genéricas y algunos cortes en las transiciones.",
+  "cambios": [
+    "Coherencia de las imágenes: los interiores de las fichas (sobre todo la mesa con tulipanes de Botica y el sofá de Vea Murguía) parecen pisos genéricos y no áticos con azotea gaditanos. Sustituye al menos dos por fotos de Pixabay de azoteas, terrazas encaladas o ventanas con persiana verde (sin personas ni marcas) y pon como primera imagen de cada ficha una de azotea o terraza, para que «cuatro azoteas» se vea y no solo se lea.",
+    "Galería horizontal: durante el desplazamiento, el título de la ficha siguiente queda cortado por la foto de la anterior (se leen «Rosario ıto» y «Botrio»). Pon el título dentro de la celda de datos con overflow: hidden, o añade al menos 32 px de separación entre fichas, para que no se vea nunca un nombre partido.",
+    "Sección #claro: la foto .claro-foto (catedral desde el mar) lleva loading=\"lazy\" y una revelación con clip, así que en la captura estática y al principio de la toma sale como una franja azul de 40 px arriba a la derecha. Quita loading=\"lazy\" o haz que la revelación termine antes de que la sección entre entera, para que nunca se vea la franja sola.",
+    "Portada: el titular «Cádiz se mira desde la azotea» solo se ve en el primer segundo y el texto de apoyo con el botón «Ver fechas libres» se queda a unos 13 px abajo a la izquierda, perdido sobre las lamas. Sube ese bloque a 17–18 px, dale un fondo de cal o tinta con el borde de 1 px de la rejilla y mantén el titular visible hasta que se hayan abierto al menos un tercio de las lamas.",
+    "Espaciado: entre el final de la galería fijada y «Lo que otras webs…», y entre la escalera y «Cuatro áticos», queda casi una pantalla de hormigón vacío antes de que entre el contenido. Recorta el end de los ScrollTrigger (o el alto del espaciador) para que no haya más de unos 120 px de hueco sin contenido al soltar cada escena fija.",
+    "Móvil: comprueba con una grabación a 390 px que la persiana de 16 lamas se abre igual de suave con el scrub y que la barra fija de reserva («384 €, 3 noches en Sacramento · Reservar») no tapa el botón «Bloquear fechas 24 h» cuando llegas al formulario. Ocúltala cuando #reserva entre en pantalla."
+  ]
+}

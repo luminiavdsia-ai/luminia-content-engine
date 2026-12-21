@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-21",
+ "web": {
+  "id": "2026-12-21-a",
+  "carpeta": "sites/2026-12-21-a",
+  "sector": "Apartamentos turísticos",
+  "sector_id": "alquiler-vacacional",
+  "grupo": "inmobiliario",
+  "ciudad": "Cádiz",
+  "estilo": "Brutalismo pulido"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-21-A",
+   "formato": "sector",
+   "gancho_tipo": "interrupcion",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-before-the-dawn-619",
+   "precio_en_voz": true
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-21-B",
+   "formato": "errores",
+   "gancho_tipo": "reto",
+   "gancho_intensidad": "intensa",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-dub-techno-groove-133",
+   "precio_en_voz": false
+  }
+ ]
+}

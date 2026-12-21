@@ -1,0 +1,41 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs)",
+  "busquedas": [
+    {
+      "busqueda": "cadiz cathedral sea",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-5246023.jpg"
+      ]
+    },
+    {
+      "busqueda": "cadiz rooftop",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-269449.jpg"
+      ]
+    },
+    {
+      "busqueda": "white bedroom window sea",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-10509804.jpg",
+        "pixabay-1505455.jpg"
+      ]
+    },
+    {
+      "busqueda": "apartment interior white bright",
+      "orientacion": "horizontal",
+      "usadas": [
+        "pixabay-1872196.jpg",
+        "pixabay-2094699.jpg"
+      ]
+    },
+    {
+      "busqueda": "cadiz street",
+      "orientacion": "horizontal",
+      "usadas": []
+    }
+  ],
+  "criterio": "Sin personas reconocibles ni marcas. La portada usa las azoteas reales de Cádiz porque el concepto es lo que se ve al abrir la persiana del ático; los interiores son genéricos y se presentan como ambiente del concepto."
+}

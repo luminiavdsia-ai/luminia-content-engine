@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-21-a",
+  "nombre": "Garita",
+  "sector": "alquiler-vacacional",
+  "ciudad": "Cádiz",
+  "funcion": "reservar uno de los cuatro áticos con azotea del casco antiguo con el precio total a la vista y pedir el porteo de maletas desde la estación hasta la puerta",
+  "estructura": "editorial",
+  "paleta": { "familia": "hormigon-tinta-verde-persiana", "modo": "claro", "colores": ["#DEDFDB", "#0E0E0C", "#0B5D41", "#F3F4F1"] },
+  "tipografias": { "titulos": "Archivo", "texto": "DM Mono" },
+  "imagen": "foto",
+  "hero": "persiana gaditana verde de lamas en 3d que se abre lama a lama al hacer scroll y deja ver las azoteas y la cúpula de la catedral",
+  "movimiento": "alta",
+  "efecto": "persianas"
+}

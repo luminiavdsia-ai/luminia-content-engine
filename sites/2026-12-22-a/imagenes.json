@@ -1,0 +1,46 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs)",
+  "busquedas": [
+    {
+      "q": "barcelona gothic quarter street",
+      "uso": "túnel del hero"
+    },
+    {
+      "q": "barcelona empty street",
+      "uso": "túnel y tarjeta 07:45"
+    },
+    {
+      "q": "barcelona alley",
+      "uso": "túnel, rutas"
+    },
+    {
+      "q": "barcelona sunrise",
+      "uso": "tarjeta 08:30"
+    },
+    {
+      "q": "barcelona architecture night",
+      "uso": "túnel, ruta del Eixample, bento"
+    },
+    {
+      "q": "barcelona cathedral gothic",
+      "uso": "túnel"
+    },
+    {
+      "q": "barcelona rooftop terrace",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "croissant bakery breakfast",
+      "uso": "final del túnel y tarjeta 09:00"
+    },
+    {
+      "q": "barceloneta beach sunrise",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "barcelona el born church",
+      "uso": "sin uso nuevo"
+    }
+  ],
+  "procesado": "Versiones de 1800 px (img/web/) y texturas de 1024 px (img/web/t-*) con sharp"
+}

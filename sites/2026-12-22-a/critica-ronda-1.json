@@ -1,0 +1,25 @@
+{
+  "aprobada": false,
+  "ronda": 1,
+  "media": 7.4,
+  "puntuaciones": {
+    "jerarquia": 6,
+    "tipografia": 8,
+    "color_y_contraste": 8,
+    "espaciado": 7,
+    "coherencia_imagenes": 7,
+    "version_movil": 7,
+    "factor_quiero_esto": 7,
+    "nivel_premium_en_movimiento": 8
+  },
+  "errores_detector": [],
+  "veredicto": "Hay una buena base. La propuesta (visitas de 7:15 a 9:00 para seis personas con desayuno) se entiende, el texto es concreto y no tiene relleno, la reserva muestra el total, las plazas libres y el punto de encuentro, y las tres técnicas de scroll (túnel 3D con reloj, rutas en horizontal con parallax y tarjetas apiladas) funcionan en la grabación sin temblores. Pero el momento «guau» falla al arrancar: en la grabación con scroll 0 no aparece el titular del h1 y el hero son dos cuadros pequeños flotando en un vacío azul marino, con una cartela gris translúcida que parece sin terminar. Además, la captura estática del túnel es una franja enorme de papel vacío. No se parece a los conceptos recientes de Luminia y no hay marcas ni personas reales. El detector no devuelve errores (npx impeccable detect index.html sin hallazgos).",
+  "cambios": [
+    "Hero: con scroll 0, y también con navigator.webdriver, el h1 «Barcelona, antes de que se despierte.» debe verse entero en el primer fotograma. Revisa que gsap.set(intro, {autoAlpha: 1 - fuera}) en app.js:153 y la animación SplitText de app.js:178 no lo dejen a opacidad 0 al iniciar. Comprobación: el fotograma de t=0,5 s de grabar-web.mjs muestra el titular.",
+    "Túnel en el primer encuadre: acerca la cámara o agranda las cartelas para que la primera foto ocupe al menos un 45 % del ancho de la ventana y haya 3 o 4 cuadros visibles en perspectiva a ambos lados (ahora hay 2 cuadros de unos 230 px en un vacío de 1440 px). Añade una luz o un suelo que dé profundidad de callejón, para que el fotograma inicial ya sea el «guau».",
+    "Cartela del túnel: cambia la caja gris translúcida («Pla de la Seu. La fachada…») por una ficha de papel arenisca (#DCD6C8) opaca con texto tinta, a 16 px como mínimo y con el mismo alto y el mismo radio que la caja del reloj. Quita la transparencia de la caja naranja del reloj en 07:15 para que no se vea apagada.",
+    "Reserva en escritorio: la columna izquierda queda vacía por debajo del titular mientras el formulario ocupa unos 1100 px. Haz sticky el bloque «Reserva tu plaza…», con el teléfono y el horario (position: sticky; top: 15vh), o rellena el hueco con la ficha de la ruta elegida (foto, punto de encuentro y hora). Comprobación: en escritorio-seccion-06 no queda ningún bloque vacío de más de 400 px.",
+    "Rutas en móvil: en movil-seccion-04 la primera ruta aparece cortada en el borde derecho con «El C…» y «Re…». Al entrar en la sección, muestra la tarjeta entera con el texto introductorio encima, o reduce la intro a 1 pantalla para que la tarjeta 1 entre completa a 390 px sin que se corten palabras.",
+    "Coherencia de las fotos: aplica a todas las fotos del túnel, las rutas y las tarjetas la misma gradación (sombras cálidas, saturación baja y ligero grano). La skyline con la Sagrada Família (08:30) y la del Eixample nocturno están mucho más saturadas que el resto. Comprobación: en la hoja de fotogramas no destaca ninguna foto por su color."
+  ]
+}

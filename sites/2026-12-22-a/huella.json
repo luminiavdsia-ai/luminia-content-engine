@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22-a",
+  "nombre": "Volta",
+  "sector": "guia-turistico",
+  "ciudad": "Barcelona",
+  "funcion": "reservar plaza en una visita al alba por Ciutat Vella (de 7:15 a 9:00, seis personas como máximo) que acaba con desayuno en un forn de barrio",
+  "estructura": "bento",
+  "paleta": {
+    "familia": "arenisca-montjuic-tinta-farola",
+    "modo": "claro",
+    "colores": [
+      "#DCD6C8",
+      "#16130E",
+      "#1D2836",
+      "#D27A22"
+    ]
+  },
+  "tipografias": {
+    "titulos": "Schibsted Grotesk",
+    "texto": "Literata"
+  },
+  "imagen": "foto",
+  "hero": "paseo en primera persona por un callejón del Gòtic: escenas colgadas como en una sala de exposición a ambos lados del pasillo; la cámara avanza con el scroll mientras un reloj pasa de 7:15 a 9:00 y la luz va de hora azul a mañana",
+  "movimiento": "alta",
+  "efecto": "tunel-galeria-3d"
+}

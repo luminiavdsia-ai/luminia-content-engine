@@ -1,0 +1,341 @@
+{
+  "imagenes": [
+    {
+      "archivo": "pixabay-5301517.jpg",
+      "fuente": "Pixabay",
+      "id": 5301517,
+      "autor": "Antonio_Cansino",
+      "pagina": "https://pixabay.com/photos/el-born-alley-village-old-town-5301517/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona gothic quarter street",
+      "ancho": 5304,
+      "alto": 7952,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/5301517.jpg"
+    },
+    {
+      "archivo": "pixabay-2148790.jpg",
+      "fuente": "Pixabay",
+      "id": 2148790,
+      "autor": "TonyPrats",
+      "pagina": "https://pixabay.com/photos/barcelona-city-urban-facade-2148790/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona gothic quarter street",
+      "ancho": 3024,
+      "alto": 4032,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/2148790.jpg"
+    },
+    {
+      "archivo": "pixabay-964546.jpg",
+      "fuente": "Pixabay",
+      "id": 964546,
+      "autor": "495756",
+      "pagina": "https://pixabay.com/photos/narrow-street-architecture-barcelona-964546/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona gothic quarter street",
+      "ancho": 3072,
+      "alto": 4608,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/964546.jpg",
+      "nota": "Recortado el 20 % inferior para quitar a los transeúntes del fondo"
+    },
+    {
+      "archivo": "pixabay-4939997.jpg",
+      "fuente": "Pixabay",
+      "id": 4939997,
+      "autor": "Jonny_Joka",
+      "pagina": "https://pixabay.com/photos/barcelona-alley-architecture-spain-4939997/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona empty street",
+      "ancho": 2666,
+      "alto": 4000,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/4939997.jpg"
+    },
+    {
+      "archivo": "pixabay-6997864.jpg",
+      "fuente": "Pixabay",
+      "id": 6997864,
+      "autor": "Laura_O",
+      "pagina": "https://pixabay.com/photos/lamp-bricks-windows-street-city-6997864/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona alley",
+      "ancho": 4898,
+      "alto": 3265,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/6997864.jpg"
+    },
+    {
+      "archivo": "pixabay-1898093.jpg",
+      "fuente": "Pixabay",
+      "id": 1898093,
+      "autor": "Anemone123",
+      "pagina": "https://pixabay.com/photos/gate-alley-passage-wet-atmospheric-1898093/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona alley",
+      "ancho": 3913,
+      "alto": 5025,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/1898093.jpg"
+    },
+    {
+      "archivo": "pixabay-427997.jpg",
+      "fuente": "Pixabay",
+      "id": 427997,
+      "autor": "jarmoluk",
+      "pagina": "https://pixabay.com/photos/cathedral-sagrada-familia-barcelona-427997/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona sunrise",
+      "ancho": 4719,
+      "alto": 3146,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/427997.jpg"
+    },
+    {
+      "archivo": "pixabay-3226639.jpg",
+      "fuente": "Pixabay",
+      "id": 3226639,
+      "autor": "Walkerssk",
+      "pagina": "https://pixabay.com/photos/barcelona-the-city-spain-3226639/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona sunrise",
+      "ancho": 2050,
+      "alto": 1040,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/3226639.jpg"
+    },
+    {
+      "archivo": "pixabay-811126.jpg",
+      "fuente": "Pixabay",
+      "id": 811126,
+      "autor": "EdSS",
+      "pagina": "https://pixabay.com/photos/barcelona-sunrise-horizon-darling-811126/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona sunrise",
+      "ancho": 3872,
+      "alto": 2592,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/811126.jpg"
+    },
+    {
+      "archivo": "pixabay-7214160.jpg",
+      "fuente": "Pixabay",
+      "id": 7214160,
+      "autor": "smartschwarz",
+      "pagina": "https://pixabay.com/photos/cathedral-of-barcelona-church-7214160/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona architecture night",
+      "ancho": 5904,
+      "alto": 3947,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/7214160.jpg"
+    },
+    {
+      "archivo": "pixabay-2757026.jpg",
+      "fuente": "Pixabay",
+      "id": 2757026,
+      "autor": "RAQUELINA",
+      "pagina": "https://pixabay.com/photos/gargoyle-gothic-quarter-barcelona-2757026/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona architecture night",
+      "ancho": 4000,
+      "alto": 3000,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/2757026.jpg"
+    },
+    {
+      "archivo": "pixabay-1130953.jpg",
+      "fuente": "Pixabay",
+      "id": 1130953,
+      "autor": "dimitrisvetsikas1969",
+      "pagina": "https://pixabay.com/photos/casa-battlo-barcelona-spain-1130953/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "barcelona architecture night",
+      "ancho": 3864,
+      "alto": 5152,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/1130953.jpg"
+    },
+    {
+      "archivo": "pixabay-1284438.jpg",
+      "fuente": "Pixabay",
+      "id": 1284438,
+      "autor": "Pexels",
+      "pagina": "https://pixabay.com/photos/bread-croissant-morning-puff-paste-1284438/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "croissant bakery breakfast",
+      "ancho": 5472,
+      "alto": 3072,
+      "fecha": "2026-12-21",
+      "version_web": "img/web/1284438.jpg"
+    }
+  ],
+  "imagenes_descartadas": [
+    {
+      "fuente": "Pixabay",
+      "id": 6129239,
+      "usada": false,
+      "nota": "Descartada: manifestación con personas reconocibles"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 838742,
+      "usada": false,
+      "nota": "Descartada: personas en primer plano"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 4734660,
+      "usada": false,
+      "nota": "Descartada: personas fotografiando"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 218581,
+      "usada": false,
+      "nota": "Descartada: grupo de personas en la calle"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 242040,
+      "usada": false,
+      "nota": "Descartada: cara de una persona reconocible"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 5290589,
+      "usada": false,
+      "nota": "Descartada: rótulos de comercios con marca"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 3171796,
+      "usada": false,
+      "nota": "Descartada: persona caminando de espaldas en primer plano"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 4904951,
+      "usada": false,
+      "nota": "Descartada: interior de Montserrat con público; no es Barcelona"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 2507709,
+      "usada": false,
+      "nota": "Descartada: turistas delante de la catedral"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 6562091,
+      "usada": false,
+      "nota": "Descartada: desayuno con envases de marca"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 18987,
+      "usada": false,
+      "nota": "Descartada: periódico con texto legible"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 1852945,
+      "usada": false,
+      "nota": "Descartada: playa genérica, no es Barcelona"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 1799006,
+      "usada": false,
+      "nota": "Descartada: no es Barcelona"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 591576,
+      "usada": false,
+      "nota": "Descartada: persona en silueta, no es Barcelona"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 8223303,
+      "usada": false,
+      "nota": "Descartada: Patagonia, no es Barcelona"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 332390,
+      "usada": false,
+      "nota": "Descartada: Park Güell con gente"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 106467,
+      "usada": false,
+      "nota": "Descartada: azotea con visitantes"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 1285294,
+      "usada": false,
+      "nota": "Descartada: azotea con visitantes"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 552084,
+      "usada": false,
+      "nota": "Descartada: Sagrada Família de día, sin relación con la ruta"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 3264602,
+      "usada": false,
+      "nota": "Descartada: autopista"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 3960566,
+      "usada": false,
+      "nota": "Descartada: noria del Tibidabo, sin relación"
+    },
+    {
+      "fuente": "Pixabay",
+      "id": 536859,
+      "usada": false,
+      "nota": "Descartada: no aporta"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Schibsted Grotesk",
+      "fuente": "Google Fonts",
+      "licencia": "SIL Open Font License 1.1"
+    },
+    {
+      "nombre": "Literata",
+      "fuente": "Google Fonts",
+      "licencia": "SIL Open Font License 1.1"
+    }
+  ],
+  "iconos": [
+    {
+      "nombre": "Lucide (phone, map-pin, minus, plus)",
+      "licencia": "ISC",
+      "uso": "SVG en línea"
+    }
+  ],
+  "librerias": [
+    {
+      "nombre": "GSAP 3 con ScrollTrigger y SplitText",
+      "licencia": "GSAP Standard License (gratuita)"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    },
+    {
+      "nombre": "three.js",
+      "licencia": "MIT"
+    }
+  ]
+}

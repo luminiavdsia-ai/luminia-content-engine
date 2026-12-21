@@ -1,0 +1,116 @@
+{
+ "dia": "2026-12-22",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:54:27.846Z",
+   "dato": {
+    "dia": "2026-12-22",
+    "web": {
+     "id": "2026-12-22-a",
+     "carpeta": "sites/2026-12-22-a",
+     "sector": "Visitas guiadas",
+     "sector_id": "guia-turistico",
+     "grupo": "turismo",
+     "ciudad": "Barcelona",
+     "estilo": "Galería cinética"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-22-A",
+      "formato": "sector",
+      "gancho_tipo": "curiosidad",
+      "gancho_intensidad": "media",
+      "intensidad": "suave",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-pop-track-03-729",
+      "precio_en_voz": false
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-22-B",
+      "formato": "errores",
+      "gancho_tipo": "provocacion",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-better-times-are-coming-173",
+      "precio_en_voz": true
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:54:29.928Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-pop-track-03-729.mp3",
+     "desde": 6.66,
+     "bpm": 109,
+     "mixkit": "mixkit-pop-track-03-729"
+    },
+    "B": {
+     "archivo": "music/mixkit-better-times-are-coming-173.mp3",
+     "desde": 2.13,
+     "bpm": 120,
+     "mixkit": "mixkit-better-times-are-coming-173"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-21T14:10:33.497Z",
+   "dato": {
+    "carpeta": "sites/2026-12-22-a"
+   }
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-21T14:10:32.151Z",
+   "turnos": 78,
+   "coste_usd": 3.6495672000000003,
+   "entrada": 150,
+   "salida": 64587,
+   "cache": 5897376
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-21T14:15:32.412Z",
+   "turnos": 36,
+   "coste_usd": 0.6107247999999998,
+   "entrada": 46,
+   "salida": 6484,
+   "cache": 508904
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-21T14:21:35.714Z",
+   "turnos": 40,
+   "coste_usd": 1.3211956000000002,
+   "entrada": 50,
+   "salida": 22570,
+   "cache": 1260818
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-21T14:27:25.569Z",
+   "turnos": 20,
+   "coste_usd": 0.37261099999999997,
+   "entrada": 30,
+   "salida": 5931,
+   "cache": 245115
+  }
+ ]
+}

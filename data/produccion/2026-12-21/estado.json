@@ -1,0 +1,223 @@
+{
+ "dia": "2026-12-21",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-21T12:53:32.985Z",
+   "dato": {
+    "dia": "2026-12-21",
+    "web": {
+     "id": "2026-12-21-a",
+     "carpeta": "sites/2026-12-21-a",
+     "sector": "Apartamentos turísticos",
+     "sector_id": "alquiler-vacacional",
+     "grupo": "inmobiliario",
+     "ciudad": "Cádiz",
+     "estilo": "Brutalismo pulido"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-21-A",
+      "formato": "sector",
+      "gancho_tipo": "interrupcion",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "oscuro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-before-the-dawn-619",
+      "precio_en_voz": true
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-21-B",
+      "formato": "errores",
+      "gancho_tipo": "reto",
+      "gancho_intensidad": "intensa",
+      "intensidad": "media",
+      "tema": "claro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-dub-techno-groove-133",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-21T12:53:36.010Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-before-the-dawn-619.mp3",
+     "desde": 2.11,
+     "bpm": 115,
+     "mixkit": "mixkit-before-the-dawn-619"
+    },
+    "B": {
+     "archivo": "music/mixkit-dub-techno-groove-133.mp3",
+     "desde": 2.04,
+     "bpm": 123,
+     "mixkit": "mixkit-dub-techno-groove-133"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:06:25.814Z",
+   "dato": {
+    "carpeta": "sites/2026-12-21-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:10:05.823Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:11:27.595Z",
+   "dato": {
+    "ids": [
+     "2026-12-21-A",
+     "2026-12-21-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:12:51.152Z",
+   "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:54:04.121Z",
+   "dato": {
+    "2026-12-21-A": {
+     "publicar": false,
+     "motivos": [
+      "En el plano del móvil (fotograma 00834, ~12 s) la etiqueta «Concepto de diseño · Garita» se solapa con el importe total de la reserva y lo tapa. La voz dice «sabiendo el total al momento», así que el espectador no ve justo lo que se promete. Es texto solapado (bloqueante)."
+     ],
+     "arreglos": [
+      "En el plano móvil, subir o bajar la etiqueta «Concepto de diseño · Garita» para que no cubra el total. Por ejemplo, colocarla debajo del marco del móvil (~y 870-900 de 960) o encima, entre el titular y el móvil. Debe seguir dentro de las zonas seguras.",
+      "Volver a renderizar y comprobar que el total (precio en grande) se lee entero en el plano móvil. El resto del vídeo está bien y no hace falta tocarlo: cierre con URL escrita en el botón y «web» en voz, precio «desde 600 € + IVA», pies correctos y con la etiqueta de concepto ficticio. En los fotogramas no se ven temblores ni vibraciones."
+     ]
+    },
+    "2026-12-21-B": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico sin errores: 33,2 s, 1080x1920, sin negros ni congelados, -14,4 LUFS, voz completa igual al guion.",
+      "La web (Garita, ficticia) se ve grande y legible en los planos 1 a 4 (aprox. 76 % del tiempo) con la etiqueta «Concepto de diseño · Garita» en todos ellos.",
+      "Cierre correcto: pregunta, «Escríbenos «WEB»» en pantalla y dicho, URL luminiadesign.com en el botón, y las etiquetas «Desde 600 € + IVA» y «Primera llamada gratis». Sin precios ni cifras inventados.",
+      "Sin logos ni personas reales que respalden el negocio. Los pies llevan el aviso de concepto ficticio y no tienen faltas.",
+      "Los fotogramas del macro y de los demás planos no muestran temblores ni vibraciones. Los subtítulos resaltan la palabra activa y la paleta sale de la web."
+     ],
+     "arreglos": [
+      "Opcional, no veta: en el plano móvil (plano 3) la etiqueta «Concepto de diseño» tapa la etiqueta «Correo» del formulario, que queda como «Co». Se puede subir o bajar la etiqueta en ese plano en el próximo vídeo.",
+      "Opcional, no veta: en el macro de los 72 escalones el recorte de la web no llega al borde derecho ni al inferior. Se nota poco por el fondo claro."
+     ]
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:54:05.454Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:54:23.164Z",
+   "dato": {
+    "A": "vetado por el revisor",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2026-12-21T13:54:24.336Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-21T13:06:24.418Z",
+   "turnos": 53,
+   "coste_usd": 2.6259287999999987,
+   "entrada": 88,
+   "salida": 53287,
+   "cache": 2965384
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-21T13:10:04.497Z",
+   "turnos": 32,
+   "coste_usd": 0.5801779999999999,
+   "entrada": 44,
+   "salida": 7306,
+   "cache": 462610
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-21T13:11:26.331Z",
+   "turnos": 17,
+   "coste_usd": 0.26872589999999996,
+   "entrada": 16,
+   "salida": 9758,
+   "cache": 149419
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-21T13:12:49.969Z",
+   "turnos": 15,
+   "coste_usd": 0.2768467,
+   "entrada": 12,
+   "salida": 13497,
+   "cache": 86207
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-21T13:27:34.483Z",
+   "turnos": 18,
+   "coste_usd": 0.149658,
+   "entrada": 12,
+   "salida": 4370,
+   "cache": 68740
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-21T13:28:36.280Z",
+   "turnos": 14,
+   "coste_usd": 0.1620915,
+   "entrada": 18,
+   "salida": 6454,
+   "cache": 134675
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-21T13:36:41.834Z",
+   "turnos": 16,
+   "coste_usd": 0.0871651,
+   "entrada": 8,
+   "salida": 2522,
+   "cache": 31171
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-21T13:53:59.815Z",
+   "turnos": 16,
+   "coste_usd": 0.0935405,
+   "entrada": 8,
+   "salida": 2993,
+   "cache": 31225
+  }
+ ]
+}

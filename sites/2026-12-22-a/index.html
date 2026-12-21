@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volta · Visitas guiadas al alba por Barcelona</title>
+<meta name="description" content="Visitas a pie por Ciutat Vella de 7:15 a 9:00, antes de que abran las tiendas. Seis personas como máximo y desayuno en un forn de barrio incluido.">
+<meta name="theme-color" content="#121A26">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/node_modules/lenis/dist/lenis.css">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#reservar">Ir a la reserva</a>
+
+<header class="cabecera" id="cabecera">
+  <a class="logo" href="#" aria-label="Volta, inicio">
+    <svg class="logo-arco" viewBox="0 0 24 12" aria-hidden="true"><path d="M2 12 A10 10 0 0 1 22 12" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+    <span>volta</span>
+  </a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#rutas">Rutas</a>
+    <a href="#manana">La mañana</a>
+    <a href="#incluye">Qué incluye</a>
+  </nav>
+  <a class="boton boton-farola boton-cab" href="#reservar">Reservar plaza</a>
+</header>
+
+<main>
+  <!-- 1 · Túnel de cartelas -->
+  <section class="tunel" id="tunel" aria-label="Un paseo de 7:15 a 9:00 por Ciutat Vella">
+    <div class="tunel-fijo">
+      <canvas id="lienzo" aria-hidden="true"></canvas>
+      <div class="tunel-intro" id="intro">
+        <h1 class="titular" id="titular">Barcelona, antes de que se despierte.</h1>
+        <div class="intro-pie">
+          <p class="entrada">Visitas a pie por Ciutat Vella de 7:15 a 9:00. Seis personas como máximo, un guía historiador del arte y desayuno en un forn de barrio al terminar.</p>
+          <div class="acciones">
+            <a class="boton boton-farola magnetico" href="#reservar">Reservar plaza · 38 €</a>
+            <a class="enlace-claro" href="#rutas">Ver las cuatro rutas</a>
+          </div>
+        </div>
+      </div>
+      <div class="reloj" id="reloj" aria-hidden="true">
+        <span class="reloj-hora" id="hora"><i>0</i><i>7</i><i class="dp">:</i><i>1</i><i>5</i></span>
+        <span class="reloj-lugar" id="lugar"><span id="lugar-txt">Pla de la Seu. La fachada todavía con los focos.</span></span>
+      </div>
+      <ol class="tunel-estatico" aria-label="Paradas del paseo">
+        <li><img src="img/web/7214160.jpg" alt="Fachada de la catedral iluminada de noche, sin nadie en la plaza"><span><b>07:15</b> Pla de la Seu</span></li>
+        <li><img src="img/web/5301517.jpg" alt="Callejón estrecho del Call con una farola encendida"><span><b>07:24</b> El Call</span></li>
+        <li><img src="img/web/964546.jpg" alt="Puente gótico del Carrer del Bisbe"><span><b>07:41</b> Carrer del Bisbe</span></li>
+        <li><img src="img/web/1284438.jpg" alt="Cesta de cruasanes recién hechos"><span><b>09:00</b> Desayuno</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 2 · Qué incluye (bento) -->
+  <section class="incluye" id="incluye">
+    <div class="envoltura">
+      <h2 class="h2">A las siete y cuarto, la ciudad es otra. Por eso empezamos a esa hora.</h2>
+      <div class="bento">
+        <figure class="b-foto">
+          <img src="img/web/2757026.jpg" alt="Gárgola de piedra de la catedral asomando en la oscuridad" loading="lazy">
+          <figcaption>Las gárgolas de la Seu, con luz rasante y sin nadie delante.</figcaption>
+        </figure>
+        <div class="b-cifra">
+          <p class="cifra">6</p>
+          <p><strong>personas como máximo.</strong> Si sois seis, la visita es solo vuestra al mismo precio.</p>
+        </div>
+        <div class="b-texto b-auric">
+          <h3>Sin auriculares</h3>
+          <p>Con seis personas y la calle en silencio, el guía habla bajo y se le oye. Preguntas cuando quieras.</p>
+        </div>
+        <div class="b-texto b-precio">
+          <h3>38 € por persona, desayuno incluido</h3>
+          <p>Café con leche y cruasán o coca en el forn. Sin suplementos ni propina sugerida.</p>
+        </div>
+        <div class="b-texto b-lluvia">
+          <h3>Si llueve, cambias de día</h3>
+          <p>Te avisamos la víspera a las 20:00. Cambio o devolución completa, tú eliges.</p>
+        </div>
+        <div class="b-texto b-cancela">
+          <h3>Cancelas hasta las 20:00 del día antes</h3>
+          <p>Con un mensaje. Te devolvemos todo en el mismo día.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · Rutas (galería horizontal fijada) -->
+  <section class="rutas" id="rutas" aria-label="Rutas">
+    <div class="pista" id="pista">
+      <div class="rutas-intro">
+        <h2 class="h2">Cuatro rutas. Ninguna pasa dos veces por la misma calle.</h2>
+        <p>Todas empiezan con la ciudad apagada y acaban en la barra de un forn que abre a las siete. Elige por barrio, no por monumento.</p>
+      </div>
+      <article class="ruta">
+        <div class="ruta-foto"><img src="img/web/5301517.jpg" alt="Callejón del Call de noche, con una farola" loading="lazy"></div>
+        <div class="ruta-ficha">
+          <h3>El Call y la Seu</h3>
+          <p>La judería medieval, el claustro por fuera y el Carrer del Bisbe sin nadie bajo el puente.</p>
+          <dl><div><dt>Encuentro</dt><dd>Plaça de Sant Felip Neri, junto a la fuente</dd></div><div><dt>Recorrido</dt><dd>1 h 45 · 1,8 km</dd></div><div><dt>Precio</dt><dd>38 €</dd></div></dl>
+          <button class="boton boton-linea" type="button" data-ruta="call">Reservar esta ruta</button>
+        </div>
+      </article>
+      <article class="ruta">
+        <div class="ruta-foto"><img src="img/web/1898093.jpg" alt="Calle empedrada del Born mojada tras el riego, vista desde un arco" loading="lazy"></div>
+        <div class="ruta-ficha">
+          <h3>El Born de los gremios</h3>
+          <p>Calles con nombre de oficio, el suelo recién regado y Santa Maria del Mar antes de abrir.</p>
+          <dl><div><dt>Encuentro</dt><dd>Passeig del Born, delante del antiguo mercado</dd></div><div><dt>Recorrido</dt><dd>1 h 45 · 2,1 km</dd></div><div><dt>Precio</dt><dd>38 €</dd></div></dl>
+          <button class="boton boton-linea" type="button" data-ruta="born">Reservar esta ruta</button>
+        </div>
+      </article>
+      <article class="ruta">
+        <div class="ruta-foto"><img src="img/web/2148790.jpg" alt="Calle estrecha del Raval con ropa tendida y una farola" loading="lazy"></div>
+        <div class="ruta-ficha">
+          <h3>El Raval que se despierta</h3>
+          <p>Antiguos hospitales y conventos, persianas que suben y el mercado descargando cajas.</p>
+          <dl><div><dt>Encuentro</dt><dd>Jardins de Rubió i Lluch, en la puerta de la calle del Carme</dd></div><div><dt>Recorrido</dt><dd>1 h 30 · 1,6 km</dd></div><div><dt>Precio</dt><dd>36 €</dd></div></dl>
+          <button class="boton boton-linea" type="button" data-ruta="raval">Reservar esta ruta</button>
+        </div>
+      </article>
+      <article class="ruta">
+        <div class="ruta-foto"><img src="img/web/1130953.jpg" alt="Fachada modernista iluminada de noche en el Passeig de Gràcia" loading="lazy"></div>
+        <div class="ruta-ficha">
+          <h3>Eixample con las farolas encendidas</h3>
+          <p>Solo de noviembre a febrero, cuando a las siete aún es de noche: fachadas modernistas con su iluminación.</p>
+          <dl><div><dt>Encuentro</dt><dd>Passeig de Gràcia, esquina con la calle de Aragó</dd></div><div><dt>Recorrido</dt><dd>1 h 45 · 2,4 km</dd></div><div><dt>Precio</dt><dd>42 €</dd></div></dl>
+          <button class="boton boton-linea" type="button" data-ruta="eixample">Reservar esta ruta</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 · La mañana (tarjetas apiladas) -->
+  <section class="manana" id="manana">
+    <div class="envoltura">
+      <h2 class="h2 manana-tit">Cómo es la mañana, hora a hora.</h2>
+    </div>
+    <div class="pila">
+      <article class="tarjeta">
+        <div class="tarjeta-texto">
+          <p class="tarjeta-hora">07:15</p>
+          <h3>Nos vemos con la ciudad apagada</h3>
+          <p>El punto de encuentro sale en tu reserva con una foto del portal. El guía lleva una chaqueta color farola: no tiene pérdida.</p>
+        </div>
+        <img src="img/web/6997864.jpg" alt="Bóveda gótica de piedra con una farola de hierro" loading="lazy">
+      </article>
+      <article class="tarjeta">
+        <div class="tarjeta-texto">
+          <p class="tarjeta-hora">07:45</p>
+          <h3>La hora azul</h3>
+          <p>Las farolas se apagan una a una. Es el momento de las fotos sin nadie y de las historias que no caben en un grupo de treinta.</p>
+        </div>
+        <img src="img/web/4939997.jpg" alt="Calle larga y vacía de Ciutat Vella con luz de primera hora" loading="lazy">
+      </article>
+      <article class="tarjeta">
+        <div class="tarjeta-texto">
+          <p class="tarjeta-hora">08:30</p>
+          <h3>La ciudad abre</h3>
+          <p>Suben las persianas, llegan los repartos y huele a pan. Ves la Barcelona que trabaja antes de que llegue la que visita.</p>
+        </div>
+        <img src="img/web/3226639.jpg" alt="Barcelona desde lo alto con la primera luz sobre los tejados" loading="lazy">
+      </article>
+      <article class="tarjeta">
+        <div class="tarjeta-texto">
+          <p class="tarjeta-hora">09:00</p>
+          <h3>Desayuno en el forn</h3>
+          <p>Café y cruasán o coca de llardons, ya pagados. El guía te apunta en un papel qué ver el resto del día y a qué hora ir.</p>
+        </div>
+        <img src="img/web/1284438.jpg" alt="Cesta de cruasanes recién hechos en un horno de barrio" loading="lazy">
+      </article>
+    </div>
+  </section>
+
+  <!-- 5 · Reserva -->
+  <section class="reservar" id="reservar">
+    <div class="envoltura reservar-rejilla">
+      <div class="reservar-texto">
+        <h2 class="h2">Reserva tu plaza. Ves el total antes de pagar.</h2>
+        <p>Elige ruta, día y cuántos sois. El precio que ves es el que pagas, con el desayuno dentro.</p>
+        <figure class="ficha-ruta" aria-live="polite">
+          <img id="ficha-img" src="img/web/5301517.jpg" alt="Callejón del Call de noche, con una farola" loading="lazy">
+          <figcaption>
+            <p class="ficha-nombre" id="ficha-nombre">El Call y la Seu</p>
+            <dl>
+              <div><dt>Encuentro</dt><dd id="ficha-encuentro">Plaça de Sant Felip Neri, junto a la fuente</dd></div>
+              <div><dt>Hora</dt><dd>7:15 en punto · desayuno hacia las 9:00</dd></div>
+              <div><dt>Recorrido</dt><dd id="ficha-recorrido">1 h 45 · 1,8 km</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+        <div class="llamar">
+          <p>¿Grupo de amigos, una empresa o prefieres hablarlo?</p>
+          <a class="boton boton-linea" href="tel:+34930000000"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Llamar al 930 000 000</a>
+          <p class="nota">De lunes a sábado, de 10:00 a 19:00. Por la mañana estamos en la calle.</p>
+        </div>
+      </div>
+
+      <form class="reserva" id="reserva" novalidate>
+        <fieldset>
+          <legend>Ruta</legend>
+          <div class="opciones-ruta" id="opciones-ruta">
+            <label><input type="radio" name="ruta" value="call" checked><span>El Call y la Seu <em>38 €</em></span></label>
+            <label><input type="radio" name="ruta" value="born"><span>El Born de los gremios <em>38 €</em></span></label>
+            <label><input type="radio" name="ruta" value="raval"><span>El Raval que se despierta <em>36 €</em></span></label>
+            <label><input type="radio" name="ruta" value="eixample"><span>Eixample con las farolas <em>42 €</em></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Día <span class="leyenda-aux">salida a las 7:15</span></legend>
+          <div class="dias" id="dias"></div>
+        </fieldset>
+        <fieldset class="fila-personas">
+          <legend>Personas</legend>
+          <div class="contador">
+            <button type="button" id="menos" aria-label="Una persona menos"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+            <output id="personas" aria-live="polite">2</output>
+            <button type="button" id="mas" aria-label="Una persona más"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M12 5v14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+          </div>
+          <p class="aviso" id="aviso" aria-live="polite"></p>
+        </fieldset>
+        <div class="encuentro">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <p><span id="encuentro">Plaça de Sant Felip Neri, junto a la fuente</span> · <span id="fecha-txt"></span>, 7:15</p>
+        </div>
+        <div class="total">
+          <p><span id="desglose">2 × 38 €</span><strong id="total">76 €</strong></p>
+          <p class="total-nota">IVA y desayuno incluidos. Cancelación gratis hasta las 20:00 del día anterior.</p>
+        </div>
+        <button class="boton boton-farola boton-ancho" type="submit" id="enviar">Reservar 2 plazas · 76 €</button>
+        <div class="confirmacion" id="confirmacion" role="status" hidden>
+          <p class="conf-tit">Plazas guardadas durante 15 minutos</p>
+          <p id="conf-txt">Te hemos enviado el enlace de pago y la foto del punto de encuentro.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="envoltura pie-rejilla">
+    <div>
+      <p class="logo logo-pie"><svg class="logo-arco" viewBox="0 0 24 12" aria-hidden="true"><path d="M2 12 A10 10 0 0 1 22 12" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span>volta</span></p>
+      <p>Visitas guiadas al alba por Barcelona.</p>
+    </div>
+    <div>
+      <p>930 000 000</p>
+      <p>hola@volta-alba.es</p>
+      <p>Oficina en el Carrer de la Palla, Barcelona</p>
+    </div>
+    <div>
+      <p>Guías oficiales de Catalunya</p>
+      <p>Grupos de 1 a 6 personas</p>
+      <p>Salidas todos los días a las 7:15</p>
+    </div>
+  </div>
+  <div class="envoltura pie-legal">
+    <p>Concepto de diseño de Luminia. Volta es un negocio ficticio; los datos de contacto no son reales.</p>
+    <p>Fotos: Pixabay. Tipografías: Schibsted Grotesk y Literata (OFL).</p>
+  </div>
+</footer>
+
+<a class="barra-movil" id="barra-movil" href="#reservar"><span>Desde 36 € con desayuno</span><b>Reservar plaza</b></a>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

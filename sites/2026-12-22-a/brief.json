@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-22-a",
+ "carpeta": "sites/2026-12-22-a",
+ "sector": "Visitas guiadas",
+ "ciudad": "Barcelona",
+ "negocio": {
+  "nombre": "elige tú un nombre corto y propio (ficticio, que no exista como marca)",
+  "ciudad": "Barcelona",
+  "propuesta": "Un negocio de visitas guiadas en Barcelona con un servicio diferencial concreto que tú defines y que la web hace evidente."
+ },
+ "estilo": "Galería cinética (references/estilos-web-avanzados.md)",
+ "formatos_video": [
+  "sector",
+  "errores"
+ ],
+ "momentos_video": [
+  "un momento «guau» en el hero que se vea al hacer scroll",
+  "la acción principal del negocio (reservar, pedir, llamar) en móvil con botones reales",
+  "tres decisiones de diseño que corrigen errores típicos de las webs del sector"
+ ],
+ "huellas_recientes": [
+  "Azulete: tipografica, cal-azulete-tinta, Bricolage Grotesque, hero palabra gigante «patio» calada en el papel que deja ver la f",
+  "Zurrut: editorial, grano-verde-cereza-espresso, Young Serif, hero superficie de un café visto desde arriba en shader, que el c",
+  "Oskarbi: foto-a-sangre, niebla-musgo-ambar, Newsreader, hero cristal empañado en shader que se desempaña con el scroll y ",
+  "Garbí: otra, salitre-tinta-coral, Familjen Grotesk, hero salón vacío visto con cámara térmica en shader que se enfría",
+  "Leuna: tarjetas, porcelana-carbon-papel-articular, Gloock, hero guía de colores de porcelana que se abre en abanico al hacer",
+  "Garita: editorial, hormigon-tinta-verde-persiana, Archivo, hero persiana gaditana verde de lamas en 3d que se abre lama a la"
+ ],
+ "nota": "Web de demostración para los vídeos de Luminia: carísima, futurista y de estudio premiado, nada que parezca hecho con IA. Respeta el modo grabación (sin Lenis si navigator.webdriver). Escenas WebGL: que funcionen grabadas a escala 1,5."
+}

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garita · Áticos con azotea en el casco antiguo de Cádiz</title>
+<meta name="description" content="Cuatro áticos con azotea propia en el casco antiguo de Cádiz. Te esperamos en la estación con un carro y subimos tus maletas. Precio final por noche, sin sorpresas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/node_modules/lenis/dist/lenis.css">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<p class="concepto">Concepto de diseño · Luminia · Garita es un negocio ficticio</p>
+
+<header class="cabecera">
+  <a href="#" class="logo" aria-label="Garita, inicio">
+    <span>Gar</span><svg class="logo-garita" viewBox="0 0 20 40" aria-hidden="true"><path d="M2 14 L10 3 L18 14 Z"/><rect x="4" y="16" width="12" height="22"/></svg><span>ta</span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#porteo">Porteo</a>
+    <a href="#aticos">Áticos</a>
+    <a href="#claro">Precio claro</a>
+  </nav>
+  <a href="#reservar" class="boton boton-sm">Reservar</a>
+</header>
+
+<main>
+
+<!-- 1 · Persiana -->
+<section id="persiana" class="persiana" aria-label="Portada">
+  <div class="persiana-fijo">
+    <figure class="vista">
+      <img src="img/pixabay-269449.jpg" alt="Azoteas del casco antiguo de Cádiz con la cúpula y las torres de la catedral" fetchpriority="high">
+    </figure>
+    <div class="lamas" id="lamas" aria-hidden="true"></div>
+
+    <div class="portada" id="portada">
+      <h1 class="titular"><span class="linea"><span>Cádiz se mira</span></span><span class="linea"><span>desde la azotea</span></span></h1>
+      <div class="portada-pie">
+        <p>Cuatro áticos en el casco antiguo. Llegas en tren, te esperamos en el andén con un carro y tus maletas suben las escaleras antes que tú.</p>
+        <div class="portada-acciones">
+          <a href="#reservar" class="boton boton-claro">Ver fechas libres <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          <span class="pista-scroll">Baja y abre la persiana</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="vista-nota" id="vistaNota">Lo que ves al abrir la persiana del ático Sacramento. Planta 4ª, 72 escalones, ninguno con maleta.</p>
+  </div>
+</section>
+
+<!-- Marquesina -->
+<div class="marquesina" aria-hidden="true">
+  <div class="marquesina-pista">
+    <span>Porteo de maletas incluido</span><span>Precio final con limpieza e IVA</span><span>Escalones contados</span><span>Azotea solo para ti</span><span>Llegada a cualquier hora</span>
+    <span>Porteo de maletas incluido</span><span>Precio final con limpieza e IVA</span><span>Escalones contados</span><span>Azotea solo para ti</span><span>Llegada a cualquier hora</span>
+  </div>
+</div>
+
+<!-- 2 · Porteo -->
+<section id="porteo" class="porteo" aria-labelledby="porteo-titulo">
+  <div class="porteo-fijo">
+    <div class="porteo-texto">
+      <h2 id="porteo-titulo">El casco antiguo no tiene ascensores. Nosotros tenemos un carro</h2>
+      <p>En los edificios de Cádiz de 1800 las escaleras son estrechas y los coches no pasan por la calle. Por eso el porteo va incluido en todas las reservas, a la llegada y a la salida.</p>
+      <div class="contador" aria-live="off">
+        <span class="contador-num" id="escalones">0</span>
+        <span class="contador-txt">escalones hasta el ático Sacramento.<br>Los subes sin nada en las manos.</span>
+      </div>
+    </div>
+    <div class="porteo-escena">
+      <svg class="escalera" id="escalera" viewBox="0 0 600 600" aria-hidden="true">
+        <g class="escalera-rejilla">
+          <line x1="0" y1="150" x2="600" y2="150"/><line x1="0" y1="300" x2="600" y2="300"/><line x1="0" y1="450" x2="600" y2="450"/>
+        </g>
+        <path id="trazo" class="escalera-trazo" d="M0 580 H60 V545 H105 V510 H150 V475 H195 V440 H240 V405 H285 V370 H330 V335 H375 V300 H420 V265 H465 V230 H510 V195 H555 V160 H600"/>
+        <g id="maleta" class="maleta">
+          <rect x="-16" y="-34" width="32" height="30"/>
+          <path d="M-7 -34 V-41 H7 V-34"/>
+          <line x1="-6" y1="-24" x2="-6" y2="-14"/><line x1="6" y1="-24" x2="6" y2="-14"/>
+        </g>
+        <g class="rellanos">
+          <text x="8" y="140">Planta 4ª · ático</text>
+          <text x="8" y="290">Planta 3ª</text>
+          <text x="8" y="440">Planta 2ª</text>
+        </g>
+      </svg>
+      <ol class="pasos">
+        <li id="paso1"><b>Antes de venir</b> Nos dices si llegas en tren o en coche y a qué hora. Por WhatsApp o en la propia reserva.</li>
+        <li id="paso2"><b>En el andén o en el aparcamiento</b> Te esperamos en la estación de Cádiz o en el aparcamiento de Santa Bárbara con un carro y tu nombre en un cartel.</li>
+        <li id="paso3"><b>En la puerta</b> Caminamos contigo, te enseñamos el ático y las maletas ya están arriba.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · Áticos (galería horizontal fijada) -->
+<section id="aticos" class="aticos" aria-labelledby="aticos-titulo">
+  <div class="aticos-pista" id="pista">
+    <div class="aticos-intro">
+      <h2 id="aticos-titulo">Cuatro áticos, cuatro azoteas</h2>
+      <p>Todos en el último piso, todos con azotea propia que no compartes con nadie. Te decimos los escalones y lo que hay a pie, en minutos de verdad.</p>
+    </div>
+
+    <article class="atico">
+      <figure class="atico-foto"><img src="img/pixabay-10509804.jpg" alt="Dormitorio blanco con cortinas de lino y ventana al mar" loading="lazy"></figure>
+      <div class="atico-datos">
+        <h3>Sacramento</h3>
+        <dl>
+          <div><dt>Planta</dt><dd>4ª, sin ascensor</dd></div>
+          <div><dt>Escalones</dt><dd>72</dd></div>
+          <div><dt>Personas</dt><dd>2</dd></div>
+          <div><dt>Casa / azotea</dt><dd>48 m² / 30 m²</dd></div>
+          <div><dt>La Caleta</dt><dd>9 min a pie</dd></div>
+          <div><dt>Estación</dt><dd>14 min a pie</dd></div>
+        </dl>
+        <p class="atico-precio"><span>128 €</span> la noche, limpieza e IVA incluidos</p>
+        <a href="#reservar" class="elegir" data-atico="Sacramento">Elegir este ático <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="atico">
+      <figure class="atico-foto"><img src="img/pixabay-1505455.jpg" alt="Dormitorio con persianas de librillo de madera abiertas a una terraza" loading="lazy"></figure>
+      <div class="atico-datos">
+        <h3>Rosario</h3>
+        <dl>
+          <div><dt>Planta</dt><dd>3ª, ascensor hasta la 3ª</dd></div>
+          <div><dt>Escalones</dt><dd>14, solo a la azotea</dd></div>
+          <div><dt>Personas</dt><dd>4</dd></div>
+          <div><dt>Casa / azotea</dt><dd>74 m² / 42 m²</dd></div>
+          <div><dt>Mercado Central</dt><dd>5 min a pie</dd></div>
+          <div><dt>Estación</dt><dd>11 min a pie</dd></div>
+        </dl>
+        <p class="atico-precio"><span>164 €</span> la noche, limpieza e IVA incluidos</p>
+        <a href="#reservar" class="elegir" data-atico="Rosario">Elegir este ático <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="atico">
+      <figure class="atico-foto"><img src="img/pixabay-2094699.jpg" alt="Mesa de desayuno junto a una ventana luminosa con tulipanes" loading="lazy"></figure>
+      <div class="atico-datos">
+        <h3>Botica</h3>
+        <dl>
+          <div><dt>Planta</dt><dd>4ª, sin ascensor</dd></div>
+          <div><dt>Escalones</dt><dd>76</dd></div>
+          <div><dt>Personas</dt><dd>2</dd></div>
+          <div><dt>Casa / azotea</dt><dd>40 m² / 22 m²</dd></div>
+          <div><dt>Playa de Santa María</dt><dd>7 min a pie</dd></div>
+          <div><dt>Estación</dt><dd>9 min a pie</dd></div>
+        </dl>
+        <p class="atico-precio"><span>118 €</span> la noche, limpieza e IVA incluidos</p>
+        <a href="#reservar" class="elegir" data-atico="Botica">Elegir este ático <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="atico">
+      <figure class="atico-foto"><img src="img/pixabay-1872196.jpg" alt="Salón blanco con sofá de madera y ventanal" loading="lazy"></figure>
+      <div class="atico-datos">
+        <h3>Vea Murguía</h3>
+        <dl>
+          <div><dt>Planta</dt><dd>3ª, sin ascensor</dd></div>
+          <div><dt>Escalones</dt><dd>61</dd></div>
+          <div><dt>Personas</dt><dd>3</dd></div>
+          <div><dt>Casa / azotea</dt><dd>56 m² / 26 m²</dd></div>
+          <div><dt>Plaza de las Flores</dt><dd>3 min a pie</dd></div>
+          <div><dt>Estación</dt><dd>12 min a pie</dd></div>
+        </dl>
+        <p class="atico-precio"><span>146 €</span> la noche, limpieza e IVA incluidos</p>
+        <a href="#reservar" class="elegir" data-atico="Vea Murguía">Elegir este ático <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 4 · Precio claro (tres decisiones) -->
+<section id="claro" class="claro" aria-labelledby="claro-titulo">
+  <div class="claro-cabeza">
+    <h2 id="claro-titulo">Lo que otras webs de apartamentos esconden, aquí va delante</h2>
+    <figure class="claro-foto"><img src="img/pixabay-5246023.jpg" alt="Catedral de Cádiz y el Campo del Sur desde el mar" loading="lazy"></figure>
+  </div>
+  <div class="claro-filas">
+    <div class="fila">
+      <p class="fila-antes"><s>«Desde 59 €» y la limpieza aparece en el último paso</s></p>
+      <div class="fila-ahora">
+        <h3>El precio que ves es el que pagas</h3>
+        <p>Cada ático muestra el precio por noche con limpieza e IVA. Al elegir fechas, el total sale debajo antes de pedirte un solo dato.</p>
+      </div>
+      <p class="fila-dato" aria-hidden="true">128 €<small>× 3 noches = 384 €</small></p>
+    </div>
+    <div class="fila">
+      <p class="fila-antes"><s>«Edificio con encanto», y el encanto son cuatro pisos sin ascensor</s></p>
+      <div class="fila-ahora">
+        <h3>Escalones contados y ascensor dicho</h3>
+        <p>Si hay que subir, lo sabes antes de reservar. Y si no te apetece subir maletas, no las subes: para eso está el porteo.</p>
+      </div>
+      <p class="fila-dato" aria-hidden="true">72<small>escalones, planta 4ª</small></p>
+    </div>
+    <div class="fila">
+      <p class="fila-antes"><s>«Céntrico», «a un paso de todo», «cerca de la playa»</s></p>
+      <div class="fila-ahora">
+        <h3>Minutos a pie, no adjetivos</h3>
+        <p>Medidos andando desde el portal hasta La Caleta, el Mercado Central y la estación. Con maleta o sin ella, ya sabes cuánto es.</p>
+      </div>
+      <p class="fila-dato" aria-hidden="true">9 min<small>hasta La Caleta</small></p>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · Reservar -->
+<section id="reservar" class="reservar" aria-labelledby="reservar-titulo">
+  <div class="reservar-texto">
+    <h2 id="reservar-titulo">Elige ático y fechas. El total, aquí debajo</h2>
+    <p>Sin pago ahora: bloqueamos las fechas 24 horas y te escribimos para confirmar el porteo. Estancia mínima de dos noches.</p>
+    <a class="telefono" href="tel:+34956000000">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+      <span>956 000 000<small>Llámanos de 9:00 a 21:00</small></span>
+    </a>
+  </div>
+
+  <form class="formulario" id="formulario" novalidate>
+    <fieldset class="campo">
+      <legend>Ático</legend>
+      <div class="opciones">
+        <label><input type="radio" name="atico" value="Sacramento" data-precio="128" checked><span>Sacramento<small>2 pers. · 128 €</small></span></label>
+        <label><input type="radio" name="atico" value="Rosario" data-precio="164"><span>Rosario<small>4 pers. · 164 €</small></span></label>
+        <label><input type="radio" name="atico" value="Botica" data-precio="118"><span>Botica<small>2 pers. · 118 €</small></span></label>
+        <label><input type="radio" name="atico" value="Vea Murguía" data-precio="146"><span>Vea Murguía<small>3 pers. · 146 €</small></span></label>
+      </div>
+    </fieldset>
+
+    <div class="fechas">
+      <label class="campo"><span class="etiqueta">Llegada</span><input type="text" id="llegada" name="llegada" value="12/03/2027" inputmode="numeric" placeholder="dd/mm/aaaa" required></label>
+      <div class="campo"><span class="etiqueta" id="noches-etq">Noches</span>
+        <div class="paso-noches" role="group" aria-labelledby="noches-etq">
+          <button type="button" id="menos" aria-label="Una noche menos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+          <output id="nochesNum" aria-live="polite">3</output>
+          <button type="button" id="mas" aria-label="Una noche más"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+    <fieldset class="campo">
+      <legend>Porteo de maletas</legend>
+      <div class="opciones opciones-porteo">
+        <label><input type="radio" name="porteo" value="tren" checked><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="14"/><path d="M5 11h14M8 21l2-4M16 21l-2-4"/><circle cx="9" cy="14" r=".5"/><circle cx="15" cy="14" r=".5"/></svg>Llego en tren</span></label>
+        <label><input type="radio" name="porteo" value="coche"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l2-5h14l2 5v4H3z"/><path d="M3 12h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>Llego en coche</span></label>
+        <label><input type="radio" name="porteo" value="no"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>No lo necesito</span></label>
+      </div>
+    </fieldset>
+
+    <label class="campo"><span class="etiqueta">Correo para confirmarte</span><input type="email" id="correo" name="correo" placeholder="nombre@correo.es" autocomplete="email" required></label>
+    <p class="error" id="error" role="alert" hidden>Escribe un correo válido para poder confirmarte las fechas</p>
+
+    <div class="total" aria-live="polite">
+      <p><span id="noches">3 noches</span> en <span id="aticoElegido">Sacramento</span></p>
+      <p class="total-num" id="total">384 €</p>
+    </div>
+    <button type="submit" class="boton boton-grande" id="enviar">Bloquear fechas 24 h <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+
+    <div class="enviado" id="enviado" hidden>
+      <h3>Fechas bloqueadas</h3>
+      <p>Te hemos escrito para confirmar. Si llegas en tren, dinos el número del tren y estaremos en el andén.</p>
+    </div>
+  </form>
+</section>
+
+</main>
+
+<footer class="pie">
+  <p class="pie-marca" aria-hidden="true">Garita</p>
+  <div class="pie-rejilla">
+    <div><h3>Dónde</h3><p>Calle Sacramento, casco antiguo<br>11001 Cádiz</p></div>
+    <div><h3>Hablamos</h3><p><a href="tel:+34956000000">956 000 000</a><br><a href="mailto:hola@garita-aticos.es">hola@garita-aticos.es</a></p></div>
+    <div><h3>Registro</h3><p>Viviendas con fines turísticos<br>VFT/CA/00000 (ficticio)</p></div>
+    <div><h3>Este proyecto</h3><p>Concepto de diseño de Luminia. Garita no existe; las fotos son de Pixabay.</p></div>
+  </div>
+</footer>
+
+<div class="barra-movil" id="barraMovil">
+  <p><span id="barraTotal">384 €</span><small>3 noches, todo incluido</small></p>
+  <a href="#reservar" class="boton">Reservar</a>
+</div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
