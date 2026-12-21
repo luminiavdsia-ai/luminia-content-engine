@@ -1,25 +1,25 @@
 {
   "aprobada": false,
   "ronda": 1,
-  "media": 7.4,
+  "media": 7.1,
   "puntuaciones": {
-    "jerarquia": 6,
+    "jerarquia": 7,
     "tipografia": 8,
-    "color_y_contraste": 8,
+    "color_y_contraste": 7,
     "espaciado": 7,
     "coherencia_imagenes": 7,
-    "version_movil": 7,
+    "version_movil": 6,
     "factor_quiero_esto": 7,
     "nivel_premium_en_movimiento": 8
   },
   "errores_detector": [],
-  "veredicto": "Hay una buena base. La propuesta (visitas de 7:15 a 9:00 para seis personas con desayuno) se entiende, el texto es concreto y no tiene relleno, la reserva muestra el total, las plazas libres y el punto de encuentro, y las tres técnicas de scroll (túnel 3D con reloj, rutas en horizontal con parallax y tarjetas apiladas) funcionan en la grabación sin temblores. Pero el momento «guau» falla al arrancar: en la grabación con scroll 0 no aparece el titular del h1 y el hero son dos cuadros pequeños flotando en un vacío azul marino, con una cartela gris translúcida que parece sin terminar. Además, la captura estática del túnel es una franja enorme de papel vacío. No se parece a los conceptos recientes de Luminia y no hay marcas ni personas reales. El detector no devuelve errores (npx impeccable detect index.html sin hallazgos).",
+  "veredicto": "Volta (visitas al alba de 7:15 a 9:00, seis personas como máximo y desayuno en un forn) tiene una propuesta clara y un texto concreto, sin relleno. La reserva enseña el total, las plazas libres y el punto de encuentro. En la grabación (30 fps, de arriba abajo, en escritorio y en móvil), las tres técnicas de la galería cinética funcionan sin temblores: el túnel 3D con el reloj y la niebla que pasa de matinada a arenisca, la galería horizontal de rutas con parallax y las tarjetas apiladas. No se parece a los conceptos recientes de Luminia y no hay marcas, personas reales ni texto de relleno. El detector (npx impeccable detect index.html) no da hallazgos. Pero falla en tres sitios que un dueño vería enseguida. 1) En móvil, el titular y la propuesta desaparecen en el primer segundo de scroll, y a partir de ahí solo quedan cuadros y el reloj 07:15. 2) En las tarjetas apiladas de «La mañana, hora a hora», la tarjeta que se hunde queda semitransparente detrás de la siguiente y se leen dos titulares a la vez («07:45 La hora azul» encima de «Nos vemos con la ciudad apagada»). Es muy visible en móvil. 3) En escritorio, la entradilla del hero cruza el borde inferior de la foto de la catedral. Además, la foto de los cruasanes sale cuatro veces (final del túnel, 09:00 de la mañana, el bento y la reserva) y el precio no es coherente: el hero dice 38 €, la barra móvil «Desde 36 €» y hay rutas de 42 €.",
   "cambios": [
-    "Hero: con scroll 0, y también con navigator.webdriver, el h1 «Barcelona, antes de que se despierte.» debe verse entero en el primer fotograma. Revisa que gsap.set(intro, {autoAlpha: 1 - fuera}) en app.js:153 y la animación SplitText de app.js:178 no lo dejen a opacidad 0 al iniciar. Comprobación: el fotograma de t=0,5 s de grabar-web.mjs muestra el titular.",
-    "Túnel en el primer encuadre: acerca la cámara o agranda las cartelas para que la primera foto ocupe al menos un 45 % del ancho de la ventana y haya 3 o 4 cuadros visibles en perspectiva a ambos lados (ahora hay 2 cuadros de unos 230 px en un vacío de 1440 px). Añade una luz o un suelo que dé profundidad de callejón, para que el fotograma inicial ya sea el «guau».",
-    "Cartela del túnel: cambia la caja gris translúcida («Pla de la Seu. La fachada…») por una ficha de papel arenisca (#DCD6C8) opaca con texto tinta, a 16 px como mínimo y con el mismo alto y el mismo radio que la caja del reloj. Quita la transparencia de la caja naranja del reloj en 07:15 para que no se vea apagada.",
-    "Reserva en escritorio: la columna izquierda queda vacía por debajo del titular mientras el formulario ocupa unos 1100 px. Haz sticky el bloque «Reserva tu plaza…», con el teléfono y el horario (position: sticky; top: 15vh), o rellena el hueco con la ficha de la ruta elegida (foto, punto de encuentro y hora). Comprobación: en escritorio-seccion-06 no queda ningún bloque vacío de más de 400 px.",
-    "Rutas en móvil: en movil-seccion-04 la primera ruta aparece cortada en el borde derecho con «El C…» y «Re…». Al entrar en la sección, muestra la tarjeta entera con el texto introductorio encima, o reduce la intro a 1 pantalla para que la tarjeta 1 entre completa a 390 px sin que se corten palabras.",
-    "Coherencia de las fotos: aplica a todas las fotos del túnel, las rutas y las tarjetas la misma gradación (sombras cálidas, saturación baja y ligero grano). La skyline con la Sagrada Família (08:30) y la del Eixample nocturno están mucho más saturadas que el resto. Comprobación: en la hoja de fotogramas no destaca ninguna foto por su color."
+    "Móvil, hero: el h1 «Barcelona, antes de que se despierte.», la entradilla y el CTA «Reservar plaza» deben quedarse enteros y opacos durante el primer 15 % del túnel como mínimo (por ejemplo, el desvanecimiento del intro en app.js pasa de suave(0, 0.07, p) a suave(0.15, 0.22, p)), y el reloj y la cartela no aparecen hasta que el intro se haya ido. Comprobación: en la grabación de móvil, el h1 se lee entero durante al menos 1,5 s de scroll continuo y a t=0,5 s no se ve 07:15.",
+    "Tarjetas apiladas (#manana): cuando una tarjeta se hunde, su texto no debe leerse detrás de la siguiente. Al llegar al 60 % del solape, ponle opacidad 0 o un velo opaco del color del fondo. Comprobación: en ningún fotograma, ni de escritorio ni de móvil, se superponen dos horas o dos titulares.",
+    "Hero en escritorio: la entradilla «Visitas a pie por Ciutat Vella…» no puede cruzar el borde de la foto de la catedral. Bájala fuera del cuadro o ponla sobre el fondo matinada liso, en papel al 100 %. Comprobación: en el fotograma de t=0,5 s, ninguna línea de texto cruza el marco de un cuadro.",
+    "Precio coherente: unifica la fórmula en el CTA del hero, la barra móvil y el botón de la cabecera, con «Desde 36 €» o el precio de la ruta preseleccionada en todos. Ahora el hero dice 38 € y la barra 36 €. Comprobación: buscando «€» en index.html, solo aparece un precio de entrada.",
+    "Fotos repetidas: la de los cruasanes sale cuatro veces. Déjala solo en el final del túnel (09:00) y pon en la tarjeta 09:00 de #manana, el bento y la ficha de reserva otras fotos con la misma gradación (el mostrador del forn, una taza o la calle de Santa Maria al amanecer). Comprobación: en la hoja de fotogramas, ninguna foto aparece más de dos veces.",
+    "Barra fija de reserva en móvil: añade a las secciones un padding-bottom igual a su altura más 16 px, para que no tape los pies de las tarjetas del bento ni el último texto de cada tarjeta de #manana. Comprobación: en la grabación de móvil, ningún texto queda debajo de la barra cuando la sección acaba."
   ]
 }

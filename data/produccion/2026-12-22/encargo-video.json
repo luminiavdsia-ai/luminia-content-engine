@@ -1,0 +1,48 @@
+[
+ {
+  "franja": "A",
+  "id": "2026-12-22-A",
+  "formato": "sector",
+  "gancho_tipo": "curiosidad",
+  "gancho_intensidad": "media",
+  "intensidad": "suave",
+  "tema": "claro",
+  "voz": {
+   "id": "7ilYbYb99yBZGMUUKSaf",
+   "nombre": "Álex"
+  },
+  "mixkit": "mixkit-pop-track-03-729",
+  "precio_en_voz": false,
+  "plan": "anuncio/planes/2026-12-22-A.json",
+  "musica": {
+   "archivo": "music/mixkit-pop-track-03-729.mp3",
+   "desde": 6.66,
+   "bpm": 109,
+   "mixkit": "mixkit-pop-track-03-729"
+  },
+  "negocio_web": "sites/2026-12-22-a"
+ },
+ {
+  "franja": "B",
+  "id": "2026-12-22-B",
+  "formato": "errores",
+  "gancho_tipo": "provocacion",
+  "gancho_intensidad": "intensa",
+  "intensidad": "intensa",
+  "tema": "oscuro",
+  "voz": {
+   "id": "Nh2zY9kknu6z4pZy6FhD",
+   "nombre": "David Martín"
+  },
+  "mixkit": "mixkit-better-times-are-coming-173",
+  "precio_en_voz": true,
+  "plan": "anuncio/planes/2026-12-22-B.json",
+  "musica": {
+   "archivo": "music/mixkit-better-times-are-coming-173.mp3",
+   "desde": 2.13,
+   "bpm": 120,
+   "mixkit": "mixkit-better-times-are-coming-173"
+  },
+  "negocio_web": "sites/2026-12-22-a"
+ }
+]

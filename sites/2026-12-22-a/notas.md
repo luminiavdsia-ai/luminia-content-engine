@@ -46,3 +46,11 @@ Grabada de arriba abajo con `scripts/grabar-web.mjs` (escritorio, escala 1, 30 f
 - Reserva: la columna izquierda lleva la ficha de la ruta elegida (foto, encuentro, hora y recorrido), que cambia con el selector de ruta. Ya no es sticky.
 - Rutas en móvil: el titular va encima de la pista y la primera tarjeta entra completa a 390 px.
 - Fotos: gradación común (saturación baja, sombras cálidas y grano) aplicada con sharp a `img/web/`; los originales quedan en `img/web-orig/`.
+
+## Ronda 2 (cambios de la crítica 1)
+- Móvil: el titular, la entradilla y «Reservar plaza · desde 36 €» se quedan enteros y quietos durante el primer 15 % del túnel; el reloj 07:15 aparece después del 22 %.
+- Escritorio: la foto de la catedral es más baja y está más arriba, así que la entradilla queda sobre el fondo matinada liso.
+- Tarjetas apiladas: el contenido de la tarjeta que se hunde se apaga entre el 8 % y el 38 % del solape y solo queda su fondo opaco.
+- Precio de entrada único: «desde 36 €» en la cabecera (solo escritorio), el CTA del hero, el bento y la barra móvil. Las rutas y el formulario mantienen su precio.
+- La tarjeta 09:00 lleva ahora una taza en la barra del forn (img/web/5037800.jpg, recortada). Los cruasanes solo salen al final del túnel.
+- Móvil: el bento, la mañana y las fichas de ruta dejan 104 px por debajo para la barra fija.

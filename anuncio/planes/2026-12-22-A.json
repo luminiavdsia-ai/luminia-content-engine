@@ -1,0 +1,263 @@
+{
+  "id": "2026-12-22-A",
+  "formato": "sector",
+  "negocio": "Volta",
+  "url": "concepto-volta.luminiadesign.com",
+  "webOscura": false,
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "intensidad": "suave",
+  "tema": "claro",
+  "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.5,
+      "style": 0.3
+    },
+    "etiqueta": "warmly"
+  },
+  "musica": {
+    "archivo": "music/mixkit-pop-track-03-729.mp3",
+    "desde": 6.66,
+    "bpm": 109,
+    "titulo": "Pop Track 03",
+    "licencia": "Mixkit Free License"
+  },
+  "tomas": [
+    {
+      "archivo": "clips/volta/tunel-a.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-22-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 0.3,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.5,
+            "y": 0
+          },
+          {
+            "t": 4.4,
+            "y": 2500,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 2500
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/volta/rutas-a.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-22-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 0.4,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 5300
+          },
+          {
+            "t": 0.4,
+            "y": 5300
+          },
+          {
+            "t": 4.4,
+            "y": 8150,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 8150
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/volta/reserva-movil-a.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-22-a",
+        "fps": 60,
+        "dispositivo": "movil",
+        "escala": 3,
+        "duracion": 7.5,
+        "inicio": 1,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 10450
+          },
+          {
+            "t": 1.2,
+            "y": 10450
+          },
+          {
+            "t": 2.4,
+            "y": 10880,
+            "curva": "suave"
+          },
+          {
+            "t": 7.5,
+            "y": 10880
+          }
+        ],
+        "acciones": [
+          {
+            "t": 0.9,
+            "tipo": "click",
+            "selector": "#reservar label:has-text(\"El Born\")"
+          },
+          {
+            "t": 3,
+            "tipo": "click",
+            "selector": "#mas"
+          },
+          {
+            "t": 3.9,
+            "tipo": "click",
+            "selector": "#dias label:has-text(\"Queda 1 plaza\")"
+          },
+          {
+            "t": 5.4,
+            "tipo": "hover",
+            "selector": "#enviar"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/macro/volta-dias-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-22-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "duracion": 4.6,
+        "inicio": 1.5,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 12900
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/volta/tunel-a.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "a1",
+        "tono": "gancho",
+        "etiqueta": "curious",
+        "texto": "Tu web no hace esto cuando bajas.",
+        "pantalla": "Tu web no hace \n esto cuando bajas.",
+        "grad": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/volta/rutas-a.mp4",
+      "recorte": 0.2,
+      "frase": {
+        "id": "a2",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Tus clientes recorren lo que ofreces como una sala, no como una lista.",
+        "pantalla": "Tus clientes recorren \n lo que ofreces \n como una sala, \n no como una lista.",
+        "grad": [
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 3,
+      "clip": "clips/volta/reserva-movil-a.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "a3",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Reservar es tocar: ruta, día y personas. Te reservan sin llamarte.",
+        "pantalla": "Reservar es tocar: \n ruta, día y personas. \n Te reservan sin llamarte.",
+        "grad": [
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 2,
+      "clip": "clips/macro/volta-dias-4x.mp4",
+      "recorte": 0,
+      "toque": 4,
+      "pieza": {
+        "w": 1040,
+        "h": 340,
+        "x": 0.74,
+        "y": 0.29
+      },
+      "frase": {
+        "id": "a4",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Cada día dice cuántas plazas quedan. Menos preguntas para ti.",
+        "pantalla": "Cada día dice \n cuántas plazas quedan. \n Menos preguntas para ti.",
+        "grad": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "a5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Y tu web, qué enseña?",
+        "pantalla": "¿Y tu web, \n qué enseña?",
+        "grad": [
+          4
+        ]
+      },
+      "cta": {
+        "id": "a6",
+        "tono": "cierre",
+        "etiqueta": "warmly",
+        "texto": "Escríbenos «web» y hablamos de la tuya. Primera llamada gratis.",
+        "pantalla": "Escríbenos «WEB» \n y hablamos de la tuya. \n Primera llamada gratis.",
+        "grad": [
+          1
+        ]
+      }
+    }
+  ]
+}

@@ -215,6 +215,46 @@
    "duracion": null,
    "precio_en_voz": false,
    "web_estilo": "Brutalismo pulido"
+  },
+  {
+   "id": "2026-12-22-A",
+   "estado": "publicado",
+   "publicado": "2026-12-22",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Volta",
+   "gancho_tipo": "curiosidad",
+   "gancho": "Tu web no hace esto cuando bajas.",
+   "intensidad": "suave",
+   "tema": "claro",
+   "voz": "Álex",
+   "musica": "mixkit-pop-track-03-729",
+   "mixkit": "mixkit-pop-track-03-729",
+   "bpm": 109,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Galería cinética"
+  },
+  {
+   "id": "2026-12-22-B",
+   "estado": "publicado",
+   "publicado": "2026-12-22",
+   "franja": "B",
+   "metricas": null,
+   "formato": "errores",
+   "negocio": "Volta",
+   "gancho_tipo": "provocacion",
+   "gancho": "Tu web echa a tus clientes. Por tres fallos.",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": "David Martín",
+   "musica": "mixkit-better-times-are-coming-173",
+   "mixkit": "mixkit-better-times-are-coming-173",
+   "bpm": 120,
+   "duracion": null,
+   "precio_en_voz": true,
+   "web_estilo": "Galería cinética"
   }
  ]
 }

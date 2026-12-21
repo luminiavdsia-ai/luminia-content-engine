@@ -73,6 +73,82 @@
    "dato": {
     "carpeta": "sites/2026-12-22-a"
    }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-21T18:15:43.242Z",
+   "dato": {
+    "ronda": 2,
+    "media": 8
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-21T18:17:57.556Z",
+   "dato": {
+    "ids": [
+     "2026-12-22-A",
+     "2026-12-22-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-21T18:19:13.137Z",
+   "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2026-12-21T18:57:41.592Z",
+   "dato": {
+    "2026-12-22-A": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico sin errores: 28,9 s, 1080x1920, sin negros ni tramos congelados, -14,3 LUFS, cierre con llamada.",
+      "La web se ve grande y legible, con la etiqueta «Concepto de diseño · Volta» en todos los planos. Ocupa unos 19,8 s de 28,9 (≈68 %).",
+      "El cierre tiene la URL luminiadesign.com escrita en el botón y la llamada dicha («Escríbenos web»). El único precio es «Desde 600 € + IVA». No hay cifras ni clientes inventados.",
+      "Los pies de las tres redes llevan la aclaración de que Volta es un negocio ficticio. No vi faltas de ortografía en pantalla ni en los pies.",
+      "Los subtítulos resaltan la palabra activa. La paleta del vídeo (neutros claros con acento índigo) es la de Luminia. La web de Volta es oscura y cálida, y contrasta bien.",
+      "Con solo 8 fotogramas sueltos no se puede ver si el macro vibra. En el fotograma del macro la web está desplazada y recortada, lo que parece un movimiento intencionado, no un temblor."
+     ],
+     "arreglos": [
+      "Opcional, no bloquea: en el plano macro y en el móvil la etiqueta «Concepto de diseño» tapa un poco el contenido de la web (el precio total y «Personas»). Si se rehace algún plano, conviene subirla o bajarla unos píxeles."
+     ]
+    },
+    "2026-12-22-B": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico sin errores: 30,8 s, 1080x1920, sin negros ni tramos congelados, -14,3 LUFS.",
+      "La web ocupa unos 22 s de 30,8 s (≈71 %), se ve grande y legible, y la etiqueta «Concepto de diseño · Volta» aparece en todos los planos de la web.",
+      "Cierre correcto: pregunta, «Escríbenos WEB», URL luminiadesign.com escrita en el botón y precio «Desde 600 € + IVA». La voz dice la llamada a la acción.",
+      "Sin marcas ni personas reales que parezcan respaldar el negocio. Los pies avisan de que Volta es un negocio ficticio. No hay cifras inventadas.",
+      "Paleta del vídeo (azul noche y ámbar) coherente con la web Volta. Los subtítulos resaltan la palabra activa.",
+      "En los fotogramas no se aprecian temblores, y con solo 8 fotogramas fijos no puedo descartar uno en el macro."
+     ],
+     "arreglos": [
+      "Opcional, no veta: en el plano 3 la etiqueta «Concepto de diseño · Volta» tapa parte del selector «Ruta» del móvil, y la insignia «3» roza la «o» de «punto». Se podría separar un poco.",
+      "Opcional: en el pie de Instagram y TikTok, el hashtag #autonomos no lleva tilde (#autónomos)."
+     ]
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2026-12-21T18:57:42.795Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2026-12-21T18:58:18.254Z",
+   "dato": {
+    "A": "programado",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2026-12-21T18:58:19.396Z",
+   "dato": true
   }
  },
  "uso": [
@@ -111,6 +187,69 @@
    "entrada": 30,
    "salida": 5931,
    "cache": 245115
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-21T18:06:22.077Z",
+   "turnos": 16,
+   "coste_usd": 0.3972554,
+   "entrada": 22,
+   "salida": 5225,
+   "cache": 168377
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-21T18:10:50.457Z",
+   "turnos": 43,
+   "coste_usd": 1.1753754000000003,
+   "entrada": 68,
+   "salida": 13056,
+   "cache": 1540397
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-21T18:15:41.941Z",
+   "turnos": 18,
+   "coste_usd": 0.4621338,
+   "entrada": 28,
+   "salida": 6706,
+   "cache": 285949
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-21T18:17:56.280Z",
+   "turnos": 23,
+   "coste_usd": 0.3863018,
+   "entrada": 22,
+   "salida": 15752,
+   "cache": 292858
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-21T18:19:11.697Z",
+   "turnos": 16,
+   "coste_usd": 0.2729165,
+   "entrada": 12,
+   "salida": 13234,
+   "cache": 88885
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-21T18:35:46.560Z",
+   "turnos": 16,
+   "coste_usd": 0.1013612,
+   "entrada": 8,
+   "salida": 2912,
+   "cache": 28532
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-21T18:57:36.708Z",
+   "turnos": 16,
+   "coste_usd": 0.09460089999999999,
+   "entrada": 8,
+   "salida": 3042,
+   "cache": 31329
   }
  ]
 }

@@ -49,7 +49,7 @@ h3 { font-family: var(--tit); font-weight: 500; letter-spacing: -0.015em; line-h
 .menu { display: flex; gap: 32px; font-family: var(--tit); font-size: 15px; margin-left: auto; }
 .menu a { text-decoration: none; padding: 6px 0; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s var(--suave); }
 .menu a:hover { background-size: 100% 1px; }
-.boton-cab { min-height: 44px; padding: 0 20px; font-size: 15px; }
+.boton-cab { min-height: 44px; padding: 0 20px; font-size: 15px; gap: 6px; }
 .cabecera:not(.clara) .boton-cab:hover { background: var(--arenisca); color: var(--tinta); }
 
 /* 1 · Túnel */
@@ -129,6 +129,7 @@ h3 { font-family: var(--tit); font-weight: 500; letter-spacing: -0.015em; line-h
 .tarjeta-texto p:last-child { color: var(--piedra); max-width: 38ch; }
 .tarjeta:nth-child(4) .tarjeta-texto p:last-child { color: var(--tinta); }
 .tarjeta img { width: 100%; height: 100%; object-fit: cover; }
+.tarjeta .img-taza { object-position: 50% 70%; }
 
 /* 5 · Reserva */
 .reservar { padding: 160px 0; scroll-margin-top: 40px; }
@@ -202,6 +203,7 @@ legend { font-family: var(--tit); font-weight: 500; font-size: 15px; margin-bott
   .menu { display: none; }
   .cabecera { padding: 14px 20px; }
   .boton-cab { min-height: 40px; padding: 0 16px; font-size: 14px; }
+  .cab-precio { display: none; }
   .tunel { height: 420vh; }
   .tunel-intro { padding: 104px 20px 32px; }
   .titular { font-size: clamp(44px, 13vw, 64px); }
@@ -215,6 +217,8 @@ legend { font-family: var(--tit); font-weight: 500; font-size: 15px; margin-bott
   .tunel-intro::before { background: linear-gradient(180deg, rgba(18, 26, 38, 0.55) 0%, rgba(18, 26, 38, 0.15) 45%, rgba(18, 26, 38, 0.7) 100%); }
 
   .incluye { padding: 104px 0 88px; }
+  .incluye, .manana { padding-bottom: 104px; }
+  html { scroll-padding-bottom: 88px; }
   .bento { margin-top: 40px; grid-template-columns: 1fr 1fr; grid-template-rows: none; gap: 12px; }
   .bento > * { grid-column: auto; grid-row: auto; }
   .b-foto { grid-column: 1 / 3; min-height: 340px; }
@@ -227,21 +231,22 @@ legend { font-family: var(--tit); font-weight: 500; font-size: 15px; margin-bott
   .b-cancela { flex-direction: column; }
 
   .rutas { display: flex; flex-direction: column; height: 100vh; height: 100svh; }
-  .rutas > .rutas-intro { width: auto; padding: 84px 20px 0; }
+  .rutas > .rutas-intro { width: auto; padding: 80px 20px 0; }
   .rutas > .rutas-intro .h2 { font-size: 30px; }
   .rutas > .rutas-intro p { display: none; }
-  .pista { gap: 20px; padding: 20px 20px 96px; height: auto; flex: 1; min-height: 0; align-items: stretch; }
+  .pista { gap: 20px; padding: 16px 20px 104px; height: auto; flex: 1; min-height: 0; align-items: stretch; }
   .pista > .rutas-intro { width: 78vw; }
-  .ruta { width: 82vw; height: auto; grid-template-columns: 1fr; grid-template-rows: 22vh auto; gap: 14px; align-content: start; }
+  .ruta { width: 82vw; height: auto; grid-template-columns: 1fr; grid-template-rows: 14vh auto; gap: 12px; align-content: start; }
   .ruta-ficha { gap: 12px; }
   .ruta-ficha > p { font-size: 15px; }
   .ruta dl div { grid-template-columns: 84px 1fr; padding: 7px 0; font-size: 14px; }
 
-  .manana { padding: 104px 0 40px; }
+  .manana { padding-top: 104px; }
   .manana-tit { margin-bottom: 40px; }
   .pila { padding: 0 16px; }
   .tarjeta { top: 76px; height: auto; min-height: 0; grid-template-columns: 1fr; grid-template-rows: auto 34vh; margin-bottom: 6vh; }
   .tarjeta-texto { padding: 24px; gap: 16px; }
+  .tarjeta { max-height: calc(100svh - 76px - 88px); }
   .tarjeta-hora { font-size: 64px; }
   .tarjeta h3 { font-size: 26px; margin-bottom: 8px; }
   .tarjeta-texto p:last-child { font-size: 15px; }

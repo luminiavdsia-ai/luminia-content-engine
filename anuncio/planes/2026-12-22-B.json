@@ -1,0 +1,272 @@
+{
+  "id": "2026-12-22-B",
+  "formato": "errores",
+  "negocio": "Volta",
+  "url": "concepto-volta.luminiadesign.com",
+  "webOscura": false,
+  "etiquetas": [
+    "Diseño a medida",
+    "Desde 600 € + IVA",
+    "Primera llamada gratis"
+  ],
+  "intensidad": "intensa",
+  "tema": "oscuro",
+  "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.3,
+      "style": 0.6
+    },
+    "etiqueta": "excited"
+  },
+  "musica": {
+    "archivo": "music/mixkit-better-times-are-coming-173.mp3",
+    "desde": 2.13,
+    "bpm": 120,
+    "titulo": "Better Times are Coming",
+    "licencia": "Mixkit Free License"
+  },
+  "tomas": [
+    {
+      "archivo": "clips/volta/hero-b.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-22-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 0.3,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 0
+          },
+          {
+            "t": 0.4,
+            "y": 0
+          },
+          {
+            "t": 4.4,
+            "y": 3000,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 3000
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/macro/volta-total-4x.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-22-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 4,
+        "duracion": 4.6,
+        "inicio": 1.5,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 13000
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/volta/plazas-b.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-22-a",
+        "fps": 60,
+        "dispositivo": "escritorio",
+        "escala": 2,
+        "duracion": 4.6,
+        "inicio": 0.5,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 12450
+          },
+          {
+            "t": 0.4,
+            "y": 12450
+          },
+          {
+            "t": 4.4,
+            "y": 12950,
+            "curva": "suave"
+          },
+          {
+            "t": 4.6,
+            "y": 12950
+          }
+        ],
+        "acciones": [
+          {
+            "t": 2.6,
+            "tipo": "click",
+            "selector": "#dias label:has-text(\"Quedan 3\")"
+          }
+        ]
+      }
+    },
+    {
+      "archivo": "clips/volta/reserva-movil-b.mp4",
+      "toma": {
+        "carpeta": "sites/2026-12-22-a",
+        "fps": 60,
+        "dispositivo": "movil",
+        "escala": 3,
+        "duracion": 7.5,
+        "inicio": 1,
+        "scroll": [
+          {
+            "t": 0,
+            "y": 9950
+          },
+          {
+            "t": 1.4,
+            "y": 9950
+          },
+          {
+            "t": 3.2,
+            "y": 10640,
+            "curva": "suave"
+          },
+          {
+            "t": 4.4,
+            "y": 10640
+          },
+          {
+            "t": 5.8,
+            "y": 11250,
+            "curva": "suave"
+          },
+          {
+            "t": 7.5,
+            "y": 11250
+          }
+        ],
+        "acciones": [
+          {
+            "t": 3.6,
+            "tipo": "click",
+            "selector": "#reservar label:has-text(\"El Raval\")"
+          },
+          {
+            "t": 6.3,
+            "tipo": "hover",
+            "selector": "#enviar"
+          }
+        ]
+      }
+    }
+  ],
+  "planos": [
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "clip": "clips/volta/hero-b.mp4",
+      "recorte": 0,
+      "frase": {
+        "id": "b1",
+        "tono": "gancho",
+        "etiqueta": "excited",
+        "texto": "Tu web echa a tus clientes. Por tres fallos.",
+        "pantalla": "Tu web echa a tus clientes. \n Por 3 fallos.",
+        "grad": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "macro",
+      "compases": 3,
+      "numero": "1",
+      "clip": "clips/macro/volta-total-4x.mp4",
+      "recorte": 0,
+      "toque": 9,
+      "pieza": {
+        "w": 1000,
+        "h": 200,
+        "x": 0.74,
+        "y": 0.61
+      },
+      "frase": {
+        "id": "b2",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Uno: el precio sorpresa. Aquí, el cliente ve el total antes de llamarte.",
+        "pantalla": "Uno: el precio sorpresa. \n Aquí, el cliente ve \n el total antes \n de llamarte.",
+        "grad": [
+          9
+        ]
+      }
+    },
+    {
+      "tipo": "navegador",
+      "compases": 2,
+      "numero": "2",
+      "clip": "clips/volta/plazas-b.mp4",
+      "recorte": 0.2,
+      "frase": {
+        "id": "b3",
+        "tono": "cuerpo",
+        "etiqueta": "excited",
+        "texto": "Dos: no saber si quedan plazas. Aquí, cada día lo dice.",
+        "pantalla": "Dos: no saber \n si quedan plazas. \n Aquí, cada día \n lo dice.",
+        "grad": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "tipo": "movil",
+      "compases": 3,
+      "numero": "3",
+      "clip": "clips/volta/reserva-movil-b.mp4",
+      "recorte": 0.3,
+      "frase": {
+        "id": "b4",
+        "tono": "cuerpo",
+        "etiqueta": "confident",
+        "texto": "Tres: el punto de encuentro, después de pagar. Aquí, ya está en la reserva.",
+        "pantalla": "Tres: el punto de encuentro, \n después de pagar. \n Aquí, ya está \n en la reserva.",
+        "grad": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "tipo": "cierre",
+      "compases": 3,
+      "pregunta": {
+        "id": "b5",
+        "tono": "pregunta",
+        "etiqueta": "curious",
+        "texto": "¿Cuáles tiene la tuya?",
+        "pantalla": "¿Cuáles tiene \n la tuya?",
+        "grad": [
+          3
+        ]
+      },
+      "cta": {
+        "id": "b6",
+        "tono": "cierre",
+        "etiqueta": "confident",
+        "texto": "Webs desde seiscientos euros más IVA. Escríbenos «web»: primera llamada gratis.",
+        "pantalla": "Webs desde 600 € + IVA. \n Escríbenos «WEB»: \n primera llamada gratis.",
+        "grad": [
+          2
+        ]
+      }
+    }
+  ]
+}

@@ -40,6 +40,10 @@
     {
       "q": "barcelona el born church",
       "uso": "sin uso nuevo"
+    },
+    {
+      "q": "coffee cup bakery counter",
+      "uso": "tarjeta 09:00 (ronda 2: sustituye a los cruasanes repetidos)"
     }
   ],
   "procesado": "Versiones de 1800 px (img/web/) y texturas de 1024 px (img/web/t-*) con sharp"

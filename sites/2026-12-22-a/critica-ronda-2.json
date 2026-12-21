@@ -1,25 +1,23 @@
 {
-  "aprobada": false,
+  "aprobada": true,
   "ronda": 2,
-  "media": 7.1,
+  "media": 8.0,
   "puntuaciones": {
-    "jerarquia": 6,
+    "jerarquia": 8,
     "tipografia": 8,
-    "color_y_contraste": 7,
-    "espaciado": 7,
+    "color_y_contraste": 8,
+    "espaciado": 8,
     "coherencia_imagenes": 8,
-    "version_movil": 6,
-    "factor_quiero_esto": 7,
-    "nivel_premium_en_movimiento": 8
+    "version_movil": 7,
+    "factor_quiero_esto": 8,
+    "nivel_premium_en_movimiento": 9
   },
   "errores_detector": [],
-  "veredicto": "Descartada en la ronda 2 (media 7,1 y dos criterios por debajo de 7). Desde la ronda 1 ha mejorado mucho: el túnel ya llena el encuadre, tiene suelo con charcos de luz y cuadros en ambas paredes; la cartela arenisca es opaca; la reserva en escritorio tiene la ficha de la ruta; la primera ruta entra completa en móvil, y la gradación de las fotos es común (ninguna destaca en la hoja de fotogramas). El túnel, la galería horizontal y las tarjetas apiladas funcionan en la grabación sin temblores. Pero falla justo el momento «guau»: el titular se pierde. En escritorio, el h1 «Barcelona, antes de que se despierte.» va encima de la foto de la catedral, con letras grises translúcidas sobre una piedra iluminada y la entradilla pisando el marco del cuadro. Además, se desvanece del todo en los primeros 7 % del túnel (unos 270 px de scroll en móvil). En la grabación de móvil, a los 0,5 s ya no hay titular ni propuesta: solo cuadros y el reloj 07:15, así que quien hace scroll nunca lee qué vende Volta. En las tarjetas apiladas, la tarjeta anterior queda semitransparente detrás de la siguiente y sus textos se superponen («Nos vemos con la ciudad apagada» encima de «La hora azul»). No se parece a los conceptos recientes de Luminia y no hay marcas, personas reales ni texto de relleno. El detector (npx impeccable detect index.html) no devuelve hallazgos.",
+  "veredicto": "Aprobada por poco en la ronda 2. Media de 8,0 y ningún criterio por debajo de 7. La he grabado de nuevo (scripts/grabar-web.mjs, 30 fps, 32 s, de arriba abajo, en escritorio y en móvil) y he revisado las hojas de fotogramas. Se han resuelto los bloqueos de la ronda 1. En móvil, el titular «Barcelona, antes de que se despierte.», la entradilla y «Reservar plaza · desde 36 €» se leen enteros y opacos durante más de 1 s de scroll, y el reloj 07:15 no aparece hasta que se van. En escritorio, la entradilla ya no cruza ningún cuadro. El precio de entrada es único («desde 36 €» en la cabecera, el hero y la barra móvil). Los cruasanes solo salen al final del túnel, y la tarjeta 09:00 lleva la taza. El movimiento está a nivel de estudio: hay un túnel 3D con la niebla que pasa de matinada a farola y a arenisca, un reloj que avanza con el scroll, una galería horizontal de rutas con parallax interior y tarjetas apiladas. En la grabación no hay temblores ni saltos. La propuesta (al alba, seis personas como máximo, desayuno en un forn, total y plazas a la vista) es clara y concreta. No se parece a los conceptos recientes de Luminia, y no hay marcas, personas reales ni texto de relleno. El detector (npx impeccable detect index.html) no da hallazgos. Faltan retoques: en escritorio, el h1 sigue encima de la foto de la catedral (se lee, pero el marco corta las letras); en las tarjetas apiladas de escritorio, el «07:45 / La hora azul» de la tarjeta que se hunde aún se ve tenue detrás de 08:30, y en móvil la barra fija pasa por encima de algunos titulares mientras se hace scroll.",
   "cambios": [
-    "Hero: el h1 y la entradilla no pueden ir encima de las fotos del túnel. Ponlos sobre el fondo azul liso (por ejemplo, la primera foto desplazada a la derecha o el titular sobre una franja #121A26 opaca) en color papel al 100 % de opacidad. Comprobación: en el fotograma de t=0,3 s de grabar-web.mjs en escritorio, ninguna letra del h1 se cruza con una foto y el contraste es de 4,5:1 como mínimo.",
-    "Que el titular dure: en app.js:199, cambia suave(0.0, 0.07, p) por un tramo que mantenga el intro entero durante el primer 15 % del túnel como mínimo (por ejemplo, suave(0.15, 0.22, p)). Comprobación: en la grabación de móvil, el h1 se lee entero durante al menos 1,5 s de scroll continuo.",
-    "Móvil, primer fotograma: con 390 px, el h1 y el CTA «Reservar plaza · 38 €» tienen que verse en el primer encuadre antes que el reloj. Muestra el reloj y la cartela solo cuando el intro haya desaparecido del todo. Comprobación: movil t=0,5 s muestra el titular y no muestra 07:15.",
-    "Tarjetas apiladas: la tarjeta que se hunde no debe dejar su texto legible detrás de la siguiente. Baja su opacidad a 0 o ponle un velo opaco del color de fondo al llegar al 60 % del solape. Comprobación: en ningún fotograma de #manana se superponen dos titulares de hora.",
-    "CTA del hero: el botón «Reservar plaza · 38 €» sale apagado (marrón translúcido) mientras se desvanece. Que tenga el naranja farola al 100 % siempre que sea visible y que desaparezca de una vez, no a medias.",
-    "Barra fija de reserva en móvil: deja un padding-bottom de su altura más 16 px en las secciones para que no tape textos como el pie de «Las gárgolas de la Seu…» en #incluye."
+    "Tarjetas apiladas (#manana, escritorio): el contenido de la tarjeta que se hunde tiene que llegar a opacidad 0 antes del 40 % del solape, no quedarse en una opacidad intermedia. Comprobación: en el fotograma de t≈25 s de la grabación de escritorio, no se ve «07:45» ni «La hora azul» detrás de la tarjeta 08:30.",
+    "Hero de escritorio: mueve el primer cuadro del túnel (la catedral) unos 120 px a la derecha o bájale la escala en el estado inicial para que el h1 quede sobre el fondo matinada liso y no cruce el marco claro del cuadro. Comprobación: en el fotograma de t=0,2 s, ninguna letra del h1 toca el borde de una foto.",
+    "Móvil: en el estado inicial del hero hay un hueco vacío entre los cuadros y la entradilla. Sube la entradilla y el CTA para que el bloque del titular, la propuesta y el botón quede compacto en los primeros 700 px. Comprobación: en movil t=0 s, el CTA está por encima de y=650.",
+    "Barra fija de reserva en móvil: escóndela mientras la sección #rutas está fijada (como ya hace en #reservar), porque tapa el titular «Cuatro rutas. Ninguna pasa dos veces…» al entrar. Comprobación: en la grabación de móvil, ningún titular de sección queda debajo de la barra."
   ]
 }

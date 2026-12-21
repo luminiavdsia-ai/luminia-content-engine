@@ -154,5 +154,18 @@
     "ancho": 5472,
     "alto": 3072,
     "fecha": "2026-12-21"
+  },
+  {
+    "archivo": "pixabay-5037800.jpg",
+    "fuente": "Pixabay",
+    "id": 5037800,
+    "autor": "JessicaKwok",
+    "pagina": "https://pixabay.com/photos/coffee-cafe-drink-cup-beverage-5037800/",
+    "licencia": "Pixabay Content License",
+    "busqueda": "coffee cup bakery counter",
+    "ancho": 3785,
+    "alto": 5678,
+    "fecha": "2026-12-21",
+    "nota": "Recortada (img/web) por debajo de la persona desenfocada del fondo: solo quedan la taza, la barra y los taburetes"
   }
 ]

@@ -131,7 +131,7 @@ if (!reducido) {
       p.marco.scale.set(ancho + 0.1, alto + 0.1, 1);
       if (p.primero) {
         // la primera foto, casi de frente y grande: es el fotograma inicial
-        p.grupo.position.set(-((m ? 0.08 : 0.15) + ancho / 2), m ? 0.05 : 0.08, p.z);
+        p.grupo.position.set(-((m ? 0.08 : 0.15) + ancho / 2), m ? 0.05 : 0.34, p.z);
         p.grupo.rotation.y = 0.12;
         return;
       }
@@ -153,7 +153,7 @@ if (!reducido) {
         finZ = p.z - ESP + Math.min(dAlto, dAncho) * 0.97;
         return;
       }
-      lateral(p, p.primero ? (m ? 1.6 : 3.1) : (m ? 1.4 : 2.3));
+      lateral(p, p.primero ? (m ? 1.6 : 2.7) : (m ? 1.4 : 2.3));
     });
     rellenos.forEach((p) => lateral(p, m ? 1.3 : 2.1));
     sucio = true;
@@ -167,7 +167,9 @@ if (!reducido) {
 
   function dibuja() {
     const p = estado.p;
-    const viaje = suave(0.06, 1, p);
+    const m = movil();
+    // en móvil el titular se queda quieto y entero durante el primer 15 % del túnel
+    const viaje = suave(m ? 0.12 : 0.06, 1, p);
     const z = THREE.MathUtils.lerp(4, finZ, viaje);
     camara.position.set(raton.ax * 0.22 * (1 - viaje), raton.ay * 0.12 * (1 - viaje), z);
     camara.lookAt(camara.position.x * 0.4, camara.position.y * 0.4, z - 10);
@@ -196,10 +198,10 @@ if (!reducido) {
       gsap.fromTo(lugarTxt, { yPercent: 100 }, { yPercent: 0, duration: 0.5, ease: 'power3.out' });
     }
     // capas de texto
-    const fuera = suave(0.0, 0.07, p);
+    const fuera = m ? suave(0.15, 0.22, p) : suave(0.0, 0.07, p);
     gsap.set(intro, { autoAlpha: 1 - fuera, y: -fuera * 40 });
     // el reloj aparece entero de una vez: nunca a media opacidad
-    const verReloj = p > 0.05;
+    const verReloj = p > (m ? 0.22 : 0.07);
     if (verReloj !== relojVisible) { relojVisible = verReloj; gsap.to(relojEl, { autoAlpha: verReloj ? 1 : 0, duration: 0.35, ease: 'power2.out', overwrite: true }); }
     cabecera.classList.toggle('clara', p > 0.6);
   }
@@ -250,10 +252,11 @@ if (!reducido) {
   const tarjetas = gsap.utils.toArray('.tarjeta');
   tarjetas.forEach((t, i) => {
     if (i === tarjetas.length - 1) return;
-    gsap.to(t, {
-      scale: movil() ? 0.86 : 0.76, rotationX: movil() ? 18 : 34, autoAlpha: 0.2, ease: 'none',
-      scrollTrigger: { trigger: tarjetas[i + 1], start: 'top bottom', end: () => `top ${movil() ? 76 : innerHeight * 0.13}px`, scrub: 0.3 },
-    });
+    // la tarjeta se hunde y, antes del 60 % del solape, su contenido ya no se ve:
+    // nunca se leen dos horas ni dos titulares a la vez
+    const tl = gsap.timeline({ scrollTrigger: { trigger: tarjetas[i + 1], start: 'top bottom', end: () => `top ${movil() ? 76 : innerHeight * 0.13}px`, scrub: 0.3 } });
+    tl.to(t, { scale: movil() ? 0.86 : 0.76, rotationX: movil() ? 18 : 34, ease: 'none', duration: 1 }, 0)
+      .to(t.children, { autoAlpha: 0, ease: 'none', duration: 0.3 }, 0.08);
   });
 }
 
