@@ -62,6 +62,9 @@ function agente(nombre, prompt, que = '') {
     const espera = esperaHastaRenovar(`${res.result ?? ''} ${r.stderr ?? ''}`);
     log(`límite de uso de Claude: espero ${Math.round(espera / 60)} min y sigo`);
     latido({ actor: nombre, tipo: 'nota', paso: pasoActual, texto: `Límite de uso: espera ${Math.round(espera / 60)} min`, dia });
+    // En GitHub cada minuto de espera cuenta en la cuota del mes (se agotó el 19-12): allí no se espera,
+    // se sale y el siguiente intento programado reanuda desde este paso.
+    if (process.env.GITHUB_ACTIONS) throw new Error(`Límite de uso de Claude; se reanuda en el siguiente intento (renueva en ${Math.round(espera / 60)} min)`);
     spawnSync('sleep', [String(espera)]);
     r = lanzar(); res = {};
     try { res = JSON.parse(r.stdout); } catch { /* salida no JSON */ }
