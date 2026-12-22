@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-23",
+ "web": {
+  "id": "2026-12-23-a",
+  "carpeta": "sites/2026-12-23-a",
+  "sector": "Organización de eventos y bodas",
+  "sector_id": "organizacion-eventos",
+  "grupo": "servicios",
+  "ciudad": "Bilbao",
+  "estilo": "Orgánico táctil"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-23-A",
+   "formato": "sector",
+   "gancho_tipo": "pov",
+   "gancho_intensidad": "media",
+   "intensidad": "media",
+   "tema": "oscuro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-deep-urban-623",
+   "precio_en_voz": false
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-23-B",
+   "formato": "errores",
+   "gancho_tipo": "reto",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-minimal-emotion-160",
+   "precio_en_voz": false
+  }
+ ]
+}

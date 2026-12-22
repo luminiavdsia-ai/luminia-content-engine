@@ -1,0 +1,110 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs)",
+  "busquedas": [
+    {
+      "q": "wedding table outdoor lights",
+      "uso": "retirada en la ronda 1"
+    },
+    {
+      "q": "long table dinner garden candles",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wedding table setting flowers",
+      "uso": "retirada en la ronda 1"
+    },
+    {
+      "q": "wedding tent decoration",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "string lights night garden",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "banquet table glasses",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wedding ceremony chairs garden",
+      "uso": "recorrido, meses antes, recorrido, sábado"
+    },
+    {
+      "q": "rain window drops green",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "peony bouquet",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "greenhouse dinner table",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wedding reception marquee",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "basque country green hills",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wedding table long outdoor",
+      "uso": "plan al sol, hero y plan a cubierto"
+    },
+    {
+      "q": "outdoor wedding chairs lawn",
+      "uso": "precios, solo el día"
+    },
+    {
+      "q": "event table candles evening",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "rustic barn wedding table",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "raindrops umbrella",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "yellow flowers table decoration",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "hydrangea pink vase",
+      "uso": "retirada en la ronda 1"
+    },
+    {
+      "q": "conference dinner event tables",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "place setting napkin plate",
+      "uso": "precios, empresa y familia"
+    },
+    {
+      "q": "wedding table decoration",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "white flowers wooden table vase",
+      "uso": "recorrido, lunes (ronda 1)"
+    },
+    {
+      "q": "rustic wedding table white flowers",
+      "uso": "recorrido, jueves (ronda 1)"
+    },
+    {
+      "q": "wedding candles wood table",
+      "uso": "precios, boda completa (ronda 1)"
+    },
+    {
+      "q": "outdoor dinner table candles evening",
+      "uso": "cierre (ronda 1)"
+    }
+  ],
+  "procesado": "Versiones web con sharp en img/web/. La API entrega 1280 px como máximo; las tres fotos a pantalla completa están reescaladas a 1920 px."
+}

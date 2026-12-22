@@ -1,0 +1,179 @@
+{
+  "imagenes": [
+    {
+      "archivo": "pixabay-3784613.jpg",
+      "fuente": "Pixabay",
+      "id": 3784613,
+      "autor": "Afishera",
+      "pagina": "https://pixabay.com/photos/table-three-the-scenery-celebration-3784613/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "wedding candles wood table",
+      "ancho": 5760,
+      "alto": 3840,
+      "fecha": "2026-12-22",
+      "uso": "precios, boda completa",
+      "version_web": "img/web/3784613.jpg"
+    },
+    {
+      "archivo": "pixabay-2701861.jpg",
+      "fuente": "Pixabay",
+      "id": 2701861,
+      "autor": "Schanin",
+      "pagina": "https://pixabay.com/photos/deco-water-ostrich-bunch-of-flowers-2701861/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "rustic wedding table white flowers",
+      "ancho": 5184,
+      "alto": 3456,
+      "fecha": "2026-12-22",
+      "uso": "recorrido, jueves",
+      "version_web": "img/web/2701861.jpg",
+      "nota": "Recortada para dejar fuera un cartel con nombres"
+    },
+    {
+      "archivo": "pixabay-1193840.jpg",
+      "fuente": "Pixabay",
+      "id": 1193840,
+      "autor": "TonnyNijkrake",
+      "pagina": "https://pixabay.com/photos/flowers-wedding-marry-bouquet-1193840/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "wedding ceremony chairs garden",
+      "ancho": 1920,
+      "alto": 1282,
+      "fecha": "2026-12-22",
+      "uso": "recorrido, meses antes",
+      "version_web": "img/web/1193840.jpg"
+    },
+    {
+      "archivo": "pixabay-2010263.jpg",
+      "fuente": "Pixabay",
+      "id": 2010263,
+      "autor": "Pip3ns",
+      "pagina": "https://pixabay.com/photos/chairs-yard-wedding-ornament-2010263/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "wedding ceremony chairs garden",
+      "ancho": 5472,
+      "alto": 3648,
+      "fecha": "2026-12-22",
+      "uso": "recorrido, sábado",
+      "version_web": "img/web/2010263.jpg"
+    },
+    {
+      "archivo": "pixabay-1433494.jpg",
+      "fuente": "Pixabay",
+      "id": 1433494,
+      "autor": "JillWellington",
+      "pagina": "https://pixabay.com/photos/dinner-table-home-table-setting-1433494/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "outdoor dinner table candles evening",
+      "ancho": 5513,
+      "alto": 3675,
+      "fecha": "2026-12-22",
+      "uso": "cierre",
+      "version_web": "img/web/1433494.jpg",
+      "nota": "Reescalada a 1920 px"
+    },
+    {
+      "archivo": "pixabay-7248590.jpg",
+      "fuente": "Pixabay",
+      "id": 7248590,
+      "autor": "JoelFazhari",
+      "pagina": "https://pixabay.com/photos/table-wedding-celebration-romantic-7248590/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "wedding table long outdoor",
+      "ancho": 5472,
+      "alto": 3648,
+      "fecha": "2026-12-22",
+      "uso": "plan al sol",
+      "version_web": "img/web/7248590.jpg"
+    },
+    {
+      "archivo": "pixabay-7248586.jpg",
+      "fuente": "Pixabay",
+      "id": 7248586,
+      "autor": "JoelFazhari",
+      "pagina": "https://pixabay.com/photos/table-wedding-celebration-romantic-7248586/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "wedding table long outdoor",
+      "ancho": 5461,
+      "alto": 3641,
+      "fecha": "2026-12-22",
+      "uso": "hero y plan a cubierto",
+      "version_web": "img/web/7248586.jpg"
+    },
+    {
+      "archivo": "pixabay-3331552.jpg",
+      "fuente": "Pixabay",
+      "id": 3331552,
+      "autor": "filipstraznicky",
+      "pagina": "https://pixabay.com/photos/wedding-olomouc-konvikt-city-park-3331552/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "outdoor wedding chairs lawn",
+      "ancho": 5184,
+      "alto": 3456,
+      "fecha": "2026-12-22",
+      "uso": "precios, solo el día",
+      "version_web": "img/web/3331552.jpg"
+    },
+    {
+      "archivo": "pixabay-3029416.jpg",
+      "fuente": "Pixabay",
+      "id": 3029416,
+      "autor": "bildgebende_Momente",
+      "pagina": "https://pixabay.com/photos/flower-table-decoration-wood-3029416/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "white flowers wooden table vase",
+      "ancho": 5136,
+      "alto": 3888,
+      "fecha": "2026-12-22",
+      "uso": "recorrido, lunes",
+      "version_web": "img/web/3029416.jpg",
+      "nota": "Saturación bajada para igualarla con el resto"
+    },
+    {
+      "archivo": "pixabay-710040.jpg",
+      "fuente": "Pixabay",
+      "id": 710040,
+      "autor": "RealAKP",
+      "pagina": "https://pixabay.com/photos/table-food-lunch-breakfast-fresh-710040/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "place setting napkin plate",
+      "ancho": 4126,
+      "alto": 2751,
+      "fecha": "2026-12-22",
+      "uso": "precios, empresa y familia",
+      "version_web": "img/web/710040.jpg"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Corben",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts"
+    },
+    {
+      "nombre": "Wix Madefor Text",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts"
+    }
+  ],
+  "iconos": [
+    {
+      "nombre": "Lucide (phone, plus, minus, check)",
+      "licencia": "ISC"
+    }
+  ],
+  "librerias": [
+    {
+      "nombre": "GSAP y ScrollTrigger",
+      "licencia": "GSAP Standard License (gratuita)"
+    },
+    {
+      "nombre": "Three.js",
+      "licencia": "MIT"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    }
+  ]
+}

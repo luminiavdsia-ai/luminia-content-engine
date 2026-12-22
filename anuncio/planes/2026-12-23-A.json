@@ -1,0 +1,281 @@
+{
+ "id": "2026-12-23-A",
+ "formato": "sector",
+ "negocio": "Aterune",
+ "url": "concepto-aterune.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "media",
+ "tema": "oscuro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.4,
+   "style": 0.45
+  },
+  "etiqueta": "confident"
+ },
+ "musica": {
+  "archivo": "music/mixkit-deep-urban-623.mp3",
+  "desde": 15.96,
+  "bpm": 124,
+  "titulo": "Deep Urban",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/aterune/lona-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-23-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 1.5,
+    "duracion": 5.8,
+    "inicio": 0.6,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 5.4,
+      "y": 2900,
+      "curva": "suave"
+     },
+     {
+      "t": 5.8,
+      "y": 2900,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/aterune/dos-planes-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-23-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 4.6,
+    "inicio": 1,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 3300,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 3300,
+      "curva": "suave"
+     },
+     {
+      "t": 3.8,
+      "y": 4300,
+      "curva": "suave"
+     },
+     {
+      "t": 4.6,
+      "y": 4300,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/aterune/reserva-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-23-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7,
+    "inicio": 1,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 8125,
+      "curva": "suave"
+     },
+     {
+      "t": 0.3,
+      "y": 8125,
+      "curva": "suave"
+     },
+     {
+      "t": 1.4,
+      "y": 8450,
+      "curva": "suave"
+     },
+     {
+      "t": 7,
+      "y": 8450,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.9,
+      "tipo": "click",
+      "selector": "[data-dia=\"19\"]"
+     },
+     {
+      "t": 3.2,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 3.8,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 5,
+      "tipo": "hover",
+      "selector": "#guardar"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/aterune/jueves-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-23-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 6,
+    "inicio": 1,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 5580,
+      "curva": "suave"
+     },
+     {
+      "t": 0.4,
+      "y": 5580,
+      "curva": "suave"
+     },
+     {
+      "t": 5.6,
+      "y": 7700,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 7700,
+      "curva": "suave"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/aterune/lona-a.mp4",
+   "recorte": 0,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "curious",
+    "texto": "POV: tu web contesta antes de que pregunten.",
+    "pantalla": "POV: tu web contesta \n antes de que pregunten.",
+    "grad": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/aterune/dos-planes-a.mp4",
+   "recorte": 0,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Comparan tus planes ellos solos, antes de llamarte.",
+    "pantalla": "Comparan tus planes \n ellos solos, \n antes de llamarte.",
+    "grad": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/aterune/reserva-movil-a.mp4",
+   "recorte": 0,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "excited",
+    "texto": "Ven qué sábado está libre y lo guardan desde el móvil.",
+    "pantalla": "Ven qué sábado \n está libre \n y lo guardan \n desde el móvil.",
+    "grad": [
+     10
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/aterune/jueves-a.mp4",
+   "recorte": 0,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Ven cómo trabajas y te escriben con más confianza.",
+    "pantalla": "Ven cómo trabajas \n y te escriben \n con más confianza.",
+    "grad": [
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿La tuya contesta así?",
+    "pantalla": "¿La tuya \n contesta así?",
+    "grad": [
+     2,
+     3
+    ]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

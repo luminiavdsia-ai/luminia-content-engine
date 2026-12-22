@@ -255,6 +255,46 @@
    "duracion": null,
    "precio_en_voz": true,
    "web_estilo": "Galería cinética"
+  },
+  {
+   "id": "2026-12-23-A",
+   "estado": "publicado",
+   "publicado": "2026-12-23",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Aterune",
+   "gancho_tipo": "pov",
+   "gancho": "POV: tu web contesta antes de que pregunten.",
+   "intensidad": "media",
+   "tema": "oscuro",
+   "voz": "Álex",
+   "musica": "mixkit-deep-urban-623",
+   "mixkit": "mixkit-deep-urban-623",
+   "bpm": 124,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Orgánico táctil"
+  },
+  {
+   "id": "2026-12-23-B",
+   "estado": "publicado",
+   "publicado": "2026-12-23",
+   "franja": "B",
+   "metricas": null,
+   "formato": "errores",
+   "negocio": "Aterune",
+   "gancho_tipo": "reto",
+   "gancho": "Te reto: pon tu web a prueba. Tres fallos.",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": "David Martín",
+   "musica": "mixkit-minimal-emotion-160",
+   "mixkit": "mixkit-minimal-emotion-160",
+   "bpm": 128,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Orgánico táctil"
   }
  ]
 }

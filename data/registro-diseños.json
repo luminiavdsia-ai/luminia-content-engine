@@ -269,5 +269,33 @@
     "movimiento": "alta",
     "efecto": "tunel-galeria-3d",
     "registrada": "2026-12-21T14:09:41.477Z"
+  },
+  {
+    "id": "2026-12-23-a",
+    "nombre": "Aterune",
+    "sector": "organizacion-eventos",
+    "ciudad": "Bilbao",
+    "funcion": "consultar si un sábado está libre y ver el precio desde el principio, en una organizadora que diseña cada boda con dos planes cerrados (al sol y a cubierto) por el mismo precio",
+    "estilo": "organico-tactil",
+    "estructura": "rejilla-asimetrica",
+    "paleta": {
+      "familia": "chubasquero-peonia-burdeos",
+      "modo": "claro",
+      "colores": [
+        "#F2B51D",
+        "#F4D3D0",
+        "#4A0F22",
+        "#C2355B"
+      ]
+    },
+    "tipografias": {
+      "titulos": "Corben",
+      "texto": "Wix Madefor Text"
+    },
+    "imagen": "3d",
+    "hero": "lona encerada amarilla con gotas de sirimiri y el lema estampado, que se hunde bajo el cursor y se recoge hacia arriba al hacer scroll hasta quedar como toldo sobre la mesa puesta",
+    "movimiento": "alta",
+    "efecto": "tela",
+    "registrada": "2026-12-22T11:00:14.830Z"
   }
 ]

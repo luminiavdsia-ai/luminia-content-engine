@@ -1,0 +1,265 @@
+{
+ "id": "2026-12-23-B",
+ "formato": "errores",
+ "negocio": "Aterune",
+ "url": "concepto-aterune.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "intensa",
+ "tema": "claro",
+ "voz": {
+  "id": "Nh2zY9kknu6z4pZy6FhD",
+  "nombre": "David Martín",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.3,
+   "style": 0.6
+  },
+  "etiqueta": "excited"
+ },
+ "musica": {
+  "archivo": "music/mixkit-minimal-emotion-160.mp3",
+  "desde": 2.29,
+  "bpm": 128,
+  "titulo": "Minimal Emotion",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/aterune/lona-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-23-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 1.5,
+    "duracion": 4.6,
+    "inicio": 0.6,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 0.3,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 4.4,
+      "y": 1700,
+      "curva": "suave"
+     },
+     {
+      "t": 4.6,
+      "y": 1700,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/aterune/precios-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-23-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 6,
+    "inicio": 1,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 9158,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 9158,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.8,
+      "tipo": "click",
+      "selector": ".tarifa:nth-of-type(2) button"
+     },
+     {
+      "t": 3.6,
+      "tipo": "click",
+      "selector": ".tarifa:nth-of-type(3) button"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/aterune/lluvia-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-23-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 6,
+    "inicio": 1,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 2600,
+      "curva": "suave"
+     },
+     {
+      "t": 0.8,
+      "y": 2600,
+      "curva": "suave"
+     },
+     {
+      "t": 4.8,
+      "y": 3500,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 3500,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/macro/aterune-sabados-4x.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-23-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 4,
+    "duracion": 6.5,
+    "inicio": 1.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 10144,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 3,
+      "tipo": "click",
+      "selector": "[data-dia=\"19\"]"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/aterune/lona-b.mp4",
+   "recorte": 0,
+   "frase": {
+    "id": "b1",
+    "tono": "gancho",
+    "etiqueta": "excited",
+    "texto": "Te reto: pon tu web a prueba. Tres fallos.",
+    "pantalla": "Te reto: pon tu web \n a prueba. 3 fallos.",
+    "grad": [
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/aterune/precios-b.mp4",
+   "recorte": 0,
+   "numero": "1",
+   "frase": {
+    "id": "b2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Uno: esconder el precio. A la vista, llaman sabiendo cuánto cuesta.",
+    "pantalla": "Uno: esconder el precio. \n A la vista, llaman \n sabiendo cuánto cuesta.",
+    "tam": 72,
+    "grad": [
+     3
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/aterune/lluvia-movil-b.mp4",
+   "recorte": 0,
+   "numero": "2",
+   "frase": {
+    "id": "b3",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Dos: callar la gran duda. Aquí ven que hay plan si llueve.",
+    "pantalla": "Dos: callar la gran duda. \n Aquí ven que hay plan \n si llueve.",
+    "tam": 72,
+    "grad": [
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "tipo": "macro",
+   "compases": 3,
+   "numero": "3",
+   "clip": "clips/macro/aterune-sabados-4x.mp4",
+   "recorte": 0,
+   "toque": 7,
+   "pieza": {
+    "w": 868,
+    "h": 280,
+    "x": 0.348,
+    "y": 0.5
+   },
+   "frase": {
+    "id": "b4",
+    "tono": "cuerpo",
+    "etiqueta": "excited",
+    "texto": "Tres: no decir qué fechas quedan. Aquí lo ven sin preguntarte.",
+    "pantalla": "Tres: no decir \n qué fechas quedan. \n Aquí lo ven sin preguntarte.",
+    "tam": 72,
+    "grad": [
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "b5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Cuántos tiene la tuya?",
+    "pantalla": "¿Cuántos tiene \n la tuya?",
+    "grad": [
+     3
+    ]
+   },
+   "cta": {
+    "id": "b6",
+    "tono": "cierre",
+    "etiqueta": "confident",
+    "texto": "Escríbenos «web» y la revisamos juntos. Primera llamada gratis.",
+    "pantalla": "Escríbenos «WEB» \n y la revisamos juntos. \n Primera llamada gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

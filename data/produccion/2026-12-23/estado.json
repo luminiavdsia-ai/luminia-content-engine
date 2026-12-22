@@ -1,0 +1,241 @@
+{
+ "dia": "2026-12-23",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-22T10:24:02.088Z",
+   "dato": {
+    "dia": "2026-12-23",
+    "web": {
+     "id": "2026-12-23-a",
+     "carpeta": "sites/2026-12-23-a",
+     "sector": "Organización de eventos y bodas",
+     "sector_id": "organizacion-eventos",
+     "grupo": "servicios",
+     "ciudad": "Bilbao",
+     "estilo": "Orgánico táctil"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-23-A",
+      "formato": "sector",
+      "gancho_tipo": "pov",
+      "gancho_intensidad": "media",
+      "intensidad": "media",
+      "tema": "oscuro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-deep-urban-623",
+      "precio_en_voz": false
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-23-B",
+      "formato": "errores",
+      "gancho_tipo": "reto",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-minimal-emotion-160",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-22T10:24:05.898Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-deep-urban-623.mp3",
+     "desde": 15.96,
+     "bpm": 124,
+     "mixkit": "mixkit-deep-urban-623"
+    },
+    "B": {
+     "archivo": "music/mixkit-minimal-emotion-160.mp3",
+     "desde": 2.29,
+     "bpm": 128,
+     "mixkit": "mixkit-minimal-emotion-160"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-22T11:00:19.179Z",
+   "dato": {
+    "carpeta": "sites/2026-12-23-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-22T11:28:33.290Z",
+   "dato": {
+    "ronda": 2,
+    "media": 8.69
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-22T11:31:02.970Z",
+   "dato": {
+    "ids": [
+     "2026-12-23-A",
+     "2026-12-23-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-22T11:32:13.539Z",
+   "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2026-12-22T12:44:52.929Z",
+   "dato": {
+    "2026-12-23-A": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico sin errores: 27,9 s, 1080x1920, -14,3 LUFS, sin negros ni tramos congelados, voz completa y cierre con llamada.",
+      "La web se ve grande durante cerca del 69 % del vídeo (el cierre empieza en 19,35 s) y la etiqueta «Concepto de diseño · Aterune» aparece en los fotogramas de web revisados.",
+      "Cierre correcto: «Escríbenos «WEB»», luminiadesign.com en el botón, «Desde 600 € + IVA» y «Primera llamada gratis». No se ven faltas en pantalla ni en los pies, que además declaran que el negocio es ficticio.",
+      "Observación no bloqueante: en el plano móvil la etiqueta tapa el campo vacío de nombre, pero los textos, la fecha, el contador y el botón siguen legibles.",
+      "Observación no bloqueante: a 1,4 s el gancho en pantalla solo muestra «POV:»; la web ya se ve con «Que llueva». Es como mucho un fallo de calidad y no basta para rehacer.",
+      "Temblores: no se aprecian indicios en los 8 fotogramas clave ni en las curvas de scroll del plan, que son suaves. Con fotogramas sueltos no se puede comprobar el movimiento fotograma a fotograma."
+     ],
+     "arreglos": []
+    },
+    "2026-12-23-B": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico aprobado y sin errores: 28,3 s, 1080x1920 a 60 fps, sin negros ni congelados, -14,4 LUFS.",
+      "La web ocupa alrededor del 73 % del vídeo (el cierre empieza en 20,6 s) y lleva «Concepto de diseño · Aterune» en los fotogramas en que se ve.",
+      "No se ven faltas de ortografía en los fotogramas ni en los pies. El cierre muestra luminiadesign.com y «Desde 600 € + IVA», y la voz dice «Escríbenos web».",
+      "Observación menor, no bloqueante: en el macro del calendario quedan cortados por la derecha «Toca una fecha…» y el formulario. Se lee como ampliación intencionada, con los días 12 y 19 destacados.",
+      "Observación menor, no bloqueante: en el plano del móvil la web se ve pequeña para el espacio libre que hay. El titular y las pestañas se leen; el texto del horario se lee con esfuerzo.",
+      "Límite de la revisión: los 8 fotogramas no incluyen fotogramas consecutivos de cada plano, así que los temblores no se han podido comprobar. No se ha visto el vídeo en movimiento ni se ha escuchado el audio."
+     ],
+     "arreglos": []
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2026-12-22T12:44:54.004Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2026-12-22T12:45:24.331Z",
+   "dato": {
+    "A": "programado",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2026-12-22T12:45:25.369Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-22T11:00:18.016Z",
+   "turnos": 54,
+   "coste_usd": 3.3886013999999998,
+   "entrada": 56,
+   "salida": 65457,
+   "cache": 2992427
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-22T11:11:55.498Z",
+   "turnos": 34,
+   "coste_usd": 1.4102953999999999,
+   "entrada": 26,
+   "salida": 13269,
+   "cache": 807457
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-22T11:20:20.939Z",
+   "turnos": 27,
+   "coste_usd": 1.214591,
+   "entrada": 32,
+   "salida": 15930,
+   "cache": 867075
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-22T11:28:31.972Z",
+   "turnos": 30,
+   "coste_usd": 0.8840496000000001,
+   "entrada": 24,
+   "salida": 9827,
+   "cache": 436988
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-22T11:31:01.880Z",
+   "turnos": 19,
+   "coste_usd": 0.47722600000000004,
+   "entrada": 22,
+   "salida": 13717,
+   "cache": 477760
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-22T11:32:12.329Z",
+   "turnos": 24,
+   "coste_usd": 0.40426130000000005,
+   "entrada": 9,
+   "salida": 12396,
+   "cache": 136313
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-22T11:58:22.839Z",
+   "turnos": 23,
+   "coste_usd": 0.23406910000000003,
+   "entrada": 12,
+   "salida": 4863,
+   "cache": 90591
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-22T12:28:36.389Z",
+   "turnos": 17,
+   "coste_usd": 0.1044157,
+   "entrada": 8,
+   "salida": 3623,
+   "cache": 31657
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-22T12:36:53.528Z",
+   "turnos": 16,
+   "coste_usd": 0.2536768,
+   "entrada": 16,
+   "salida": 5356,
+   "cache": 204288
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-22T12:44:49.486Z",
+   "turnos": 16,
+   "coste_usd": 0.1001255,
+   "entrada": 8,
+   "salida": 3445,
+   "cache": 31195
+  }
+ ]
+}

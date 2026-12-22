@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aterune · Bodas y eventos en Bilbao, llueva o no</title>
+<meta name="description" content="Organizamos bodas y eventos en Bilbao con dos planes cerrados, uno al sol y otro a cubierto, por el mismo precio. Mira qué sábados quedan libres.">
+<meta name="theme-color" content="#F2B51D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%234A0F22' d='M16 2c5 7 10 12 10 18a10 10 0 0 1-20 0C6 14 11 9 16 2z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Corben:wght@700&family=Wix+Madefor+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#reserva">Ir a las fechas</a>
+
+<header class="cabecera" id="cabecera">
+  <a class="marca" href="#inicio">Aterune</a>
+  <nav aria-label="Principal">
+    <a href="#planes">Los dos planes</a>
+    <a href="#jueves">Cómo se decide</a>
+    <a href="#precios">Precios</a>
+  </nav>
+  <a class="boton boton-chico" href="#reserva" data-iman>Ver sábados libres</a>
+</header>
+
+<main>
+<section class="escena" id="inicio" aria-label="Que llueva">
+  <span class="ancla" id="planes"></span>
+  <div class="fijo">
+    <div class="marco" id="marco">
+      <div class="fotos" id="fotos">
+        <img src="img/web/7248586.jpg" alt="Mesa larga de madera puesta bajo un toldo, junto a un muro de piedra">
+        <img id="fotoSol" src="img/web/7248590.jpg" alt="La misma mesa con los laterales abiertos al jardín y al monte">
+      </div>
+      <div class="sombra" id="sombra"></div>
+    </div>
+
+    <div class="planes" id="cajaPlanes">
+      <h2>La misma mesa, pensada dos veces</h2>
+      <div class="conmutador" role="group" aria-label="Elige el plan que quieres ver">
+        <i aria-hidden="true"></i>
+        <button type="button" data-plan="lluvia" aria-pressed="true">A cubierto</button>
+        <button type="button" data-plan="sol" aria-pressed="false">Al sol</button>
+      </div>
+      <dl class="horas">
+        <div><dt>12:30</dt><dd><span class="ll">Ceremonia en la nave de piedra, con la estufa encendida</span><span class="so">Ceremonia en el prado, de cara al monte</span></dd></div>
+        <div><dt>14:00</dt><dd><span class="ll">Aperitivo bajo la lona, sobre suelo de madera</span><span class="so">Aperitivo de pie, a la sombra de los robles</span></dd></div>
+        <div><dt>15:00</dt><dd><span class="ll">Mesa corrida, con el toldo cerrado</span><span class="so">La misma mesa, con los laterales abiertos</span></dd></div>
+        <div><dt>20:00</dt><dd><span class="ll">Baile en la nave, con la banda a cubierto</span><span class="so">Baile en la explanada, con guirnaldas</span></dd></div>
+      </dl>
+      <p class="igual">Los dos planes entran en el mismo presupuesto</p>
+    </div>
+
+    <div class="lona" id="lona"><h1 id="lema"><span>Que</span> <span>llueva</span></h1></div>
+
+    <div class="intro" id="intro">
+      <p>Organizamos bodas y eventos en Bilbao con dos planes cerrados desde el primer día, uno al sol y otro a cubierto. Por el mismo precio.</p>
+      <div class="acciones">
+        <a class="boton" href="#reserva" data-iman>Ver sábados libres</a>
+        <a class="enlace" href="#precios">Desde 1.900 €</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="recorrido" id="jueves" aria-labelledby="tJueves">
+  <div class="fijo">
+    <div class="pista" id="pista">
+      <svg class="hilo" id="hilo" aria-hidden="true"><path id="hiloFondo"/><path id="hiloAgua"/></svg>
+      <svg class="gota" id="gota" viewBox="0 0 32 40" aria-hidden="true"><path d="M16 1c5 9 14 16 14 25a14 14 0 0 1-28 0C2 17 11 10 16 1z"/></svg>
+      <div class="parada titular"><h2 id="tJueves">El plan se elige el jueves a las doce</h2><p>Hasta entonces no tienes que mirar el parte. Ya lo miramos nosotros.</p></div>
+      <article class="parada p1"><div class="canto" data-semilla="1"><img src="img/web/1193840.jpg" alt="Ramillete de flores blancas atado a una silla de madera"></div><div class="texto"><time>Meses antes</time><h3>Cierras los dos</h3><p>Eliges sitio, flores y menú. Te entregamos dos planos, dos horarios y un solo presupuesto.</p></div></article>
+      <article class="parada p2"><div class="canto" data-semilla="2"><img src="img/web/3029416.jpg" alt="Hortensias blancas y verdes en un jarrón de cobre sobre una mesa de madera"></div><div class="texto"><time>Lunes</time><h3>Te llamamos</h3><p>Repasamos contigo la previsión del valle, no la de la ciudad. Todavía no decides nada.</p></div></article>
+      <article class="parada p3"><div class="canto" data-semilla="3"><img src="img/web/2701861.jpg" alt="Flores blancas y una vela encendida sobre la mesa, con el prado detrás"></div><div class="texto"><time>Jueves, 12:00</time><h3>Dices cuál</h3><p>Avisamos a la finca, a cocina, a la banda y a las flores. Cambiar de plan no cuesta nada.</p></div></article>
+      <article class="parada p4"><div class="canto" data-semilla="4"><img src="img/web/2010263.jpg" alt="Tarro con flores colgado de una silla blanca en un prado"></div><div class="texto"><time>Sábado</time><h3>Te casas</h3><p>Montamos desde las ocho. Si a media tarde cambia el cielo, en veinte minutos hay techo.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="precios" id="precios" aria-labelledby="tPrecios">
+  <div class="precios-foto canto" id="precioFoto" data-semilla="6">
+    <img class="activa" src="img/web/3784613.jpg" alt="Centro de mesa con peonías de color ámbar, rodajas de tronco y velas blancas">
+    <img src="img/web/3331552.jpg" alt="Sillas y arco de ceremonia en un prado">
+    <img src="img/web/710040.jpg" alt="Mesa puesta con platos de barro y copas junto a una ventana">
+  </div>
+  <div class="precios-lista">
+    <h2 id="tPrecios">Precios a la vista, con la lluvia ya dentro</h2>
+    <div class="tarifa abierta"><h3><button type="button" aria-expanded="true" aria-controls="t0"><span>Boda completa</span><b>4.900 €</b></button></h3>
+      <div class="detalle" id="t0"><div><p>De la primera visita a la finca hasta que se apaga la última vela. Búsqueda de sitio y proveedores, los dos planes, la lona y un equipo de tres personas el día de la boda.</p></div></div></div>
+    <div class="tarifa"><h3><button type="button" aria-expanded="false" aria-controls="t1"><span>Solo el día</span><b>1.900 €</b></button></h3>
+      <div class="detalle" id="t1"><div><p>Ya lo tienes todo contratado y quieres soltarlo. Entramos un mes antes, cerramos el plan a cubierto y coordinamos el sábado entero.</p></div></div></div>
+    <div class="tarifa"><h3><button type="button" aria-expanded="false" aria-controls="t2"><span>Empresa y familia</span><b>2.400 €</b></button></h3>
+      <div class="detalle" id="t2"><div><p>Comidas de equipo, aniversarios y bautizos de 20 a 120 personas, cualquier día de la semana.</p></div></div></div>
+    <p class="nota">Precios de partida con IVA para 80 invitados. Finca, menú y música los pagas directamente a cada proveedor: no cobramos comisión.</p>
+  </div>
+</section>
+
+<section class="reserva" id="reserva" aria-labelledby="tReserva">
+  <div class="reserva-cab">
+    <h2 id="tReserva">Hacemos una boda por sábado</h2>
+    <p>Toca una fecha para ver si es tuya. Te la guardamos siete días sin pagar nada.</p>
+  </div>
+  <div class="reserva-cuerpo">
+    <div class="calendario">
+      <div class="meses" role="group" aria-label="Mes de 2027" id="meses"></div>
+      <div class="sabados" id="sabados" aria-live="polite"></div>
+      <p class="leyenda"><i></i> Libre <i class="no"></i> Ocupado</p>
+    </div>
+    <form class="ficha" id="ficha" novalidate>
+      <div class="ficha-form" id="fichaForm">
+        <p class="elegida" id="elegida" aria-live="polite">Sábado 12 de junio</p>
+        <div class="invitados"><span id="lInv">Invitados</span>
+          <div class="paso"><button type="button" id="menos" aria-label="Quitar diez invitados"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><output id="inv" aria-labelledby="lInv">80</output><button type="button" id="mas" aria-label="Añadir diez invitados"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div>
+        </div>
+        <label>Tu nombre<input id="nombre" name="nombre" autocomplete="given-name" required></label>
+        <label>Teléfono<input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required></label>
+        <p class="error" id="error" role="alert"></p>
+        <button class="boton boton-ancho" id="guardar" type="submit">Guardar el 12 de junio</button>
+        <a class="enlace" href="tel:+34946000000">O llama al 946 000 000</a>
+      </div>
+      <div class="hecho" id="hecho" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <p class="elegida" tabindex="-1" id="hechoTit"></p>
+        <p id="hechoTxt"></p>
+        <button class="enlace" type="button" id="otra">Elegir otra fecha</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="cierre" id="cierre">
+  <div class="fijo">
+    <img class="cierre-foto" src="img/web/1433494.jpg" alt="Mesa de madera a la luz de las velas, con copas de vino blanco">
+    <div class="lona" id="lona2"><p class="cierre-nombre" id="nombre2">Aterune</p></div>
+    <div class="pie" id="pie">
+      <p class="definicion">En euskera, el rato en que deja de llover.</p>
+      <address>Calle Dos de Mayo, Bilbao La Vieja<br><a href="tel:+34946000000">946 000 000</a><br><a href="mailto:hola@aterune.example">hola@aterune.example</a></address>
+      <p>De martes a sábado, de 10:00 a 19:00.<br>Trabajamos en toda Bizkaia y en el valle de Ayala.</p>
+      <p class="concepto">Concepto de diseño. Aterune es una empresa ficticia.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="barra" id="barra">
+  <a class="boton boton-claro" href="tel:+34946000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Llamar</a>
+  <a class="boton" href="#reserva">Ver sábados libres</a>
+</div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

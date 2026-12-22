@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-23-a",
+  "ronda": 1,
+  "aprobada": false,
+  "media": 8.19,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 9,
+    "color_y_contraste": 7,
+    "espaciado": 8,
+    "coherencia_imagenes": 7.5,
+    "version_movil": 8,
+    "factor_quiero_esto": 9,
+    "nivel_premium_en_movimiento": 8
+  },
+  "veredicto": "Muy cerca. La lona que se recoge como un estor es un momento «guau» propio y la idea de los dos planes se entiende al instante. La media llega a 8 y ningún criterio baja de 7, pero no se aprueba: el detector marca contraste bajo y la medición lo confirma en móvil, en el texto del hero y del cierre. Además, la lona vibra en la grabación, que es para lo que se hace esta web. Son arreglos acotados; no hay que rediseñar nada.",
+  "errores_detector": [
+    {
+      "regla": "low-contrast",
+      "donde": "#intro p",
+      "bloquea": true,
+      "valoracion": "El 2,1:1 del detector no se reproduce, pero en móvil el fallo es real. Contraste medido sobre los píxeles de la lona sin el texto: en el 10 % más oscuro del fondo, #intro p baja a 3,9:1 y el 1 % peor a 3,4:1 (mínimo 4,5:1). En #pie address el 1 % peor queda en 3,9:1. En escritorio cumple: #intro p no baja de 7,4:1."
+    },
+    {
+      "regla": "organic-clip-path",
+      "donde": "app.js, canto()",
+      "bloquea": false,
+      "valoracion": "Excepción aceptada: los cantos rodados son el lenguaje del estilo Orgánico táctil que pide el brief y se ven limpios."
+    }
+  ],
+  "avisos_detector": [
+    "bounce-easing en --muelle: aceptado, los muelles son propios del estilo."
+  ],
+  "movimiento": {
+    "estilo": "Orgánico táctil",
+    "tecnicas_que_funcionan": [
+      "Escena fija con scrub: la lona se recoge, la foto pasa de pantalla completa a canto rodado y una gota cambia el plan",
+      "Desplazamiento horizontal fijado con hilo que se dibuja y parallax en las fotos",
+      "Cierre fijado en el que la lona vuelve a caer"
+    ],
+    "temblor": "Con la página quieta, la lona y el lema oscilan en la grabación con un ciclo de unos 11 fotogramas (0,37 s) y se ven vibrar. En un navegador normal, por código, ese ciclo dura unos 11 s y es lento. Causa medida: durante la grabación el reloj de la página avanza cerca de 1 s por fotograma (0,84 a 1,35 s) en vez de 0,033 s, porque clock.install deja correr el tiempo real.",
+    "nota": "Se puntúa 8 por la calidad de las escenas; sin el temblor de la grabación sería un 9."
+  },
+  "comprobaciones": {
+    "parecido_con_conceptos_luminia": "No coincide en 3 o más ejes con ninguno. Con Vértice comparte imagen 3D y movimiento alto.",
+    "marcas_personas_relleno": "No he visto marcas, personas reconocibles ni texto de relleno. Lleva la etiqueta «Concepto de diseño».",
+    "funcionamiento": "Probado a 1440, 1280, 820 y 390 px: sin desbordamiento horizontal ni errores de consola. Funcionan el error por nombre vacío y la confirmación de reserva."
+  },
+  "cambios": [
+    "Contraste en móvil (lona.js): aclara los pliegues que quedan detrás de #intro y #pie, por ejemplo limitando la caída de «luz» dentro de la zona uCalma, que ya delimita ese texto. Se comprueba a 390 px: con el texto oculto, el 1 % más oscuro del fondo de #intro p, #pie address y #pie .definicion da al menos 4,5:1 con #4A0F22.",
+    "Temblor en la grabación (app.js, cuadro()): con navigator.webdriver, no pases a lona.dibujar el tiempo del ticker; usa un contador propio que sume 1/30 s por fotograma grabado. Haz que avance una sola vez por captura, porque el ticker puede dispararse varias veces entre dos capturas. La causa de fondo está en scripts/grabar-web.mjs, que no congela el reloj: conviene que lo revise quien lo mantiene. Se comprueba grabando 2 s con el scroll en 0: el lema no debe completar ninguna oscilación.",
+    "Barra móvil: «Llamar» usa #FBE9E6, el mismo color que el fondo del recorrido. El botón desaparece y su texto se monta sobre el titular «El plan se elige el jueves a las doce». Dale a .barra .boton-claro un fondo distinto (burdeos con texto pétalo) o un borde burdeos de 2 px. Se comprueba a 390 px en #jueves: el contorno del botón se distingue entero.",
+    "Cabecera en escritorio: se esconde al pasar 0,45 pantallas y no vuelve, así que en unos 13.000 px de página no hay menú ni «Ver sábados libres» fijo. Muéstrala al hacer scroll hacia arriba, con un fondo que la haga legible sobre fotos y sobre la sección burdeos. Se comprueba subiendo 200 px desde #precios.",
+    "Fotos: iguala el tratamiento. La hortensia roja sobre verde casi negro (5465118), el salón malva (6927353) y la mesa de flores neón y platos azules del cierre (2690488) parecen de otras bodas junto a la mesa de madera, verde y ámbar del hero. Cámbialas por fotos con madera, blanco, verde o ámbar, o corrige su color hacia tonos cálidos. Se comprueba poniendo las diez fotos en una hoja: ninguna debe desentonar por temperatura o saturación.",
+    "Calendario: los sábados libres (#FBE9E6 sobre #F4D3D0) apenas se separan del fondo y llaman menos la atención que los ocupados, con borde discontinuo. Pon a los libres un borde burdeos continuo de 2 px, o fondo amarillo, y repítelo en la leyenda. Se comprueba a 390 px: lo primero que se ve son las fechas que se pueden tocar."
+  ]
+}

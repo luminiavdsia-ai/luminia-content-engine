@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-23-a",
+  "ronda": 2,
+  "aprobada": true,
+  "media": 8.69,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 9,
+    "color_y_contraste": 8.5,
+    "espaciado": 8,
+    "coherencia_imagenes": 8.5,
+    "version_movil": 8.5,
+    "factor_quiero_esto": 9,
+    "nivel_premium_en_movimiento": 9
+  },
+  "veredicto": "Aprobada. Los seis cambios de la ronda 1 están hechos y comprobados. La lona que se recoge y vuelve a caer es un momento «guau» propio, ya no vibra en la grabación, y los dos planes por el mismo precio se entienden solos. Lo que queda son retoques opcionales que no bloquean el vídeo.",
+  "errores_detector": [],
+  "avisos_detector": [
+    "organic-clip-path (canto() en app.js): excepción aceptada, igual que en la ronda 1; los cantos rodados son el lenguaje del estilo Orgánico táctil.",
+    "bounce-easing en --muelle: aviso menor aceptado, los muelles son propios del estilo.",
+    "low-contrast ya no aparece al pasar el detector sobre la página servida."
+  ],
+  "cambios_ronda_1": [
+    "Contraste: resuelto. Con el texto oculto, el 1 % más oscuro del fondo da 5,46:1 en móvil en #intro p, #pie address y #pie .definicion; en escritorio, 5,65:1 o más.",
+    "Temblor: resuelto. En 2 s grabados con el scroll en 0, el lema no oscila y la tela se mueve despacio.",
+    "Barra móvil: resuelto. «Llamar» se distingue entero sobre los fondos claros y sobre el burdeos.",
+    "Cabecera de escritorio: resuelto. Al subir desde #precios vuelve con fondo pétalo y se lee.",
+    "Fotos: resuelto en las vistas revisadas. Blanco, verde, madera y ámbar en el recorrido, y luz de velas en el cierre. No se han abierto las fotos de las otras dos tarifas.",
+    "Calendario: resuelto. Los sábados libres llevan borde burdeos continuo y destacan sobre los ocupados."
+  ],
+  "movimiento": {
+    "estilo": "Orgánico táctil",
+    "tecnicas_que_funcionan": [
+      "Escena fija con scrub: la lona se recoge, la foto pasa a canto rodado y una gota cambia el plan",
+      "Desplazamiento horizontal fijado, con hilo que se dibuja y parallax en las fotos",
+      "Cierre fijado en el que la lona vuelve a caer con el nombre"
+    ],
+    "temblor": "No se aprecia.",
+    "como_se_ha_comprobado": "Grabaciones con scripts/grabar-web.mjs a 30 fps: página completa en escritorio (14 s), hero y cambio de plan en móvil (5 s) y reposo (2 s), vistas en hojas de fotogramas. Escritorio a escala 0,5 y móvil a escala 1; no se ha grabado a la escala final de 1,5."
+  },
+  "comprobaciones": {
+    "parecido_con_conceptos_luminia": "La huella no ha cambiado desde la ronda 1, donde no coincidía en 3 o más ejes con ninguno.",
+    "marcas_personas_relleno": "No he visto marcas, personas reconocibles ni texto de relleno. Lleva la etiqueta «Concepto de diseño».",
+    "funcionamiento": "Probado a 1440 y 390 px: sin desbordamiento horizontal ni errores de consola. Funcionan el error por nombre vacío y la confirmación de reserva."
+  },
+  "cambios": [
+    "Opcional. Confirmación de reserva (app.js, #hechoTit): «El 12 de junio es tuyo» promete más que el texto de debajo, que habla de guardarlo siete días. Cámbialo por «Te guardamos el 12 de junio, Ane».",
+    "Opcional. Foto de «Boda completa»: la rodaja de madera con un «3» queda junto a una lista de tres tarifas y puede leerse como un número de la web. Usa un encuadre sin la cifra u otra foto de la misma gama.",
+    "Opcional. Recorrido en escritorio (#jueves): los textos de cada paso se ven pequeños junto a los titulares y las fotos. Súbelos a 18 px para que se lean en el vídeo."
+  ]
+}
