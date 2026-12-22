@@ -11,7 +11,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { RAIZ } from './lib/env.mjs';
 import { horarios, horasDe } from './calendario.mjs';
-import { ADAPTADORES, retirar } from './lib/redes.mjs';
+import { ADAPTADORES, retirar, yaHay } from './lib/redes.mjs';
 import * as tg from './lib/telegram.mjs';
 
 const args = process.argv.slice(2);
@@ -90,6 +90,17 @@ for (const r of pendientes) {
       const via = cfg.redes[r]?.via ?? 'meta';
       const adaptador = ADAPTADORES[r]?.[via];
       if (!adaptador) throw new Error(`No hay adaptador para ${r} por ${via}`);
+      // Antes de publicar, mirar en la propia red: si ya hay algo a esa hora, no se duplica (21-12).
+      if (!forzar && !reemplazar) {
+        const hay = await yaHay(r, via, horas[r]);
+        if (hay) {
+          entrada.redes[r] = { estado: 'programado', id: hay.id, hora: hay.hora, detalle: 'ya estaba en la red; no se duplica', cuando: new Date().toISOString() };
+          guardar();
+          console.log(`${clave} ${r}: ya había una publicación a las ${hay.hora} (${hay.id}); no se duplica`);
+          error = null;
+          break;
+        }
+      }
       const res = await adaptador({ archivo, pie: cola.pies[r] ?? cola.pies.instagram, hora: horas[r] });
       entrada.redes[r] = { ...res, hora: horas[r], cuando: new Date().toISOString(), intentos: i + 1 };
       guardar();

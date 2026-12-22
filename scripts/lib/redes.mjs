@@ -118,3 +118,32 @@ export async function retirar(red, via, id) {
   }
   throw new Error(`No sé retirar de ${red} por ${via} (Instagram por la API de Meta publica al momento)`);
 }
+
+// ¿Ya hay algo publicado o programado en esa red cerca de esa hora? (21-12: dos intentos de GitHub publicaron la misma
+// franja porque el primero no llegó a guardar el registro). Se mira en la propia red, que es la única fuente fiable.
+// Devuelve { id, hora } de lo que haya a menos de `margen` minutos, o null.
+export async function yaHay(red, via, hora, margen = 50) {
+  const env = leerEnv();
+  const t = new Date(hora).getTime();
+  const cerca = (h) => h && Math.abs(new Date(h).getTime() - t) <= margen * 60000;
+  if (via === 'buffer') {
+    const canal = env[red === 'tiktok' ? 'BUFFER_TIKTOK_CHANNEL_ID' : 'BUFFER_INSTAGRAM_CHANNEL_ID'];
+    const d = await buffer(`query { posts(first: 40, input: { organizationId: "${env.BUFFER_ORGANIZATION_ID ?? '6b1d92d4ebdeccd10379051b'}", filter: { status: [scheduled, sent, sending] } }) { edges { node { id dueAt channelId } } } }`, {}, env);
+    const p = (d.posts?.edges ?? []).map((e) => e.node).find((n) => n.channelId === canal && cerca(n.dueAt));
+    return p ? { id: p.id, hora: p.dueAt } : null;
+  }
+  if (red === 'facebook') {
+    const token = env.FACEBOOK_PAGE_TOKEN, pagina = env.FACEBOOK_PAGE_ID;
+    const reels = await graph(`${pagina}/video_reels`, { params: { fields: 'id,status', limit: 25 }, token });
+    for (const v of reels.data ?? []) {
+      const h = v.status?.publishing_phase?.publish_time;
+      if (cerca(h)) return { id: v.id, hora: h };
+    }
+    const prog = await graph(`${pagina}/scheduled_posts`, { params: { fields: 'id,scheduled_publish_time', limit: 25 }, token });
+    for (const p of prog.data ?? []) {
+      const h = typeof p.scheduled_publish_time === 'number' ? new Date(p.scheduled_publish_time * 1000).toISOString() : p.scheduled_publish_time;
+      if (cerca(h)) return { id: p.id, hora: h };
+    }
+  }
+  return null;
+}
