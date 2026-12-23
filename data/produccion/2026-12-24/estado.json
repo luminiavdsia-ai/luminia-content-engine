@@ -1,0 +1,78 @@
+{
+ "dia": "2026-12-24",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-23T10:16:57.715Z",
+   "dato": {
+    "dia": "2026-12-24",
+    "web": {
+     "id": "2026-12-24-a",
+     "carpeta": "sites/2026-12-24-a",
+     "sector": "Tienda de muebles",
+     "sector_id": "muebles",
+     "grupo": "comercio",
+     "ciudad": "Vigo",
+     "estilo": "Cristal y luz"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-24-A",
+      "formato": "sector",
+      "gancho_tipo": "contraste",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-beating-break-174",
+      "precio_en_voz": true
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-24-B",
+      "formato": "errores",
+      "gancho_tipo": "lista",
+      "gancho_intensidad": "media",
+      "intensidad": "media",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-south-waves-555",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-23T10:17:00.713Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-beating-break-174.mp3",
+     "desde": 2.06,
+     "bpm": 130,
+     "mixkit": "mixkit-beating-break-174"
+    },
+    "B": {
+     "archivo": "music/mixkit-south-waves-555.mp3",
+     "desde": 2.61,
+     "bpm": 115,
+     "mixkit": "mixkit-south-waves-555"
+    }
+   }
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-23T11:47:04.032Z",
+   "error": ""
+  }
+ ]
+}

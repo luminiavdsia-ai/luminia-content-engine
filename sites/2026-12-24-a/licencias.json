@@ -1,0 +1,53 @@
+{
+  "imagenes": [
+    {
+      "archivo": "pixabay-4286917.jpg",
+      "fuente": "Pixabay",
+      "id": 4286917,
+      "autor": "vjgalaxy",
+      "pagina": "https://pixabay.com/photos/vigo-city-port-spain-industry-sea-4286917/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "vigo galicia",
+      "ancho": 3840,
+      "alto": 2160,
+      "fecha": "2026-12-23",
+      "uso": "entrega, la ría que se expande",
+      "version_web": "img/web/vigo.webp",
+      "nota": "Recortada por abajo para dejar fuera el rótulo de una empresa"
+    },
+    {
+      "archivo": "img/dia/*.webp, img/web/{butaca,sofa,mesa,aparador,medidor,tela-*,muestra-*}.webp",
+      "fuente": "Render propio con Blender 4.5 LTS",
+      "licencia": "Obra propia de Luminia"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Mona Sans",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts"
+    }
+  ],
+  "iconos": [
+    {
+      "nombre": "Lucide (phone)",
+      "licencia": "ISC"
+    }
+  ],
+  "librerias": [
+    {
+      "nombre": "GSAP, ScrollTrigger y SplitText",
+      "licencia": "GSAP Standard License (gratuita)"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    }
+  ],
+  "herramientas": [
+    {
+      "nombre": "Blender 4.5 LTS",
+      "licencia": "GPL (no afecta a las imágenes generadas)"
+    }
+  ]
+}

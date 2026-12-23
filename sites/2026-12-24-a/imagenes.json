@@ -1,0 +1,95 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs) y render propio",
+  "busquedas": [
+    {
+      "q": "sofa living room interior",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "armchair light window",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wooden chair white background",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wood dining table interior",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "lamp sofa night",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "empty room window light",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "furniture workshop wood",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "linen fabric texture",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "oak wood texture",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "vigo galicia",
+      "uso": "entrega (foto 4286917)"
+    },
+    {
+      "q": "ria galicia sea",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "chair shadow wall",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "armchair interior minimal",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "sofa fabric detail",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wooden table detail",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "floor lamp interior",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "bedroom window morning light",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wool upholstery texture",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "sunlight wall shadow window",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "chair design",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wood joinery detail",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "reading chair",
+      "uso": "descartadas todas"
+    }
+  ],
+  "motivo": "Las fotos de muebles eran genéricas, con piezas de diseñadores reconocibles o personas, y ninguna enseñaba el mismo mueble con luces distintas, que es el servicio.",
+  "render": "Muebles, sala y medidor modelados para esta web con Blender 4.5 LTS (Cycles). Código en render/escena.py y render/lote.sh. No imitan piezas de marcas reales."
+}

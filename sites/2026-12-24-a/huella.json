@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-24-a",
+  "nombre": "Raxenta",
+  "sector": "tienda-muebles",
+  "ciudad": "Vigo",
+  "funcion": "reservar una prueba de luz: la tienda mide la luz del salón del cliente y le enseña el mueble bajo esa misma luz, a la hora en que lo va a usar",
+  "estilo": "cristal-y-luz",
+  "estructura": "pantalla-partida",
+  "paleta": {
+    "familia": "bruma-ria-pizarra-mandarina",
+    "modo": "claro",
+    "colores": ["#D5DEE0", "#17262B", "#5E7F86", "#E8703A"]
+  },
+  "tipografias": { "titulos": "Mona Sans expandida", "texto": "Mona Sans" },
+  "imagen": "3d",
+  "hero": "butaca en una habitación tras un cristal acanalado que se corre al hacer scroll, mientras el sol de la ventana recorre el día de la mañana a la noche",
+  "movimiento": "alta",
+  "efecto": "cristal-acanalado"
+}

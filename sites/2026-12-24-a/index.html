@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raxenta · Muebles en Vigo que pruebas con la luz de tu casa</title>
+<meta name="description" content="Tienda de muebles en Vigo. Medimos la luz de tu salón durante una semana y la repetimos en la tienda para que elijas el sofá como lo vas a ver en casa.">
+<meta name="theme-color" content="#D5DEE0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2317262B'/%3E%3Cpath d='M8 6h4v20H8zM14 6h4v20h-4zM20 6h4v20h-4z' fill='%23E8703A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#reserva">Ir a reservar</a>
+
+<header class="cabecera" id="cabecera">
+  <a class="marca" href="#inicio">Raxenta</a>
+  <nav aria-label="Principal">
+    <a href="#prueba">La prueba de luz</a>
+    <a href="#muebles">Muebles</a>
+    <a href="#telas">Telas</a>
+    <a href="#entrega">Entrega</a>
+  </nav>
+  <a class="boton chico" href="#reserva">Reservar prueba</a>
+</header>
+
+<main>
+<section class="dia" id="inicio" aria-label="Un día de luz sobre la butaca Ons">
+  <div class="fijo">
+    <picture><source media="(max-aspect-ratio: 9/10)" srcset="img/dia/m-09.webp"><img class="poster" src="img/dia/d-14.webp" alt="Butaca naranja de lana junto a una mesita de roble y una lámpara de papel, con el sol de una ventana sobre la pared"></picture>
+    <canvas id="cristal" aria-hidden="true"></canvas>
+    <div class="intro" id="intro">
+      <h1><span>El color del sofá</span> <span>lo pone</span> <span>tu ventana</span></h1>
+      <p>Medimos la luz de tu salón y la repetimos en la tienda, en Vigo. Eliges el mueble como lo vas a ver en casa.</p>
+      <a class="boton" href="#reserva">Reservar prueba de luz</a>
+    </div>
+    <div class="reloj" id="reloj">
+      <p class="hora" id="hora" aria-hidden="true">08:45</p>
+      <div class="arco" aria-hidden="true"><i id="sol"></i></div>
+      <div class="momentos">
+        <p class="on"><strong>Sol bajo de la mañana.</strong> La lana enseña el rizo y media butaca sigue en sombra.</p>
+        <p><strong>Luz alta y blanca.</strong> El naranja se aclara hasta el melocotón.</p>
+        <p><strong>El último sol sobre la ría.</strong> El mismo tejido sube a teja.</p>
+        <p><strong>Solo la lámpara.</strong> Casi óxido. Si vives el salón de noche, este es tu color.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="prueba" id="prueba">
+  <div class="cab-seccion">
+    <h2>Una semana en tu ventana, cincuenta minutos en la tienda</h2>
+    <p>La prueba de luz es gratis y no te obliga a comprar.</p>
+  </div>
+  <div class="pila">
+    <article class="hoja h-medidor">
+      <div class="txt"><h3>Dejamos un medidor en tu salón</h3><p>Lo llevamos nosotros y ocupa menos que una taza. Durante siete días anota cuánta luz entra y de qué tono es, cada diez minutos.</p><p>Sin cámara, sin micrófono y sin wifi.</p></div>
+      <div class="vis"><img src="img/web/medidor.webp" alt="Medidor de luz blanco, del tamaño de una taza, sobre un alféizar de roble" loading="lazy"></div>
+    </article>
+    <article class="hoja h-curva">
+      <div class="txt"><h3>Leemos la semana contigo</h3><p>Cada línea es un día. Aquí, un cuarto piso de O Calvario que mira al oeste: gris hasta las tres y mucho sol a las siete.</p><p class="nota">Lectura de ejemplo</p></div>
+      <div class="vis"><svg id="curva" viewBox="0 0 760 440" role="img" aria-label="Gráfica de la luz de un salón orientado al oeste: sube despacio por la mañana y alcanza el máximo hacia las siete de la tarde"></svg></div>
+    </article>
+    <article class="hoja h-sala">
+      <div class="vis"><img src="img/web/butaca-nublado.webp" alt="Butaca Ons con luz de día nublado" loading="lazy"><img id="salaTarde" src="img/web/butaca-tarde.webp" alt="La misma butaca con el sol de la tarde" loading="lazy"></div>
+      <div class="txt"><h3>Ves el mueble a tu hora</h3><p>La sala de luz repite tu salón: tus mañanas grises y tu sol de las siete. Traes un cojín, una foto del suelo o a quien tenga que opinar.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="muebles" id="muebles">
+  <div class="fijo-m">
+    <div class="cab-muebles">
+      <h2>Cada mueble, con cuatro luces</h2>
+      <div class="luces" role="group" aria-label="Cambiar la luz de los muebles">
+        <button type="button" data-luz="manana" aria-pressed="false">Mañana</button>
+        <button type="button" data-luz="nublado" aria-pressed="false">Nublado</button>
+        <button type="button" data-luz="tarde" aria-pressed="false">Tarde</button>
+        <button type="button" data-luz="noche" aria-pressed="false">Noche</button>
+      </div>
+    </div>
+    <div class="pista" id="pista"></div>
+  </div>
+</section>
+
+<section class="telas" id="telas">
+  <div class="tela-vis" id="telaVis"><img src="img/web/tela-mandarina.webp" alt="Butaca Ons tapizada en lana mandarina" loading="lazy"></div>
+  <div class="tela-txt">
+    <h2>Cinco lanas que cambian con el día</h2>
+    <p>Lana rizada, lavable en seco. Las cinco cuestan lo mismo en cualquier mueble tapizado.</p>
+    <div class="muestras" id="muestras" role="group" aria-label="Elegir tela"></div>
+    <p class="tela-nota" id="telaNota" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="entrega" id="entrega">
+  <div class="ria">
+    <figure id="ria"><img src="img/web/vigo.webp" alt="La ría de Vigo y el puerto bajo un cielo cubierto" loading="lazy"></figure>
+    <h2 id="riaTit">En Vigo el gris también se prueba</h2>
+  </div>
+  <div class="claro">
+    <h3>El precio que ves es el precio en tu salón</h3>
+    <dl>
+      <div><dt>Transporte y montaje</dt><dd>Incluidos en Vigo, Redondela, Mos, Nigrán y Cangas</dd></div>
+      <div><dt>Si no cabe por la escalera</dt><dd>Lo medimos al llevar el medidor. La grúa, si hace falta, la pagamos nosotros</dd></div>
+      <div><dt>Plazo</dt><dd>Seis semanas en tapizados, tres en madera</dd></div>
+      <div><dt>Si en casa no te convence</dt><dd>Treinta días para devolverlo. Vamos a buscarlo sin coste</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="reserva" id="reserva">
+  <div class="res-vis" id="resVis"><img src="img/web/butaca-tarde.webp" alt="Butaca Ons con la luz elegida" loading="lazy"></div>
+  <div class="res-form">
+    <form id="form" novalidate>
+      <h2>Reserva tu prueba de luz</h2>
+      <p>Elige el día en que te llevamos el medidor. Una semana después te esperamos en la sala.</p>
+      <fieldset><legend>¿Cuándo usas más el salón?</legend>
+        <div class="ops" id="opsLuz">
+          <label><input type="radio" name="luz" value="manana"><span>Por la mañana</span></label>
+          <label><input type="radio" name="luz" value="nublado"><span>Los días grises</span></label>
+          <label><input type="radio" name="luz" value="tarde" checked><span>Al caer la tarde</span></label>
+          <label><input type="radio" name="luz" value="noche"><span>De noche</span></label>
+        </div>
+      </fieldset>
+      <fieldset><legend>Día de entrega del medidor</legend><div class="ops dias" id="opsDia"></div></fieldset>
+      <div class="campos">
+        <label>Nombre<input id="nombre" name="nombre" autocomplete="name"></label>
+        <label>Teléfono<input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel"></label>
+      </div>
+      <p class="error" id="error" role="alert"></p>
+      <button class="boton ancho" id="enviar">Reservar prueba de luz</button>
+    </form>
+    <div id="hecho" hidden>
+      <h2 tabindex="-1" id="hechoTit">Prueba reservada</h2>
+      <p id="hechoTxt"></p>
+      <button type="button" class="boton claro-b" id="otra">Cambiar la reserva</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="cierre" id="cierre">
+  <div class="fijo">
+    <img class="poster" src="img/dia/d-39.webp" alt="" loading="lazy">
+    <canvas id="cristal2" aria-hidden="true"></canvas>
+    <p class="nombre" id="nombrePie">Raxenta</p>
+    <div class="pie" id="pie">
+      <p>Barrio de O Calvario, Vigo<br>De lunes a sábado, de 10:00 a 21:00</p>
+      <p><a href="tel:+34986000000">986 000 000</a><br><a href="mailto:hola@raxenta.es">hola@raxenta.es</a></p>
+      <p class="legal">Concepto de diseño. Raxenta es una empresa ficticia.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="barra" id="barra">
+  <a class="boton claro-b" href="tel:+34986000000"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Llamar</a>
+  <a class="boton" href="#reserva">Reservar prueba de luz</a>
+</div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
