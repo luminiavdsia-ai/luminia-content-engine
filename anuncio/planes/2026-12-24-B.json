@@ -1,0 +1,261 @@
+{
+ "id": "2026-12-24-B",
+ "formato": "errores",
+ "negocio": "Raxenta",
+ "url": "concepto-raxenta.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "media",
+ "tema": "claro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.4,
+   "style": 0.45
+  },
+  "etiqueta": "confident"
+ },
+ "musica": {
+  "archivo": "music/mixkit-south-waves-555.mp3",
+  "desde": 2.61,
+  "bpm": 115,
+  "titulo": "South Waves",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/raxenta/ria-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-24-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 6,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 0
+     },
+     {
+      "t": 1.4,
+      "y": 0
+     },
+     {
+      "t": 5,
+      "y": 1900,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 1900
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/raxenta/luces-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-24-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7.5,
+    "inicio": 1.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 7940,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.6,
+      "tipo": "click",
+      "selector": "[data-luz=\"nublado\"]"
+     },
+     {
+      "t": 3.1,
+      "tipo": "click",
+      "selector": "[data-luz=\"noche\"]"
+     },
+     {
+      "t": 4.6,
+      "tipo": "click",
+      "selector": "[data-luz=\"tarde\"]"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/raxenta/precio-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-24-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7.5,
+    "inicio": 1.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 6945,
+      "curva": "suave"
+     },
+     {
+      "t": 1,
+      "y": 6945
+     },
+     {
+      "t": 5,
+      "y": 6990,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/raxenta/reserva-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-24-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7.5,
+    "inicio": 1.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 12290,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 2,
+      "tipo": "click",
+      "selector": "#opsLuz label:nth-of-type(4)"
+     },
+     {
+      "t": 3.5,
+      "tipo": "click",
+      "selector": "#opsDia label:nth-of-type(3)"
+     },
+     {
+      "t": 5,
+      "tipo": "click",
+      "selector": "#opsLuz label:nth-of-type(3)"
+     }
+    ],
+    "fecha": "2026-12-28T10:00:00+01:00"
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/raxenta/ria-b.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "b1",
+    "tono": "gancho",
+    "etiqueta": "confident",
+    "texto": "Tres dudas que tu web deja sin resolver.",
+    "pantalla": "3 dudas que tu web \n deja sin resolver.",
+    "grad": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/raxenta/luces-b.mp4",
+   "recorte": 0.6,
+   "numero": "1",
+   "frase": {
+    "id": "b2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Uno: cómo quedará. Aquí lo ve con cada luz.",
+    "pantalla": "Uno: cómo quedará. \n Aquí lo ve con cada luz.",
+    "grad": [
+     7,
+     8
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/raxenta/precio-movil-b.mp4",
+   "recorte": 0.8,
+   "numero": "2",
+   "frase": {
+    "id": "b3",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Dos: cuánto cuesta. Con el precio delante, llaman decididos.",
+    "pantalla": "Dos: cuánto cuesta. \n Con el precio delante, \n llaman decididos.",
+    "grad": [
+     5
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/raxenta/reserva-movil-b.mp4",
+   "recorte": 0.8,
+   "numero": "3",
+   "frase": {
+    "id": "b4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Tres: cuándo puedo ir. Aquí reserva día sin llamarte.",
+    "pantalla": "Tres: cuándo puedo ir. \n Aquí reserva día \n sin llamarte.",
+    "grad": [
+     7,
+     8
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "b5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Cuántas resuelve la tuya?",
+    "pantalla": "¿Cuántas resuelve \n la tuya?",
+    "grad": [
+     2,
+     3
+    ]
+   },
+   "cta": {
+    "id": "b6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

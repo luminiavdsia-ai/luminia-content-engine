@@ -29,5 +29,8 @@ Estilo: cristal y luz. Efecto protagonista: `cristal-acanalado`.
 ## Grabación
 Sin Lenis si `navigator.webdriver`. El hero es una secuencia de renders (40 en horizontal, 24 en vertical) con un solo shader ligero: se graba bien a escala 1 y a 1,5. El fotograma depende solo del scroll.
 
+La barra fija del móvil lleva `opacity: .996` a propósito: con 1, Chrome recorta el lienzo WebGL por arriba y sale una franja negra. No cambiarlo.
+En móvil, al enviar la reserva la página no salta: la confirmación aparece donde estaba el formulario.
+
 ## Imágenes
 Muebles y salas son renders propios (código en `render/`). La única foto es la de la ría.

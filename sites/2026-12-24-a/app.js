@@ -38,7 +38,7 @@ function pintarDia() {
   cristal.dibujar({ a: cuadros[a], b: cuadros[b], k: a === b ? 0 : tramo(a, b, f), borde: estado.borde, luz: 1 - 0.75 * tramo(0.74, 0.9, estado.t), mano: [mano.x, mano.y] });
 }
 $('#hora').innerHTML = [...'08:45'].map((c) => `<i>${c}</i>`).join(''); const cifras = $$('#hora i');
-const frases = $$('.momentos p'), cortes = [0, 0.3, 0.6, 0.835];
+const frases = $$('.momentos p'), cortes = [0, 0.3, 0.7, 0.835];
 function dia(p) {
   estado.borde = suave(tramo(0.08, 0.28, p)) * 1.02;
   estado.t = 0.06 * tramo(0.04, 0.24, p) + 0.94 * tramo(0.24, 0.93, p);
@@ -171,9 +171,10 @@ if (!quieto) {
     $('#error').textContent = mn ? 'Falta tu nombre' : mt ? 'Escribe un teléfono de nueve cifras' : ''; if (mn || mt) { (mn ? n : t).focus(); return; }
     const d = hay[+$('#form').elements.dia.value], v = new Date(d); v.setDate(v.getDate() + 7); const o = { weekday: 'long', day: 'numeric', month: 'long' };
     $('#hechoTxt').textContent = `${n.value.trim()}, el ${fmt(d, o)} te llevamos el medidor. A partir del ${fmt(v, o)} tu salón estará listo en la sala. Te llamamos antes para acordar la hora.`;
+    const caja = $('.res-form'); caja.style.minHeight = `${caja.offsetHeight}px`; caja.classList.add('lista'); // la página no salta y la confirmación queda a la vista
     $('#form').hidden = true; $('#form').style.display = 'none'; $('#hecho').hidden = false; $('#hechoTit').focus({ preventScroll: true });
   });
-  $('#otra').onclick = () => { $('#form').hidden = false; $('#form').style.display = ''; $('#hecho').hidden = true; };
+  $('#otra').onclick = () => { $('#form').hidden = false; $('#form').style.display = ''; $('#hecho').hidden = true; $('.res-form').classList.remove('lista'); $('.res-form').style.minHeight = ''; };
 }
 
 /* Después de las secciones fijadas, para que cuente su altura */

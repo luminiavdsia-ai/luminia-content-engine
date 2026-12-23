@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-24-A",
+ "formato": "sector",
+ "negocio": "Raxenta",
+ "url": "concepto-raxenta.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "intensa",
+ "tema": "oscuro",
+ "voz": {
+  "id": "Nh2zY9kknu6z4pZy6FhD",
+  "nombre": "David Martín",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.3,
+   "style": 0.6
+  },
+  "etiqueta": "excited"
+ },
+ "musica": {
+  "archivo": "music/mixkit-beating-break-174.mp3",
+  "desde": 2.06,
+  "bpm": 130,
+  "titulo": "Beating Break",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/raxenta/cristal-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-24-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 1.5,
+    "duracion": 6.5,
+    "inicio": 2,
+    "scroll": [
+     { "t": 0, "y": 0, "curva": "suave" },
+     { "t": 0.3, "y": 0, "curva": "suave" },
+     { "t": 5.8, "y": 1300, "curva": "suave" },
+     { "t": 6.5, "y": 1300, "curva": "suave" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/raxenta/sol-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-24-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 1.5,
+    "duracion": 7,
+    "inicio": 2,
+    "scroll": [
+     { "t": 0, "y": 1500, "curva": "suave" },
+     { "t": 0.9, "y": 1500, "curva": "suave" },
+     { "t": 5.6, "y": 3900, "curva": "suave" },
+     { "t": 7, "y": 3900, "curva": "suave" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/raxenta/telas-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-24-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7,
+    "inicio": 1.5,
+    "scroll": [
+     { "t": 0, "y": 11882, "curva": "suave" }
+    ],
+    "acciones": [
+     { "t": 1.4, "tipo": "click", "selector": "[data-tela=\"pizarra\"]" },
+     { "t": 2.8, "tipo": "click", "selector": "[data-tela=\"toxo\"]" },
+     { "t": 4.2, "tipo": "click", "selector": "[data-tela=\"mandarina\"]" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/raxenta/semana-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-24-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7,
+    "inicio": 1.5,
+    "scroll": [
+     { "t": 0, "y": 4800, "curva": "suave" },
+     { "t": 0.8, "y": 4800, "curva": "suave" },
+     { "t": 6, "y": 6450, "curva": "suave" },
+     { "t": 7, "y": 6450, "curva": "suave" }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/raxenta/cristal-a.mp4",
+   "recorte": 0,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "excited",
+    "texto": "Tu web enseña fotos. Esta deja probar.",
+    "pantalla": "Tu web enseña fotos. \n Esta deja probar.",
+    "grad": [5, 6]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/raxenta/sol-a.mp4",
+   "recorte": 0.8,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Tu cliente ve cómo queda a cada hora.",
+    "pantalla": "Tu cliente ve \n cómo queda \n a cada hora.",
+    "grad": [6, 7]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/raxenta/telas-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "excited",
+    "texto": "Elige tela y se encapricha antes de visitarte.",
+    "pantalla": "Elige tela \n y se encapricha \n antes de visitarte.",
+    "grad": [4]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/raxenta/semana-movil-a.mp4",
+   "recorte": 0.4,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Y entiende tu servicio sin tener que llamarte.",
+    "pantalla": "Y entiende \n tu servicio sin \n tener que llamarte.",
+    "grad": [2, 3]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿La tuya convence así?",
+    "pantalla": "¿La tuya \n convence así?",
+    "grad": [2, 3]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». Webs desde seiscientos euros más IVA.",
+    "pantalla": "Escríbenos «WEB». \n Webs desde 600 € + IVA.",
+    "grad": [1]
+   }
+  }
+ ]
+}

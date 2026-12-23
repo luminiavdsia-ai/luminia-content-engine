@@ -14,7 +14,7 @@ button,input{font:inherit;color:inherit}
 [tabindex="-1"]:focus{outline:none}
 .saltar{position:fixed;left:12px;top:-80px;z-index:99;background:var(--pizarra);color:var(--vidrio);padding:12px 20px}.saltar:focus{top:12px}
 .boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border:0;border-radius:var(--r);background:var(--pizarra);color:var(--vidrio);font-weight:520;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s}
-.boton:hover{background:var(--mandarina);color:var(--pizarra)}.boton:active{transform:scale(.98)}
+@media (hover:hover){.boton:hover{background:var(--mandarina);color:var(--pizarra)}}.boton:active{transform:scale(.98)}
 .chico{min-height:44px;padding:0 20px;font-size:.94rem}.ancho{width:100%}
 .claro-b{background:var(--vidrio);color:var(--pizarra)}
 
@@ -148,6 +148,7 @@ fieldset{border:0;padding:0;min-width:0}legend{font-weight:560;margin-bottom:12p
   h1{font-size:clamp(2.6rem,12.4vw,3.6rem)}
   .intro p{margin:18px 0 22px;font-size:1.03rem;max-width:22em}
   .reloj{left:12px;right:12px;width:auto;top:72px;bottom:auto;padding:18px 20px 20px}
+  .ria h2{padding-bottom:calc(112px + env(safe-area-inset-bottom))}
   .hora{font-size:4rem}.arco{margin:14px 0 16px}
   .cab-seccion{grid-template-columns:1fr;gap:16px}
   .prueba{padding-top:88px}
@@ -165,10 +166,11 @@ fieldset{border:0;padding:0;min-width:0}legend{font-weight:560;margin-bottom:12p
   .telas{grid-template-columns:1fr;min-height:0}.tela-vis{min-height:0;aspect-ratio:1/1}.tela-txt{padding:40px 20px 72px}.muestras{padding-top:12px}.muestras button{height:104px}
   .claro{grid-template-columns:1fr;padding:72px 20px}dl>div{grid-template-columns:1fr;gap:6px;padding:20px 0}
   .reserva{grid-template-columns:1fr}.res-vis{aspect-ratio:5/4}.res-form{padding:44px 20px 72px}
+  .res-form.lista{align-content:stretch}.res-form.lista #hecho{position:sticky;top:96px;align-self:start}
   .dias{grid-template-columns:repeat(5,1fr);gap:6px}.dias span{padding:4px 0}
   .campos{grid-template-columns:1fr}
-  .cierre{height:200vh}.nombre{top:76px;font-size:22vw}.pie{bottom:28px;gap:12px}
-  .barra{position:fixed;z-index:19;left:0;right:0;bottom:0;display:grid;grid-template-columns:auto 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bruma);transform:translateY(105%);visibility:hidden;transition:transform .5s var(--sale),visibility .5s}
+  .cierre{height:200vh}.nombre{top:76px;font-size:22vw}.pie{left:0;right:0;bottom:0;max-width:none;padding:120px 20px 28px;gap:12px;background:linear-gradient(rgba(23,24,28,0),rgba(23,24,28,.82) 42%)}
+  .barra{position:fixed;z-index:19;left:0;right:0;bottom:0;display:grid;grid-template-columns:auto 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));/* opacidad < 1 a propósito: si la barra es opaca del todo, Chrome recorta el lienzo WebGL por el lado contrario */opacity:.996;background:var(--bruma);transform:translateY(105%);visibility:hidden;transition:transform .5s var(--sale),visibility .5s}
   .barra.dentro{transform:none;visibility:visible}.barra .boton{min-height:52px;padding:0 18px}
 }
 @media (prefers-reduced-motion:reduce){

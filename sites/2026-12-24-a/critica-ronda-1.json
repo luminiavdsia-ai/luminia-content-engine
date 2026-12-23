@@ -1,0 +1,34 @@
+{
+  "ronda": 1,
+  "aprobada": true,
+  "media": 8.75,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 8.5,
+    "color_y_contraste": 8,
+    "espaciado": 8.5,
+    "coherencia_imagenes": 9.5,
+    "version_movil": 8.5,
+    "factor_quiero_esto": 9,
+    "nivel_premium_movimiento": 9
+  },
+  "veredicto": "Aprobada. La idea de vender la luz y no el mueble se entiende en el hero y se sostiene hasta el formulario. El estilo cristal y luz está bien aplicado. En la grabación funcionan el cristal acanalado, la secuencia del día, las hojas apiladas, el desplazamiento horizontal y la foto que se expande. No se aprecian temblores en los fotogramas revisados. No se parece a los conceptos de Luminia, no se ven marcas ni personas y no hay textos de relleno. Los cambios son mejoras y no bloquean la aprobación.",
+  "errores_detector": [],
+  "avisos_detector": [
+    "overused-font (warning, no error): Mona Sans como tipografía principal. Se acepta: la versión expandida da carácter y es coherente en toda la web."
+  ],
+  "comprobaciones": {
+    "grabacion": "Escritorio 1440x900 (26 s) y móvil 390x844 (20 s), 30 fps, escala 1, scroll completo; revisadas en hojas de fotogramas. No se ha grabado a escala 1,5.",
+    "reserva_movil": "Probada: el envío vacío muestra el error y el envío completo muestra la confirmación con las fechas.",
+    "desbordamiento_horizontal": "Ninguno en 1440 ni en 390 px.",
+    "sin_probar": "Los botones de luz y de telas y el modo de movimiento reducido solo se han revisado en el código."
+  },
+  "cambios": [
+    "Hero, app.js: la frase no cuadra con la luz. A las 18:00 la pared ya está rosada y el panel dice «Luz alta y blanca»; a las 12:05 dice «Sol bajo de la mañana». Cambiar cortes de [0, 0.3, 0.7, 0.835] a [0, 0.2, 0.66, 0.835] y comprobar que a las 12:05 sale «Luz alta y blanca» y a las 18:00 «El último sol sobre la ría».",
+    "Hero: el párrafo sobre el cristal ronda 4,5:1 de contraste y baja a cerca de 3,9:1 en los canales oscuros (medido en la grabación, escritorio y móvil). Aclarar la escena detrás del texto en cristal.js y comprobar que ningún canal bajo el párrafo queda por debajo de 4,5:1.",
+    "Ría: durante la apertura solo se ven nubes y no se reconoce Vigo. Bajar el recorte inicial de #ria, por ejemplo a inset(40% 32% 4% 32% round 4px), para que el puerto se vea desde el primer fotograma en 1440 y en 390 px.",
+    "Muebles: al llegar no hay ningún botón de luz marcado y cada foto tiene una luz distinta sin explicarlo. Añadir en cada ficha el nombre de su luz (Mañana, Tarde, Nublado, Noche) y actualizarlo al pulsar los botones.",
+    "Reserva: con los dos campos vacíos se marcan ambos en rojo, pero solo se lee «Falta tu nombre». Mostrar un mensaje bajo cada campo y enlazarlo con aria-describedby.",
+    "Pie: los enlaces de teléfono y correo miden 34 px de alto. Subirlos a 44 px como mínimo en móvil."
+  ]
+}

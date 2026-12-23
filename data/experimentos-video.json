@@ -295,6 +295,46 @@
    "duracion": null,
    "precio_en_voz": false,
    "web_estilo": "Orgánico táctil"
+  },
+  {
+   "id": "2026-12-24-A",
+   "estado": "publicado",
+   "publicado": "2026-12-24",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Raxenta",
+   "gancho_tipo": "contraste",
+   "gancho": "Tu web enseña fotos. Esta deja probar.",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": "David Martín",
+   "musica": "mixkit-beating-break-174",
+   "mixkit": "mixkit-beating-break-174",
+   "bpm": 130,
+   "duracion": null,
+   "precio_en_voz": true,
+   "web_estilo": "Cristal y luz"
+  },
+  {
+   "id": "2026-12-24-B",
+   "estado": "publicado",
+   "publicado": "2026-12-24",
+   "franja": "B",
+   "metricas": null,
+   "formato": "errores",
+   "negocio": "Raxenta",
+   "gancho_tipo": "lista",
+   "gancho": "Tres dudas que tu web deja sin resolver.",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": "Álex",
+   "musica": "mixkit-south-waves-555",
+   "mixkit": "mixkit-south-waves-555",
+   "bpm": 115,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Cristal y luz"
   }
  ]
 }
