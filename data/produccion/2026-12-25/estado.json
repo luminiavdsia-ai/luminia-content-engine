@@ -1,0 +1,166 @@
+{
+ "dia": "2026-12-25",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-24T10:33:20.147Z",
+   "dato": {
+    "dia": "2026-12-25",
+    "web": {
+     "id": "2026-12-25-a",
+     "carpeta": "sites/2026-12-25-a",
+     "sector": "Dietista-nutricionista",
+     "sector_id": "nutricion",
+     "grupo": "salud",
+     "ciudad": "Santander",
+     "estilo": "Editorial cinético"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-25-A",
+      "formato": "sector",
+      "gancho_tipo": "opinion-impopular",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-be-happy-942",
+      "precio_en_voz": false
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-25-B",
+      "formato": "errores",
+      "gancho_tipo": "reto",
+      "gancho_intensidad": "intensa",
+      "intensidad": "media",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-pop-track-03-729",
+      "precio_en_voz": true
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-24T10:33:22.429Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-be-happy-942.mp3",
+     "desde": 2,
+     "bpm": 120,
+     "mixkit": "mixkit-be-happy-942"
+    },
+    "B": {
+     "archivo": "music/mixkit-pop-track-03-729.mp3",
+     "desde": 6.66,
+     "bpm": 109,
+     "mixkit": "mixkit-pop-track-03-729"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-24T10:52:21.393Z",
+   "dato": {
+    "carpeta": "sites/2026-12-25-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-24T10:56:34.021Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8.75
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-24T11:00:22.214Z",
+   "dato": {
+    "ids": [
+     "2026-12-25-A",
+     "2026-12-25-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-24T11:01:19.530Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-24T10:52:20.204Z",
+   "turnos": 54,
+   "coste_usd": 3.0408582000000006,
+   "entrada": 56,
+   "salida": 59575,
+   "cache": 2398751
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-24T10:56:32.866Z",
+   "turnos": 28,
+   "coste_usd": 0.8056237999999999,
+   "entrada": 18,
+   "salida": 8107,
+   "cache": 251739
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-24T11:00:21.188Z",
+   "turnos": 16,
+   "coste_usd": 0.38974749999999997,
+   "entrada": 22,
+   "salida": 6937,
+   "cache": 422015
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-24T11:01:18.312Z",
+   "turnos": 23,
+   "coste_usd": 0.2818732,
+   "entrada": 10,
+   "salida": 10080,
+   "cache": 89052
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-24T12:17:33.779Z",
+   "turnos": 20,
+   "coste_usd": 0.1156549,
+   "entrada": 10,
+   "salida": 3293,
+   "cache": 46489
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-24T12:24:08.360Z",
+   "turnos": 9,
+   "coste_usd": 0.21140160000000002,
+   "entrada": 14,
+   "salida": 3506,
+   "cache": 145176
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-24T12:30:28.696Z",
+   "turnos": 17,
+   "coste_usd": 0.1004469,
+   "entrada": 8,
+   "salida": 3485,
+   "cache": 30689
+  }
+ ]
+}

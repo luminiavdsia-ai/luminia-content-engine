@@ -1,0 +1,54 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs) y ticket propio en WebGL",
+  "busquedas": [
+    {
+      "q": "supermarket receipt",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "shopping receipt paper",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "fish market stall",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "sardines",
+      "uso": "foto 3732726"
+    },
+    {
+      "q": "lemon isolated",
+      "uso": "foto 8207881"
+    },
+    {
+      "q": "bread loaf dark",
+      "uso": "foto 1643951"
+    },
+    {
+      "q": "eggs white background",
+      "uso": "foto 6254861"
+    },
+    {
+      "q": "tomato white background",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "santander spain",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "vegetable market",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "lentils",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "radish",
+      "uso": "descartadas todas"
+    }
+  ],
+  "motivo": "Las fotos de tickets llevaban comercios y textos reales, y las de mercado, personas. La dirección es tipográfica: el ticket se dibuja con código y los alimentos se imprimen en trama de un bit."
+}

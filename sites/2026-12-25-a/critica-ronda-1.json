@@ -1,0 +1,33 @@
+{
+  "ronda": 1,
+  "aprobada": true,
+  "media": 8.75,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 9,
+    "color_y_contraste": 8.5,
+    "espaciado": 8,
+    "coherencia_imagenes": 9,
+    "version_movil": 8.5,
+    "factor_quiero_esto": 9,
+    "nivel_premium_movimiento": 9
+  },
+  "veredicto": "Aprobada. La lectura del ticket se entiende en el hero y se mantiene hasta el resguardo de la cita y el pie. El editorial cinético está bien aplicado: tipografía enorme, un solo acento rosa y palabras que se estiran y se aplastan. En la grabación funcionan el ticket WebGL con el rotulador, el tramo horizontal, el rodillo de motivos y el cierre con las rayas. No se aprecian temblores en los fotogramas revisados. No se parece a los conceptos de Luminia, no se ven marcas ni personas y no hay textos de relleno. Los cambios no bloquean la aprobación, pero el primero es un fallo real con movimiento reducido.",
+  "errores_detector": [],
+  "comprobaciones": {
+    "grabacion": "Escritorio 1440x900 (16 s, escala 0,6) y móvil 390x844 (12 s, escala 1), 30 fps, scroll completo; revisadas en hojas de fotogramas. No se ha grabado a escala 1,5.",
+    "reserva": "Probada en 1440 y 390 px: el envío vacío muestra el error y el completo muestra «Cita guardada» con día, hora y nombre.",
+    "desbordamiento_horizontal": "Ninguno en 1440 ni en 390 px.",
+    "contraste": "Tinta sobre rosa 5,95:1. Palabras inactivas del rodillo 1,85:1.",
+    "movimiento_reducido": "Probado en 1440 px: #metodo tapa el final del hero (cambio 1). No probado en móvil.",
+    "sin_probar": "Lenis en navegación normal, navegación completa con teclado y lector de pantalla."
+  },
+  "cambios": [
+    "Movimiento reducido, estilos.css: #metodo conserva margin-top:-60vh y empieza en y=2651, mientras el último cambio del hero (Sifón y limón) acaba en y=3039, así que lo tapa. Añadir #metodo{margin-top:0} en el bloque prefers-reduced-motion y comprobar que #metodo empieza después del último .cambios li.",
+    "Paso del hero al método: la pantalla se queda en blanco unos 300 px de scroll (de 5400 a 5600 en escritorio y de 5100 a 5400 en móvil). Acortar en app.js el tramo final .to({}, { duration: 9 }) o adelantar #metodo, y comprobar que ninguna captura cada 100 px sale vacía y que el titular no entra antes de que el papel llene la pantalla.",
+    "Motivos: las palabras inactivas (#45424F sobre #17151D) tienen 1,85:1 y cuesta ver qué más se trata. Aclarar ese color en girar() hasta 3:1 como mínimo, manteniendo clara la diferencia con la palabra activa en blanco.",
+    "Reserva: con los dos campos vacíos se marcan ambos en rosa, pero solo se lee el error del nombre. Mostrar un mensaje bajo cada campo y enlazarlo con aria-describedby.",
+    "Hero, cambio de palabra: la tachada y la nueva se pisan un instante y no se lee ninguna (visible en «Refresco» a «Sifón y limón» y, en móvil, en «Nuggets» a «Bocartes»). Retrasar la entrada de la nueva en app.js de t + 7.2 a t + 7.8 y el párrafo de t + 7.8 a t + 8.4, y comprobar que no coinciden en ningún fotograma.",
+    "Zonas táctiles: en el pie, el teléfono y el correo miden 21 px de alto en móvil, y el logotipo 34 px. Subirlos a 44 px como mínimo."
+  ]
+}

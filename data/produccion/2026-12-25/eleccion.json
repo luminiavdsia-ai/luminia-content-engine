@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-25",
+ "web": {
+  "id": "2026-12-25-a",
+  "carpeta": "sites/2026-12-25-a",
+  "sector": "Dietista-nutricionista",
+  "sector_id": "nutricion",
+  "grupo": "salud",
+  "ciudad": "Santander",
+  "estilo": "Editorial cinético"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-25-A",
+   "formato": "sector",
+   "gancho_tipo": "opinion-impopular",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-be-happy-942",
+   "precio_en_voz": false
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-25-B",
+   "formato": "errores",
+   "gancho_tipo": "reto",
+   "gancho_intensidad": "intensa",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-pop-track-03-729",
+   "precio_en_voz": true
+  }
+ ]
+}

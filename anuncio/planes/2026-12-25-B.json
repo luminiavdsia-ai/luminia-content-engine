@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-25-B",
+ "formato": "errores",
+ "negocio": "Renglo",
+ "url": "concepto-renglo.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "media",
+ "tema": "claro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.4,
+   "style": 0.45
+  },
+  "etiqueta": "confident"
+ },
+ "musica": {
+  "archivo": "music/mixkit-pop-track-03-729.mp3",
+  "desde": 6.66,
+  "bpm": 109,
+  "titulo": "Pop Track 03",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/renglo/hero-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-25-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 6,
+    "inicio": 2,
+    "scroll": [
+     { "t": 0, "y": 0, "curva": "suave" },
+     { "t": 1.2, "y": 0, "curva": "suave" },
+     { "t": 5, "y": 1300, "curva": "suave" },
+     { "t": 6, "y": 1300, "curva": "suave" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/renglo/cambios-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-25-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7.5,
+    "inicio": 2,
+    "scroll": [
+     { "t": 0, "y": 1400, "curva": "suave" },
+     { "t": 0.5, "y": 1400, "curva": "suave" },
+     { "t": 6.8, "y": 3900, "curva": "suave" },
+     { "t": 7.5, "y": 3900, "curva": "suave" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/renglo/precios-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-25-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7.5,
+    "inicio": 2,
+    "scroll": [
+     { "t": 0, "y": 19506, "curva": "suave" },
+     { "t": 1.5, "y": 19506, "curva": "suave" },
+     { "t": 5.5, "y": 19980, "curva": "suave" },
+     { "t": 7.5, "y": 19980, "curva": "suave" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/renglo/reserva-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-25-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7.5,
+    "inicio": 1.5,
+    "scroll": [
+     { "t": 0, "y": 16754, "curva": "suave" }
+    ],
+    "acciones": [
+     { "t": 1.6, "tipo": "click", "selector": "#opsDia label:nth-of-type(3)" },
+     { "t": 3.0, "tipo": "click", "selector": "#opsHora label:nth-of-type(4)" },
+     { "t": 4.6, "tipo": "click", "selector": "#opsQue label:nth-of-type(2)" }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/renglo/hero-b.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "b1",
+    "tono": "gancho",
+    "etiqueta": "excited",
+    "texto": "¿Aguanta tu web estas tres pruebas? Lo dudo.",
+    "pantalla": "¿Aguanta tu web estas \n 3 pruebas? Lo dudo.",
+    "grad": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/renglo/cambios-movil-b.mp4",
+   "recorte": 0.6,
+   "numero": "1",
+   "frase": {
+    "id": "b2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Uno: hablar en abstracto. Con ejemplos te entienden antes.",
+    "pantalla": "Uno: hablar en abstracto. \n Con ejemplos te entienden antes.",
+    "grad": [
+     7,
+     8
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/renglo/precios-b.mp4",
+   "recorte": 0.8,
+   "numero": "2",
+   "frase": {
+    "id": "b3",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Dos: esconder el precio. Visible, te llaman sabiéndolo.",
+    "pantalla": "Dos: esconder el precio. \n Visible, te llaman sabiéndolo.",
+    "grad": [
+     6,
+     7
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/renglo/reserva-movil-b.mp4",
+   "recorte": 0.8,
+   "numero": "3",
+   "frase": {
+    "id": "b4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Tres: obligar a llamar. Aquí reservan hasta de noche.",
+    "pantalla": "Tres: obligar a llamar. \n Aquí reservan \n hasta de noche.",
+    "grad": [
+     6,
+     7,
+     8
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "b5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Cuántos tiene la tuya?",
+    "pantalla": "¿Cuántos tiene \n la tuya?",
+    "grad": [
+     2,
+     3
+    ]
+   },
+   "cta": {
+    "id": "b6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». Webs desde seiscientos euros más IVA.",
+    "pantalla": "Escríbenos «WEB». \n Webs desde 600 € + IVA.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

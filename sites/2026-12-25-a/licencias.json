@@ -1,0 +1,106 @@
+{
+  "imagenes": [
+    {
+      "archivo": "img/pixabay-3732726.jpg",
+      "fuente": "Pixabay",
+      "id": 3732726,
+      "autor": "elle_kh",
+      "pagina": "https://pixabay.com/photos/sardines-white-background-two-fish-3732726/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "sardines",
+      "ancho": 6000,
+      "alto": 4000,
+      "fecha": "2026-12-24",
+      "version_web": "img/sardinas.png",
+      "uso": "paso «Compramos»",
+      "nota": "Sin personas ni marcas. Pasada a trama de un bit, como impresión térmica"
+    },
+    {
+      "archivo": "img/pixabay-6254861.jpg",
+      "fuente": "Pixabay",
+      "id": 6254861,
+      "autor": "RENATOK",
+      "pagina": "https://pixabay.com/photos/eggs-food-egg-tray-pattern-6254861/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "eggs white background",
+      "ancho": 3723,
+      "alto": 2482,
+      "fecha": "2026-12-24",
+      "version_web": "img/huevos.png",
+      "uso": "paso «Leemos»",
+      "nota": "Sin personas ni marcas. Pasada a trama de un bit, como impresión térmica"
+    },
+    {
+      "archivo": "img/pixabay-8207881.jpg",
+      "fuente": "Pixabay",
+      "id": 8207881,
+      "autor": "u_ocb14be33d",
+      "pagina": "https://pixabay.com/photos/lemon-fruits-citrus-fruits-mexico-8207881/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "lemon isolated",
+      "ancho": 6000,
+      "alto": 4000,
+      "fecha": "2026-12-24",
+      "version_web": "img/limon.png",
+      "uso": "paso «Cambiamos»",
+      "nota": "Sin personas ni marcas. Pasada a trama de un bit, como impresión térmica"
+    },
+    {
+      "archivo": "img/pixabay-1643951.jpg",
+      "fuente": "Pixabay",
+      "id": 1643951,
+      "autor": "mp1746",
+      "pagina": "https://pixabay.com/photos/bread-baker-crafts-food-oven-1643951/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "bread loaf dark",
+      "ancho": 3888,
+      "alto": 2592,
+      "fecha": "2026-12-24",
+      "version_web": "img/pan.png",
+      "uso": "paso «Mandas»",
+      "nota": "Sin personas ni marcas. Pasada a trama de un bit, como impresión térmica"
+    },
+    {
+      "archivo": "ticket del hero (ticket.js)",
+      "fuente": "Propia, dibujada con código",
+      "licencia": "Obra propia de Luminia"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Special Gothic Condensed One",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts"
+    },
+    {
+      "nombre": "Special Gothic",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts"
+    },
+    {
+      "nombre": "Sometype Mono",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts"
+    }
+  ],
+  "iconos": [
+    {
+      "nombre": "Lucide (phone)",
+      "licencia": "ISC"
+    }
+  ],
+  "librerias": [
+    {
+      "nombre": "GSAP y ScrollTrigger",
+      "licencia": "GSAP Standard License (gratuita)"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    },
+    {
+      "nombre": "Three.js",
+      "licencia": "MIT"
+    }
+  ]
+}

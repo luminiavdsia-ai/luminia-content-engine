@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-25-a",
+  "nombre": "Renglo",
+  "sector": "dietista-nutricionista",
+  "ciudad": "Santander",
+  "funcion": "reservar una lectura del ticket: la nutricionista lee la compra de un mes y cambia solo cinco renglones, con compra acompañada en el mercado",
+  "estilo": "editorial-cinetico",
+  "estructura": "tipografica",
+  "paleta": {
+    "familia": "papel-termico-tinta-rosa-fin-de-rollo",
+    "modo": "claro",
+    "colores": ["#FF5588", "#F5F6F8", "#17151D", "#DDE0E6"]
+  },
+  "tipografias": { "titulos": "Special Gothic Condensed One", "texto": "Special Gothic" },
+  "imagen": "textura",
+  "hero": "ticket de la compra en papel térmico que sube impreso desde abajo sobre un muro rosa y se riza; un rotulador marca cinco renglones y los cambia al hacer scroll, hasta que el papel llena la pantalla",
+  "movimiento": "alta",
+  "efecto": "ticket-impreso"
+}
