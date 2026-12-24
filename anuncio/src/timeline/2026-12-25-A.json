@@ -1,5 +1,5 @@
 {
- "total": 29.16,
+ "total": 29.48,
  "bpm": 120,
  "music": "music/mixkit-be-happy-942.mp3",
  "musicFrom": 2,
@@ -42,7 +42,7 @@
   {
    "id": "a6",
    "file": "2026-12-25-A-a6",
-   "at": 24.14,
+   "at": 24.06,
    "from": 0,
    "to": 99
   }

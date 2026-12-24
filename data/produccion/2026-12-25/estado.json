@@ -96,6 +96,55 @@
    "hecho": true,
    "cuando": "2026-12-24T11:01:19.530Z",
    "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2026-12-24T17:11:30.156Z",
+   "dato": {
+    "2026-12-25-A": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico aprobado sin errores: 29,5 s, 1080x1920 a 60 fps, sin negros ni congelados, -14,1 LUFS y voz completa.",
+      "La web se ve grande durante unos 22 de los 29,5 s (75 %), y la etiqueta «Concepto de diseño · Renglo» está en los fotogramas de web revisados.",
+      "El cierre muestra «Escríbenos «WEB»», luminiadesign.com en el botón, «Desde 600 € + IVA» y «Primera llamada gratis».",
+      "Sin marcas, personas, clientes ni cifras inventadas en los fotogramas ni en los pies.",
+      "Observación no bloqueante: CAFE, ATUN y PLATANO van sin tilde dentro del ticket de la web. Se admite porque imita la impresión de un ticket de supermercado.",
+      "Observación no bloqueante: los textos cortados de «Manda» y el «Embarazo» achatado se interpretan como fotogramas intermedios de las animaciones de la web.",
+      "Límite de la revisión: se han visto 8 fotogramas sueltos, no secuencias continuas, así que los temblores no se han podido comprobar en movimiento."
+     ],
+     "arreglos": []
+    },
+    "2026-12-25-B": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico aprobado y sin errores: 32 s, 1080x1920 a 60 fps, sin negros ni congelados, -14,3 LUFS.",
+      "La web se ve grande y legible en los fotogramas de sus cuatro planos, con la etiqueta «Concepto de diseño · Renglo», y ocupa en torno al 75 % del vídeo (cierre desde 24,2 s).",
+      "Cierre correcto: llamada dicha según el informe y escrita, botón con luminiadesign.com y «Desde 600 € + IVA».",
+      "No se aprecian faltas, texto solapado, marcas o personas reales ni cifras de clientes inventadas. Los pies aclaran que Renglo es ficticio.",
+      "Las palabras borrosas de los fotogramas parecen la animación de entrada del texto.",
+      "Temblores: hay un solo fotograma por plano de la web, así que la vibración no se ha podido comprobar en fotogramas seguidos. El plan no incluye planos macro."
+     ],
+     "arreglos": []
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2026-12-24T17:11:31.441Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2026-12-24T17:11:51.262Z",
+   "dato": {
+    "A": "programado",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2026-12-24T17:11:52.506Z",
+   "dato": true
   }
  },
  "uso": [
@@ -161,6 +210,42 @@
    "entrada": 8,
    "salida": 3485,
    "cache": 30689
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-24T16:35:24.063Z",
+   "turnos": 16,
+   "coste_usd": 0.10304529999999999,
+   "entrada": 8,
+   "salida": 3113,
+   "cache": 27713
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-24T16:40:52.180Z",
+   "turnos": 10,
+   "coste_usd": 0.1736711,
+   "entrada": 16,
+   "salida": 2559,
+   "cache": 125571
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-24T16:46:14.765Z",
+   "turnos": 16,
+   "coste_usd": 0.0990288,
+   "entrada": 8,
+   "salida": 3519,
+   "cache": 30188
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-24T17:11:26.194Z",
+   "turnos": 17,
+   "coste_usd": 0.09637630000000001,
+   "entrada": 8,
+   "salida": 3113,
+   "cache": 31143
   }
  ]
 }
