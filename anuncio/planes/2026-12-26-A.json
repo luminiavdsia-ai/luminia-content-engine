@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-26-A",
+ "formato": "sector",
+ "negocio": "Perpalo",
+ "url": "concepto-perpalo.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "suave",
+ "tema": "oscuro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.45,
+   "style": 0.3
+  },
+  "etiqueta": "warmly"
+ },
+ "musica": {
+  "archivo": "music/mixkit-tauro-596.mp3",
+  "desde": 0,
+  "bpm": 120,
+  "titulo": "Tauro",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/perpalo/hero-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-26-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 6.5,
+    "inicio": 2.5,
+    "scroll": [
+     { "t": 0, "y": 0, "curva": "suave" },
+     { "t": 0.2, "y": 0, "curva": "suave" },
+     { "t": 5.8, "y": 1700, "curva": "suave" },
+     { "t": 6.5, "y": 1700, "curva": "suave" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/perpalo/barra-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-26-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7.5,
+    "inicio": 2.5,
+    "scroll": [
+     { "t": 0, "y": 1700, "curva": "suave" },
+     { "t": 0.3, "y": 1700, "curva": "suave" },
+     { "t": 6.8, "y": 4600, "curva": "suave" },
+     { "t": 7.5, "y": 4600, "curva": "suave" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/perpalo/galeria-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-26-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7.5,
+    "inicio": 2.5,
+    "scroll": [
+     { "t": 0, "y": 5310, "curva": "suave" },
+     { "t": 0.5, "y": 5310, "curva": "suave" },
+     { "t": 6.8, "y": 9195, "curva": "suave" },
+     { "t": 7.5, "y": 9195, "curva": "suave" }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/perpalo/reserva-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-26-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7.5,
+    "inicio": 2.5,
+    "scroll": [
+     { "t": 0, "y": 13000, "curva": "suave" }
+    ],
+    "acciones": [
+     { "t": 1.6, "tipo": "click", "selector": "#f-dia label:nth-child(4)" },
+     { "t": 3.0, "tipo": "click", "selector": "#f-hora label:nth-child(7)" },
+     { "t": 4.4, "tipo": "click", "selector": "#f-nivel label:nth-child(1)" }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/perpalo/hero-a.mp4",
+   "recorte": 0.3,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "curious",
+    "texto": "Cuenta hasta tres. Tu cliente ya está juzgando.",
+    "pantalla": "Cuenta hasta 3. \n Tu cliente ya está juzgando.",
+    "grad": [6, 7]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/perpalo/barra-a.mp4",
+   "recorte": 0.5,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Al bajar, entiende tu servicio sin tener que llamarte.",
+    "pantalla": "Al bajar, entiende tu servicio \n sin tener que llamarte.",
+    "grad": [5, 6, 7, 8]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/perpalo/galeria-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Ve cómo trabajas y se imagina ya dentro de tu negocio.",
+    "pantalla": "Ve cómo trabajas \n y se imagina ya dentro \n de tu negocio.",
+    "grad": [4, 5, 6, 7]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/perpalo/reserva-movil-a.mp4",
+   "recorte": 0.8,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Y reserva desde el móvil, aunque tengas el local cerrado.",
+    "pantalla": "Y reserva desde el móvil, \n aunque tengas el local cerrado.",
+    "grad": [5, 6, 7, 8, 9]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Imaginas la tuya así?",
+    "pantalla": "¿Imaginas \n la tuya así?",
+    "grad": [2, 3]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+    "grad": [1]
+   }
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "dia": "2026-12-26",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-25T10:43:16.467Z",
+   "dato": {
+    "dia": "2026-12-26",
+    "web": {
+     "id": "2026-12-26-a",
+     "carpeta": "sites/2026-12-26-a",
+     "sector": "Box de entrenamiento funcional",
+     "sector_id": "crossfit",
+     "grupo": "deporte",
+     "ciudad": "Almería",
+     "estilo": "Galería cinética"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-26-A",
+      "formato": "sector",
+      "gancho_tipo": "cuenta-atras",
+      "gancho_intensidad": "media",
+      "intensidad": "suave",
+      "tema": "oscuro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-tauro-596",
+      "precio_en_voz": false
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-26-B",
+      "formato": "errores",
+      "gancho_tipo": "provocacion",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-better-times-are-coming-173",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-25T10:43:18.393Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-tauro-596.mp3",
+     "desde": 0,
+     "bpm": 120,
+     "mixkit": "mixkit-tauro-596"
+    },
+    "B": {
+     "archivo": "music/mixkit-better-times-are-coming-173.mp3",
+     "desde": 2.13,
+     "bpm": 120,
+     "mixkit": "mixkit-better-times-are-coming-173"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-25T11:22:21.266Z",
+   "dato": {
+    "carpeta": "sites/2026-12-26-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-25T11:28:15.970Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8.69
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-25T11:34:59.310Z",
+   "dato": {
+    "ids": [
+     "2026-12-26-A",
+     "2026-12-26-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-25T11:36:03.983Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-25T11:22:20.028Z",
+   "turnos": 67,
+   "coste_usd": 4.044548,
+   "entrada": 64,
+   "salida": 76536,
+   "cache": 3622740
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-25T11:28:14.518Z",
+   "turnos": 42,
+   "coste_usd": 1.0797216,
+   "entrada": 28,
+   "salida": 9654,
+   "cache": 668288
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-25T11:34:57.961Z",
+   "turnos": 23,
+   "coste_usd": 0.5003747000000001,
+   "entrada": 26,
+   "salida": 11324,
+   "cache": 480387
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-25T11:36:02.705Z",
+   "turnos": 22,
+   "coste_usd": 0.3441365,
+   "entrada": 7,
+   "salida": 11212,
+   "cache": 73825
+  }
+ ]
+}

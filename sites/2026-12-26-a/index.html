@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perpalo · Box de entrenamiento funcional en Almería</title>
+<meta name="description" content="Box de entrenamiento funcional en Almería. Ocho personas por clase y tu barra montada antes de que llegues, con tu nombre y tus kilos.">
+<meta name="theme-color" content="#BFD9EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/node_modules/lenis/dist/lenis.css">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#reserva">Ir a la reserva</a>
+
+<header id="cabecera">
+  <a class="marca" href="#inicio">Perpalo</a>
+  <nav aria-label="Principal">
+    <a href="#pesa">Para qué</a>
+    <a href="#hora">La clase</a>
+    <a href="#horario">Horario</a>
+    <a href="#precios">Precios</a>
+  </nav>
+  <a class="boton oscuro" href="#reserva">Reservar mi barra</a>
+</header>
+
+<main>
+<section id="inicio" aria-label="Presentación">
+  <div class="fijo">
+    <canvas id="lienzo" role="img" aria-label="Barra olímpica con cinco discos de colores que se van encajando"></canvas>
+    <img class="respaldo" src="img/lado.webp" alt="" hidden>
+    <div class="titular">
+      <h1><span class="linea"><i>Tu barra,</i></span><span class="linea"><i>puesta antes</i></span><span class="linea"><i>de que llegues</i></span></h1>
+      <div class="entrada">
+        <p>Box de entrenamiento en Almería. Ocho personas por clase y ocho barras montadas, cada una con su nombre y sus kilos.</p>
+        <a class="boton oscuro" href="#reserva">Reservar mi primera barra</a>
+      </div>
+    </div>
+    <div class="cuenta" aria-hidden="true">
+      <p class="quien">La barra de Lola, el jueves</p>
+      <div class="cifra"><span class="visor"><span class="rollo"><b>15<small>kg</small></b><b>45<small>kg</small></b><b>65<small>kg</small></b><b>75<small>kg</small></b><b>80<small>kg</small></b><b>82,5<small>kg</small></b></span></span></div>
+      <p class="pie-cuenta"><span class="p1">Quince kilos es la barra sola. Así empieza todo el mundo.</span><span class="p2">El último disco pesa 1,25. Es lo único que ha subido desde la semana pasada.</span></p>
+    </div>
+    <div class="rojo">
+      <p class="lema"><span class="linea"><i>Un kilo</i></span><span class="linea"><i>y cuarto más</i></span><span class="linea"><i>por lado</i></span></p>
+      <p class="nota-lema">Cuando tu barra sale limpia, la siguiente semana sube un disco pequeño a cada lado. Si no sale, se queda donde está y la repetimos.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pesa" aria-labelledby="t-pesa">
+  <div class="pista">
+    <div class="intro-pista">
+      <h2 id="t-pesa">Para cargar con lo de todos los días</h2>
+      <p>Los kilos de la barra ya los levantas fuera. Aquí aprendes a hacerlo sin dejarte la espalda.</p>
+    </div>
+    <div class="barra-larga" aria-hidden="true"></div>
+
+    <figure class="pieza a"><div class="canto d1" aria-hidden="true"></div><div class="foto"><img src="img/pixabay-10382327.jpg" alt="Tomates rojos en una caja de madera"></div><figcaption><b>1,25</b><span>Los tomates de la ensalada del domingo</span></figcaption></figure>
+    <figure class="pieza b"><div class="canto d2" aria-hidden="true"></div><div class="foto"><img src="img/pixabay-6949139.jpg" alt="Melones amarillos recién cogidos"></div><figcaption><b>2,5</b><span>Un melón amarillo, del puesto a casa</span></figcaption></figure>
+    <figure class="pieza c"><div class="canto d5" aria-hidden="true"></div><div class="foto"><img src="img/pixabay-5049954.jpg" alt="Sacos de malla llenos de patatas"></div><figcaption><b>5</b><span>El saco de patatas y un cuarto sin ascensor</span></figcaption></figure>
+    <figure class="pieza d"><div class="canto d10" aria-hidden="true"></div><div class="foto"><img src="img/pixabay-5318938.jpg" alt="Sandías de piel rayada vistas de cerca"></div><figcaption><b>10</b><span>Una sandía de agosto, de las serias</span></figcaption></figure>
+    <figure class="pieza e"><div class="canto d15" aria-hidden="true"></div><div class="foto"><img src="img/pixabay-3112188.jpg" alt="Bicicleta con cestas apoyada en una fachada azul"></div><figcaption><b>15</b><span>La bici, por las escaleras del portal</span></figcaption></figure>
+    <figure class="pieza f"><div class="canto d15" aria-hidden="true"></div><div class="canto d10" aria-hidden="true"></div><div class="foto"><img src="img/pixabay-782498.jpg" alt="Perro de pelo largo marrón tumbado en la hierba"></div><figcaption><b>25</b><span>El perro, cuando decide que no vuelve andando</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="hora" aria-label="Cómo es una clase">
+  <article class="carta mensaje">
+    <div class="texto">
+      <h2>La tarde antes ya sabes qué te toca</h2>
+      <p>Te escribimos con tu plataforma, el ejercicio y los kilos. Si has dormido mal o te duele algo, contestas y la bajamos.</p>
+    </div>
+    <dl class="aviso">
+      <div><dt>Mañana</dt><dd>Jueves, 19:30</dd></div>
+      <div><dt>Plataforma</dt><dd>4</dd></div>
+      <div><dt>Toca</dt><dd>Peso muerto, 5 series de 3</dd></div>
+      <div class="grande"><dt>Tu barra</dt><dd>82,5 kg</dd></div>
+    </dl>
+  </article>
+  <article class="carta plataforma">
+    <picture><source media="(max-width: 760px)" srcset="img/plataforma-movil.webp"><img src="img/plataforma.webp" alt="Plataforma verde vista desde arriba con una barra cargada y el nombre Lola escrito a tiza"></picture>
+    <div class="texto">
+      <h2>Llegas y pone tu nombre</h2>
+      <p>Ni cola para la barra ni discos que buscar. La tiza la ponemos nosotros.</p>
+    </div>
+  </article>
+  <article class="carta minutos">
+    <div class="texto">
+      <h2>Cincuenta minutos, dos entrenadores</h2>
+      <p>Uno mira las barras de la 1 a la 4 y otro de la 5 a la 8. Siempre los mismos.</p>
+    </div>
+    <ol class="tira">
+      <li style="--m:10" class="cielo"><b>10</b><span>Calentar cadera, hombro y tobillo</span></li>
+      <li style="--m:25" class="tomate"><b>25</b><span>Tu barra, con descanso entre series</span></li>
+      <li style="--m:10" class="melon"><b>10</b><span>Remo, cuerda o cajón contra el reloj</span></li>
+      <li style="--m:5" class="sal"><b>5</b><span>Apuntar</span></li>
+    </ol>
+  </article>
+  <article class="carta sube">
+    <div class="texto">
+      <h2>Si sale limpia, sube este</h2>
+      <p>Limpia quiere decir todas las repeticiones, con la espalda en su sitio. Lo decide tu entrenador, no el ego.</p>
+    </div>
+    <img src="img/disco.webp" alt="Disco blanco de 1,25 kilos">
+  </article>
+</section>
+
+<section id="horario" aria-labelledby="t-horario">
+  <div class="cab-horario">
+    <h2 id="t-horario">Elige una barra libre</h2>
+    <p>Hay ocho por clase. El número son las que quedan esta semana: toca una hora y la llevas a tu reserva.</p>
+  </div>
+  <div class="tabla" role="group" aria-label="Barras libres por día y hora"></div>
+</section>
+
+<section id="precios" aria-labelledby="t-precios">
+  <h2 id="t-precios">Lo que cuesta</h2>
+  <ul>
+    <li class="primera"><span>Primera barra</span><em>Una clase entera, solo con un entrenador y la barra de 15. Si te quedas, se descuenta del primer mes.</em><b>12 €</b></li>
+    <li><span>Dos días por semana</span><em>Tu plataforma y tu hora fijas.</em><b>59 €</b></li>
+    <li><span>Tres días por semana</span><em>El ritmo al que mejor se nota el kilo y cuarto.</em><b>74 €</b></li>
+    <li><span>Todos los días</span><em>De lunes a sábado, con el cajón de discos siempre abierto.</em><b>89 €</b></li>
+  </ul>
+  <p class="letra">Precios al mes, IVA incluido. Sin matrícula y sin permanencia: si un mes no vienes, nos avisas antes del día 1 y no lo pagas.</p>
+</section>
+
+<section id="reserva" aria-labelledby="t-reserva">
+  <h2 id="t-reserva">Monta tu primera barra</h2>
+  <p class="bajada">Cada dato pone un disco. El primer día la barra va sola.</p>
+  <div class="montaje" aria-hidden="true">
+    <div class="eje"></div>
+    <div class="lado izq"><i class="t"></i><i class="u"></i><i class="v"></i><i class="w"></i><i class="z"></i><i class="cierre"></i></div>
+    <div class="lado der"><i class="t"></i><i class="u"></i><i class="v"></i><i class="w"></i><i class="z"></i><i class="cierre"></i></div>
+    <p class="tiza">Tu nombre</p>
+  </div>
+  <form novalidate>
+    <fieldset id="f-dia"><legend>Día</legend><div class="ops"></div></fieldset>
+    <fieldset id="f-hora"><legend>Hora</legend><div class="ops"></div></fieldset>
+    <fieldset id="f-nivel"><legend>¿Has cogido una barra antes?</legend><div class="ops">
+      <label><input type="radio" name="nivel" value="nunca"><span>Nunca</span></label>
+      <label><input type="radio" name="nivel" value="algo"><span>Hace tiempo</span></label>
+      <label><input type="radio" name="nivel" value="si"><span>Sí, entreno</span></label></div></fieldset>
+    <div class="campos">
+      <div><label for="nombre">Nombre para la tiza</label><input id="nombre" name="nombre" autocomplete="given-name" maxlength="14" aria-describedby="e-nombre"><p class="error" id="e-nombre"></p></div>
+      <div><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-telefono"><p class="error" id="e-telefono"></p></div>
+    </div>
+    <div class="fin"><button class="boton oscuro" id="enviar" type="submit">Reservar por 12 €</button><p id="estado" role="status">Se paga al llegar. Puedes anular hasta dos horas antes.</p></div>
+  </form>
+</section>
+</main>
+
+<footer id="pie">
+  <div class="datos">
+    <p>Paseo de Poniente, frente al puerto pesquero<br>Almería</p>
+    <p><a href="tel:+34950000000">950 000 000</a><a href="mailto:hola@perpalo.example">hola@perpalo.example</a></p>
+    <p>De lunes a viernes, de 7:00 a 21:20<br>Sábados, de 9:30 a 11:20</p>
+  </div>
+  <div class="rodada"><p class="gigante" aria-hidden="true">Perpalo</p><img src="img/anillos.webp" alt=""></div>
+  <p class="concepto">Concepto de diseño. Perpalo es un negocio ficticio.</p>
+</footer>
+
+<div id="barra-movil"><a class="llamar" href="tel:+34950000000"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Llamar</a><a class="res" href="#reserva">Reservar mi barra</a></div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

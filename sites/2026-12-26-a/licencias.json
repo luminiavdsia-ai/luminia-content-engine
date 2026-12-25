@@ -1,0 +1,153 @@
+{
+  "imagenes": [
+    {
+      "archivo": "img/pixabay-782498.jpg",
+      "fuente": "Pixabay",
+      "id": 782498,
+      "autor": "422737",
+      "pagina": "https://pixabay.com/photos/german-longhaired-pointer-dog-pet-782498/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "dog lying portrait",
+      "ancho": 3008,
+      "alto": 2000,
+      "fecha": "2026-12-25",
+      "uso": "galería, 25 kg",
+      "nota": "Sin personas ni marcas reconocibles"
+    },
+    {
+      "archivo": "img/pixabay-5049954.jpg",
+      "fuente": "Pixabay",
+      "id": 5049954,
+      "autor": "matthiasboeckel",
+      "pagina": "https://pixabay.com/photos/potatoes-harvest-earth-fruit-fresh-5049954/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "sack potatoes",
+      "ancho": 4290,
+      "alto": 3055,
+      "fecha": "2026-12-25",
+      "uso": "galería, 5 kg",
+      "nota": "Sin personas ni marcas reconocibles"
+    },
+    {
+      "archivo": "img/pixabay-10382327.jpg",
+      "fuente": "Pixabay",
+      "id": 10382327,
+      "autor": "Mindseyes",
+      "pagina": "https://pixabay.com/photos/tomatoes-ripe-wooden-crate-10382327/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "tomatoes crate",
+      "ancho": 6000,
+      "alto": 4000,
+      "fecha": "2026-12-25",
+      "uso": "galería, 1,25 kg",
+      "nota": "Sin personas ni marcas reconocibles"
+    },
+    {
+      "archivo": "img/pixabay-5318938.jpg",
+      "fuente": "Pixabay",
+      "id": 5318938,
+      "autor": "outsideclick",
+      "pagina": "https://pixabay.com/photos/watermelons-fruits-green-healthy-5318938/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "watermelon",
+      "ancho": 5184,
+      "alto": 3456,
+      "fecha": "2026-12-25",
+      "uso": "galería, 10 kg",
+      "nota": "Sin personas ni marcas reconocibles"
+    },
+    {
+      "archivo": "img/pixabay-6949139.jpg",
+      "fuente": "Pixabay",
+      "id": 6949139,
+      "autor": "Engin_Akyurt",
+      "pagina": "https://pixabay.com/photos/melons-yellow-melons-fruits-6949139/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "melons",
+      "ancho": 10000,
+      "alto": 6667,
+      "fecha": "2026-12-25",
+      "uso": "galería, 2,5 kg",
+      "nota": "Sin personas ni marcas reconocibles"
+    },
+    {
+      "archivo": "img/pixabay-3112188.jpg",
+      "fuente": "Pixabay",
+      "id": 3112188,
+      "autor": "Mohamed_hassan",
+      "pagina": "https://pixabay.com/photos/winter-door-window-wooden-blue-3112188/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "bicycle blue wall",
+      "ancho": 3037,
+      "alto": 2071,
+      "fecha": "2026-12-25",
+      "uso": "galería, 15 kg",
+      "nota": "Sin personas ni marcas reconocibles"
+    },
+    {
+      "archivo": "img/anillos.webp",
+      "fuente": "Propia, render de barra.js",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/disco.webp",
+      "fuente": "Propia, render de barra.js",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/lado.webp",
+      "fuente": "Propia, render de barra.js",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/plataforma.webp",
+      "fuente": "Propia, render de barra.js",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/plataforma-movil.webp",
+      "fuente": "Propia, render de barra.js",
+      "licencia": "Obra propia de Luminia"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Boldonse",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "títulos y discos"
+    },
+    {
+      "nombre": "Rethink Sans",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "texto"
+    },
+    {
+      "nombre": "Gochi Hand",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "tiza del render de la plataforma"
+    }
+  ],
+  "iconos": [
+    {
+      "nombre": "Lucide (phone)",
+      "licencia": "ISC"
+    }
+  ],
+  "librerias": [
+    {
+      "nombre": "GSAP y ScrollTrigger",
+      "licencia": "GSAP Standard License (gratuita)"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    },
+    {
+      "nombre": "Three.js",
+      "licencia": "MIT"
+    }
+  ]
+}

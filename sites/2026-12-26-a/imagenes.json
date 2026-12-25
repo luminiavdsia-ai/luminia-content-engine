@@ -1,0 +1,110 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs) y renders propios en three.js",
+  "busquedas": [
+    {
+      "q": "almeria",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "backpack mountain",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "barbell gym",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "bicycle blue wall",
+      "uso": "foto 3112188"
+    },
+    {
+      "q": "cabo de gata",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "chalk hands",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "dog lying portrait",
+      "uso": "foto 782498"
+    },
+    {
+      "q": "empty gym",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "fishing rope anchor",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "greenhouse tomatoes",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "gym floor",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "kettlebell",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "melons",
+      "uso": "foto 6949139"
+    },
+    {
+      "q": "moving boxes cardboard",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "olive oil tin",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "oranges crate",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "paper grocery bag vegetables",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "rowing boat beach",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "sack potatoes",
+      "uso": "foto 5049954"
+    },
+    {
+      "q": "stack of books",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "suitcase",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "tomatoes crate",
+      "uso": "foto 10382327"
+    },
+    {
+      "q": "water bottle jug",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "watermelon",
+      "uso": "foto 5318938"
+    },
+    {
+      "q": "weight plates",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wooden chair white background",
+      "uso": "descartadas todas"
+    }
+  ],
+  "motivo": "Las fotos de gimnasio eran oscuras, con personas, marcas o máquinas que no son de un box. La barra y los discos se modelan con código y las fotos cuentan para qué sirve la fuerza."
+}

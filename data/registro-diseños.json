@@ -353,5 +353,34 @@
     "movimiento": "alta",
     "efecto": "ticket-impreso",
     "registrada": "2026-12-24T10:52:15.582Z"
+  },
+  {
+    "id": "2026-12-26-a",
+    "nombre": "Perpalo",
+    "sector": "crossfit",
+    "ciudad": "Almería",
+    "funcion": "reservar la primera barra: el box deja montada la barra de cada persona, con su nombre y sus kilos, antes de que llegue a clase, y sube de kilo y cuarto en kilo y cuarto",
+    "estilo": "galeria-cinetica",
+    "estructura": "tarjetas",
+    "paleta": {
+      "familia": "cielo-poniente-berenjena-tomate-melon",
+      "modo": "claro",
+      "colores": [
+        "#BFD9EA",
+        "#23152A",
+        "#D6361E",
+        "#F3B63F",
+        "#1F5B3F"
+      ]
+    },
+    "tipografias": {
+      "titulos": "Boldonse",
+      "texto": "Rethink Sans"
+    },
+    "imagen": "3d",
+    "hero": "barra olímpica suspendida con cinco discos de colores separados en el aire, que encajan uno a uno al hacer scroll mientras suben los kilos; la vista gira hasta mirarla de frente, los discos quedan en anillos concéntricos y se entra recto por el centro",
+    "movimiento": "alta",
+    "efecto": "barra-que-se-carga",
+    "registrada": "2026-12-25T11:22:16.096Z"
   }
 ]
