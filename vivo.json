@@ -1,0 +1,3690 @@
+{
+ "actualizado": "2026-12-26T10:11:54.123Z",
+ "actual": {
+  "actor": "revisor-final",
+  "paso": "revision",
+  "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+  "desde": "2026-12-26T10:11:54.123Z",
+  "dia": "2026-12-26"
+ },
+ "eventos": [
+  {
+   "t": "2026-12-20T15:07:04.611Z",
+   "actor": "archivera",
+   "tipo": "dia-completo",
+   "texto": "Producción del 2026-12-21 completa",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T12:53:31.626Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T12:53:32.985Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T12:53:32.986Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Apartamentos turísticos en Cádiz, estilo Brutalismo pulido",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T12:53:32.987Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T12:53:36.010Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T12:53:36.012Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T12:53:37.382Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Apartamentos turísticos en Cádiz (Brutalismo pulido)",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:06:24.419Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "La web de Garita está terminada en `sites/2026-12-21-a`: cuatro áticos con azotea en el casco antiguo de Cádiz, con porteo de maletas incluido desde la estación o el aparcamiento. Es brutalismo pulido, y el momento «guau» es una persiana gaditana verde que se abre lama a lama al ",
+   "dia": "2026-12-21",
+   "turnos": 53,
+   "coste_usd": 2.6259287999999987,
+   "tokens": 53375
+  },
+  {
+   "t": "2026-12-21T13:06:25.814Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "«web» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:06:25.815Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:06:27.022Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:10:04.497Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "Garita queda aprobada en la ronda 1 con una media de 8,0, ningún criterio por debajo de 7 y sin errores del detector; en movimiento saca 8,5 (persiana con scroll, escalera fija y galería horizontal, comprobadas en una grabación de escritorio). · Lo más flojo son las imágenes (7):",
+   "dia": "2026-12-21",
+   "turnos": 32,
+   "coste_usd": 0.5801779999999999,
+   "tokens": 7350
+  },
+  {
+   "t": "2026-12-21T13:10:05.821Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 8 → aprobada",
+   "dia": "2026-12-21",
+   "media": 8
+  },
+  {
+   "t": "2026-12-21T13:10:05.824Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "«critica» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:10:05.825Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Empieza «planes»",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:10:07.137Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Hace el storyboard de 2026-12-21-A y 2026-12-21-B",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:11:26.331Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "He escrito los dos planes: `anuncio/planes/2026-12-21-A.json` (sector, interrupción, intensa, oscuro, Álex, *Before the Dawn* a 115 bpm, con el precio en la voz) y `2026-12-21-B.json` (errores, reto, media, claro, David Martín, *Dub Techno Groove* a 123 bpm, sin precio en la voz)",
+   "dia": "2026-12-21",
+   "turnos": 17,
+   "coste_usd": 0.26872589999999996,
+   "tokens": 9774
+  },
+  {
+   "t": "2026-12-21T13:11:27.595Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "«planes» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:11:27.597Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Empieza «guion»",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:11:28.908Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Escribe la voz, los textos en pantalla y los pies",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:12:49.969Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "Ya están escritos los dos planes y los dos pies; estaba cerrando el resumen. ·  · - **A** (interrupción, intensa, con precio en voz): el gancho es «Espera. Tu web no puede ser un cartel.». Reescribí a2 y a4 para que hablen de lo que gana el dueño. El cierre dice «Webs desde seisc",
+   "dia": "2026-12-21",
+   "turnos": 15,
+   "coste_usd": 0.2768467,
+   "tokens": 13509
+  },
+  {
+   "t": "2026-12-21T13:12:51.152Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "«guion» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:12:51.153Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:12:52.293Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-21-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:26:59.691Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-21-A antes de publicar",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:27:34.483Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Veto el vídeo 2026-12-21-A (`publicar: false`), y la revisión ya está escrita en `anuncio/out/2026-12-21-A-revision.json`. · - **Macro (fotograma 00582):** hay un rectángulo de cristal vacío sobre el «41», que tapa parte del número. El plano también está muy oscuro y el texto de ",
+   "dia": "2026-12-21",
+   "turnos": 18,
+   "coste_usd": 0.149658,
+   "tokens": 4382
+  },
+  {
+   "t": "2026-12-21T13:27:35.781Z",
+   "actor": "director-video",
+   "tipo": "nota",
+   "texto": "Arregla 2026-12-21-A con lo que pide el revisor",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:27:35.782Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Corrige 2026-12-21-A",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:28:36.280Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Corregí el plan `2026-12-21-A`. Ni el texto ni la web han cambiado. · - **Macro:** la pieza ahora cubre el bloque entero «41 escalones…» (920×140→920×260, x 0,18, y 0,88), en vez de tapar solo parte del «1». Al ser más grande, el foco y el viñeteado se abren y el texto se lee mej",
+   "dia": "2026-12-21",
+   "turnos": 14,
+   "coste_usd": 0.1620915,
+   "tokens": 6472
+  },
+  {
+   "t": "2026-12-21T13:28:37.519Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-21-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:36:19.598Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-21-A antes de publicar",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:36:41.834Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "No publicar el 2026-12-21-A: hay que rehacerlo. · Motivo: en el plano del móvil (fotograma 00834), la etiqueta «Concepto de diseño · Garita» tapa el total de la reserva. La voz dice «sabiendo el total», así que se incumple la norma de texto solapado. · Arreglo: mover la etiqueta ",
+   "dia": "2026-12-21",
+   "turnos": 16,
+   "coste_usd": 0.0871651,
+   "tokens": 2530
+  },
+  {
+   "t": "2026-12-21T13:36:43.029Z",
+   "actor": "revisor-final",
+   "tipo": "recado",
+   "texto": "He vetado 2026-12-21-A dos veces: En el plano del móvil (fotograma 00834, ~12 s) la etiqueta «Concepto de diseño · Garita» se solapa con el importe total de la reserva y lo tapa. La voz dice «sabiendo el total al momento», así que el espectador no ve justo lo que se promete. Es texto solapado (bloqueante).",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:36:44.291Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-21-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:53:37.143Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-21-B antes de publicar",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:53:59.815Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Decisión: **publicar**. El informe técnico no tiene errores. La web ocupa cerca del 76 % del tiempo, con la etiqueta «Concepto de diseño» en todos sus planos. El cierre trae «WEB» dicho y escrito, y la URL luminiadesign.com en el botón. · En los fotogramas no veo temblores. Solo ",
+   "dia": "2026-12-21",
+   "turnos": 16,
+   "coste_usd": 0.0935405,
+   "tokens": 3001
+  },
+  {
+   "t": "2026-12-21T13:54:04.120Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-21-B: aprobado para publicar",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:04.121Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "«revision» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:04.122Z",
+   "actor": "render",
+   "tipo": "empieza",
+   "paso": "render",
+   "texto": "Render hecho en la revisión",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:05.454Z",
+   "actor": "render",
+   "tipo": "termina",
+   "paso": "render",
+   "texto": "«render» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:05.455Z",
+   "actor": "cartero",
+   "tipo": "empieza",
+   "paso": "publicar",
+   "texto": "Lleva los vídeos a Instagram, TikTok y Facebook",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:21.852Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja B programada en las redes",
+   "dia": "2026-12-21",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-21T13:54:23.164Z",
+   "actor": "cartero",
+   "tipo": "termina",
+   "paso": "publicar",
+   "texto": "«publicar» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:23.165Z",
+   "actor": "archivera",
+   "tipo": "empieza",
+   "paso": "registro",
+   "texto": "Apunta el día en los registros",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:24.336Z",
+   "actor": "archivera",
+   "tipo": "termina",
+   "paso": "registro",
+   "texto": "«registro» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:24.338Z",
+   "actor": "archivera",
+   "tipo": "dia-completo",
+   "texto": "Producción del 2026-12-21 completa",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T13:54:26.622Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T13:54:27.846Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T13:54:27.848Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Visitas guiadas en Barcelona, estilo Galería cinética",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T13:54:27.849Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T13:54:29.928Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T13:54:29.930Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T13:54:31.232Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Visitas guiadas en Barcelona (Galería cinética)",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T14:10:32.152Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "La web de Volta (visitas guiadas al alba por Ciutat Vella, de 7:15 a 9:00, seis personas como máximo y desayuno en un forn incluido) está en `sites/2026-12-22-a`, con estilo galería cinética. El efecto principal es un túnel 3D de fotos que se recorre con el scroll, con un reloj d",
+   "dia": "2026-12-22",
+   "turnos": 78,
+   "coste_usd": 3.6495672000000003,
+   "tokens": 64737
+  },
+  {
+   "t": "2026-12-21T14:10:33.497Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "«web» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T14:10:33.498Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T14:10:34.773Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T14:15:32.413Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "Volta no se aprueba en la ronda 1: media de 7,4, la jerarquía se queda en 6 y el detector no da errores. El informe está en `sites/2026-12-22-a/critica-ronda-1.json`. · El movimiento funciona (8): grabé la web y el túnel 3D, las rutas en horizontal y las tarjetas apiladas se muev",
+   "dia": "2026-12-22",
+   "turnos": 36,
+   "coste_usd": 0.6107247999999998,
+   "tokens": 6530
+  },
+  {
+   "t": "2026-12-21T14:15:33.782Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 7.4 → pide cambios",
+   "dia": "2026-12-22",
+   "media": 7.4
+  },
+  {
+   "t": "2026-12-21T14:15:33.784Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Aplica los cambios que pidió el crítico",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T14:21:35.715Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "Apliqué los seis cambios del crítico. El titular se ve entero en el primer fotograma, también con `navigator.webdriver`. En el túnel, la primera foto ocupa ya el 48 % del ancho y hay más cuadros en perspectiva, con un suelo con charcos de luz de farola; la cartela pasa a papel ar",
+   "dia": "2026-12-22",
+   "turnos": 40,
+   "coste_usd": 1.3211956000000002,
+   "tokens": 22620
+  },
+  {
+   "t": "2026-12-21T14:21:37.060Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 2",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T14:27:25.569Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "La ronda 2 no se aprueba y la web queda descartada: la media es 7,1, jerarquía y móvil sacan un 6, y el detector no da errores. El informe está en `sites/2026-12-22-a/critica-ronda-2.json`. · Los cambios de la ronda 1 funcionan y el movimiento saca un 8: túnel 3D, galería horizon",
+   "dia": "2026-12-22",
+   "turnos": 20,
+   "coste_usd": 0.37261099999999997,
+   "tokens": 5961
+  },
+  {
+   "t": "2026-12-21T14:27:26.802Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 2: nota media 7.1 → pide cambios",
+   "dia": "2026-12-22",
+   "media": 7.1
+  },
+  {
+   "t": "2026-12-21T14:27:26.803Z",
+   "actor": "critico-diseno",
+   "tipo": "recado",
+   "texto": "La web sites/2026-12-22-a no aprueba en la ronda 2 (media 7.1). Mira sites/2026-12-22-a/critica-ronda-2.json y decide si se rehace o se aprueba a mano.",
+   "dia": "2026-12-22",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-21T14:27:28.041Z",
+   "actor": "critico-diseno",
+   "tipo": "recado",
+   "texto": "Me he parado en «critica»: La web sites/2026-12-22-a no aprueba en la ronda 2 (media 7.1). Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-22",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-21T14:28:57.734Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T14:28:59.148Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T14:28:59.151Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Apartamentos turísticos en Cádiz, estilo Brutalismo pulido",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T14:28:59.153Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T14:29:02.152Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T14:29:02.162Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T14:29:03.532Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Apartamentos turísticos en Cádiz (Brutalismo pulido)",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T14:36:47.532Z",
+   "actor": "disenador-web",
+   "tipo": "nota",
+   "paso": "web",
+   "texto": "Límite de uso: espera 146 min",
+   "dia": "2026-12-21"
+  },
+  {
+   "t": "2026-12-21T14:36:48.821Z",
+   "actor": "disenador-web",
+   "tipo": "recado",
+   "texto": "Me he parado en «web»: Límite de uso de Claude; se reanuda en el siguiente intento (renueva en 146 min). Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-21",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-21T17:58:18.154Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Visitas guiadas en Barcelona, estilo Galería cinética",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T17:58:21.104Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T17:58:22.344Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:06:22.077Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "La web no se aprueba en la ronda 1: media de 7,1 y móvil en 6. El movimiento saca un 8: el túnel 3D, la galería horizontal y las tarjetas apiladas funcionan en la grabación y no tiemblan. El detector no da errores. · Fallos: en móvil, el titular desaparece en el primer segundo de",
+   "dia": "2026-12-22",
+   "turnos": 16,
+   "coste_usd": 0.3972554,
+   "tokens": 5247
+  },
+  {
+   "t": "2026-12-21T18:06:23.429Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 7.1 → pide cambios",
+   "dia": "2026-12-22",
+   "media": 7.1
+  },
+  {
+   "t": "2026-12-21T18:06:23.430Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Aplica los cambios que pidió el crítico",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:10:50.457Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "He aplicado los seis cambios de la crítica, en orden: el titular del hero en móvil se queda entero durante el primer 15 % del túnel, cuando una tarjeta de «La mañana» se hunde su texto se apaga y la entradilla ya no cruza la foto de la catedral en escritorio. · El precio de entra",
+   "dia": "2026-12-22",
+   "turnos": 43,
+   "coste_usd": 1.1753754000000003,
+   "tokens": 13124
+  },
+  {
+   "t": "2026-12-21T18:10:51.729Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 2",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:15:41.941Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "Ronda 2 de Volta (`sites/2026-12-22-a`): aprobada por poco, con una media de 8,0 y ningún criterio por debajo de 7. El detector no da errores y el movimiento saca un 9: en la grabación nueva, el túnel 3D, las rutas en horizontal y las tarjetas apiladas funcionan sin temblores. · ",
+   "dia": "2026-12-22",
+   "turnos": 18,
+   "coste_usd": 0.4621338,
+   "tokens": 6734
+  },
+  {
+   "t": "2026-12-21T18:15:43.241Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 2: nota media 8 → aprobada",
+   "dia": "2026-12-22",
+   "media": 8
+  },
+  {
+   "t": "2026-12-21T18:15:43.242Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "«critica» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:15:43.243Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Empieza «planes»",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:15:44.450Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Hace el storyboard de 2026-12-22-A y 2026-12-22-B",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:17:56.280Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "He escrito los dos planes: `anuncio/planes/2026-12-22-A.json` y `2026-12-22-B.json`. Los dos siguen el esquema de `tipos.ts`, con `tomas` y sin `fichas`. No los he renderizado ni grabado las tomas. No leí las skills ni miré `docs/como-se-hace-un-video.md`: me guié por los planes ",
+   "dia": "2026-12-22",
+   "turnos": 23,
+   "coste_usd": 0.3863018,
+   "tokens": 15774
+  },
+  {
+   "t": "2026-12-21T18:17:57.556Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "«planes» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:17:57.557Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Empieza «guion»",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:17:58.819Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Escribe la voz, los textos en pantalla y los pies",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:19:11.697Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "Ya he reescrito los dos planes y creado los dos pies de la cola. Ahora lo repaso todo, aunque no he podido ejecutar ningún script para comprobarlo. ·  · - **A (curiosidad, media):** el gancho es «Tu web no hace esto cuando bajas.». Cambié también las frases a2, a3, a4, a5 y a6. E",
+   "dia": "2026-12-22",
+   "turnos": 16,
+   "coste_usd": 0.2729165,
+   "tokens": 13246
+  },
+  {
+   "t": "2026-12-21T18:19:13.137Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "«guion» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:19:13.138Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:19:14.345Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-22-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:35:23.741Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-22-A antes de publicar",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:35:46.560Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Veredicto: **publicar**. El informe técnico no tiene errores, la web ocupa cerca del 68 % del vídeo y la etiqueta «Concepto de diseño · Volta» aparece en todos los planos. El cierre tiene la URL en el botón y la llamada dicha. No vi bloqueantes en la checklist ni faltas en pantal",
+   "dia": "2026-12-22",
+   "turnos": 16,
+   "coste_usd": 0.1013612,
+   "tokens": 2920
+  },
+  {
+   "t": "2026-12-21T18:42:00.660Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-22-A: aprobado para publicar",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:42:01.969Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-22-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:57:12.531Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-22-B antes de publicar",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:57:36.709Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Decisión: **publicar** el vídeo 2026-12-22-B. Lo dejé escrito en `anuncio/out/2026-12-22-B-revision.json`. · Cumple la checklist: informe técnico limpio, web visible el 71 % del tiempo con la etiqueta «Concepto de diseño», cierre con la URL en el botón y «desde 600 € + IVA». Los ",
+   "dia": "2026-12-22",
+   "turnos": 16,
+   "coste_usd": 0.09460089999999999,
+   "tokens": 3050
+  },
+  {
+   "t": "2026-12-21T18:57:41.591Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-22-B: aprobado para publicar",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:57:41.592Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "«revision» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:57:41.593Z",
+   "actor": "render",
+   "tipo": "empieza",
+   "paso": "render",
+   "texto": "Render hecho en la revisión",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:57:42.795Z",
+   "actor": "render",
+   "tipo": "termina",
+   "paso": "render",
+   "texto": "«render» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:57:42.796Z",
+   "actor": "cartero",
+   "tipo": "empieza",
+   "paso": "publicar",
+   "texto": "Lleva los vídeos a Instagram, TikTok y Facebook",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:58:01.218Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja A programada en las redes",
+   "dia": "2026-12-22",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-21T18:58:17.091Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja B programada en las redes",
+   "dia": "2026-12-22",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-21T18:58:18.254Z",
+   "actor": "cartero",
+   "tipo": "termina",
+   "paso": "publicar",
+   "texto": "«publicar» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:58:18.255Z",
+   "actor": "archivera",
+   "tipo": "empieza",
+   "paso": "registro",
+   "texto": "Apunta el día en los registros",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:58:19.397Z",
+   "actor": "archivera",
+   "tipo": "termina",
+   "paso": "registro",
+   "texto": "«registro» hecho",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:58:19.397Z",
+   "actor": "archivera",
+   "tipo": "dia-completo",
+   "texto": "Producción del 2026-12-22 completa",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-21T18:58:21.281Z",
+   "actor": "archivera",
+   "tipo": "recado",
+   "texto": "Me he parado en «registro»: fetch failed. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-22",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-21T21:01:11.181Z",
+   "actor": "vigia",
+   "tipo": "recado",
+   "texto": "Control del 2026-12-21: franja A · instagram: sin programar · franja A · facebook: sin programar · franja A · tiktok: sin programar. Si no se arregla antes de la franja, publica a mano el vídeo que te llegó anoche.",
+   "dia": "2026-12-21",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-22T10:24:00.089Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T10:24:02.088Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T10:24:02.090Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Organización de eventos y bodas en Bilbao, estilo Orgánico táctil",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T10:24:02.091Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T10:24:05.898Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T10:24:05.899Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T10:24:08.256Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Organización de eventos y bodas en Bilbao (Orgánico táctil)",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:00:18.016Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "Web lista en `sites/2026-12-23-a`: Aterune, bodas y eventos en Bilbao con dos planes cerrados (al sol y a cubierto) por el mismo precio. En el hero, una lona amarilla mojada con «Que llueva» se recoge con el scroll y descubre la mesa puesta; después, la foto se encoge, una gota c",
+   "dia": "2026-12-23",
+   "turnos": 54,
+   "coste_usd": 3.3886013999999998,
+   "tokens": 65513
+  },
+  {
+   "t": "2026-12-22T11:00:19.179Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "«web» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:00:19.180Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:00:20.271Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:11:55.498Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "**Ronda 1 de Aterune: no aprobada, con media de 8,19 y ningún criterio por debajo de 7 (movimiento 8).** La frena el contraste en móvil: el texto del hero baja a 3,4-3,9:1 en los pliegues oscuros de la lona, y el mínimo es 4,5:1. · La lona que se recoge es un «guau» propio, pero ",
+   "dia": "2026-12-23",
+   "turnos": 34,
+   "coste_usd": 1.4102953999999999,
+   "tokens": 13295
+  },
+  {
+   "t": "2026-12-22T11:11:57.076Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 8.19 → pide cambios",
+   "dia": "2026-12-23",
+   "media": 8.19
+  },
+  {
+   "t": "2026-12-22T11:11:57.078Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Aplica los cambios que pidió el crítico",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:20:20.939Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "Aplicados los seis cambios: en móvil, los textos sobre la lona tienen un contraste mínimo de 5,4:1; en 2 s grabados sin scroll la lona ya no vibra; la cabecera vuelve al subir; «Llamar» y los sábados libres se distinguen; y hay cuatro fotos nuevas (las tres señaladas y la rosa de",
+   "dia": "2026-12-23",
+   "turnos": 27,
+   "coste_usd": 1.214591,
+   "tokens": 15962
+  },
+  {
+   "t": "2026-12-22T11:20:22.209Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 2",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:28:31.972Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "**Aprobada** en ronda 2 con una media de 8,69: ningún criterio baja de 8, el nivel premium en movimiento saca un 9 y el detector solo deja dos avisos, ya aceptados. · Los seis cambios de la ronda 1 están hechos: el contraste en móvil es de 5,46:1 o más y la lona ya no vibra. La g",
+   "dia": "2026-12-23",
+   "turnos": 30,
+   "coste_usd": 0.8840496000000001,
+   "tokens": 9851
+  },
+  {
+   "t": "2026-12-22T11:28:33.288Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 2: nota media 8.69 → aprobada",
+   "dia": "2026-12-23",
+   "media": 8.69
+  },
+  {
+   "t": "2026-12-22T11:28:33.290Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "«critica» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:28:33.291Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Empieza «planes»",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:28:34.381Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Hace el storyboard de 2026-12-23-A y 2026-12-23-B",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:31:01.880Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "He escrito `anuncio/planes/2026-12-23-A.json` (lona que se recoge, cambio de plan, reserva en móvil y recorrido horizontal) y `2026-12-23-B.json` (tres fallos: precio, lluvia y macro de la fecha), con textos en borrador para el guionista. · Los scroll están medidos con Playwright",
+   "dia": "2026-12-23",
+   "turnos": 19,
+   "coste_usd": 0.47722600000000004,
+   "tokens": 13739
+  },
+  {
+   "t": "2026-12-22T11:31:02.971Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "«planes» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:31:02.972Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Empieza «guion»",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:31:04.028Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Escribe la voz, los textos en pantalla y los pies",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:32:12.330Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "Textos de A y B pulidos y pies guardados en `data/cola/2026-12-23-A.json` y `-B.json`; no dicen el precio en voz porque `precio_en_voz` es false. · Ganchos: A, «POV: tu web contesta antes de que pregunten»; B, «Te reto: pon tu web a prueba. Tres fallos». · El tercer fallo de B ah",
+   "dia": "2026-12-23",
+   "turnos": 24,
+   "coste_usd": 0.40426130000000005,
+   "tokens": 12405
+  },
+  {
+   "t": "2026-12-22T11:32:13.539Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "«guion» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:32:13.540Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:32:14.710Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-23-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:57:48.572Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-23-A antes de publicar",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:58:22.839Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "He escrito la revisión en `anuncio/out/2026-12-23-A-revision.json` y te paso ahora el resumen. ·  · **2026-12-23-A (intento 1): publicar**, sin bloqueantes ni arreglos obligatorios; web visible cerca del 69 % y cierre correcto.",
+   "dia": "2026-12-23",
+   "turnos": 23,
+   "coste_usd": 0.23406910000000003,
+   "tokens": 4875
+  },
+  {
+   "t": "2026-12-22T11:58:27.178Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-23-A: aprobado para publicar",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T11:58:27.179Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-23-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:28:10.487Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-23-B antes de publicar",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:28:36.390Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**Veredicto 2026-12-23-B (intento 1): no publicar, rehacer.** · Los números «1» y «2» pisan el subtítulo, y en el plano del móvil la etiqueta «Concepto de diseño» tapa una fila del horario. Además, falta el «3» en el fotograma del macro y no pude comprobar temblores con un solo f",
+   "dia": "2026-12-23",
+   "turnos": 17,
+   "coste_usd": 0.1044157,
+   "tokens": 3631
+  },
+  {
+   "t": "2026-12-22T12:28:37.538Z",
+   "actor": "director-video",
+   "tipo": "nota",
+   "texto": "Arregla 2026-12-23-B con lo que pide el revisor",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:28:37.540Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Corrige 2026-12-23-B",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:36:53.528Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Corregido y renderizado el 2026-12-23-B: el «1», «2» y «3» quedan separados del subtítulo (texto a 72 px en 2 o 3 líneas) y la etiqueta, fuera del móvil; las tomas y el texto hablado no cambian. · Además del plan tuve que tocar el motor (`anuncio/src/formato/Video.tsx`, no la web",
+   "dia": "2026-12-23",
+   "turnos": 16,
+   "coste_usd": 0.2536768,
+   "tokens": 5372
+  },
+  {
+   "t": "2026-12-22T12:36:54.691Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-23-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:44:25.705Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-23-B antes de publicar",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:44:49.487Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**2026-12-23-B: `publicar: true`, sin arreglos obligatorios**; informe técnico aprobado y sin faltas visibles en fotogramas ni pies. · Menor: en el macro quedan cortados textos por la derecha y el texto pequeño del móvil cuesta de leer. · Sin comprobar: temblores (no hay fotogram",
+   "dia": "2026-12-23",
+   "turnos": 16,
+   "coste_usd": 0.1001255,
+   "tokens": 3453
+  },
+  {
+   "t": "2026-12-22T12:44:52.927Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-23-B: aprobado para publicar",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:44:52.929Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "«revision» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:44:52.931Z",
+   "actor": "render",
+   "tipo": "empieza",
+   "paso": "render",
+   "texto": "Render hecho en la revisión",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:44:54.004Z",
+   "actor": "render",
+   "tipo": "termina",
+   "paso": "render",
+   "texto": "«render» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:44:54.005Z",
+   "actor": "cartero",
+   "tipo": "empieza",
+   "paso": "publicar",
+   "texto": "Lleva los vídeos a Instagram, TikTok y Facebook",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:45:08.459Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja A programada en las redes",
+   "dia": "2026-12-23",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-22T12:45:23.073Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja B programada en las redes",
+   "dia": "2026-12-23",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-22T12:45:24.332Z",
+   "actor": "cartero",
+   "tipo": "termina",
+   "paso": "publicar",
+   "texto": "«publicar» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:45:24.333Z",
+   "actor": "archivera",
+   "tipo": "empieza",
+   "paso": "registro",
+   "texto": "Apunta el día en los registros",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:45:25.369Z",
+   "actor": "archivera",
+   "tipo": "termina",
+   "paso": "registro",
+   "texto": "«registro» hecho",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T12:45:25.370Z",
+   "actor": "archivera",
+   "tipo": "dia-completo",
+   "texto": "Producción del 2026-12-23 completa",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-22T19:14:13.042Z",
+   "actor": "vigia",
+   "tipo": "termina",
+   "texto": "Ronda de control: todo programado (A, B en instagram, facebook, tiktok)",
+   "dia": "2026-12-22"
+  },
+  {
+   "t": "2026-12-23T10:16:56.142Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T10:16:57.716Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T10:16:57.717Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Tienda de muebles en Vigo, estilo Cristal y luz",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T10:16:57.718Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T10:17:00.713Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T10:17:00.715Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T10:17:02.247Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Tienda de muebles en Vigo (Cristal y luz)",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T11:47:04.032Z",
+   "actor": "disenador-web",
+   "tipo": "falla",
+   "paso": "web",
+   "texto": "sin salida",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T11:47:05.357Z",
+   "actor": "disenador-web",
+   "tipo": "recado",
+   "texto": "Me he parado en «web»: El agente disenador-web falló: . Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-24",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-23T12:45:04.643Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Tienda de muebles en Vigo, estilo Cristal y luz",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T12:45:07.533Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T12:45:08.649Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Tienda de muebles en Vigo (Cristal y luz)",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:02:42.256Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "**Raxenta** (tienda de muebles en Vigo, estilo Cristal y luz) está lista en `sites/2026-12-24-a`: un cristal acanalado se corre con el scroll mientras el sol recorre el día sobre la butaca, y la acción principal es reservar una «prueba de luz». La carpeta ya traía la web casi hec",
+   "dia": "2026-12-24",
+   "turnos": 35,
+   "coste_usd": 1.4255399999999996,
+   "tokens": 14804
+  },
+  {
+   "t": "2026-12-23T13:02:43.499Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "«web» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:02:43.500Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:02:44.705Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:07:24.658Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "**Raxenta, aprobada en ronda 1**, con media de 8,75, ningún criterio por debajo de 8 y un 9 en nivel premium en movimiento. El detector no da errores, solo un aviso por la tipografía Mona Sans, que acepto. · Hay 6 mejoras no bloqueantes. Las principales: las frases del hero no cu",
+   "dia": "2026-12-24",
+   "turnos": 25,
+   "coste_usd": 0.8925332,
+   "tokens": 8228
+  },
+  {
+   "t": "2026-12-23T13:07:25.860Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 8.75 → aprobada",
+   "dia": "2026-12-24",
+   "media": 8.75
+  },
+  {
+   "t": "2026-12-23T13:07:25.862Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "«critica» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:07:25.863Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Empieza «planes»",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:07:27.002Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Hace el storyboard de 2026-12-24-A y 2026-12-24-B",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:11:02.332Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "Planes listos: `anuncio/planes/2026-12-24-A.json` (contraste, intensa, oscuro, David Martín; «Otras webs enseñan. Esta te deja probar.») y `2026-12-24-B.json` (lista, media, claro, Álex; muebles con cuatro luces, precio a la vista y reserva por día). · Los scrolls y clics están m",
+   "dia": "2026-12-24",
+   "turnos": 15,
+   "coste_usd": 0.4892789,
+   "tokens": 12295
+  },
+  {
+   "t": "2026-12-23T13:11:03.617Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "«planes» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:11:03.619Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Empieza «guion»",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:11:05.186Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Escribe la voz, los textos en pantalla y los pies",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:12:08.741Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "A: «Tu web enseña fotos. Esta deja probar.» (contraste), con el precio en el cierre. B: «Tres dudas que tu web deja sin resolver.» (lista). · Planes actualizados y pies escritos en `data/cola/2026-12-24-A.json` y `-B.json`; no he renderizado ni comprobado las duraciones con la vo",
+   "dia": "2026-12-24",
+   "turnos": 23,
+   "coste_usd": 0.3519375,
+   "tokens": 11371
+  },
+  {
+   "t": "2026-12-23T13:12:11.028Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "«guion» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:12:11.030Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:12:13.044Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-24-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:30:43.254Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-24-A antes de publicar",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:31:03.195Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**2026-12-24-A (intento 1): se publica**, sin arreglos; informe técnico sin errores y sin incumplimientos visibles de la checklist. · La vibración no la he podido comprobar: solo hay un fotograma por plano de la web (sin tomas macro y con desplazamientos suaves en el plan). · Rev",
+   "dia": "2026-12-24",
+   "turnos": 17,
+   "coste_usd": 0.1008711,
+   "tokens": 2847
+  },
+  {
+   "t": "2026-12-23T13:31:11.483Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-24-A: aprobado para publicar",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:31:11.484Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-24-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:54:50.435Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-24-B antes de publicar",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:55:15.545Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**No publicar (rehacer):** la etiqueta de concepto tapa botones en el móvil, y en el macro del precio el recuadro pisa «Sofá» y los «890 €» parecen ser del sofá. · **Arreglar también:** el gancho muestra solo un cielo nublado y las fechas de reserva ya estarán pasadas; los temblo",
+   "dia": "2026-12-24",
+   "turnos": 16,
+   "coste_usd": 0.1008409,
+   "tokens": 3610
+  },
+  {
+   "t": "2026-12-23T13:55:16.792Z",
+   "actor": "director-video",
+   "tipo": "nota",
+   "texto": "Arregla 2026-12-24-B con lo que pide el revisor",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T13:55:16.794Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Corrige 2026-12-24-B",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:04:42.421Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "He corregido el plan y los fotogramas de prueba se ven bien: la toma abre con titular y butaca, \"Butaca Ons · 890 €\" salen juntos, la etiqueta no tapa nada y las fechas van del 30 de diciembre en adelante. · Cambié el macro por un plano móvil (no permitía juntar nombre y precio) ",
+   "dia": "2026-12-24",
+   "turnos": 17,
+   "coste_usd": 0.35679439999999996,
+   "tokens": 6320
+  },
+  {
+   "t": "2026-12-23T14:04:43.647Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-24-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:10:18.904Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-24-B antes de publicar",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:10:41.513Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**Publicar: sí**, sin arreglos; el informe técnico no tiene errores y los textos y el cierre cumplen la checklist. · No pude comprobar temblores ni sincronía de subtítulos: solo hay un fotograma por plano de la web. · Revisión guardada en `anuncio/out/2026-12-24-B-revision.json`.",
+   "dia": "2026-12-24",
+   "turnos": 17,
+   "coste_usd": 0.0981533,
+   "tokens": 3199
+  },
+  {
+   "t": "2026-12-23T14:10:46.092Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-24-B: aprobado para publicar",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:10:46.094Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "«revision» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:10:46.095Z",
+   "actor": "render",
+   "tipo": "empieza",
+   "paso": "render",
+   "texto": "Render hecho en la revisión",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:10:47.825Z",
+   "actor": "render",
+   "tipo": "termina",
+   "paso": "render",
+   "texto": "«render» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:10:47.826Z",
+   "actor": "cartero",
+   "tipo": "empieza",
+   "paso": "publicar",
+   "texto": "Lleva los vídeos a Instagram, TikTok y Facebook",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:11:09.360Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja A programada en las redes",
+   "dia": "2026-12-24",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-23T14:11:29.687Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja B programada en las redes",
+   "dia": "2026-12-24",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-23T14:11:31.275Z",
+   "actor": "cartero",
+   "tipo": "termina",
+   "paso": "publicar",
+   "texto": "«publicar» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:11:31.276Z",
+   "actor": "archivera",
+   "tipo": "empieza",
+   "paso": "registro",
+   "texto": "Apunta el día en los registros",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:11:32.441Z",
+   "actor": "archivera",
+   "tipo": "termina",
+   "paso": "registro",
+   "texto": "«registro» hecho",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T14:11:32.442Z",
+   "actor": "archivera",
+   "tipo": "dia-completo",
+   "texto": "Producción del 2026-12-24 completa",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-23T18:57:30.686Z",
+   "actor": "vigia",
+   "tipo": "termina",
+   "texto": "Ronda de control: todo programado (A, B en instagram, facebook, tiktok)",
+   "dia": "2026-12-23"
+  },
+  {
+   "t": "2026-12-24T10:33:18.534Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:33:20.147Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:33:20.149Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Dietista-nutricionista en Santander, estilo Editorial cinético",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:33:20.150Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:33:22.429Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:33:22.431Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:33:23.623Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Dietista-nutricionista en Santander (Editorial cinético)",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:52:20.205Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "Renglo, dietistas-nutricionistas de Santander, está lista en `sites/2026-12-25-a`: lees «Trae el ticket del súper» y ellas cambian cinco renglones de tu compra; la reserva funciona en escritorio y móvil. · Estilo editorial cinético: un ticket 3D (WebGL) se imprime y se corrige co",
+   "dia": "2026-12-25",
+   "turnos": 54,
+   "coste_usd": 3.0408582000000006,
+   "tokens": 59631
+  },
+  {
+   "t": "2026-12-24T10:52:21.393Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "«web» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:52:21.395Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:52:22.474Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:56:32.866Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "**Aprobada en ronda 1, con una media de 8,75.** Ningún criterio baja de 8, el detector no da errores y el movimiento premium saca un 9 (ticket WebGL, tramo horizontal y rodillo, sin temblores visibles). · **Cambios (6, no bloquean):** con movimiento reducido, «Método» tapa el últ",
+   "dia": "2026-12-25",
+   "turnos": 28,
+   "coste_usd": 0.8056237999999999,
+   "tokens": 8125
+  },
+  {
+   "t": "2026-12-24T10:56:34.020Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 8.75 → aprobada",
+   "dia": "2026-12-25",
+   "media": 8.75
+  },
+  {
+   "t": "2026-12-24T10:56:34.021Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "«critica» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:56:34.022Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Empieza «planes»",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T10:56:35.143Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Hace el storyboard de 2026-12-25-A y 2026-12-25-B",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T11:00:21.188Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "He dejado los planes en `anuncio/planes/2026-12-25-A.json` (sector, «Opinión impopular: tu web aburre») y `2026-12-25-B.json` (errores, «Reto: busca estos tres fallos»), cada uno con 4 tomas y cierre. · Los scroll están medidos con Playwright y las 8 tomas probadas en baja calida",
+   "dia": "2026-12-25",
+   "turnos": 16,
+   "coste_usd": 0.38974749999999997,
+   "tokens": 6959
+  },
+  {
+   "t": "2026-12-24T11:00:22.214Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "«planes» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T11:00:22.215Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Empieza «guion»",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T11:00:23.283Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Escribe la voz, los textos en pantalla y los pies",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T11:01:18.313Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "Textos pulidos en los dos planes. Gancho A: «Opinión impopular: si tu web no sorprende, sobra.» Gancho B: «¿Aguanta tu web estas tres pruebas? Lo dudo.», con el precio en el cierre de B. · Pies escritos en `data/cola/2026-12-25-A.json` y `-B.json`, con la URL clicable solo en Fac",
+   "dia": "2026-12-25",
+   "turnos": 23,
+   "coste_usd": 0.2818732,
+   "tokens": 10090
+  },
+  {
+   "t": "2026-12-24T11:01:19.530Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "«guion» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T11:01:19.531Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T11:01:20.688Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-25-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T12:17:11.229Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-25-A antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T12:17:33.779Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "2026-12-25-A (intento 1): **no publicar**. He escrito el veredicto en `anuncio/out/2026-12-25-A-revision.json`. · En el móvil, la etiqueta «Concepto de diseño» tapa texto de la web, y el informe técnico suspende por 1 tramo negro que no aparece en los 8 fotogramas. · Hay que move",
+   "dia": "2026-12-25",
+   "turnos": 20,
+   "coste_usd": 0.1156549,
+   "tokens": 3303
+  },
+  {
+   "t": "2026-12-24T12:17:34.862Z",
+   "actor": "director-video",
+   "tipo": "nota",
+   "texto": "Arregla 2026-12-25-A con lo que pide el revisor",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T12:17:34.864Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Corrige 2026-12-25-A",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T12:24:08.361Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "2026-12-25-A corregido y renderizado de nuevo: la etiqueta queda bajo el móvil sin pisar la web (revisado en fotogramas), y el informe da `sin_negros: true` y `aprobado_tecnico: true`. · El tramo negro (22,23–22,53 s) era el arranque del cierre; ahora el logo empieza antes. No ca",
+   "dia": "2026-12-25",
+   "turnos": 9,
+   "coste_usd": 0.21140160000000002,
+   "tokens": 3520
+  },
+  {
+   "t": "2026-12-24T12:24:09.434Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-25-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T12:30:04.586Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-25-A antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T12:30:28.696Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Publicar `2026-12-25-A`: cumple la checklist en lo que he podido ver, sin arreglos obligatorios. · No bloqueante: CAFE, PLATANO y ATUN van sin tilde en el ticket; lo doy por imitación deliberada de un ticket real. · Con 8 fotogramas sueltos no he podido comprobar temblores ni sin",
+   "dia": "2026-12-25",
+   "turnos": 17,
+   "coste_usd": 0.1004469,
+   "tokens": 3493
+  },
+  {
+   "t": "2026-12-24T12:30:42.047Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-25-A: aprobado para publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:04:01.289Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:04:02.635Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:04:02.636Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Dietista-nutricionista en Santander, estilo Editorial cinético",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:04:02.637Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:04:05.150Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:04:05.167Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:04:06.474Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Dietista-nutricionista en Santander (Editorial cinético)",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:29:24.385Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "**Renglona**, dietista-nutricionista ficticia en Santander, está lista en `sites/2026-12-25-a`: traes el ticket del súper, te corrige cuatro renglones y el resto se queda. En el hero, un ticket 3D se desenrolla y se corrige a bolígrafo con el scroll; después hay tachones que se r",
+   "dia": "2026-12-25",
+   "turnos": 61,
+   "coste_usd": 2.8576873999999997,
+   "tokens": 59355
+  },
+  {
+   "t": "2026-12-24T13:29:25.691Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "«web» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:29:25.692Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:29:26.861Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:40:53.563Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "Renglona queda **aprobada** en ronda 1 con una media de 8,44; la nota más baja es un 7 en coherencia de las imágenes, y el detector no da errores, solo un aviso de contraste en un texto a medio animar. · Movimiento premium: 9. El ticket 3D que se corrige a bolígrafo, los tachones",
+   "dia": "2026-12-25",
+   "turnos": 30,
+   "coste_usd": 0.9006456000000002,
+   "tokens": 8639
+  },
+  {
+   "t": "2026-12-24T13:40:54.871Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 8.44 → aprobada",
+   "dia": "2026-12-25",
+   "media": 8.44
+  },
+  {
+   "t": "2026-12-24T13:40:54.872Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "«critica» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:40:54.873Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Empieza «planes»",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:40:56.130Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Hace el storyboard de 2026-12-25-A y 2026-12-25-B",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:51:57.875Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "He escrito `anuncio/planes/2026-12-25-A.json` (sector) y `2026-12-25-B.json` (errores), con las frases en borrador para el guionista. · Los scroll y clics salen de medir la web con Playwright y los he comprobado con grabaciones de baja resolución; no he generado voz ni render. · ",
+   "dia": "2026-12-25",
+   "turnos": 19,
+   "coste_usd": 0.48725830000000003,
+   "tokens": 9927
+  },
+  {
+   "t": "2026-12-24T13:51:59.155Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "«planes» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:51:59.156Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Empieza «guion»",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:52:00.400Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Escribe la voz, los textos en pantalla y los pies",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:52:58.378Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "A: «Opinión impopular: tu web habla demasiado de ti.», con cierre sin precio. B: «Busca estos tres fallos en tu web. Atrévete.», con «Webs desde seiscientos euros más IVA» al final. · Textos actualizados en los dos planes, y pies de Instagram, Facebook y TikTok creados en `data/c",
+   "dia": "2026-12-25",
+   "turnos": 20,
+   "coste_usd": 0.3276133,
+   "tokens": 10645
+  },
+  {
+   "t": "2026-12-24T13:52:59.602Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "«guion» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:52:59.603Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T13:53:00.918Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-25-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T14:13:58.436Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-25-A antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T14:14:27.670Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Ya he revisado los 8 fotogramas, el informe, el plan y los pies, y la revisión está escrita; ahora cierro con el resumen. ·  · 2026-12-25-A: **publicar**, sin arreglos; la revisión está en `anuncio/out/2026-12-25-A-revision.json`.",
+   "dia": "2026-12-25",
+   "turnos": 20,
+   "coste_usd": 0.14461999999999997,
+   "tokens": 4123
+  },
+  {
+   "t": "2026-12-24T14:14:31.873Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-25-A: aprobado para publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T14:14:31.874Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-25-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T14:54:01.515Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-25-B antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T14:54:31.379Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**2026-12-25-B (intento 1): no se publica.** El número «2» pisa el texto «Dos: esconder», lo que bloquea por sí solo; informe en `anuncio/out/2026-12-25-B-revision.json`. · El macro muestra un recuadro suelto sobre el ticket, una palabra cortada y un encuadre descentrado; además,",
+   "dia": "2026-12-25",
+   "turnos": 17,
+   "coste_usd": 0.11088669999999999,
+   "tokens": 4188
+  },
+  {
+   "t": "2026-12-24T14:54:32.659Z",
+   "actor": "director-video",
+   "tipo": "nota",
+   "texto": "Arregla 2026-12-25-B con lo que pide el revisor",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T14:54:32.661Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Corrige 2026-12-25-B",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:14:43.938Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "He aplicado los arreglos del revisor y he renderizado de nuevo `anuncio/out/2026-12-25-B.mp4`: control técnico correcto, con el precio ya legible y el macro centrado, con su «1» y sin recuadro (tampoco onda ni pulsación). · Además del plan y la toma del precio, he tocado el motor",
+   "dia": "2026-12-25",
+   "turnos": 25,
+   "coste_usd": 0.38409970000000004,
+   "tokens": 9735
+  },
+  {
+   "t": "2026-12-24T15:14:45.442Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-25-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:22:59.673Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-25-B antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:27.929Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**No publicar (rehacer):** en el plano macro, la etiqueta «Concepto de diseño» queda a unos 1805 px de 1920, donde la tapan los controles de Reels y TikTok. · **Arreglo:** subirla a unos 1400-1500 px sin tapar las correcciones del ticket; detalle en `anuncio/out/2026-12-25-B-revi",
+   "dia": "2026-12-25",
+   "turnos": 17,
+   "coste_usd": 0.10776029999999999,
+   "tokens": 3958
+  },
+  {
+   "t": "2026-12-24T15:23:29.470Z",
+   "actor": "revisor-final",
+   "tipo": "recado",
+   "texto": "He vetado 2026-12-25-B dos veces: Bloqueante (checklist: texto dentro de las zonas que tapan las interfaces): en el plano macro (fotograma 00348, plano 2) la etiqueta «Concepto de diseño · Renglona» está a unos 1805 px de 1920, pegada al borde inferior. En Reels y TikTok la tapan el pie, el nombre de la cuenta y los controles, así q",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:30.766Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "«revision» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:30.767Z",
+   "actor": "render",
+   "tipo": "empieza",
+   "paso": "render",
+   "texto": "Render hecho en la revisión",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:32.081Z",
+   "actor": "render",
+   "tipo": "termina",
+   "paso": "render",
+   "texto": "«render» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:32.082Z",
+   "actor": "cartero",
+   "tipo": "empieza",
+   "paso": "publicar",
+   "texto": "Lleva los vídeos a Instagram, TikTok y Facebook",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:56.066Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja A programada en las redes",
+   "dia": "2026-12-25",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-24T15:23:57.360Z",
+   "actor": "cartero",
+   "tipo": "termina",
+   "paso": "publicar",
+   "texto": "«publicar» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:57.361Z",
+   "actor": "archivera",
+   "tipo": "empieza",
+   "paso": "registro",
+   "texto": "Apunta el día en los registros",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:58.983Z",
+   "actor": "archivera",
+   "tipo": "termina",
+   "paso": "registro",
+   "texto": "«registro» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:23:58.984Z",
+   "actor": "archivera",
+   "tipo": "dia-completo",
+   "texto": "Producción del 2026-12-25 completa",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:45:14.285Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Dietista-nutricionista en Santander, estilo Editorial cinético",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:45:16.501Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T15:45:17.569Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-25-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T16:35:01.176Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-25-A antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T16:35:24.063Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**2026-12-25-A (intento 1): no publicar.** En el plano del móvil, la etiqueta «Concepto de diseño · Renglo» tapa el párrafo de la web. · **Arreglo:** colocarla entre el subtítulo y el teléfono, o subir y reducir el móvil, y volver a renderizar; no he visto otros bloqueantes, aunq",
+   "dia": "2026-12-25",
+   "turnos": 16,
+   "coste_usd": 0.10304529999999999,
+   "tokens": 3121
+  },
+  {
+   "t": "2026-12-24T16:35:25.295Z",
+   "actor": "director-video",
+   "tipo": "nota",
+   "texto": "Arregla 2026-12-25-A con lo que pide el revisor",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T16:35:25.297Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Corrige 2026-12-25-A",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T16:40:52.181Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "He subido la etiqueta «Concepto de diseño · Renglo» del plano móvil al hueco entre subtítulo y teléfono (`top` 535 en `src/formato/Video.tsx`, porque estaba fijada en el motor; vale para futuros planos móviles). Plan, guion, voz, tomas y web siguen igual. · He renderizado de nuev",
+   "dia": "2026-12-25",
+   "turnos": 10,
+   "coste_usd": 0.1736711,
+   "tokens": 2575
+  },
+  {
+   "t": "2026-12-24T16:40:53.477Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-25-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T16:45:50.521Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-25-A antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T16:46:14.765Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**Publicar** (`publicar: true`): el informe técnico está limpio y no he visto ningún bloqueante en los 8 fotogramas ni en los pies. · Los temblores no se han podido comprobar en movimiento, porque solo he visto fotogramas sueltos; las tildes ausentes del ticket (CAFE, ATUN, PLATA",
+   "dia": "2026-12-25",
+   "turnos": 16,
+   "coste_usd": 0.0990288,
+   "tokens": 3527
+  },
+  {
+   "t": "2026-12-24T16:46:19.742Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-25-A: aprobado para publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T16:46:19.745Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-25-B a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:03.671Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-25-B antes de publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:26.195Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "**2026-12-25-B (intento 1): publicar**, sin arreglos; informe técnico aprobado y cierre correcto. · No pude comprobar temblores: solo hay un fotograma por plano de la web (el plan no incluye macros). · Revisión guardada en `anuncio/out/2026-12-25-B-revision.json`.",
+   "dia": "2026-12-25",
+   "turnos": 17,
+   "coste_usd": 0.09637630000000001,
+   "tokens": 3121
+  },
+  {
+   "t": "2026-12-24T17:11:30.155Z",
+   "actor": "revisor-final",
+   "tipo": "nota",
+   "texto": "2026-12-25-B: aprobado para publicar",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:30.156Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "«revision» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:30.157Z",
+   "actor": "render",
+   "tipo": "empieza",
+   "paso": "render",
+   "texto": "Render hecho en la revisión",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:31.441Z",
+   "actor": "render",
+   "tipo": "termina",
+   "paso": "render",
+   "texto": "«render» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:31.442Z",
+   "actor": "cartero",
+   "tipo": "empieza",
+   "paso": "publicar",
+   "texto": "Lleva los vídeos a Instagram, TikTok y Facebook",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:35.025Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja A programada en las redes",
+   "dia": "2026-12-25",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-24T17:11:50.024Z",
+   "actor": "cartero",
+   "tipo": "nota",
+   "texto": "Franja B programada en las redes",
+   "dia": "2026-12-25",
+   "cohete": true
+  },
+  {
+   "t": "2026-12-24T17:11:51.262Z",
+   "actor": "cartero",
+   "tipo": "termina",
+   "paso": "publicar",
+   "texto": "«publicar» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:51.263Z",
+   "actor": "archivera",
+   "tipo": "empieza",
+   "paso": "registro",
+   "texto": "Apunta el día en los registros",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:52.506Z",
+   "actor": "archivera",
+   "tipo": "termina",
+   "paso": "registro",
+   "texto": "«registro» hecho",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T17:11:52.507Z",
+   "actor": "archivera",
+   "tipo": "dia-completo",
+   "texto": "Producción del 2026-12-25 completa",
+   "dia": "2026-12-25"
+  },
+  {
+   "t": "2026-12-24T18:41:07.120Z",
+   "actor": "vigia",
+   "tipo": "termina",
+   "texto": "Ronda de control: todo programado (A, B en instagram, facebook, tiktok)",
+   "dia": "2026-12-24"
+  },
+  {
+   "t": "2026-12-25T10:43:15.182Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T10:43:16.467Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T10:43:16.468Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Box de entrenamiento funcional en Almería, estilo Galería cinética",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T10:43:16.469Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T10:43:18.393Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T10:43:18.394Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T10:43:19.665Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Box de entrenamiento funcional en Almería (Galería cinética)",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:22:20.028Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "Web lista en `sites/2026-12-26-a`: **Perpalo**, un box de Almería que deja tu barra montada, con tu nombre y tus kilos, antes de que llegues; en el hero, una barra 3D se carga disco a disco con el scroll y se entra por su centro. · Grabada entera en escritorio (1.200 fotogramas, ",
+   "dia": "2026-12-26",
+   "turnos": 67,
+   "coste_usd": 4.044548,
+   "tokens": 76600
+  },
+  {
+   "t": "2026-12-25T11:22:21.266Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "«web» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:22:21.268Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:22:22.460Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:28:14.518Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "**Aprobada en ronda 1**, con una media de 8,69 y 9 en «nivel premium en movimiento»; ningún criterio baja de 8 y el detector no da errores. · Antes de grabar los vídeos conviene corregir la galería, que acaba con más de media pantalla vacía, y la reserva, que se confirma sin cont",
+   "dia": "2026-12-26",
+   "turnos": 42,
+   "coste_usd": 1.0797216,
+   "tokens": 9682
+  },
+  {
+   "t": "2026-12-25T11:28:15.969Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 8.69 → aprobada",
+   "dia": "2026-12-26",
+   "media": 8.69
+  },
+  {
+   "t": "2026-12-25T11:28:15.970Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "«critica» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:28:15.971Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Empieza «planes»",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:28:17.170Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Hace el storyboard de 2026-12-26-A y 2026-12-26-B",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:34:57.962Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "Planes escritos en `anuncio/planes/2026-12-26-A.json` (sector: cuenta atrás, suave, oscuro, Álex) y `2026-12-26-B.json` (errores: provocación, intensa, claro, David Martín), con las frases en borrador. · Scrolls medidos con Playwright; solo grabé de prueba las tomas del precio y ",
+   "dia": "2026-12-26",
+   "turnos": 23,
+   "coste_usd": 0.5003747000000001,
+   "tokens": 11350
+  },
+  {
+   "t": "2026-12-25T11:34:59.310Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "«planes» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:34:59.311Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Empieza «guion»",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:35:00.616Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Escribe la voz, los textos en pantalla y los pies",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:36:02.705Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "Textos pulidos en los dos planes, con sus pies guardados en `data/cola/2026-12-26-A.json` y `-B.json`. · Ganchos nuevos: A, «Cuenta hasta tres. Tu cliente ya está juzgando.»; B, «Tu competencia adora tu web. Por tres errores.» · No he dicho el precio en voz ni en los pies (`preci",
+   "dia": "2026-12-26",
+   "turnos": 22,
+   "coste_usd": 0.3441365,
+   "tokens": 11219
+  },
+  {
+   "t": "2026-12-25T11:36:03.984Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "«guion» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:36:03.985Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T11:36:05.177Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-26-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:02:10.127Z",
+   "actor": "revisor-final",
+   "tipo": "recado",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-26-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-26",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-25T13:03:25.053Z",
+   "actor": "elector",
+   "tipo": "empieza",
+   "paso": "eleccion",
+   "texto": "Gira la ruleta: sector, ciudad y estilo del día",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:03:26.245Z",
+   "actor": "elector",
+   "tipo": "termina",
+   "paso": "eleccion",
+   "texto": "«eleccion» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:03:26.246Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Box de entrenamiento funcional en Almería, estilo Galería cinética",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:03:26.248Z",
+   "actor": "dj",
+   "tipo": "empieza",
+   "paso": "musica",
+   "texto": "Busca música con licencia para los dos vídeos",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:03:28.799Z",
+   "actor": "dj",
+   "tipo": "termina",
+   "paso": "musica",
+   "texto": "«musica» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:03:28.801Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Empieza «web»",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:03:29.922Z",
+   "actor": "disenador-web",
+   "tipo": "empieza",
+   "paso": "web",
+   "texto": "Construye la web de Box de entrenamiento funcional en Almería (Galería cinética)",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:54:56.165Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "**Arrobal** (Almería) está lista en `sites/2026-12-26-a`: un box donde entrenas ocho semanas para levantar un peso de tu vida diaria. En estilo galería cinética, un móvil 3D equilibra una bombona con discos al hacer scroll, con salas en horizontal, fichas apiladas y reserva proba",
+   "dia": "2026-12-26",
+   "turnos": 80,
+   "coste_usd": 4.5877734,
+   "tokens": 89373
+  },
+  {
+   "t": "2026-12-25T13:54:58.129Z",
+   "actor": "disenador-web",
+   "tipo": "termina",
+   "paso": "web",
+   "texto": "«web» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:54:58.131Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Empieza «critica»",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T13:54:59.170Z",
+   "actor": "critico-diseno",
+   "tipo": "empieza",
+   "paso": "critica",
+   "texto": "Revisa la web con lupa, ronda 1",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:05:38.061Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "**Aprobada** en ronda 1 con media de 8,63; movimiento premium 9, sin temblores vistos ni avisos del detector; la nota más baja es espaciado, con un 7. · Lo más urgente: en portátiles bajos (1366 × 680) el lema pisa los textos del hero, y al salir de las salas el índice se pierde ",
+   "dia": "2026-12-26",
+   "turnos": 33,
+   "coste_usd": 1.0831852000000002,
+   "tokens": 8897
+  },
+  {
+   "t": "2026-12-25T14:05:39.274Z",
+   "actor": "critico-diseno",
+   "tipo": "nota",
+   "texto": "Ronda 1: nota media 8.63 → aprobada",
+   "dia": "2026-12-26",
+   "media": 8.63
+  },
+  {
+   "t": "2026-12-25T14:05:39.276Z",
+   "actor": "critico-diseno",
+   "tipo": "termina",
+   "paso": "critica",
+   "texto": "«critica» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:05:39.277Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Empieza «planes»",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:05:40.444Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "planes",
+   "texto": "Hace el storyboard de 2026-12-26-A y 2026-12-26-B",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:08:17.903Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "Planes escritos en `anuncio/planes/2026-12-26-A.json` (sector: 4 planos y cierre, con macro en la reserva) y `2026-12-26-B.json` (tres errores, gancho en móvil), con los textos en borrador para el guionista. · Scrolls medidos con Playwright y clics de la reserva móvil de B compro",
+   "dia": "2026-12-26",
+   "turnos": 20,
+   "coste_usd": 0.5777086,
+   "tokens": 13155
+  },
+  {
+   "t": "2026-12-25T14:08:18.957Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "planes",
+   "texto": "«planes» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:08:18.958Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Empieza «guion»",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:08:20.009Z",
+   "actor": "guionista",
+   "tipo": "empieza",
+   "paso": "guion",
+   "texto": "Escribe la voz, los textos en pantalla y los pies",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:09:14.251Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "He pulido los dos planes: A abre con «Tres, dos, uno: tu cliente ya está decidiendo.» y B con «Tu web espanta clientes. Mira estos tres fallos.», sin precio en voz. · Voz y pantalla tienen el mismo número de palabras; he corregido la reserva de A, que no cuadraba. · Los pies para",
+   "dia": "2026-12-26",
+   "turnos": 19,
+   "coste_usd": 0.2526154,
+   "tokens": 10203
+  },
+  {
+   "t": "2026-12-25T14:09:15.301Z",
+   "actor": "guionista",
+   "tipo": "termina",
+   "paso": "guion",
+   "texto": "«guion» hecho",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:09:15.302Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:09:16.360Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-26-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:54:17.960Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-26-A antes de publicar",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:54:42.877Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Veredicto: **no publicar** el 2026-12-26-A (intento 1). El informe técnico no aprueba por 1 tramo negro, y en el plano macro la etiqueta de concepto tapa los botones de hora sobre una web casi ilegible. · El plano móvil muestra elementos cortados y ningún ejemplo completo; los te",
+   "dia": "2026-12-26",
+   "turnos": 17,
+   "coste_usd": 0.11141290000000001,
+   "tokens": 3563
+  },
+  {
+   "t": "2026-12-25T14:54:44.025Z",
+   "actor": "director-video",
+   "tipo": "nota",
+   "texto": "Arregla 2026-12-26-A con lo que pide el revisor",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T14:54:44.028Z",
+   "actor": "director-video",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Corrige 2026-12-26-A",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T15:09:08.661Z",
+   "actor": "director-video",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "Vídeo 2026-12-26-A corregido y renderizado: el informe técnico da `sin_negros` y aprobado en verde; el macro se lee y su etiqueta no tapa texto ni botones; el móvil para en ejemplos enteros. · Cambios: fondo `claro` (quita el negro a la entrada del cierre), nueva toma móvil, nuev",
+   "dia": "2026-12-26",
+   "turnos": 16,
+   "coste_usd": 0.38681099999999996,
+   "tokens": 11563
+  },
+  {
+   "t": "2026-12-25T15:09:09.883Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-26-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T15:16:43.005Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Revisa 2026-12-26-A antes de publicar",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T15:17:17.425Z",
+   "actor": "revisor-final",
+   "tipo": "termina",
+   "paso": "revision",
+   "texto": "He revisado los 8 fotogramas y ya he guardado el veredicto en `anuncio/out/2026-12-26-A-revision.json`; ahora te paso el resumen. ·  · **No publicar:** en el plano de reserva, el velo claro sobre la web oscura deja un óvalo negro y el formulario lavado, como un fallo de render.",
+   "dia": "2026-12-26",
+   "turnos": 23,
+   "coste_usd": 0.1968919,
+   "tokens": 4972
+  },
+  {
+   "t": "2026-12-25T15:17:18.478Z",
+   "actor": "revisor-final",
+   "tipo": "recado",
+   "texto": "He vetado 2026-12-26-A dos veces: Plano macro de reserva (fotograma 01164): hay una gran mancha ovalada negra, difuminada, en mitad del formulario, y el resto del panel se ve gris y lavado. Parece un fallo de render. La causa es que el velo claro (velo 0.25, webOscura false) se aplica sobre una sección oscura de la web: el centro si",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T15:47:28.169Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Box de entrenamiento funcional en Almería, estilo Galería cinética",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T15:47:31.594Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T15:47:32.595Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-26-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T17:59:18.321Z",
+   "actor": "revisor-final",
+   "tipo": "recado",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-26-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-26",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-25T18:00:45.334Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Box de entrenamiento funcional en Almería, estilo Galería cinética",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T18:00:47.565Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T18:00:48.716Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-26-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T20:16:01.872Z",
+   "actor": "revisor-final",
+   "tipo": "recado",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-26-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-26",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-25T20:17:16.614Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Box de entrenamiento funcional en Almería, estilo Galería cinética",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T20:17:19.142Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T20:17:20.603Z",
+   "actor": "render",
+   "tipo": "nota",
+   "texto": "Funde 2026-12-26-A a 1080p60 y saca su informe técnico",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-25T22:34:08.484Z",
+   "actor": "revisor-final",
+   "tipo": "recado",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-26-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-26",
+   "nivel": "urgente"
+  },
+  {
+   "t": "2026-12-26T10:11:51.589Z",
+   "actor": "elector",
+   "tipo": "nota",
+   "texto": "Hoy toca Box de entrenamiento funcional en Almería, estilo Galería cinética",
+   "dia": "2026-12-26"
+  },
+  {
+   "t": "2026-12-26T10:11:54.123Z",
+   "actor": "revisor-final",
+   "tipo": "empieza",
+   "paso": "revision",
+   "texto": "Renderiza y revisa los dos vídeos antes de publicar",
+   "dia": "2026-12-26"
+  }
+ ],
+ "recados": [
+  {
+   "id": "2026-12-15T11:12:44.605Z-revisor-final",
+   "t": "2026-12-15T11:12:44.605Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.23.5/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-17-A.json --fotos 0.4,2,4,6.5,9,12,15,19. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-17",
+   "nivel": "urgente",
+   "resuelto": "2026-12-15T12:27:25.414Z"
+  },
+  {
+   "id": "2026-12-15T11:27:12.174Z-revisor-final",
+   "t": "2026-12-15T11:27:12.174Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.23.5/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-17-A.json --fotos 0.4,2,4,6.5,9,12,15,19. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-17",
+   "nivel": "urgente",
+   "resuelto": "2026-12-15T12:27:25.414Z"
+  },
+  {
+   "id": "2026-12-15T12:27:26.648Z-revisor-final",
+   "t": "2026-12-15T12:27:26.648Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-17-A: No consta informe técnico en el brief: no se puede verificar duración, zonas seguras, contraste, volumen ni voz frente a guion (bloqueante por falta de verificación).; El cierre no lleva la llamada a la acción hacia luminiadesign.com: el plan dice «Escríbenos «WEB» y hablamos» sin mencionar la URL, . No se publica; si quieres, sustitúyelo por uno del colchón.",
+   "dia": "2026-12-17",
+   "nivel": "aviso",
+   "resuelto": "2026-12-15T12:54:26.977Z"
+  },
+  {
+   "id": "2026-12-15T12:54:28.132Z-revisor-final",
+   "t": "2026-12-15T12:54:28.132Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-17-B: Último fotograma (01140): pantalla casi vacía, solo un símbolo de carga y el final de «dos toques». No hay CTA escrita hacia luminiadesign.com ni se ve el cierre.; El plano móvil (visita-movil) no se ve en el fotograma 00900/01140: no aparece la web en el móvil ni los dos toques. La toma parece no h. No se publica; si quieres, sustitúyelo por uno del colchón.",
+   "dia": "2026-12-17",
+   "nivel": "aviso",
+   "resuelto": "2026-12-15T12:54:29.302Z"
+  },
+  {
+   "id": "2026-12-16T05:53:20.553Z-vigia",
+   "t": "2026-12-16T05:53:20.553Z",
+   "actor": "vigia",
+   "texto": "Control del 2026-12-16: no hay producción de hoy (¿falló el flujo «producir»?) · franja B · instagram: sin programar · franja B · facebook: sin programar · franja B · tiktok: sin programar. Si no se arregla antes de la franja, publica a mano el vídeo que te llegó anoche.",
+   "dia": "2026-12-16",
+   "nivel": "urgente",
+   "resuelto": "2026-12-17T17:54:03.432Z"
+  },
+  {
+   "id": "2026-12-16T16:34:52.673Z-revisor-final",
+   "t": "2026-12-16T16:34:52.673Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.23.5/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-16-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-16",
+   "nivel": "urgente",
+   "resuelto": "2026-12-18T18:02:24.268Z"
+  },
+  {
+   "id": "2026-12-16T17:23:53.120Z-disenador-web",
+   "t": "2026-12-16T17:23:53.120Z",
+   "actor": "disenador-web",
+   "texto": "Me he parado en «web»: El agente disenador-web falló: You've hit your 5-hour limit · resets 5:30pm (UTC). Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-16",
+   "nivel": "urgente",
+   "resuelto": "2026-12-18T21:37:01.868Z"
+  },
+  {
+   "id": "2026-12-16T21:00:06.040Z-vigia",
+   "t": "2026-12-16T21:00:06.040Z",
+   "actor": "vigia",
+   "texto": "Control del 2026-12-16: la producción se quedó a medias (último paso hecho: guion) · franja B · instagram: sin programar · franja B · facebook: sin programar · franja B · tiktok: sin programar. Si no se arregla antes de la franja, publica a mano el vídeo que te llegó anoche.",
+   "dia": "2026-12-16",
+   "nivel": "urgente",
+   "resuelto": "2026-12-17T17:54:03.432Z"
+  },
+  {
+   "id": "2026-12-17T17:17:25.936Z-revisor-final",
+   "t": "2026-12-17T17:17:25.936Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-18-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-18",
+   "nivel": "urgente",
+   "resuelto": "2026-12-18T18:02:24.268Z"
+  },
+  {
+   "id": "2026-12-18T10:08:16.456Z-revisor-final",
+   "t": "2026-12-18T10:08:16.456Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-18-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-18",
+   "nivel": "urgente",
+   "resuelto": "2026-12-18T18:02:24.268Z"
+  },
+  {
+   "id": "2026-12-18T11:55:49.886Z-revisor-final",
+   "t": "2026-12-18T11:55:49.886Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-18-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-18",
+   "nivel": "urgente",
+   "resuelto": "2026-12-18T18:02:24.268Z"
+  },
+  {
+   "id": "2026-12-18T17:31:14.953Z-revisor-final",
+   "t": "2026-12-18T17:31:14.953Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-18-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-18",
+   "nivel": "urgente",
+   "resuelto": "2026-12-18T18:02:24.268Z"
+  },
+  {
+   "id": "2026-12-18T18:38:48.639Z-revisor-final",
+   "t": "2026-12-18T18:38:48.639Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-18-A dos veces: En el plano del móvil (fotograma 00894) la etiqueta «Concepto de diseño · Zurrut» queda a ~91 % de la altura del vídeo, dentro de la zona inferior que tapan los botones y el texto de Instagram, TikTok y Facebook. La etiqueta es obligatoria mientras se ve la web y ahí se perdería.; En el macro (fotog",
+   "dia": "2026-12-18",
+   "nivel": "aviso",
+   "resuelto": "2026-12-18T19:08:49.370Z"
+  },
+  {
+   "id": "2026-12-18T19:25:15.500Z-revisor-final",
+   "t": "2026-12-18T19:25:15.500Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-18-B dos veces: Plano 2 («El horario, al fondo. Aquí, en la primera pantalla»): el horario («Abierto hoy 8:00 a 20:00») es diminuto y casi ilegible sobre la espuma del café. El espectador oye la frase pero no ve el horario, así que el plano no demuestra el punto y la web no se lee grande y legible.; El plano 2 repi",
+   "dia": "2026-12-18",
+   "nivel": "aviso",
+   "resuelto": "2026-12-18T19:59:06.591Z"
+  },
+  {
+   "id": "2026-12-18T19:25:16.881Z-revisor-final",
+   "t": "2026-12-18T19:25:16.881Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: El revisor vetó los dos vídeos dos veces. Motivos: 2026-12-18-A: En el plano del móvil (fotograma 00894) la etiqueta «Concepto de diseño · Zurrut» queda a ~91 % de la altura del vídeo, dentro de la zona inferior que tapan los botones y el texto de Instagram, T. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-18",
+   "nivel": "urgente",
+   "resuelto": "2026-12-18T19:59:06.591Z"
+  },
+  {
+   "id": "2026-12-18T21:21:54.994Z-revisor-final",
+   "t": "2026-12-18T21:21:54.994Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-18-B dos veces: Plano 2 (macro del horario, fotograma 00684): la frase dice «El horario, al fondo. Aquí, en la primera pantalla», pero en pantalla no se lee ningún horario. El 4x enseña la taza de latte oscurecida. La línea «Abierto hoy de 8:00 a 20:00» sale diminuta y apagada, abajo a la derecha. Así no se ve gran",
+   "dia": "2026-12-18",
+   "nivel": "aviso",
+   "resuelto": "2026-12-18T21:21:56.192Z"
+  },
+  {
+   "id": "2026-12-18T21:21:58.701Z-cartero",
+   "t": "2026-12-18T21:21:58.701Z",
+   "actor": "cartero",
+   "texto": "No he podido programar la franja A: 2026-12-18 A: su hora pasó hace más de 3 h; no se publica\n",
+   "dia": "2026-12-18",
+   "nivel": "urgente",
+   "resuelto": "2026-12-18T21:21:59.918Z"
+  },
+  {
+   "id": "2026-12-18T21:50:49.008Z-critico-diseno",
+   "t": "2026-12-18T21:50:49.008Z",
+   "actor": "critico-diseno",
+   "texto": "La web sites/2026-12-19-a no aprueba en la ronda 2 (media 7.5). Mira sites/2026-12-19-a/critica-ronda-2.json y decide si se rehace o se aprueba a mano.",
+   "dia": "2026-12-19",
+   "nivel": "urgente",
+   "resuelto": "2026-12-19T10:14:06.386Z"
+  },
+  {
+   "id": "2026-12-18T21:50:50.310Z-critico-diseno",
+   "t": "2026-12-18T21:50:50.310Z",
+   "actor": "critico-diseno",
+   "texto": "Me he parado en «critica»: La web sites/2026-12-19-a no aprueba en la ronda 2 (media 7.5). Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-19",
+   "nivel": "urgente",
+   "resuelto": "2026-12-19T10:14:06.386Z"
+  },
+  {
+   "id": "2026-12-19T11:30:47.760Z-revisor-final",
+   "t": "2026-12-19T11:30:47.760Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-19-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-19",
+   "nivel": "urgente",
+   "resuelto": "2026-12-19T14:14:56.715Z"
+  },
+  {
+   "id": "2026-12-19T15:58:53.053Z-cartero",
+   "t": "2026-12-19T15:58:53.053Z",
+   "actor": "cartero",
+   "texto": "No he podido programar la franja A: 2026-12-19 A: su hora pasó hace más de 3 h; no se publica\n",
+   "dia": "2026-12-19",
+   "nivel": "urgente",
+   "resuelto": "2026-12-19T15:59:09.467Z"
+  },
+  {
+   "id": "2026-12-19T16:57:10.124Z-vigia",
+   "t": "2026-12-19T16:57:10.124Z",
+   "actor": "vigia",
+   "texto": "Control del 2026-12-19: la producción se quedó a medias (último paso hecho: guion) · franja A · instagram: sin programar · franja A · facebook: sin programar · franja A · tiktok: sin programar · franja B · instagram: sin programar · franja B · facebook: sin programar · franja B · tiktok: sin programar. Si no se arregla antes de la franja, publica a mano el vídeo que te llegó anoche.",
+   "dia": "2026-12-19",
+   "nivel": "urgente",
+   "resuelto": "2026-12-22T19:14:13.042Z"
+  },
+  {
+   "id": "2026-12-19T23:27:39.434Z-revisor-final",
+   "t": "2026-12-19T23:27:39.434Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-19-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-19",
+   "nivel": "urgente",
+   "resuelto": "2026-12-20T10:26:01.718Z"
+  },
+  {
+   "id": "2026-12-20T10:47:35.229Z-revisor-final",
+   "t": "2026-12-20T10:47:35.229Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-20-A dos veces: Bloqueante: el informe técnico no está aprobado (aprobado_tecnico=false); sin_negros=false con 1 tramo de negros detectado.; Bloqueante probable: la web se ve hasta 17,56 s de 27,2 s, es decir, un 64,6 % del tiempo, por debajo del 65 % exigido.; En el plano 2 (carillas) la web queda pequeña en el ma",
+   "dia": "2026-12-20",
+   "nivel": "aviso",
+   "resuelto": "2026-12-20T11:21:07.381Z"
+  },
+  {
+   "id": "2026-12-20T11:46:33.685Z-revisor-final",
+   "t": "2026-12-20T11:46:33.685Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-20-B dos veces: Plano macro de precios (fotograma 00684, ~11,4 s): la tabla queda pegada al borde izquierdo con el texto casi cortado («Primera visita», «Radiografía…» empiezan en x≈2 px) y deja un hueco vacío a la derecha (el panel acaba en ~428 de 540 px). Se ve descentrado y mal encuadrado; el espectador lo nota",
+   "dia": "2026-12-20",
+   "nivel": "aviso",
+   "resuelto": "2026-12-20T12:55:50.276Z"
+  },
+  {
+   "id": "2026-12-20T11:46:34.711Z-revisor-final",
+   "t": "2026-12-20T11:46:34.711Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: El revisor vetó los dos vídeos dos veces. Motivos: 2026-12-20-A: Bloqueante: el informe técnico no está aprobado (aprobado_tecnico=false); sin_negros=false con 1 tramo de negros detectado.; Bloqueante probable: la web se ve hasta 17,56 s de 27,2 s, es decir, u. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-20",
+   "nivel": "urgente",
+   "resuelto": "2026-12-20T12:55:50.276Z"
+  },
+  {
+   "id": "2026-12-21T13:36:43.029Z-revisor-final",
+   "t": "2026-12-21T13:36:43.029Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-21-A dos veces: En el plano del móvil (fotograma 00834, ~12 s) la etiqueta «Concepto de diseño · Garita» se solapa con el importe total de la reserva y lo tapa. La voz dice «sabiendo el total al momento», así que el espectador no ve justo lo que se promete. Es texto solapado (bloqueante).",
+   "dia": "2026-12-21",
+   "nivel": "aviso",
+   "resuelto": "2026-12-21T13:53:59.815Z"
+  },
+  {
+   "id": "2026-12-21T14:27:26.803Z-critico-diseno",
+   "t": "2026-12-21T14:27:26.803Z",
+   "actor": "critico-diseno",
+   "texto": "La web sites/2026-12-22-a no aprueba en la ronda 2 (media 7.1). Mira sites/2026-12-22-a/critica-ronda-2.json y decide si se rehace o se aprueba a mano.",
+   "dia": "2026-12-22",
+   "nivel": "urgente",
+   "resuelto": "2026-12-21T18:06:22.077Z"
+  },
+  {
+   "id": "2026-12-21T14:27:28.041Z-critico-diseno",
+   "t": "2026-12-21T14:27:28.041Z",
+   "actor": "critico-diseno",
+   "texto": "Me he parado en «critica»: La web sites/2026-12-22-a no aprueba en la ronda 2 (media 7.1). Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-22",
+   "nivel": "urgente",
+   "resuelto": "2026-12-21T18:06:22.077Z"
+  },
+  {
+   "id": "2026-12-21T14:36:48.821Z-disenador-web",
+   "t": "2026-12-21T14:36:48.821Z",
+   "actor": "disenador-web",
+   "texto": "Me he parado en «web»: Límite de uso de Claude; se reanuda en el siguiente intento (renueva en 146 min). Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-21",
+   "nivel": "urgente",
+   "resuelto": "2026-12-21T18:10:50.457Z"
+  },
+  {
+   "id": "2026-12-21T18:58:21.281Z-archivera",
+   "t": "2026-12-21T18:58:21.281Z",
+   "actor": "archivera",
+   "texto": "Me he parado en «registro»: fetch failed. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-22",
+   "nivel": "urgente",
+   "resuelto": "2026-12-22T12:45:25.369Z"
+  },
+  {
+   "id": "2026-12-21T21:01:11.181Z-vigia",
+   "t": "2026-12-21T21:01:11.181Z",
+   "actor": "vigia",
+   "texto": "Control del 2026-12-21: franja A · instagram: sin programar · franja A · facebook: sin programar · franja A · tiktok: sin programar. Si no se arregla antes de la franja, publica a mano el vídeo que te llegó anoche.",
+   "dia": "2026-12-21",
+   "nivel": "urgente",
+   "resuelto": "2026-12-22T19:14:13.042Z"
+  },
+  {
+   "id": "2026-12-23T11:47:05.357Z-disenador-web",
+   "t": "2026-12-23T11:47:05.357Z",
+   "actor": "disenador-web",
+   "texto": "Me he parado en «web»: El agente disenador-web falló: . Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-24",
+   "nivel": "urgente",
+   "resuelto": "2026-12-23T13:02:42.256Z"
+  },
+  {
+   "id": "2026-12-24T15:23:29.470Z-revisor-final",
+   "t": "2026-12-24T15:23:29.470Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-25-B dos veces: Bloqueante (checklist: texto dentro de las zonas que tapan las interfaces): en el plano macro (fotograma 00348, plano 2) la etiqueta «Concepto de diseño · Renglona» está a unos 1805 px de 1920, pegada al borde inferior. En Reels y TikTok la tapan el pie, el nombre de la cuenta y los controles, así q",
+   "dia": "2026-12-25",
+   "nivel": "aviso",
+   "resuelto": "2026-12-24T15:23:30.766Z"
+  },
+  {
+   "id": "2026-12-25T13:02:10.127Z-revisor-final",
+   "t": "2026-12-25T13:02:10.127Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-26-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-26",
+   "nivel": "urgente",
+   "resuelto": "2026-12-25T14:54:42.877Z"
+  },
+  {
+   "id": "2026-12-25T15:17:18.478Z-revisor-final",
+   "t": "2026-12-25T15:17:18.478Z",
+   "actor": "revisor-final",
+   "texto": "He vetado 2026-12-26-A dos veces: Plano macro de reserva (fotograma 01164): hay una gran mancha ovalada negra, difuminada, en mitad del formulario, y el resto del panel se ve gris y lavado. Parece un fallo de render. La causa es que el velo claro (velo 0.25, webOscura false) se aplica sobre una sección oscura de la web: el centro si",
+   "dia": "2026-12-26",
+   "nivel": "aviso"
+  },
+  {
+   "id": "2026-12-25T17:59:18.321Z-revisor-final",
+   "t": "2026-12-25T17:59:18.321Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-26-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-26",
+   "nivel": "urgente"
+  },
+  {
+   "id": "2026-12-25T20:16:01.872Z-revisor-final",
+   "t": "2026-12-25T20:16:01.872Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-26-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-26",
+   "nivel": "urgente"
+  },
+  {
+   "id": "2026-12-25T22:34:08.484Z-revisor-final",
+   "t": "2026-12-25T22:34:08.484Z",
+   "actor": "revisor-final",
+   "texto": "Me he parado en «revision»: Command failed: /opt/hostedtoolcache/node/22.24.0/x64/bin/node anuncio/scripts/producir.mjs planes/2026-12-26-A.json --render. Se reanuda desde aquí en el siguiente intento.",
+   "dia": "2026-12-26",
+   "nivel": "urgente"
+  }
+ ]
+}
