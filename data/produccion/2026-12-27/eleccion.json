@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-27",
+ "web": {
+  "id": "2026-12-27-a",
+  "carpeta": "sites/2026-12-27-a",
+  "sector": "Bodega",
+  "sector_id": "bodega",
+  "grupo": "alimentacion",
+  "ciudad": "Zaragoza",
+  "estilo": "Brutalismo pulido"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-27-A",
+   "formato": "sector",
+   "gancho_tipo": "cuenta-atras",
+   "gancho_intensidad": "media",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-tauro-596",
+   "precio_en_voz": false
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-27-B",
+   "formato": "errores",
+   "gancho_tipo": "lista",
+   "gancho_intensidad": "media",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-deep-urban-623",
+   "precio_en_voz": false
+  }
+ ]
+}

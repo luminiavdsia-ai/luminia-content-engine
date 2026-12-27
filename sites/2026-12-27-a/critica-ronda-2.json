@@ -1,0 +1,41 @@
+{
+  "aprobada": true,
+  "ronda": 2,
+  "media": 8.6,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 9,
+    "color_contraste": 8,
+    "espaciado": 8,
+    "coherencia_imagenes": 8.5,
+    "version_movil": 8.5,
+    "factor_quiero_esto": 9,
+    "nivel_premium_movimiento": 9
+  },
+  "veredicto": "Aprobada. El detector ya no da errores y los seis cambios de la ronda 1 se notan: la cabecera no se mezcla con el panel, la placa no tapa las letras en móvil y los envases parecen vidrio. Los fallos que quedan están en anchos de tableta, fuera de los dos formatos de vídeo (1440 y 390 px).",
+  "movimiento": "Grabada de nuevo de arriba abajo a 30 fps en 1440 y 390 px. Funcionan la escena fija con scrub (depósito que se vacía y se rellena), las cortinas líquidas entre paneles, el desplazamiento horizontal con envases que se llenan, la foto que se expande y el vino sobre el rótulo del pie. Revisada en hojas de un fotograma por segundo y, en el hero de escritorio, en 12 fotogramas seguidos: el nivel baja de forma continua, sin temblor. El resto no se ha mirado fotograma a fotograma.",
+  "errores_detector": [],
+  "avisos_detector": [
+    {
+      "regla": "shape-assembled-illustration",
+      "donde": "SVG de los envases",
+      "valoracion": "Aviso que el detector no cuenta como error. En pantalla los envases se leen como vidrio con volumen."
+    }
+  ],
+  "comprobaciones": {
+    "formulario": "Vacío muestra tres errores; completo confirma con «Guardado», en 1440 y 390 px.",
+    "consola_y_desborde": "Sin errores de consola ni desbordamiento horizontal en 1440, 900 y 390 px.",
+    "movimiento_reducido": "Los cuatro paneles quedan visibles en flujo normal; solo se ha comprobado por código, sin captura.",
+    "parecido_conceptos_luminia": "Lejos de 3 ejes comunes con cualquiera de los cinco conceptos.",
+    "marcas_personas_relleno": "No se ven marcas, personas ni textos de relleno. El nombre Trujaz no se ha buscado en registros de marcas.",
+    "no_comprobado": [
+      "recorrido completo con teclado y lector de pantalla",
+      "dispositivos reales"
+    ]
+  },
+  "cambios": [
+    "Tableta, cabecera: entre 768 y 1024 px, «Depósitos» y «Precios» caen sobre la lámpara blanca del hero y no se leen. Mueve o estrecha la lámpara en deposito.js, o da fondo a la cabecera en esos anchos. Los cuatro enlaces deben leerse a 768, 900 y 1024 px.",
+    "Tableta, hero: a 768, 900 y 1024 px aparece un rectángulo negro o blanco del tamaño de la placa de litros, en su posición reflejada en vertical. No hay ningún elemento del DOM ahí, así que puede ser un fallo del Chrome sin pantalla; no sale a 1440 ni a 390 px. Ábrelo en un navegador normal y, si también sale, corrige la composición de #contador sobre el canvas.",
+    "Envases en móvil: en el tramo de «la garrafa» hay un momento sin ningún envase a la vista. Reduce la separación entre la primera figura y la frase, o el ancho de la frase, para que siempre asome uno en 390 px."
+  ]
+}

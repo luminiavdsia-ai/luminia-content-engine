@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-27-a",
+  "nombre": "Trujaz",
+  "sector": "bodega",
+  "ciudad": "Zaragoza",
+  "funcion": "reservar litros de vino de grifo: cuatro depósitos de hormigón con los litros que quedan y el precio por litro a la vista; llevas tu botella y pagas solo el vino",
+  "estilo": "brutalismo-pulido",
+  "estructura": "otra",
+  "paleta": {
+    "familia": "hormigon-garnacha-rosado-macabeo-vermut",
+    "modo": "oscuro",
+    "colores": ["#560A20", "#C7C2B8", "#E4596C", "#E2C55C", "#8C2E12", "#190A0D"]
+  },
+  "tipografias": { "titulos": "Dela Gothic One", "texto": "Radio Canada Big" },
+  "imagen": "textura",
+  "hero": "interior de un depósito de hormigón lleno de garnacha; el scroll baja el nivel, descubre tres frases fundidas en la pared, deja el depósito vacío y lo vuelve a llenar de rosado hasta tapar la pantalla",
+  "movimiento": "alta",
+  "efecto": "deposito-que-se-vacia"
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trujaz, vino de grifo en Zaragoza</title>
+<meta name="description" content="Cuatro depósitos de hormigón en La Magdalena, Zaragoza. Reserva tus litros, trae la botella y paga solo el vino.">
+<meta name="theme-color" content="#560A20">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Radio+Canada+Big:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="salto" href="#reserva">Ir a la reserva</a>
+<header id="cabecera" data-tono="claro">
+  <a class="marca" href="#inicio">Trujaz</a>
+  <nav aria-label="Principal">
+    <a href="#depositos">Depósitos</a><a href="#precios">Precios</a><a href="#visita">Dónde estamos</a>
+    <a class="tel" href="tel:+34976000000">976 000 000</a>
+  </nav>
+</header>
+
+<main>
+<div id="escena">
+  <div class="fijo">
+    <section id="inicio" aria-label="Portada">
+      <canvas id="deposito" aria-hidden="true"></canvas>
+      <p class="solo-lector">Se abre. Se bebe. Se acaba.</p>
+      <div class="contador" id="contador"><b id="litros">3.240</b><span id="litros-txt">litros quedan de garnacha</span></div>
+      <div class="portada" id="portada">
+        <h1>Vino de grifo. <span>Trae la botella.</span></h1>
+        <div class="entrada">
+          <p>Cuatro depósitos de hormigón en La Magdalena. Miras lo que queda, reservas tus litros y pagas solo el vino.</p>
+          <div class="botones"><a class="boton cal" href="#reserva">Reservar litros</a><a class="enlace" href="#depositos">Ver los depósitos</a></div>
+        </div>
+      </div>
+      <p class="vacio" id="vacio">Vacío. Se lava con agua, se seca al aire y entra el siguiente.</p>
+    </section>
+
+    <section id="depositos" aria-label="Los cuatro depósitos abiertos">
+      <article class="panel" data-vino="rosado">
+        <h2>Rosado de garnacha</h2><p class="orden">Depósito 1</p>
+        <p class="cifra"><b>1.140</b><span>litros quedan, de 3.000</span></p>
+        <dl><div><dt>Precio</dt><dd>3,20 € el litro</dd></div><div><dt>Uva</dt><dd>Garnacha de Campo de Borja, sangrada en frío</dd></div><div><dt>Para</dt><dd>Migas, huevos rotos y terraza</dd></div></dl>
+        <a class="boton tinta" href="#reserva" data-elige="rosado">Reservar rosado</a>
+      </article>
+      <article class="panel" data-vino="macabeo">
+        <h2>Macabeo del año</h2><p class="orden">Depósito 2</p>
+        <p class="cifra"><b>2.615</b><span>litros quedan, de 3.000</span></p>
+        <dl><div><dt>Precio</dt><dd>2,80 € el litro</dd></div><div><dt>Uva</dt><dd>Macabeo de Calatayud, vendimiado de noche</dd></div><div><dt>Para</dt><dd>Borraja con patata y pescado frito</dd></div></dl>
+        <a class="boton tinta" href="#reserva" data-elige="macabeo">Reservar macabeo</a>
+      </article>
+      <article class="panel" data-vino="vermut">
+        <h2>Vermut rojo</h2><p class="orden">Depósito 3</p>
+        <p class="cifra"><b>480</b><span>litros quedan, de 1.000</span></p>
+        <dl><div><dt>Precio</dt><dd>4,60 € el litro</dd></div><div><dt>Base</dt><dd>Macabeo con ajenjo, naranja y canela</dd></div><div><dt>Para</dt><dd>Domingo a la una, con olivas y anchoa</dd></div></dl>
+        <a class="boton cal" href="#reserva" data-elige="vermut">Reservar vermut</a>
+      </article>
+      <article class="panel" data-vino="garnacha">
+        <h2>Garnacha joven</h2><p class="orden">Depósito 4</p>
+        <p class="cifra"><b>3.240</b><span>litros quedan, de 5.000</span></p>
+        <dl><div><dt>Precio</dt><dd>3,40 € el litro</dd></div><div><dt>Uva</dt><dd>Garnacha de Cariñena, sin barrica</dd></div><div><dt>Para</dt><dd>Ternasco asado y longaniza</dd></div></dl>
+        <a class="boton cal" href="#reserva" data-elige="garnacha">Reservar garnacha</a>
+      </article>
+    </section>
+  </div>
+</div>
+
+<section id="envases" data-tono="tinta" aria-label="Qué puedes traer">
+  <div class="fijo"><div class="pista" id="pista">
+    <h2 class="frase">Trae la botella</h2>
+    <figure><div class="envase" data-envase="botella" data-color="garnacha"></div><figcaption><h3>La que tengas en casa</h3><p>Vale cualquier botella de vidrio. Si le queda olor a aceite, la lavamos aquí mientras esperas.</p></figcaption></figure>
+    <p class="frase">la garrafa</p>
+    <figure><div class="envase" data-envase="garrafa" data-color="vermut"></div><figcaption><h3>Hasta cinco litros</h3><p>La pesamos vacía y la pesamos llena. Pagas el vino que hay dentro, ni una gota más.</p></figcaption></figure>
+    <p class="frase">o nada</p>
+    <figure><div class="envase" data-envase="litro" data-color="rosado"></div><figcaption><h3>Te prestamos un casco</h3><p>Botella de litro con cierre de estribo por 1,50 € de fianza. Cuando la traes de vuelta, te damos el dinero.</p></figcaption></figure>
+  </div></div>
+</section>
+
+<section id="precios" data-tono="tinta">
+  <div class="cab"><h2>Lo que pagas al rellenar</h2><p>Precio con IVA y sin envase. Toca una casilla y la llevas a la reserva.</p></div>
+  <table>
+    <thead><tr><th scope="col">Vino</th><th scope="col">75 cl</th><th scope="col">1 litro</th><th scope="col">2 litros</th><th scope="col">5 litros</th></tr></thead>
+    <tbody id="tabla"></tbody>
+  </table>
+</section>
+
+<section id="origen" data-tono="claro">
+  <div class="fijo">
+    <div class="marco" id="marco"><img src="img/pixabay-4249849.jpg" width="1280" height="853" alt="Viña en vaso sobre tierra roja, con una sierra al fondo"></div>
+    <div class="bloque" id="bloque"><h2>Viña vieja, tierra roja, cero kilómetros de más</h2><p>Compramos la uva en Campo de Borja, Cariñena y Calatayud. Las tres quedan a poco más de una hora de Zaragoza.</p></div>
+  </div>
+</section>
+
+<section id="siguientes" data-tono="tinta">
+  <figure><img src="img/pixabay-7368800.jpg" width="1280" height="853" loading="lazy" alt="Racimo de uva negra junto al tronco de la cepa"></figure>
+  <div>
+    <h2>Lo que se abre después</h2>
+    <ol>
+      <li><time datetime="2027-01-16">16 de enero</time><div><h3>Cariñena de viña vieja</h3><p>1.800 litros. Sustituye al rosado.</p></div></li>
+      <li><time datetime="2027-02-06">6 de febrero</time><div><h3>Moristel de Somontano</h3><p>1.200 litros. Ligero, para beber fresco.</p></div></li>
+      <li><time datetime="2027-02-27">27 de febrero</time><div><h3>Garnacha blanca</h3><p>2.400 litros. Entra cuando acabe el macabeo.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="reserva" data-tono="claro" data-vino="garnacha">
+  <form id="formulario" novalidate>
+    <h2>Reserva tus litros</h2>
+    <fieldset id="f-vino"><legend>Vino</legend><div class="opciones vinos"></div></fieldset>
+    <fieldset id="f-litros"><legend>Cantidad</legend><div class="opciones cant"></div></fieldset>
+    <fieldset id="f-dia"><legend>Día de recogida</legend><div class="opciones dias"></div><p class="error" id="e-dia" hidden>Elige el día en que vienes</p></fieldset>
+    <div class="campos">
+      <div><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" aria-describedby="e-nombre"><p class="error" id="e-nombre" hidden>Escribe a nombre de quién lo guardamos</p></div>
+      <div><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-telefono"><p class="error" id="e-telefono" hidden>Escribe un teléfono de 9 cifras</p></div>
+    </div>
+    <button class="boton cal" id="enviar" type="submit">Reservar</button>
+    <p class="nota">Pagas al recoger. Venta solo a mayores de 18 años.</p>
+  </form>
+  <div class="llenado">
+    <div class="envase" id="vaso"></div>
+    <p class="total"><b id="total">3,40 €</b><span id="resumen">1 litro de garnacha</span></p>
+  </div>
+  <div class="hecho" id="hecho" hidden tabindex="-1"><h2>Guardado</h2><p id="hecho-txt"></p><button class="enlace" type="button" id="otra">Hacer otra reserva</button></div>
+</section>
+</main>
+
+<footer id="visita" data-tono="tinta">
+  <div class="muro" id="muro" role="img" aria-label="Trujaz, fundido en hormigón"><div class="nivel" id="nivel"></div></div>
+  <div class="datos">
+    <div><h2>Ven a la calle Heroísmo</h2><p>Barrio de La Magdalena, Zaragoza</p></div>
+    <dl><div><dt>Martes a sábado</dt><dd>10:00 a 14:00 y 17:30 a 20:30</dd></div><div><dt>Domingo</dt><dd>11:00 a 14:30</dd></div><div><dt>Lunes</dt><dd>Cerrado, se lavan depósitos</dd></div></dl>
+    <div class="contacto"><a href="tel:+34976000000">976 000 000</a><a href="mailto:hola@trujaz.example">hola@trujaz.example</a></div>
+  </div>
+  <p class="legal"><span>Bebe con moderación. Solo mayores de 18 años.</span><span>Concepto de diseño de Luminia. Trujaz es un negocio ficticio.</span></p>
+</footer>
+
+<div id="barra-movil"><a class="llamar" href="tel:+34976000000">Llamar</a><a class="res" href="#reserva">Reservar litros</a></div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

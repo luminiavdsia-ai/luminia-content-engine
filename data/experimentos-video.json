@@ -375,6 +375,46 @@
    "duracion": null,
    "precio_en_voz": true,
    "web_estilo": "Editorial cinético"
+  },
+  {
+   "id": "2026-12-27-A",
+   "estado": "publicado",
+   "publicado": "2026-12-27",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Trujaz",
+   "gancho_tipo": "cuenta-atras",
+   "gancho": "Tu web tiene tres segundos. Úsalos.",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": "David Martín",
+   "musica": "mixkit-tauro-596",
+   "mixkit": "mixkit-tauro-596",
+   "bpm": 120,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Brutalismo pulido"
+  },
+  {
+   "id": "2026-12-27-B",
+   "estado": "publicado",
+   "publicado": "2026-12-27",
+   "franja": "B",
+   "metricas": null,
+   "formato": "errores",
+   "negocio": "Trujaz",
+   "gancho_tipo": "lista",
+   "gancho": "Tres silencios de tu web que cuestan ventas.",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": "Álex",
+   "musica": "mixkit-deep-urban-623",
+   "mixkit": "mixkit-deep-urban-623",
+   "bpm": 124,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Brutalismo pulido"
   }
  ]
 }

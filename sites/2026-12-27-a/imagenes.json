@@ -1,0 +1,78 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs) y hormigón propio",
+  "busquedas": [
+    {
+      "q": "red wine pouring glass",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wine glass dark",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "demijohn glass bottle",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "empty wine bottles",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "vineyard spain",
+      "uso": "foto 4249849"
+    },
+    {
+      "q": "grapes harvest",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wine cellar concrete",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wine tank",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "concrete wall texture",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "rose wine glass",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "white wine grapes",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "vermouth glass",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "old vineyard autumn",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "zaragoza",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "wine tap barrel",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "red grapes closeup",
+      "uso": "foto 7368800"
+    },
+    {
+      "q": "roast lamb",
+      "uso": "descartadas todas"
+    },
+    {
+      "q": "olives bowl",
+      "uso": "descartadas todas"
+    }
+  ],
+  "motivo": "No había depósitos de hormigón y las fotos de bodega traían marcas, etiquetas o barricas tópicas. El depósito se dibuja con código; las fotos solo cuentan de dónde sale la uva."
+}

@@ -1,0 +1,268 @@
+{
+ "id": "2026-12-27-B",
+ "formato": "errores",
+ "negocio": "Trujaz",
+ "url": "concepto-trujaz.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "media",
+ "tema": "claro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.4,
+   "style": 0.45
+  },
+  "etiqueta": "confident"
+ },
+ "musica": {
+  "archivo": "music/mixkit-deep-urban-623.mp3",
+  "desde": 15.96,
+  "bpm": 124,
+  "titulo": "Deep Urban",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/trujaz/hero-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-27-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 6,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 600,
+      "curva": "suave"
+     },
+     {
+      "t": 0.2,
+      "y": 600,
+      "curva": "suave"
+     },
+     {
+      "t": 5,
+      "y": 2300,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 2400,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/trujaz/depositos-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-27-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7.5,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 4700,
+      "curva": "suave"
+     },
+     {
+      "t": 0.3,
+      "y": 4700,
+      "curva": "suave"
+     },
+     {
+      "t": 5.5,
+      "y": 6900,
+      "curva": "suave"
+     },
+     {
+      "t": 7.5,
+      "y": 6900,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/trujaz/para-c.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-27-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 7900,
+      "curva": "suave"
+     },
+     {
+      "t": 0.3,
+      "y": 7900,
+      "curva": "suave"
+     },
+     {
+      "t": 2.2,
+      "y": 8300,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/trujaz/reserva-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-27-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7.5,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 15300,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.4,
+      "tipo": "click",
+      "selector": "#f-vino label:nth-child(3)"
+     },
+     {
+      "t": 2.8,
+      "tipo": "click",
+      "selector": "#f-litros label:nth-child(4)"
+     },
+     {
+      "t": 4.2,
+      "tipo": "click",
+      "selector": "#f-dia label:nth-child(5)"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/trujaz/hero-b.mp4",
+   "recorte": 0.3,
+   "frase": {
+    "id": "b1",
+    "tono": "gancho",
+    "etiqueta": "confident",
+    "texto": "Tres silencios de tu web que cuestan ventas.",
+    "pantalla": "3 silencios de tu web \n que cuestan ventas.",
+    "grad": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/trujaz/depositos-b.mp4",
+   "recorte": 0.4,
+   "numero": "1",
+   "frase": {
+    "id": "b2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Uno: callar el precio. Dilo y llegan decididos.",
+    "pantalla": "Uno: callar el precio. \n Dilo y llegan decididos.",
+    "grad": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/trujaz/para-c.mp4",
+   "recorte": 0.2,
+   "numero": "2",
+   "frase": {
+    "id": "b3",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Dos: callar para qué sirve. Explícalo y eligen.",
+    "pantalla": "Dos: callar para qué sirve. \n Explícalo y eligen.",
+    "grad": [
+     5,
+     6,
+     7
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/trujaz/reserva-movil-b.mp4",
+   "recorte": 0.6,
+   "numero": "3",
+   "frase": {
+    "id": "b4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Tres: obligar a llamar. Deja que reserven solos.",
+    "pantalla": "Tres: obligar a llamar. \n Deja que reserven solos.",
+    "grad": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "tam": 72
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "b5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Cuántos tiene la tuya?",
+    "pantalla": "¿Cuántos tiene \n la tuya?",
+    "grad": [
+     2,
+     3
+    ]
+   },
+   "cta": {
+    "id": "b6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

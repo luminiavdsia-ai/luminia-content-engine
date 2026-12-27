@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0}canvas{display:block;width:100vw;height:100vh}</style><canvas id=c></canvas>
+<script type=module>
+import {crearArena} from '../arena.js';
+window.arena=crearArena(document.getElementById('c'),{dpr:1,conservar:true});
+window.pinta=(o)=>{Object.assign(arena.e,o);arena.dibujar();const e=arena.gl.getError();return e};
+window.listo=1;
+</script>

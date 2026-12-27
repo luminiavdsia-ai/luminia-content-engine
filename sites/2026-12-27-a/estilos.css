@@ -1,0 +1,157 @@
+:root{--tinta:#190A0D;--cal:#F1EDE4;--hormigon:#C7C2B8;--hormigon-2:#AEA89D;--garnacha:#560A20;--rosado:#E4596C;--macabeo:#E2C55C;--vermut:#8C2E12;--linea:1px;--m:40px;--sal:cubic-bezier(.2,.8,.2,1);--titulo:"Dela Gothic One",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--garnacha);color:var(--tinta);-webkit-text-size-adjust:100%;scrollbar-color:var(--garnacha) var(--hormigon)}
+body{font:400 18px/1.45 "Radio Canada Big",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:var(--garnacha);color:var(--cal)}
+h1,h2,.frase,.marca,.cifra b,.contador b,.total b{font-family:var(--titulo);font-weight:400;letter-spacing:-.02em;word-spacing:.1em;text-wrap:balance}
+h2{font-size:clamp(34px,4.6vw,68px);line-height:1.04}h3{font-size:22px;font-weight:600;line-height:1.25}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}ol{list-style:none}p{text-wrap:pretty}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.solo-lector{color:var(--cal);position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.salto{position:fixed;left:16px;top:-80px;z-index:50;background:var(--cal);color:var(--tinta);padding:12px 20px}.salto:focus{top:16px}
+.fijo{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+
+.boton{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:0 32px;font:600 18px/1 "Radio Canada Big",sans-serif;border:0;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .35s var(--sal)}
+.boton::before{content:"";position:absolute;inset:0;z-index:-1;transform:scaleY(0);transform-origin:bottom;transition:transform .5s var(--sal)}
+.boton:hover::before,.boton:focus-visible::before{transform:scaleY(1)}
+.boton:active{transform:translateY(2px)}
+.cal{background:var(--cal);color:var(--tinta)}.cal::before{background:var(--rosado)}
+.tinta{background:var(--tinta);color:var(--cal)}.tinta::before{background:var(--garnacha)}
+.enlace{display:inline-flex;align-items:center;min-height:48px;font:600 18px/1 "Radio Canada Big",sans-serif;background:none;border:0;color:inherit;cursor:pointer;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.enlace:hover{text-decoration-thickness:4px}
+
+/* cabecera */
+#cabecera{position:fixed;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 var(--m);color:var(--tinta);transition:color .2s,transform .45s var(--sal);pointer-events:none}
+#cabecera[data-tono=claro]{color:var(--cal)}#cabecera.solida{background:var(--garnacha);color:var(--cal)}#cabecera.fuera{transform:translateY(-100%)}
+#cabecera a{pointer-events:auto;display:inline-flex;align-items:center;min-height:44px}
+.marca{font-size:26px}
+nav{display:flex;gap:32px;font-size:16px;font-weight:500}nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+
+/* escena del depósito */
+#escena{height:1045vh}
+#escena .fijo{background:var(--garnacha)}
+#inicio,#depositos{position:absolute;inset:0}
+#deposito{position:absolute;inset:0;width:100%;height:100%;display:block}
+.contador{position:absolute;right:var(--m);top:0;text-align:right;line-height:1;background:var(--cal);color:var(--tinta);padding:14px 18px 0}
+.contador b{display:block;font-size:clamp(40px,5vw,76px);line-height:1;font-variant-numeric:tabular-nums}
+.contador span{display:block;font-size:16px;font-weight:600;padding:6px 0 12px}
+
+.portada{position:absolute;inset:30% var(--m) 0;color:var(--cal);display:flex;flex-direction:column;justify-content:space-between;padding:24px 0 48px;will-change:transform}
+h1{font-size:clamp(46px,min(10.5vw,20vh),210px);line-height:1.02}h1 span{display:block;white-space:nowrap}
+.entrada{display:flex;justify-content:space-between;align-items:flex-end;gap:48px}
+.entrada p{max-width:33em;font-size:21px;line-height:1.4}
+.botones{display:flex;align-items:center;gap:32px;flex:none}
+.vacio{position:absolute;left:var(--m);right:var(--m);bottom:28px;color:var(--cal);font-size:24px;font-weight:600;line-height:1.3;opacity:0;text-align:center}
+#depositos{pointer-events:none}
+.panel{position:absolute;inset:0;padding:96px var(--m) 40px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:auto 1fr auto;color:var(--tinta);--fondo:var(--rosado);visibility:hidden}
+.panel{background:var(--fondo)}.panel.calado{background:none}
+.panel[data-vino=macabeo]{--fondo:var(--macabeo)}.panel[data-vino=vermut]{--fondo:var(--vermut);color:var(--cal)}.panel[data-vino=garnacha]{--fondo:var(--garnacha);color:var(--cal)}
+.panel h2{grid-column:1/4}.panel .orden{grid-column:4;text-align:right;font-size:20px;font-weight:600;padding-top:12px}
+.cifra{grid-column:1/-1;align-self:center;display:flex;flex-direction:column}
+.cifra b{font-size:min(26vw,58vh);line-height:.88;letter-spacing:-.045em;margin-left:-.02em;white-space:nowrap}
+.cifra span{font-size:24px;font-weight:600;padding-top:20px}
+.panel dl{grid-column:1/4;display:grid;grid-template-columns:repeat(3,1fr)}
+.panel dl div{border-top:2px solid;padding:16px 32px 0 0;min-height:112px}
+dt{font-size:16px;opacity:.86}dd{font-size:21px;font-weight:600;line-height:1.3}
+.panel .boton{grid-column:4;align-self:start;min-height:112px;font-size:21px;pointer-events:auto}
+
+/* envases */
+#envases .fijo{background:var(--hormigon);padding:16px 0}
+.pista{display:flex;align-items:center;height:100%;width:max-content;padding:0 12vw 0 var(--m);gap:7vh;will-change:transform}
+.frase{font-size:34vh;line-height:1;white-space:nowrap;letter-spacing:-.035em;padding-bottom:4vh}
+#envases figure{display:flex;align-items:flex-end;gap:32px;flex:none}
+#envases .envase{height:74vh}#envases figcaption{width:300px;padding-bottom:8px;border-top:2px solid;padding-top:16px}
+#envases figcaption p{margin-top:8px}
+.envase svg{height:100%;width:auto;display:block;overflow:visible}
+.envase .vino{transition:fill .4s}
+.recortes{position:absolute;width:0;height:0}
+
+/* precios */
+#precios{background:var(--cal);padding:128px var(--m) 136px}
+.cab{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}.cab p{max-width:26em;justify-self:end;font-size:20px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+th:first-child{width:34%}thead th{font-variant-numeric:normal;font-size:16px;font-weight:600;text-align:left;padding:0 24px 12px;border-bottom:2px solid}thead th:first-child{padding-left:0}
+tbody th{text-align:left;font:400 30px/1.1 var(--titulo);letter-spacing:-.01em;border-bottom:2px solid;padding:0}
+tbody th i{display:inline-block;width:32px;height:96px;margin-right:24px;vertical-align:middle;background:var(--v)}
+td{border-bottom:2px solid;border-left:2px solid;padding:0}
+td button{position:relative;isolation:isolate;overflow:hidden;width:100%;height:96px;border:0;background:none;color:inherit;font:600 24px/1 "Radio Canada Big",sans-serif;text-align:left;padding:0 24px;cursor:pointer;transition:color .25s}
+td button::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--v);transform:scaleY(0);transform-origin:bottom;transition:transform .5s var(--sal)}
+td button:hover::before,td button:focus-visible::before{transform:scaleY(1)}td button:focus-visible{outline-offset:-6px}
+tr[data-v=vermut] button:hover,tr[data-v=garnacha] button:hover,tr[data-v=vermut] button:focus-visible,tr[data-v=garnacha] button:focus-visible{color:var(--cal)}
+
+/* origen */
+#origen{height:230vh}#origen .fijo{background:var(--cal)}
+.marco{position:absolute;inset:0}.marco img{transform:scale(1.25);object-position:50% 60%}
+.bloque{position:absolute;left:0;bottom:0;width:min(760px,62%);background:var(--garnacha);color:var(--cal);padding:48px 56px 52px var(--m);transform:translateY(101%)}
+.bloque h2{font-size:clamp(32px,3.6vw,54px)}.bloque p{margin-top:20px;font-size:20px;max-width:30em}
+
+/* siguientes */
+#siguientes{display:grid;grid-template-columns:5fr 7fr;background:var(--hormigon)}
+#siguientes figure{overflow:hidden;min-height:760px;position:relative}#siguientes img{position:absolute;inset:-10% 0;height:120%;object-position:48% 50%}
+#siguientes>div{padding:112px var(--m) 96px 72px;display:flex;flex-direction:column;justify-content:space-between;gap:72px}
+#siguientes li{display:grid;grid-template-columns:200px 1fr;gap:24px;border-top:2px solid;padding:24px 0 32px}#siguientes li:last-child{padding-bottom:0}
+time{font-size:20px;font-weight:600}#siguientes h3{font:400 30px/1.15 var(--titulo);letter-spacing:-.01em}#siguientes li p{margin-top:8px}
+
+/* reserva */
+#reserva{position:relative;display:grid;grid-template-columns:7fr 5fr;min-height:100vh;background:var(--garnacha);color:var(--cal)}
+form{padding:72px 72px 48px var(--m);display:grid;gap:26px;align-content:start}
+fieldset{border:0;min-width:0}legend,label{font-size:18px;font-weight:600;padding-bottom:12px;display:block}
+.opciones{display:grid;border:2px solid;grid-auto-flow:column;grid-auto-columns:1fr}
+.opciones label{position:relative;padding:0;cursor:pointer}.opciones label+label{border-left:2px solid}
+.opciones input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
+.opciones span{display:flex;align-items:center;justify-content:center;min-height:60px;padding:4px 8px;text-align:center;transition:background-color .2s,color .2s}
+.opciones label:hover span{background:rgb(241 237 228/.14)}.opciones input:checked+span{background:var(--cal);color:var(--tinta)}
+.opciones input:focus-visible+span{outline:3px solid var(--cal);outline-offset:4px}
+.vinos span{justify-content:flex-start;gap:12px;padding-left:14px}.vinos i{width:20px;height:28px;background:var(--v);border:2px solid var(--cal);flex:none}.vinos input:checked+span i{border-color:var(--tinta)}
+.campos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+input:not([type=radio]){width:100%;height:60px;background:none;border:2px solid var(--cal);color:var(--cal);font:500 20px "Radio Canada Big",sans-serif;padding:0 16px;border-radius:0;caret-color:var(--rosado)}
+.error{font-size:16px;font-weight:600;padding-top:10px;color:#FFC2C6}[aria-invalid=true]{border-color:#FFC2C6!important}
+#enviar{min-height:76px;font-size:22px}.nota{font-size:16px;margin-top:-16px}
+.llenado{position:relative;background:var(--hormigon);color:var(--tinta);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:36px;padding:72px var(--m) 40px;overflow:hidden}
+.llenado .envase{height:min(58vh,540px);display:flex;align-items:flex-end;justify-content:center}
+.total{align-self:stretch;border-top:2px solid;padding-top:16px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}.total b{font-size:clamp(48px,5.4vw,84px);line-height:1;font-variant-numeric:tabular-nums}.total span{font-size:20px;font-weight:600}
+.hecho{position:absolute;inset:0 41.666% 0 0;background:var(--garnacha);padding:112px 72px 88px var(--m);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;outline:0}.hecho[hidden]{display:none}
+.hecho h2{font-size:clamp(48px,8vw,124px)}.hecho p{font-size:24px;max-width:24em}
+
+/* pie */
+footer{background:var(--hormigon)}
+.muro{position:relative;height:42.3vw;background:url(img/rotulo.webp) center/cover}
+.nivel{position:absolute;inset:0;background:var(--garnacha);mix-blend-mode:multiply;clip-path:inset(50% 0 0)}
+.datos{background:var(--garnacha);color:var(--cal);display:grid;grid-template-columns:5fr 5fr 3fr;gap:48px;padding:64px var(--m) 72px}
+.datos h2{font-size:clamp(30px,2.9vw,42px);line-height:1.1}.datos>div>p{margin-top:12px}.datos dl div{display:flex;justify-content:space-between;gap:24px;border-top:2px solid;padding:12px 0}.datos dt{opacity:1;font-size:18px;white-space:nowrap}.datos dd{font-size:18px;text-align:right}
+.contacto{display:flex;flex-direction:column;align-items:flex-end;font-weight:600}.contacto a{min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.legal{background:var(--garnacha);color:var(--cal);display:flex;justify-content:space-between;gap:24px;font-size:16px;padding:16px var(--m) 32px}
+#barra-movil{display:none;color:var(--cal)}
+
+@media (max-width:1100px) and (min-width:761px){.panel dl{grid-column:1/-1}.panel .boton{grid-column:1/-1;min-height:64px;margin-top:20px}.entrada{flex-direction:column;align-items:flex-start;gap:24px}#reserva{grid-template-columns:1fr}.hecho{inset:0}.vinos{grid-auto-flow:row;grid-template-columns:1fr 1fr}.vinos label:nth-child(3){border-left:0}.vinos label:nth-child(n+3){border-top:2px solid}#siguientes{grid-template-columns:1fr}}
+@media (max-width:760px){
+  :root{--m:20px}body{font-size:17px}
+  #cabecera nav a:not(.tel){display:none}#cabecera{height:60px}.marca{font-size:24px}
+  .contador b{font-size:24px}.contador span{font-size:15px;padding:2px 0 6px}
+  .contador{right:12px;padding:8px 9px 0}.portada{inset:29% var(--m) 0;padding:20px 0 28px}h1{font-size:14.2vw;line-height:1.04}h1 span{white-space:normal}
+  .entrada{flex-direction:column;align-items:stretch;gap:20px}.entrada p{font-size:18px}.botones{flex-direction:column;gap:4px;align-items:stretch}.botones .enlace{justify-content:center}
+  .vacio{font-size:19px;bottom:20px}
+  .panel{padding:76px var(--m) 28px;grid-template-columns:1fr auto;grid-template-rows:auto 1fr auto auto}
+  .panel h2{grid-column:1;font-size:32px}.panel .orden{grid-column:2;font-size:16px;padding-top:6px}
+  .cifra b{font-size:24.8vw}.cifra span{font-size:19px;padding-top:12px}
+  .panel dl{grid-column:1/-1;grid-template-columns:1fr}.panel dl div{min-height:0;display:grid;grid-template-columns:72px 1fr;padding:11px 0}dt{font-size:16px;line-height:1.5}dd{font-size:18px}
+  .panel .boton{grid-column:1/-1;min-height:60px;margin-top:8px;font-size:18px}
+  .pista{gap:24px}.frase{font-size:min(14vh,20vw);line-height:1.02;white-space:normal;width:min-content;padding-bottom:0}#envases figure{flex-direction:column;align-items:flex-start;gap:24px}#envases .envase{height:50vh}#envases figcaption{width:290px}
+  #precios{padding:88px var(--m) 96px}.cab{grid-template-columns:1fr;gap:16px;margin-bottom:36px}.cab p{justify-self:start;font-size:18px}
+  table,tbody,tr{display:block}thead{display:none}tbody tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:2px solid;border-top:12px solid var(--v);margin-bottom:28px}
+  tbody th{grid-column:1/-1;border:0;padding:14px 0;font-size:26px}tbody th i{display:none}td{border:solid;border-width:2px 0 0}td:nth-child(even){border-width:2px 2px 0 0}td button{height:64px;font-size:20px;padding:0 12px;display:flex;justify-content:space-between;align-items:center}td button::after{content:attr(data-t);font-size:16px;font-weight:500;order:-1}td:nth-child(even) button{padding-left:0}
+  #origen{height:210vh}.bloque{width:100%;padding:32px var(--m) 100px}.bloque p{font-size:18px;margin-top:14px}
+  #siguientes{grid-template-columns:1fr}#siguientes figure{min-height:300px}#siguientes>div{padding:64px var(--m) 72px;gap:40px}#siguientes li{grid-template-columns:1fr;gap:6px;padding:18px 0 24px}#siguientes h3{font-size:25px}
+  #reserva{grid-template-columns:1fr}form{padding:80px var(--m) 56px;gap:30px}form h2{padding-bottom:0}
+  .vinos{grid-auto-flow:row;grid-template-columns:1fr 1fr}.vinos label:nth-child(3){border-left:0}.vinos label:nth-child(n+3){border-top:2px solid}
+  .dias{grid-auto-flow:row;grid-template-columns:repeat(3,1fr)}.dias label:nth-child(4){border-left:0}.dias label:nth-child(n+4){border-top:2px solid}.cant span{font-size:17px}
+  .campos{grid-template-columns:1fr;gap:20px}.llenado{padding:56px var(--m) 40px}.llenado .envase{height:320px}.hecho{inset:0;padding:112px var(--m);justify-content:flex-start}.hecho p{font-size:21px}
+  .muro{height:42.3vw}.datos{grid-template-columns:1fr;gap:36px;padding:48px var(--m)}.contacto{align-items:flex-start}.datos dl div{gap:16px}.datos dt,.datos dd{font-size:17px}.legal{flex-direction:column;gap:8px;padding-bottom:32px}
+  #barra-movil{position:fixed;inset:auto 0 0;z-index:25;display:grid;grid-template-columns:2fr 3fr;transform:translateY(101%);visibility:hidden;transition:transform .45s var(--sal),visibility .45s;font-weight:600;font-size:18px}
+  #barra-movil.dentro{transform:none;visibility:visible}#barra-movil a{height:64px;display:grid;place-items:center}.llamar{background:var(--cal);color:var(--tinta)}.res{background:var(--tinta);color:var(--cal)}
+}
+@media (prefers-reduced-motion:reduce){*,::before,::after{transition:none!important}}
+/* sin movimiento: cada panel ocupa su sitio y no hay escenas fijadas */
+.quieto #escena,.quieto #origen{height:auto}.quieto #escena .fijo{position:static;height:auto;overflow:visible}.quieto #inicio{position:relative;height:100svh;overflow:hidden}
+.quieto #depositos{position:static}.quieto .panel{position:relative;min-height:100svh;visibility:visible;background:var(--fondo)}
+.quieto #envases .fijo{overflow-x:auto}.quieto #origen .fijo{position:relative;height:100svh}.quieto .marco img{transform:none}.quieto .bloque{transform:none}

@@ -1,0 +1,72 @@
+{
+ "dia": "2026-12-28",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-27T12:26:30.672Z",
+   "dato": {
+    "dia": "2026-12-28",
+    "web": {
+     "id": "2026-12-28-a",
+     "carpeta": "sites/2026-12-28-a",
+     "sector": "Gimnasio boutique",
+     "sector_id": "gimnasio-boutique",
+     "grupo": "deporte",
+     "ciudad": "Cádiz",
+     "estilo": "Lujo silencioso"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-28-A",
+      "formato": "antes-despues",
+      "gancho_tipo": "contraste",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-beating-break-174",
+      "precio_en_voz": true
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-28-B",
+      "formato": "detalle",
+      "gancho_tipo": "pov",
+      "gancho_intensidad": "media",
+      "intensidad": "suave",
+      "tema": "oscuro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-silver-lining-1191",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-27T12:26:32.527Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-beating-break-174.mp3",
+     "desde": 2.06,
+     "bpm": 130,
+     "mixkit": "mixkit-beating-break-174"
+    },
+    "B": {
+     "archivo": "music/mixkit-silver-lining-1191.mp3",
+     "desde": 12,
+     "bpm": 100,
+     "mixkit": "mixkit-silver-lining-1191"
+    }
+   }
+  }
+ },
+ "uso": []
+}

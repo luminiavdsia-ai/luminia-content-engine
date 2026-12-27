@@ -1,0 +1,47 @@
+{
+  "aprobada": false,
+  "ronda": 1,
+  "media": 8.5,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 9,
+    "color_contraste": 9,
+    "espaciado": 8,
+    "coherencia_imagenes": 7.5,
+    "version_movil": 7.5,
+    "factor_quiero_esto": 9,
+    "nivel_premium_movimiento": 9
+  },
+  "veredicto": "Muy buena web, con idea propia: el nivel del vino descubre el contenido. Las notas llegan al aprobado (media de 8 o más y ningún criterio por debajo de 7), pero el detector da 2 avisos y la regla exige cero. Se queda en no aprobada por eso; son arreglos pequeños, sin rediseño.",
+  "movimiento": "Grabada de arriba abajo a 30 fps en 1440 y 390 px y revisada en hojas de un fotograma por segundo. Funcionan la escena fija con scrub (depósito que se vacía y se rellena), las cortinas líquidas entre paneles, el desplazamiento horizontal con envases que se llenan, la foto que se expande y el vino sobre el rótulo del pie. No se ven saltos en esas hojas; a un fotograma por segundo no se puede descartar un temblor fino.",
+  "errores_detector": [
+    {
+      "regla": "side-tab",
+      "donde": "estilos.css, @media (max-width:760px), td:nth-child(odd)",
+      "valoracion": "Falso positivo visual: es el separador entre dos celdas de precio. Aun así, cuenta como error."
+    },
+    {
+      "regla": "organic-clip-path",
+      "donde": "app.js, función borde()",
+      "valoracion": "Es la ola animada entre paneles y en la grabación queda bien. Aun así, cuenta como error."
+    }
+  ],
+  "comprobaciones": {
+    "parecido_conceptos_luminia": "Solo coincide en movimiento alto (Vértice) y modo oscuro (Brasa); lejos de 3 ejes.",
+    "marcas_personas_relleno": "No se ven marcas, personas ni textos de relleno. El nombre Trujaz no se ha buscado en registros de marcas.",
+    "no_comprobado": [
+      "envío correcto del formulario (solo se probaron los errores y la selección)",
+      "recorrido con teclado y lector de pantalla",
+      "modo de movimiento reducido",
+      "anchos intermedios"
+    ]
+  },
+  "cambios": [
+    "Detector, ola: en app.js, sustituye el polygon() de borde() por un <clipPath> SVG con clipPathUnits=\"objectBoundingBox\" cuyo path se actualiza con el scroll, o por una máscara. La ola debe verse igual y `npx impeccable detect <url>` no debe dar organic-clip-path.",
+    "Detector, tabla móvil: en estilos.css, quita el border-left de td:nth-child(odd) y dibuja el separador con border-right en td:nth-child(even). `npx impeccable detect` sobre la carpeta no debe dar side-tab.",
+    "Envases en móvil: baja .frase de 23vh a unos 14vh y acorta el hueco entre frase y envase. Ahora hay varios segundos seguidos con trozos de letras («ae la», «la g», «o na») y sin envase. En 390 px, «botella» debe leerse entera y no debe pasar una pantalla de scroll sin envase a la vista.",
+    "Hero en móvil: la placa de litros tapa «Se abre.» en el primer fotograma y parte de «Se bebe.» al bajar. Reduce la placa o sube y estrecha el texto fundido en img/pared-movil.webp para que ninguna palabra ya descubierta quede tapada en 390 px.",
+    "Salida del panel de garnacha en escritorio: la cabecera transparente se monta sobre «Precio», «Uva» y «Para» y se mezclan los textos. Oculta la cabecera o ponle fondo garnacha en cuanto #escena empiece a salir, no cuando su borde inferior llega a 36 px.",
+    "Envases: el dibujo plano con contorno gris desentona con el hormigón realista del hero y del pie. Dales vidrio creíble (transparencia, reflejo suave y menisco en el vino) en #envases y #vaso, sin perder el llenado con scroll."
+  ]
+}
