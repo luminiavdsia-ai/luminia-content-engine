@@ -96,6 +96,55 @@
    "hecho": true,
    "cuando": "2026-12-27T16:50:18.763Z",
    "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2026-12-27T21:30:44.705Z",
+   "dato": {
+    "2026-12-28-A": {
+     "publicar": true,
+     "motivos": [
+      "El informe técnico no tiene errores: 30,4 s, 1080x1920, sin negros ni tramos congelados, -14,4 LUFS y voz completa.",
+      "La web se ve grande durante unos 22 de los 30,4 s, con la etiqueta «Concepto de diseño · Pisalba» en los fotogramas de todos sus planos.",
+      "El cierre lleva «Escríbenos «WEB»», luminiadesign.com en el botón y «Desde 600 € + IVA».",
+      "No se ven faltas de ortografía, texto cortado, marcas reales ni datos inventados sobre Luminia en los fotogramas y los pies.",
+      "El antes y después, la arena con huellas, la sala y la reserva en el móvil dan variedad y la paleta sale de la web.",
+      "Límite de la revisión: hay un solo fotograma por plano, así que los temblores en movimiento (sobre todo en las rayas de la arena) no se han podido comprobar. En las imágenes fijas no se ven dobles contornos ni muaré.",
+      "Observación menor, sin veto: en el plano del móvil, la etiqueta de concepto tapa parte de los sitios de abajo, pero no tapa ningún texto."
+     ],
+     "arreglos": []
+    },
+    "2026-12-28-B": {
+     "publicar": true,
+     "motivos": [
+      "El informe técnico no tiene errores: 24,1 s, 1080x1920, sin negros ni congelados y -14,2 LUFS.",
+      "La web se ve grande durante unos 16,8 de 24,1 s (70 %), con «Concepto de diseño · Pisalba» en los fotogramas revisados de la web.",
+      "El cierre pide escribir «web», muestra luminiadesign.com en el botón y da el precio correcto (desde 600 € + IVA).",
+      "En los fotogramas seguidos no se aprecian temblores: el desplazamiento de los planos 1 y 3 es suave y el macro está estable.",
+      "Los subtítulos y los pies no tienen faltas, y los pies declaran que Pisalba es un negocio ficticio. No hay marcas, personas ni cifras inventadas como reales.",
+      "Observación menor, no bloqueante: en el plano 1 asoma un resto de texto cortado («Cádiz. La») en el borde izquierdo mientras la web se desplaza. Es muy pequeño y pasajero."
+     ],
+     "arreglos": []
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2026-12-27T21:30:45.721Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2026-12-27T21:31:28.149Z",
+   "dato": {
+    "A": "programado",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2026-12-27T21:31:29.249Z",
+   "dato": true
   }
  },
  "uso": [
@@ -134,6 +183,42 @@
    "entrada": 12,
    "salida": 12721,
    "cache": 115366
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-27T20:30:58.760Z",
+   "turnos": 21,
+   "coste_usd": 0.2201384,
+   "entrada": 12,
+   "salida": 5458,
+   "cache": 83304
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-27T21:24:20.744Z",
+   "turnos": 16,
+   "coste_usd": 0.1007163,
+   "entrada": 8,
+   "salida": 3729,
+   "cache": 29583
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-27T21:25:12.074Z",
+   "turnos": 11,
+   "coste_usd": 0.20952189999999998,
+   "entrada": 20,
+   "salida": 3179,
+   "cache": 231559
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-27T21:30:40.858Z",
+   "turnos": 31,
+   "coste_usd": 0.16276680000000002,
+   "entrada": 8,
+   "salida": 4758,
+   "cache": 43188
   }
  ]
 }

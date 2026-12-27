@@ -462,6 +462,68 @@
      "intentos": 1
     }
    }
+  },
+  {
+   "clave": "2026-12-28-A",
+   "dia": "2026-12-28",
+   "franja": "A",
+   "video": "2026-12-28-A",
+   "redes": {
+    "instagram": {
+     "id": "6b3183887b4f623d929ebf90",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-28T12:24:00.000Z",
+     "hora": "2026-12-28T12:24:00.000Z",
+     "cuando": "2026-12-27T21:30:48.998Z",
+     "intentos": 1
+    },
+    "facebook": {
+     "id": "1543471411259501",
+     "estado": "programado",
+     "hora": "2026-12-28T12:29:00.000Z",
+     "cuando": "2026-12-27T21:31:06.195Z",
+     "intentos": 1
+    },
+    "tiktok": {
+     "id": "6b31839c31208f43e1b4af8e",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-28T12:34:00.000Z",
+     "hora": "2026-12-28T12:34:00.000Z",
+     "cuando": "2026-12-27T21:31:08.496Z",
+     "intentos": 1
+    }
+   }
+  },
+  {
+   "clave": "2026-12-28-B",
+   "dia": "2026-12-28",
+   "franja": "B",
+   "video": "2026-12-28-B",
+   "redes": {
+    "instagram": {
+     "id": "6b31839fbecfa98201a4df7c",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-28T19:24:00.000Z",
+     "hora": "2026-12-28T19:24:00.000Z",
+     "cuando": "2026-12-27T21:31:11.563Z",
+     "intentos": 1
+    },
+    "facebook": {
+     "id": "2161985627779224",
+     "estado": "programado",
+     "hora": "2026-12-28T19:29:00.000Z",
+     "cuando": "2026-12-27T21:31:25.195Z",
+     "intentos": 1
+    },
+    "tiktok": {
+     "id": "6b3183ae31208f43e1b4b219",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-28T19:54:00.000Z",
+     "hora": "2026-12-28T19:54:00.000Z",
+     "cuando": "2026-12-27T21:31:26.985Z",
+     "intentos": 1
+    }
+   }
   }
  ]
 }

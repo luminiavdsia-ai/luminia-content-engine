@@ -415,6 +415,46 @@
    "duracion": null,
    "precio_en_voz": false,
    "web_estilo": "Brutalismo pulido"
+  },
+  {
+   "id": "2026-12-28-A",
+   "estado": "publicado",
+   "publicado": "2026-12-28",
+   "franja": "A",
+   "metricas": null,
+   "formato": "antes-despues",
+   "negocio": "Pisalba",
+   "gancho_tipo": "contraste",
+   "gancho": "Tu web: puro folleto. Esta: puro escaparate.",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": "David Martín",
+   "musica": "mixkit-beating-break-174",
+   "mixkit": "mixkit-beating-break-174",
+   "bpm": 130,
+   "duracion": null,
+   "precio_en_voz": true,
+   "web_estilo": "Lujo silencioso"
+  },
+  {
+   "id": "2026-12-28-B",
+   "estado": "publicado",
+   "publicado": "2026-12-28",
+   "franja": "B",
+   "metricas": null,
+   "formato": "detalle",
+   "negocio": "Pisalba",
+   "gancho_tipo": "pov",
+   "gancho": "POV: tu cliente compara y se queda contigo.",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": "Álex",
+   "musica": "mixkit-silver-lining-1191",
+   "mixkit": "mixkit-silver-lining-1191",
+   "bpm": 100,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Lujo silencioso"
   }
  ]
 }
