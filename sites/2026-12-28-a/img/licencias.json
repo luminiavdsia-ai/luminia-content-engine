@@ -1,0 +1,58 @@
+[
+  {
+    "archivo": "pixabay-4517666.jpg",
+    "fuente": "Pixabay",
+    "id": 4517666,
+    "autor": "Engin_Akyurt",
+    "pagina": "https://pixabay.com/photos/baths-fountain-marble-that-faucet-4517666/",
+    "licencia": "Pixabay Content License",
+    "ancho": 7490,
+    "alto": 4996,
+    "nota": "Sin personas ni marcas. Se usa en «Te lavas los pies»"
+  },
+  {
+    "archivo": "andar.webp",
+    "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+    "licencia": "Obra propia de Luminia"
+  },
+  {
+    "archivo": "rastrillo.webp",
+    "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+    "licencia": "Obra propia de Luminia"
+  },
+  {
+    "archivo": "pie.webp",
+    "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+    "licencia": "Obra propia de Luminia"
+  },
+  {
+    "archivo": "pie-pisado.webp",
+    "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+    "licencia": "Obra propia de Luminia"
+  },
+  {
+    "archivo": "sitios.webp",
+    "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+    "licencia": "Obra propia de Luminia"
+  },
+  {
+    "archivo": "sitios-pisados.webp",
+    "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+    "licencia": "Obra propia de Luminia"
+  },
+  {
+    "archivo": "sala.webp",
+    "fuente": "Propia, trazada con taller/sala.c y taller/revelar.c",
+    "licencia": "Obra propia de Luminia"
+  },
+  {
+    "archivo": "sala-movil.webp",
+    "fuente": "Propia, trazada con taller/sala.c y taller/revelar.c",
+    "licencia": "Obra propia de Luminia"
+  },
+  {
+    "archivo": "pesas.webp",
+    "fuente": "Propia, trazada con taller/sala.c y taller/revelar.c",
+    "licencia": "Obra propia de Luminia"
+  }
+]

@@ -48,10 +48,10 @@ void main(){
 }`;
 
 const LUZ = COMUN + `
-uniform sampler2D alt; uniform float iso; uniform float isoI; uniform float claro; out vec4 o;
+uniform sampler2D alt; uniform float mangoV; uniform float iso; uniform float isoI; uniform float claro; out vec4 o;
 float H(vec2 f){ return texelFetch(alt, ivec2(clamp(f,vec2(0),res-1.)),0).r; }
 float barra(vec2 q){ if(rastrillo<-50.) return 1e3; vec2 d=abs(q-vec2(rastrillo,0.))-vec2(.034,1.62); return max(d.x,d.y); }
-float mango(vec2 q){ if(rastrillo<-50.) return 1e3; vec2 a=vec2(rastrillo+.02,0.), d=q-a; float t=max(d.x,0.); return length(d-vec2(t,0.))-.0165; }
+float mango(vec2 q){ if(rastrillo<-50.) return 1e3; vec2 a=vec2(rastrillo+.02,mangoV), d=q-a; float t=max(d.x,0.); return length(d-vec2(t,0.))-.0165; }
 void main(){
   vec2 f=gl_FragCoord.xy; vec2 p=mundo(f), q=uv_(p); float px=alto/res.y;
   float h=H(f);
@@ -87,7 +87,7 @@ void main(){
     vec2 w=esM?vec2(q.x*3.,q.y*160.):vec2(q.y*3.,q.x*130.);
     float veta=ruido(w)*.55+ruido(w*vec2(2.7,3.1))*.45;
     vec3 mad=mix(vec3(.15,.082,.042),vec3(.27,.155,.082),veta);
-    vec2 nn = esM? vec2(0.,clamp(q.y/.0165,-1.,1.)) : vec2(sign(barN)*pow(abs(clamp(barN,-1.,1.)),5.),0.);
+    vec2 nn = esM? vec2(0.,clamp((q.y-mangoV)/.0165,-1.,1.)) : vec2(sign(barN)*pow(abs(clamp(barN,-1.,1.)),5.),0.);
     vec2 nw=giro>.5?vec2(-nn.y,nn.x):nn; vec3 N=normalize(vec3(nw,.75));
     float som=esM?1.:mix(.35,1.,smoothstep(-.004,.012,mango(q+uv_(dir*.02))));
     vec3 cm=mad*(vec3(2.1,1.95,1.7)*max(dot(N,l),0.)*som+vec3(.36,.42,.5));
@@ -149,7 +149,7 @@ export function crearArena(lienzo, { dpr = 1, conservar = false } = {}) {
   const H = hornearHuella(); const tH = gl.createTexture(); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tH);
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, H.W, H.H, 0, gl.RGBA, gl.FLOAT, H.g); par(gl.LINEAR);
   const tA = gl.createTexture(), fb = gl.createFramebuffer(); let w = 0, h = 0;
-  const e = { cam: [0, 0], alto: 2, giro: 0, pisadas: [], cajas: [], radio: 0.16, anillos: 5, rastrillo: -99, iso: 0, isoI: 0, claro: 0 };
+  const e = { cam: [0, 0], alto: 2, giro: 0, pisadas: [], cajas: [], radio: 0.16, anillos: 5, rastrillo: -99, mangoV: 0, iso: 0, isoI: 0, claro: 0 };
   const medir = () => {
     const W = Math.round(lienzo.clientWidth * dpr), Hh = Math.round(lienzo.clientHeight * dpr); if (!W || (W === w && Hh === h)) return; w = lienzo.width = W; h = lienzo.height = Hh;
     gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, tA); gl.texImage2D(gl.TEXTURE_2D, 0, f32 ? gl.RGBA32F : gl.RGBA16F, w, h, 0, gl.RGBA, f32 ? gl.FLOAT : gl.HALF_FLOAT, null); par(gl.NEAREST);
@@ -160,7 +160,7 @@ export function crearArena(lienzo, { dpr = 1, conservar = false } = {}) {
     const a = new Float32Array(MAXP * 4), k = new Float32Array(MAXP); e.pisadas.forEach((s, i) => { a.set([s.u, s.v, s.a ?? 0, s.lado], i * 4); k[i] = s.k; });
     gl.uniform4fv(u.pis, a); if (u.pres) gl.uniform1fv(u.pres, k); if (u.nPis) gl.uniform1i(u.nPis, e.pisadas.length);
     if (u.cajas) { const c = new Float32Array(MAXC * 4); e.cajas.forEach((x, i) => c.set(x, i * 4)); gl.uniform4fv(u.cajas, c); gl.uniform1i(u.nCajas, e.cajas.length); gl.uniform1f(u.radio, e.radio); gl.uniform1f(u.anillos, e.anillos); }
-    if (u.alt) gl.uniform1i(u.alt, 1); if (u.iso) gl.uniform1f(u.iso, e.iso); if (u.isoI) gl.uniform1f(u.isoI, e.isoI); if (u.claro) gl.uniform1f(u.claro, e.claro);
+    if (u.alt) gl.uniform1i(u.alt, 1); if (u.mangoV) gl.uniform1f(u.mangoV, e.mangoV); if (u.iso) gl.uniform1f(u.iso, e.iso); if (u.isoI) gl.uniform1f(u.isoI, e.isoI); if (u.claro) gl.uniform1f(u.claro, e.claro);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   };
   const dibujar = () => { medir(); if (!w) return; gl.viewport(0, 0, w, h); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, null); gl.bindFramebuffer(gl.FRAMEBUFFER, fb); pasar(P1); gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.bindTexture(gl.TEXTURE_2D, tA); pasar(P2); };

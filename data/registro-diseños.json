@@ -412,5 +412,33 @@
     "movimiento": "alta",
     "efecto": "deposito-que-se-vacia",
     "registrada": "2026-12-27T10:59:32.988Z"
+  },
+  {
+    "id": "2026-12-28-a",
+    "nombre": "Pisalba",
+    "sector": "gimnasio-boutique",
+    "ciudad": "Cádiz",
+    "funcion": "reservar sitio en la arena: sesiones de fuerza descalzo, cuatro personas como máximo, sobre sesenta metros de arena que se rastrillan enteros antes de cada hora; la primera vez leen tu huella",
+    "estilo": "lujo-silencioso",
+    "estructura": "foto-a-sangre",
+    "paleta": {
+      "familia": "arena-humeda-cal-fria-verde-sargazo",
+      "modo": "claro",
+      "colores": [
+        "#C8AC86",
+        "#EDF0EE",
+        "#14231E",
+        "#6F8A80"
+      ]
+    },
+    "tipografias": {
+      "titulos": "Libre Caslon Display",
+      "texto": "Ysabeau Office"
+    },
+    "imagen": "textura",
+    "hero": "arena recién rastrillada vista desde arriba, con los surcos rodeando el titular como a una piedra; al bajar, unos pies descalzos invisibles la cruzan paso a paso, la vista entra recta en la última pisada, se leen sus apoyos y un rastrillo de madera la borra",
+    "movimiento": "alta",
+    "efecto": "arena-rastrillada",
+    "registrada": "2026-12-27T16:33:53.279Z"
   }
 ]

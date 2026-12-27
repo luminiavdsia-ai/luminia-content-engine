@@ -1,0 +1,266 @@
+{
+ "id": "2026-12-28-A",
+ "formato": "antes-despues",
+ "negocio": "Pisalba",
+ "url": "concepto-pisalba.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "intensa",
+ "tema": "claro",
+ "voz": {
+  "id": "Nh2zY9kknu6z4pZy6FhD",
+  "nombre": "David Martín",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.3,
+   "style": 0.6
+  },
+  "etiqueta": "excited"
+ },
+ "musica": {
+  "archivo": "music/mixkit-beating-break-174.mp3",
+  "desde": 2.06,
+  "bpm": 130,
+  "titulo": "Beating Break",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/pisalba/hero-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-28-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 150,
+      "curva": "suave"
+     },
+     {
+      "t": 0.8,
+      "y": 150,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 1900,
+      "curva": "suave"
+     },
+     {
+      "t": 7,
+      "y": 1900,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/pisalba/huella-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-28-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 2300,
+      "curva": "suave"
+     },
+     {
+      "t": 0.8,
+      "y": 2300,
+      "curva": "suave"
+     },
+     {
+      "t": 4.8,
+      "y": 3750,
+      "curva": "suave"
+     },
+     {
+      "t": 8,
+      "y": 3850,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/pisalba/sala-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-28-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 6550,
+      "curva": "suave"
+     },
+     {
+      "t": 0.8,
+      "y": 6550,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 8450,
+      "curva": "suave"
+     },
+     {
+      "t": 8,
+      "y": 8500,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/pisalba/reserva-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-28-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 11020,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.6,
+      "tipo": "click",
+      "selector": "#horas label:nth-child(3)"
+     },
+     {
+      "t": 2.8,
+      "tipo": "click",
+      "selector": "#sitios .sitio:nth-child(2)"
+     },
+     {
+      "t": 4.4,
+      "tipo": "click",
+      "selector": "#sitios .sitio:nth-child(3)"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "antes-despues",
+   "compases": 2,
+   "antes": "clips/antes/pisalba-2012.png",
+   "clip": "clips/pisalba/hero-a.mp4",
+   "recorte": 0.5,
+   "cambio": 1.3,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "excited",
+    "texto": "Tu web: puro folleto. Esta: puro escaparate.",
+    "pantalla": "Tu web: puro folleto. \n Esta: puro escaparate.",
+    "grad": [
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/pisalba/huella-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Tu cliente se queda y quiere probarte.",
+    "pantalla": "Tu cliente se queda \n y quiere probarte.",
+    "grad": [
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/pisalba/sala-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "excited",
+    "texto": "Llega decidido, porque ya conoce tu local.",
+    "pantalla": "Llega decidido, \n porque ya conoce tu local.",
+    "grad": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/pisalba/reserva-movil-a.mp4",
+   "recorte": 0.8,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Y te reserva su sitio desde el móvil.",
+    "pantalla": "Y te reserva su sitio \n desde el móvil.",
+    "grad": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿La tuya da ganas de entrar?",
+    "pantalla": "¿La tuya da \n ganas de entrar?",
+    "grad": [
+     3,
+     4,
+     5
+    ]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». Webs desde seiscientos euros más IVA.",
+    "pantalla": "Escríbenos «WEB». \n Webs desde 600 € + IVA.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

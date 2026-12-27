@@ -1,0 +1,85 @@
+{
+  "imagenes": [
+    {
+      "archivo": "img/pixabay-4517666.jpg",
+      "fuente": "Pixabay",
+      "id": 4517666,
+      "autor": "Engin_Akyurt",
+      "pagina": "https://pixabay.com/photos/baths-fountain-marble-that-faucet-4517666/",
+      "licencia": "Pixabay Content License",
+      "ancho": 7490,
+      "alto": 4996,
+      "nota": "Sin personas ni marcas. Se usa en «Te lavas los pies»"
+    },
+    {
+      "archivo": "img/andar.webp",
+      "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/rastrillo.webp",
+      "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/pie.webp",
+      "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/pie-pisado.webp",
+      "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/sitios.webp",
+      "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/sitios-pisados.webp",
+      "fuente": "Propia, horneada con arena.js y taller/hornear.mjs",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/sala.webp",
+      "fuente": "Propia, trazada con taller/sala.c y taller/revelar.c",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/sala-movil.webp",
+      "fuente": "Propia, trazada con taller/sala.c y taller/revelar.c",
+      "licencia": "Obra propia de Luminia"
+    },
+    {
+      "archivo": "img/pesas.webp",
+      "fuente": "Propia, trazada con taller/sala.c y taller/revelar.c",
+      "licencia": "Obra propia de Luminia"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Libre Caslon Display",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "títulos, logotipo y precios"
+    },
+    {
+      "nombre": "Ysabeau Office",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "texto"
+    }
+  ],
+  "iconos": [],
+  "librerias": [
+    {
+      "nombre": "GSAP, ScrollTrigger y SplitText",
+      "licencia": "GSAP Standard License (gratuita)"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    }
+  ]
+}

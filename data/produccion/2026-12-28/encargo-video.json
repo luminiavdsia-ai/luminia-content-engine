@@ -1,0 +1,48 @@
+[
+ {
+  "franja": "A",
+  "id": "2026-12-28-A",
+  "formato": "antes-despues",
+  "gancho_tipo": "contraste",
+  "gancho_intensidad": "intensa",
+  "intensidad": "intensa",
+  "tema": "claro",
+  "voz": {
+   "id": "Nh2zY9kknu6z4pZy6FhD",
+   "nombre": "David Martín"
+  },
+  "mixkit": "mixkit-beating-break-174",
+  "precio_en_voz": true,
+  "plan": "anuncio/planes/2026-12-28-A.json",
+  "musica": {
+   "archivo": "music/mixkit-beating-break-174.mp3",
+   "desde": 2.06,
+   "bpm": 130,
+   "mixkit": "mixkit-beating-break-174"
+  },
+  "negocio_web": "sites/2026-12-28-a"
+ },
+ {
+  "franja": "B",
+  "id": "2026-12-28-B",
+  "formato": "detalle",
+  "gancho_tipo": "pov",
+  "gancho_intensidad": "media",
+  "intensidad": "suave",
+  "tema": "oscuro",
+  "voz": {
+   "id": "7ilYbYb99yBZGMUUKSaf",
+   "nombre": "Álex"
+  },
+  "mixkit": "mixkit-silver-lining-1191",
+  "precio_en_voz": false,
+  "plan": "anuncio/planes/2026-12-28-B.json",
+  "musica": {
+   "archivo": "music/mixkit-silver-lining-1191.mp3",
+   "desde": 12,
+   "bpm": 100,
+   "mixkit": "mixkit-silver-lining-1191"
+  },
+  "negocio_web": "sites/2026-12-28-a"
+ }
+]

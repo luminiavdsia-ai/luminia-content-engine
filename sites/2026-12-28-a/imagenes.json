@@ -1,0 +1,27 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs) y renders propios",
+  "busquedas": [
+    {
+      "q": "gym interior empty",
+      "uso": "descartadas todas: salas de máquinas, con marcas visibles"
+    },
+    {
+      "q": "kettlebell",
+      "uso": "descartadas todas: marcas en las pesas o personas"
+    },
+    {
+      "q": "marble basin hammam",
+      "uso": "descartadas todas en la última búsqueda; la pila 4517666 es de este mismo tema"
+    },
+    {
+      "q": "sand texture raked",
+      "uso": "descartadas todas: jardines de grava con piedras y plantas"
+    },
+    {
+      "q": "footprint sand",
+      "uso": "descartadas todas: playas y dunas, que contradicen una sala interior"
+    }
+  ],
+  "foto_usada": "4517666, pila de mármol. Llegó de una ronda anterior cuya búsqueda exacta no quedó anotada; autor y página comprobados en la API de Pixabay",
+  "motivo": "No hay fotos de una sala de fuerza con suelo de arena rastrillada. La arena se dibuja con código y la sala se calcula con un trazador de luz propio."
+}

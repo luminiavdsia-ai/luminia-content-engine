@@ -1,0 +1,37 @@
+{
+  "ronda": 1,
+  "aprobada": true,
+  "media": 8.56,
+  "puntuaciones": {
+    "jerarquia": 8.5,
+    "tipografia": 9,
+    "color_y_contraste": 9,
+    "espaciado": 8,
+    "coherencia_imagenes": 8.5,
+    "version_movil": 8,
+    "factor_quiero_esto": 9,
+    "nivel_premium_movimiento": 8.5
+  },
+  "veredicto": "Aprobada. Una sola idea, estrenar la arena, sostiene toda la web: rodea el titular, se pisa, se lee, se rastrilla y vuelve en la reserva, donde eliges dónde pisar. El lujo silencioso está bien aplicado: serif de alto contraste, aire, dos tonos y la arena como único elemento rico. Los cambios no bloquean la aprobación, pero conviene hacer los tres primeros antes de grabar los vídeos.",
+  "movimiento": "Técnicas que funcionan en la grabación: escena fija con scrub (pisadas, acercamiento recto a la huella y rastrillo), foto de la sala que se expande con clip-path, tomas que se tapan como cortinas y huellas que avanzan en el pie. Cada sección se mueve con su propia lógica. No he visto vibraciones en los fotogramas revisados. Sí hay fotogramas repetidos en pleno movimiento de la arena: 5 de 119 en una toma a solas a escala 1.",
+  "errores_detector": [],
+  "comprobaciones": {
+    "detector": "npx impeccable detect sobre index.html, estilos.css y app.js: sin errores.",
+    "grabacion": "Recorrido completo a 30 fps y escala 1 en 1440 px (18 s) y 390 px (14 s), revisado en hojas de 2 fotogramas por segundo y con la diferencia entre fotogramas en escritorio.",
+    "grabacion_escala_1_5": "Sin validar. La toma de prueba de 4 s (scroll 1100 a 2900) se cortó con EPIPE, es decir, ffmpeg se cerró antes de acabar. Quedaron unos 66 fotogramas, sin repetidos. Causa no investigada: puede ser del entorno y no de la web.",
+    "reserva": "Probada en 1440 y 390 px: el envío vacío enseña tres avisos y el completo confirma con «Sitio guardado» y el resumen.",
+    "desbordamiento_horizontal": "Ninguno en 1440 ni en 390 px. Sin errores de consola.",
+    "capturas": "Las de capturas/ ocultan los elementos pegajosos y dejan huecos vacíos en la sala y la sesión. En la grabación no existen, así que no han restado.",
+    "parecido_conceptos_luminia": "Menos de 3 ejes en común con cada concepto: con Marea coincide la estructura (foto a sangre) y con Vértice, el movimiento alto.",
+    "marcas_personas_relleno": "No se ven marcas, personas ni texto de relleno. El pie lleva «Concepto de diseño». El nombre Pisalba no se ha buscado en registros de marcas.",
+    "no_comprobado": "Lector de pantalla, recorrido completo con teclado, movimiento reducido, rendimiento en un móvil real y anchos intermedios."
+  },
+  "cambios": [
+    "Arena, fotogramas repetidos (app.js, pedir): el dibujo espera a otro requestAnimationFrame después del scrub, posible causa de los repetidos. Con navigator.webdriver, llama a pintar() directamente en el onUpdate de la línea de tiempo. Se verifica grabando a solas el scroll de 1100 a 2900 en 4 s: ningún fotograma idéntico al anterior mientras la cámara se mueve.",
+    "Grabación a escala 1,5: repite esa misma toma a 1,5 antes de producir. Debe terminar con 120 fotogramas y sin EPIPE. Si vuelve a fallar, mira primero la memoria y el disco del entorno, y graba a escala 1 solo como último recurso.",
+    "Sitios de la reserva (estilos.css, .capa y .rotulo): los óvalos no están centrados en su celda y los rótulos se desvían, unos 25 px en los extremos en 1440. En 390 px las dos filas de óvalos quedan además desalineadas entre sí y se ve el corte. Centra cada óvalo en su celda. Se verifica con menos de 4 px entre el centro del óvalo y el del rótulo, y con las columnas alineadas en móvil.",
+    "Acceso a la reserva en escritorio (app.js, mirar): al bajar, la cabecera desaparece desde el hero y no vuelve en la sala ni en la sesión, unos 12.000 px sin botón de reserva. Deja visible un «Reservar mi sitio» pequeño y fijo desde #sala hasta #reserva, sin tapar «Sin espejos. Sin música. Sin zapatos.».",
+    "Tramo de pisadas (scroll 1300 a 2400 en 1440): cuando sale el titular, queda arena con huellas y ningún texto. Acorta ese recorrido alrededor de un tercio o reduce #inicio de 720vh a unos 600vh, sin acelerar la lectura de la huella ni el rastrillo. Actualiza después las posiciones de notas.md.",
+    "Zonas táctiles en móvil: el teléfono y el correo del pie miden 37 px de alto y el logotipo, 28 px. Súbelos a 44 px con relleno, sin cambiar el tamaño de letra."
+  ]
+}

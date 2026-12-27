@@ -20,7 +20,7 @@ $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => { const d =
   let arena = null;
   try { arena = crearArena($('#arena'), { dpr: Math.min(devicePixelRatio, 1.5) }); } catch (err) { console.warn('Sin WebGL2:', err.message); }
   const titular = $('#titular');
-  const PASOS = 7, s = { andar: 0, cam: 0, zoom: 0, iso: 0, ras: 0 };
+  const PASOS = 7, s = { man: 0, fr: 0, andar: 0, cam: 0, zoom: 0, iso: 0, ras: 0 };
   let g = null, visible = true;
   const medir = () => {
     const W = innerWidth, H = $('#inicio .fijo').clientHeight, m = movil();
@@ -30,16 +30,16 @@ $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => { const d =
     const aire = m ? 20 : 40;
     // caja lisa del titular y franja lisa de la cabecera, en metros
     const cx = (x + w / 2 - W / 2) / k, cy = -(y + h / 2 - H / 2) / k, hx = (w / 2 + aire) / k, hy = (h / 2 + aire) / k;
-    const franja = (m ? 58 : 74) / k, cajaMundo = [[cx, cy, hx, hy], [0, alto / 2 + 0.5, W / k / 2 + 0.3, 0.5 + franja]];
+    const franja = (m ? 58 : 74) / k, aMundo = ([a, b, c, d]) => (m ? [b, -a, d, c] : [a, b, c, d]);
     const giro = m ? 1 : 0, paso = m ? 0.5 : 0.52, anillos = m ? 3 : 4;
-    const cajas = cajaMundo.map(([a, b, c, d]) => (giro ? [b, -a, d, c] : [a, b, c, d]));
+    const cajaTitular = aMundo([cx, cy, hx, hy]);
     const borde = (giro ? cy + hy : cx + hx) + anillos * 0.046;
     const u0 = borde + (m ? 0.2 : 0.3), v0 = m ? 0 : -0.02;
     const pisadas = Array.from({ length: PASOS }, (_, i) => ({ u: u0 + i * paso, v: v0 + (i % 2 ? -0.095 : 0.095), lado: i % 2 ? -1 : 1, a: i === PASOS - 1 ? 0 : (i % 2 ? -0.07 : 0.07) * (1 + 0.4 * Math.sin(i * 2.1)), k: 0 }));
     const f = pisadas[PASOS - 1];
     const fin = giro ? [-f.v, f.u] : [f.u, f.v];
     const cerca = m ? 0.66 : 0.36;
-    g = { W, H, alto, k, giro, cajas, anillos, pisadas, fin, cerca, sube: m ? 0.135 : 0.04, ancho: (alto * W) / H };
+    g = { W, H, alto, k, giro, cajaTitular, franja, aMundo, anillos, pisadas, fin, cerca, sube: m ? 0.135 : 0.04, ancho: (alto * W) / H };
   };
   const ss = (a, b, x) => { x = gsap.utils.clamp(0, 1, (x - a) / (b - a)); return x * x * (3 - 2 * x); };
   const pintar = () => {
@@ -48,12 +48,15 @@ $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => { const d =
     const a = alto * (cerca / alto) ** s.zoom;
     const cam = [fin[0] * s.cam, fin[1] * s.cam - g.sube * a * s.zoom];
     g.pisadas.forEach((p, i) => { p.k = ss(i, i + 0.75, s.andar); });
+    // la franja lisa de la cabecera va con la vista y se retira hacia arriba con ella
+    const cajas = [g.cajaTitular];
+    if (s.fr < 1) cajas.push(g.aMundo([cam[0], cam[1] + alto / 2 + 0.5 + s.fr * (g.franja + 0.25), g.W / g.k / 2 + 0.3, 0.5 + g.franja]));
     const px = -cam[0] * g.k, py = cam[1] * g.k;
     gsap.set(titular, { x: px, y: py, autoAlpha: s.cam > 0.75 ? 0 : 1 });
     // el rastrillo recorre la vista de un lado a otro
     const eje = giro ? fin[1] : fin[0], medio = (giro ? alto : g.ancho) / 2 + 0.25;
-    const ras = s.ras > 0 && s.ras < 1 ? eje - medio + 2 * medio * s.ras : s.ras >= 1 ? eje + medio + 2 : -99;
-    if (arena) { Object.assign(arena.e, { cam, alto: a, giro, cajas: g.cajas, anillos: g.anillos, pisadas: g.pisadas, iso: s.iso, isoI: PASOS - 1, rastrillo: ras }); arena.dibujar(); }
+    const ras = s.man > 0 && s.ras < 1 ? eje - medio + 2 * medio * s.ras : s.ras >= 1 ? eje + medio + 2 : -99;
+    if (arena) { Object.assign(arena.e, { cam, alto: a, giro, cajas, anillos: g.anillos, pisadas: g.pisadas, iso: s.iso, isoI: PASOS - 1, rastrillo: ras, mangoV: 1.5 * (1 - s.man) }); arena.dibujar(); }
   };
   let pend = false;
   const pedir = () => { if (pend || !visible) return; pend = true; requestAnimationFrame(() => { pend = false; pintar(); }); };
@@ -77,7 +80,8 @@ $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => { const d =
   if (quieto) pintar();
   else {
     const tl = gsap.timeline({ defaults: { ease: 'none' }, onUpdate: pedir, scrollTrigger: { trigger: '#inicio', start: 'top top', end: 'bottom bottom', scrub: 0.4 } });
-    tl.to(s, { andar: PASOS, duration: 40 }, 2)
+    tl.to(s, { fr: 1, duration: 8, ease: 'sine.inOut' }, 0.5)
+      .to(s, { andar: PASOS, duration: 40 }, 2)
       .to(s, { cam: 1, duration: 36, ease: 'sine.inOut' }, 9)
       .to(s, { zoom: 1, duration: 15, ease: 'power2.inOut' }, 43)
       .to(s, { iso: 1, duration: 8 }, 56)
@@ -87,7 +91,9 @@ $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => { const d =
       .to('#lamina-1', { autoAlpha: 0, y: -40, duration: 2.5, ease: 'power2.in' }, 73)
       .to(s, { iso: 0, duration: 3 }, 73)
       .to(s, { zoom: 0, duration: 11, ease: 'power2.inOut' }, 74.5)
-      .to(s, { ras: 1, duration: 17, ease: 'sine.inOut' }, 79)
+      // el mango baja desde fuera de la vista antes de que entre la cabeza
+      .to(s, { man: 1, duration: 7, ease: 'power2.out' }, 76.5)
+      .to(s, { ras: 1, duration: 16, ease: 'sine.inOut' }, 80)
       .fromTo('#lamina-2', { autoAlpha: 0, y: 60, rotation: -1.5 }, { autoAlpha: 1, y: 0, rotation: 0, duration: 4, ease: 'power3.out' }, 92)
       .to({}, { duration: 4 }, 96);
     ScrollTrigger.create({ trigger: '#inicio', start: 'top bottom', end: 'bottom top', onToggle: (t) => { visible = t.isActive; pedir(); } });
@@ -133,7 +139,7 @@ if (!quieto) {
   const mirar = () => {
     const y = scrollY, fin = $('#inicio').offsetHeight - 80, r = $('#reserva').getBoundingClientRect(), s = $('#sala').getBoundingClientRect(), se = $('#sesion').getBoundingClientRect();
     const enEscena = y > 40 && y < fin, enSala = s.top < 0 && s.bottom > 80, visor = se.top < 0 && se.bottom > 80;
-    c.classList.toggle('lejos', enEscena || (enSala && !quieto) || visor || (y >= fin && y > antes)); c.classList.toggle('lisa', y >= fin);
+    c.classList.toggle('lejos', enEscena || (enSala && !quieto) || visor || (r.top < 60 && r.bottom > 80) || (y >= fin && y > antes)); c.classList.toggle('lisa', y >= fin);
     b.classList.toggle('ver', y >= fin && !(r.top < innerHeight * 0.7 && r.bottom > innerHeight * 0.3) && !enSala); antes = y;
   };
   addEventListener('scroll', mirar, { passive: true }); mirar();

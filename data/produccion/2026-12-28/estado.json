@@ -66,7 +66,74 @@
      "mixkit": "mixkit-silver-lining-1191"
     }
    }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-27T16:34:01.131Z",
+   "dato": {
+    "carpeta": "sites/2026-12-28-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-27T16:47:26.152Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8.56
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-27T16:49:08.366Z",
+   "dato": {
+    "ids": [
+     "2026-12-28-A",
+     "2026-12-28-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-27T16:50:18.763Z",
+   "dato": true
   }
  },
- "uso": []
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-27T16:34:00.004Z",
+   "turnos": 67,
+   "coste_usd": 2.2913526,
+   "entrada": 68,
+   "salida": 20826,
+   "cache": 3158563
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-27T16:47:24.988Z",
+   "turnos": 35,
+   "coste_usd": 1.1323842,
+   "entrada": 20,
+   "salida": 10328,
+   "cache": 492801
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-27T16:49:07.315Z",
+   "turnos": 19,
+   "coste_usd": 0.5582463999999999,
+   "entrada": 24,
+   "salida": 14445,
+   "cache": 550964
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-27T16:50:17.585Z",
+   "turnos": 22,
+   "coste_usd": 0.29634259999999996,
+   "entrada": 12,
+   "salida": 12721,
+   "cache": 115366
+  }
+ ]
 }
