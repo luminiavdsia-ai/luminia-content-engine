@@ -134,6 +134,51 @@
    "entrada": 7,
    "salida": 10920,
    "cache": 70419
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-28T15:41:54.971Z",
+   "turnos": 17,
+   "coste_usd": 0.1058413,
+   "entrada": 8,
+   "salida": 3109,
+   "cache": 28873
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-28T15:42:42.740Z",
+   "turnos": 15,
+   "coste_usd": 0.1874759,
+   "entrada": 14,
+   "salida": 3510,
+   "cache": 129919
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-28T15:50:27.727Z",
+   "turnos": 23,
+   "coste_usd": 0.22820249999999997,
+   "entrada": 12,
+   "salida": 4570,
+   "cache": 93145
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-28T16:10:58.399Z",
+   "turnos": 17,
+   "coste_usd": 0.10850889999999999,
+   "entrada": 8,
+   "salida": 4127,
+   "cache": 30309
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-28T17:20:12.813Z",
+   "turnos": 7,
+   "coste_usd": 0.3507088,
+   "entrada": 10,
+   "salida": 2280,
+   "cache": 199670
   }
  ]
 }

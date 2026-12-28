@@ -41,7 +41,7 @@
     "scroll": [
      {
       "t": 0,
-      "y": 8987,
+      "y": 9075,
       "curva": "suave"
      }
     ],
@@ -60,7 +60,7 @@
    }
   },
   {
-   "archivo": "clips/macro/quedria-dial-4x.mp4",
+   "archivo": "clips/macro/quedria-db-4x.mp4",
    "toma": {
     "carpeta": "sites/2026-12-29-a",
     "fps": 60,
@@ -71,15 +71,18 @@
     "scroll": [
      {
       "t": 0,
-      "y": 8987,
+      "y": 450,
       "curva": "suave"
-     }
-    ],
-    "acciones": [
+     },
      {
-      "t": 2.4,
-      "tipo": "click",
-      "selector": "#dial label:has([value=\"20\"])"
+      "t": 1.2,
+      "y": 450,
+      "curva": "suave"
+     },
+     {
+      "t": 4.2,
+      "y": 1400,
+      "curva": "lineal"
      }
     ]
    }
@@ -142,24 +145,23 @@
   {
    "tipo": "macro",
    "compases": 3,
-   "clip": "clips/macro/quedria-dial-4x.mp4",
+   "clip": "clips/macro/quedria-db-4x.mp4",
    "recorte": 0.8,
-   "toque": 3,
    "pieza": {
-    "w": 560,
-    "h": 240,
-    "x": 0.322,
-    "y": 0.817
+    "w": 470,
+    "h": 220,
+    "x": 0.135,
+    "y": 0.823
    },
    "frase": {
     "id": "b2",
     "tono": "cuerpo",
     "etiqueta": "confident",
-    "texto": "Toca, ve los decibelios y entiende tu ventaja.",
-    "pantalla": "Toca, ve los decibelios \n y entiende tu ventaja.",
+    "texto": "Tu cliente toca, ve los decibelios y entiende tu ventaja.",
+    "pantalla": "Tu cliente toca, ve los decibelios \n y entiende tu ventaja.",
     "grad": [
-     6,
-     7
+     8,
+     9
     ]
    }
   },
