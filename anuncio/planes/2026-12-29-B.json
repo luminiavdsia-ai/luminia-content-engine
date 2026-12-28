@@ -10,7 +10,7 @@
   "Primera llamada gratis"
  ],
  "intensidad": "intensa",
- "tema": "oscuro",
+ "tema": "claro",
  "voz": {
   "id": "Nh2zY9kknu6z4pZy6FhD",
   "nombre": "David Martín",
@@ -149,7 +149,7 @@
    "recorte": 0.8,
    "pieza": {
     "w": 470,
-    "h": 220,
+    "h": 155,
     "x": 0.135,
     "y": 0.823
    },
@@ -167,6 +167,7 @@
   },
   {
    "tipo": "movil",
+   "etiquetaArriba": true,
    "compases": 3,
    "clip": "clips/quedria/reserva-movil-b.mp4",
    "recorte": 0.8,

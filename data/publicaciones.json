@@ -524,6 +524,37 @@
      "intentos": 1
     }
    }
+  },
+  {
+   "clave": "2026-12-29-B",
+   "dia": "2026-12-29",
+   "franja": "B",
+   "video": "2026-12-29-B",
+   "redes": {
+    "instagram": {
+     "id": "6b32cf5a9efd29bb473c4790",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-29T19:35:00.000Z",
+     "hora": "2026-12-29T19:35:00.000Z",
+     "cuando": "2026-12-28T21:06:34.727Z",
+     "intentos": 1
+    },
+    "facebook": {
+     "id": "1755864796155189",
+     "estado": "programado",
+     "hora": "2026-12-29T19:40:00.000Z",
+     "cuando": "2026-12-28T21:06:44.958Z",
+     "intentos": 1
+    },
+    "tiktok": {
+     "id": "6b32cf67bea3262700069f96",
+     "estado": "programado",
+     "detalle": "Buffer a las 2026-12-29T20:05:00.000Z",
+     "hora": "2026-12-29T20:05:00.000Z",
+     "cuando": "2026-12-28T21:06:47.182Z",
+     "intentos": 1
+    }
+   }
   }
  ]
 }

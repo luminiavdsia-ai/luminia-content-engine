@@ -455,6 +455,46 @@
    "duracion": null,
    "precio_en_voz": false,
    "web_estilo": "Lujo silencioso"
+  },
+  {
+   "id": "2026-12-29-A",
+   "estado": "publicado",
+   "publicado": "2026-12-29",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Quedria",
+   "gancho_tipo": "llamada-al-publico",
+   "gancho": "¿Llevas un hotel? Tu web recibe antes que tú.",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": "Álex",
+   "musica": "mixkit-pop-track-03-729",
+   "mixkit": "mixkit-pop-track-03-729",
+   "bpm": 109,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Retrofuturo técnico"
+  },
+  {
+   "id": "2026-12-29-B",
+   "estado": "publicado",
+   "publicado": "2026-12-29",
+   "franja": "B",
+   "metricas": null,
+   "formato": "detalle",
+   "negocio": "Quedria",
+   "gancho_tipo": "interrupcion",
+   "gancho": "Alto ahí. Seguro que tu web no hace esto.",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": "David Martín",
+   "musica": "mixkit-before-the-dawn-619",
+   "mixkit": "mixkit-before-the-dawn-619",
+   "bpm": 115,
+   "duracion": null,
+   "precio_en_voz": true,
+   "web_estilo": "Retrofuturo técnico"
   }
  ]
 }

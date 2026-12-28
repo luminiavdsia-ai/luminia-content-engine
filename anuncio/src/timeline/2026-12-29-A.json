@@ -1,5 +1,5 @@
 {
- "total": 32.022,
+ "total": 31.542,
  "bpm": 109,
  "music": "music/mixkit-pop-track-03-729.mp3",
  "musicFrom": 6.66,
@@ -42,7 +42,7 @@
   {
    "id": "a6",
    "file": "2026-12-29-A-a6",
-   "at": 26.682000000000002,
+   "at": 26.682,
    "from": 0,
    "to": 99
   }

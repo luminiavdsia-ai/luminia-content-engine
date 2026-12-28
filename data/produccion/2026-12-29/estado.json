@@ -96,6 +96,51 @@
    "hecho": true,
    "cuando": "2026-12-28T13:25:41.286Z",
    "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2026-12-28T21:06:28.552Z",
+   "dato": {
+    "2026-12-29-A": {
+     "publicar": false,
+     "motivos": [
+      "Bloqueante (texto solapado): en el plano del móvil (fotograma 00876), la etiqueta «Concepto de diseño · Quedria» está encima de la pantalla del teléfono y tapa el botón «Reservar la 17», cuyo texto queda cortado. Se ve como un error de maquetación."
+     ],
+     "arreglos": [
+      "En el plano 3 (tipo «movil», clip dial-movil-a.mp4), sacar la etiqueta «Concepto de diseño · Quedria» de encima del teléfono sin quitarla. Opción A: reducir o subir el móvil para que su borde inferior quede por encima de y≈1380 px (en 1080x1920) y la etiqueta, debajo, sin tocarlo. Opción B: colocar la etiqueta entre el titular de tres líneas y el borde superior del móvil (centro en y≈575 px).",
+      "Tras renderizar de nuevo, comprobar en varios fotogramas de ese plano, incluidos los de después de cada clic (habitaciones 17 y 20), que la etiqueta no toca el móvil ni el titular."
+     ]
+    },
+    "2026-12-29-B": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico aprobado: 24,8 s, 1080x1920 a 60 fps, sin negros ni tramos congelados, -14,2 LUFS y voz completa.",
+      "La web ocupa los primeros 16,7 s (67 %), se ve con claridad y lleva «Concepto de diseño · Quedria» en los tres fotogramas en los que aparece.",
+      "El cierre muestra luminiadesign.com en el botón, «Escríbenos «WEB»» y «Desde 600 € + IVA», sin texto cortado ni solapado.",
+      "No se ven faltas en pantalla ni en los pies, ni marcas o personas reales. El total de la reserva cuadra (206 € x 2 noches = 412 €).",
+      "Límite de la revisión de temblores: solo hay un fotograma de cada plano de la web, así que con ellos no se puede juzgar el movimiento. No se ha visto ningún defecto, pero tampoco se ha podido descartar la vibración en el macro."
+     ],
+     "arreglos": []
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2026-12-28T21:06:29.598Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2026-12-28T21:06:48.213Z",
+   "dato": {
+    "A": "vetado por el revisor",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2026-12-28T21:06:49.569Z",
+   "dato": true
   }
  },
  "uso": [
@@ -179,6 +224,60 @@
    "entrada": 10,
    "salida": 2280,
    "cache": 199670
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-28T19:51:21.868Z",
+   "turnos": 24,
+   "coste_usd": 0.24083390000000002,
+   "entrada": 12,
+   "salida": 4516,
+   "cache": 91059
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-28T20:00:08.734Z",
+   "turnos": 12,
+   "coste_usd": 0.20907040000000002,
+   "entrada": 14,
+   "salida": 3047,
+   "cache": 146804
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-28T20:06:52.102Z",
+   "turnos": 16,
+   "coste_usd": 0.09271570000000001,
+   "entrada": 8,
+   "salida": 2963,
+   "cache": 30897
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-28T20:58:20.419Z",
+   "turnos": 21,
+   "coste_usd": 0.20151089999999997,
+   "entrada": 16,
+   "salida": 5081,
+   "cache": 138009
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-28T21:00:09.704Z",
+   "turnos": 13,
+   "coste_usd": 0.2746903,
+   "entrada": 18,
+   "salida": 7693,
+   "cache": 240003
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-28T21:06:23.727Z",
+   "turnos": 17,
+   "coste_usd": 0.0991787,
+   "entrada": 8,
+   "salida": 3439,
+   "cache": 30367
   }
  ]
 }
