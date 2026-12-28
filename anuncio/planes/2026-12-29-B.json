@@ -1,0 +1,210 @@
+{
+ "id": "2026-12-29-B",
+ "formato": "detalle",
+ "negocio": "Quedria",
+ "url": "concepto-quedria.luminiadesign.com",
+ "webOscura": true,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "intensa",
+ "tema": "oscuro",
+ "voz": {
+  "id": "Nh2zY9kknu6z4pZy6FhD",
+  "nombre": "David Martín",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.3,
+   "style": 0.6
+  },
+  "etiqueta": "excited"
+ },
+ "musica": {
+  "archivo": "music/mixkit-before-the-dawn-619.mp3",
+  "desde": 2.11,
+  "bpm": 115,
+  "titulo": "Before the Dawn",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/quedria/dial-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-29-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 8987,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 2.6,
+      "tipo": "click",
+      "selector": "#dial label:has([value=\"17\"])"
+     },
+     {
+      "t": 4.6,
+      "tipo": "click",
+      "selector": "#dial label:has([value=\"20\"])"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/macro/quedria-dial-4x.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-29-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 4,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 8987,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 2.4,
+      "tipo": "click",
+      "selector": "#dial label:has([value=\"20\"])"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/quedria/reserva-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-29-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 9,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 12530,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.6,
+      "tipo": "click",
+      "selector": "#nueve label:has([value=\"17\"])"
+     },
+     {
+      "t": 3.2,
+      "tipo": "click",
+      "selector": "#noches label:has([value=\"3\"])"
+     },
+     {
+      "t": 4.8,
+      "tipo": "click",
+      "selector": "#nueve label:has([value=\"19\"])"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/quedria/dial-b.mp4",
+   "recorte": 0.9,
+   "frase": {
+    "id": "b1",
+    "tono": "gancho",
+    "etiqueta": "excited",
+    "texto": "Alto ahí. Seguro que tu web no hace esto.",
+    "pantalla": "Alto ahí. \n Seguro que tu web \n no hace esto.",
+    "grad": [
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "macro",
+   "compases": 3,
+   "clip": "clips/macro/quedria-dial-4x.mp4",
+   "recorte": 0.8,
+   "toque": 3,
+   "pieza": {
+    "w": 560,
+    "h": 240,
+    "x": 0.322,
+    "y": 0.817
+   },
+   "frase": {
+    "id": "b2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Toca, ve los decibelios y entiende tu ventaja.",
+    "pantalla": "Toca, ve los decibelios \n y entiende tu ventaja.",
+    "grad": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/quedria/reserva-movil-b.mp4",
+   "recorte": 0.8,
+   "frase": {
+    "id": "b3",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Y reserva viendo el total, sin llamarte para preguntar.",
+    "pantalla": "Y reserva \n viendo el total, \n sin llamarte para preguntar.",
+    "grad": [
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "b4",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Qué ventaja esconde tu web?",
+    "pantalla": "¿Qué ventaja \n esconde tu web?",
+    "grad": [
+     1
+    ]
+   },
+   "cta": {
+    "id": "b5",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». Webs desde seiscientos euros más IVA.",
+    "pantalla": "Escríbenos «WEB». \n Webs desde 600 € + IVA.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+<body style="margin:0;background:#0B1A1A"><canvas id=c style="width:100vw;height:100vh;display:block"></canvas><script type=module>
+import {crearRelieve} from '../relieve.js';const r=crearRelieve(c,{medir:1});const p=JSON.parse(decodeURIComponent(location.hash.slice(1)));Object.assign(r.e,p);r.dibujar();const a=performance.now();for(let i=0;i<5;i++)r.dibujar();document.title=((performance.now()-a)/5).toFixed()</script>

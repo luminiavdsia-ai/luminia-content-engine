@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-29-a",
+  "nombre": "Quedria",
+  "sector": "hotel-boutique",
+  "ciudad": "Madrid",
+  "funcion": "reservar una habitación por su silencio: el número de cada puerta son los decibelios que se miden dentro, y la noche que pase de 25 dB no se paga",
+  "estilo": "retrofuturo-tecnico",
+  "estructura": "otra",
+  "paleta": { "familia": "petroleo-noche-celadon-naranja-vumetro", "modo": "oscuro", "colores": ["#0B1A1A", "#C5DDD2", "#FF6A3A", "#FFCB6B"] },
+  "tipografias": { "titulos": "Michroma", "texto": "Martian Mono" },
+  "imagen": "ilustracion",
+  "hero": "tejados de Madrid trazados con líneas de barrido que vibran como una onda de sonido; al bajar, un círculo de silencio los aplana desde el centro y las mismas líneas se levantan en forma de cama deshecha, hasta que la vista entra recta en el edredón y las líneas se cierran en verde celadón",
+  "movimiento": "alta",
+  "efecto": "relieve-de-barrido"
+}

@@ -1,0 +1,258 @@
+{
+ "id": "2026-12-29-A",
+ "formato": "sector",
+ "negocio": "Quedria",
+ "url": "concepto-quedria.luminiadesign.com",
+ "webOscura": true,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "media",
+ "tema": "claro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.4,
+   "style": 0.45
+  },
+  "etiqueta": "confident"
+ },
+ "musica": {
+  "archivo": "music/mixkit-pop-track-03-729.mp3",
+  "desde": 6.66,
+  "bpm": 109,
+  "titulo": "Pop Track 03",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/quedria/hero-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-29-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 200,
+      "curva": "suave"
+     },
+     {
+      "t": 0.7,
+      "y": 250,
+      "curva": "suave"
+     },
+     {
+      "t": 5.8,
+      "y": 2000,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 2150,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/quedria/muro-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-29-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 4140,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 4300,
+      "curva": "suave"
+     },
+     {
+      "t": 7,
+      "y": 7500,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 7600,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/quedria/dial-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-29-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 6452,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 2.0,
+      "tipo": "click",
+      "selector": "#dial label:has([value=\"17\"])"
+     },
+     {
+      "t": 4.2,
+      "tipo": "click",
+      "selector": "#dial label:has([value=\"20\"])"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/quedria/disco-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-29-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 13200,
+      "curva": "suave"
+     },
+     {
+      "t": 0.5,
+      "y": 13200,
+      "curva": "suave"
+     },
+     {
+      "t": 7,
+      "y": 14600,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 14650,
+      "curva": "suave"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/quedria/hero-a.mp4",
+   "recorte": 0.5,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "excited",
+    "texto": "¿Llevas un hotel? Tu web recibe antes que tú.",
+    "pantalla": "¿Llevas un hotel? \n Tu web recibe \n antes que tú.",
+    "grad": [
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/quedria/muro-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Ganas confianza: ve por qué dormirá bien contigo.",
+    "pantalla": "Ganas confianza: \n ve por qué \n dormirá bien contigo.",
+    "grad": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/quedria/dial-movil-a.mp4",
+   "recorte": 1.0,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Te ahorras preguntas: elige habitación viendo el precio.",
+    "pantalla": "Te ahorras preguntas: \n elige habitación \n viendo el precio.",
+    "grad": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/quedria/disco-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Y cuando compare hoteles, se acordará del tuyo.",
+    "pantalla": "Y cuando compare hoteles, \n se acordará del tuyo.",
+    "grad": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Tu web cuenta por qué elegirte?",
+    "pantalla": "¿Tu web cuenta \n por qué elegirte?",
+    "grad": [
+     5
+    ]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

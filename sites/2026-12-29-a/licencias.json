@@ -1,0 +1,51 @@
+{
+  "imagenes": [
+    {
+      "archivo": "img/pixabay-5225640.jpg",
+      "fuente": "Pixabay",
+      "id": 5225640,
+      "autor": "andrewbecks",
+      "pagina": "https://pixabay.com/photos/hotel-rooms-amsterdam-room-hotel-5225640/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "boutique hotel interior",
+      "ancho": 5344,
+      "alto": 3006,
+      "fecha": "2026-12-28",
+      "nota": "Sin personas ni marcas legibles. Se usa en la sección de la ventana",
+      "derivados": [
+        "img/ventana.webp",
+        "img/ventana-movil.webp"
+      ]
+    },
+    {
+      "archivo": "relieve.js y app.js (ciudad, camas, muro y disco)",
+      "fuente": "Propia, dibujada con código",
+      "licencia": "Obra propia de Luminia"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Michroma",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "títulos y cifras"
+    },
+    {
+      "nombre": "Martian Mono",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "texto"
+    }
+  ],
+  "iconos": [],
+  "librerias": [
+    {
+      "nombre": "GSAP y ScrollTrigger",
+      "licencia": "GSAP Standard License (gratuita)"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    }
+  ]
+}

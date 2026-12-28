@@ -1,0 +1,47 @@
+{
+  "ronda": 1,
+  "aprobada": true,
+  "media": 8.5,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 8,
+    "color_y_contraste": 9,
+    "espaciado": 7.5,
+    "coherencia_imagenes": 8,
+    "version_movil": 8.5,
+    "factor_quiero_esto": 8.5,
+    "nivel_premium_en_movimiento": 9.5
+  },
+  "veredicto": "Aprobada. Una sola idea, el silencio medido en decibelios, sostiene el titular, los números de las puertas, el precio y la garantía. El paso de la ciudad ruidosa a la cama es un momento «guau» de verdad y la reserva se entiende a la primera. Lo más flojo es el hueco negro entre las habitaciones y la ventana, y las fechas de la reserva, que se pueden leer mal. Los cambios son mejoras recomendadas antes de grabar y no condicionan la aprobación.",
+  "movimiento": {
+    "estilo": "Retrofuturo técnico",
+    "tecnicas_comprobadas": [
+      "Escena fija con scrub: un círculo de silencio aplana la ciudad, las líneas levantan la cama y la cámara entra en el edredón",
+      "Desplazamiento horizontal fijado: la onda pierde fuerza en cada capa del muro",
+      "Imagen que se expande con clip-path: de una línea a la foto entera",
+      "Disco cuyo surco se graba con el scroll, con reloj y decibelios sincronizados"
+    ],
+    "temblores": "No se aprecia ninguno que parezca un fallo en los fotogramas revisados. La ciudad vibra a propósito: es el ruido, y se calma con el scroll.",
+    "comprobacion": "Dos grabaciones completas de 12 s a 30 fps y escala 1 (1440 y 390 px), revisadas en hojas de fotogramas. No se ha probado la escala 1,5. Dos tomas previas, lanzadas a la vez, fallaron con el pie en pantalla; por separado terminaron bien."
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "Análisis de la carpeta: 0 errores.",
+    "Análisis de la página servida: 1 aviso low-contrast (3,1:1) en los números del dial, descartado como falso positivo. El detector mezcla el color del texto con el degradado de las marcas, que solo ocupa los 14 px superiores; los números van sobre #0B1A1A con un contraste de 8,2:1.",
+    "Notas sin penalización: dos párrafos con una sola palabra en la última línea y un repeating-gradient, que aquí dibuja la escala del dial y tiene función."
+  ],
+  "comprobaciones": {
+    "parecido_con_conceptos_luminia": "No coincide en 3 o más ejes con ninguno.",
+    "marcas_personas_o_relleno": "No se ven marcas, personas ni texto de relleno. El pie indica «Concepto de diseño. Hotel ficticio.». El nombre no se ha buscado en registros de marcas.",
+    "reserva": "Probada a 1440 y 390 px: el envío completo muestra la confirmación con habitación, fecha, noches e importe.",
+    "desbordamiento_horizontal": "Ninguno a 1440 ni a 390 px."
+  },
+  "cambios": [
+    "Reserva, #dias: «29 mar» y «30 mié» no llevan mes, y «29 mar» se lee como 29 de marzo. Muestra el mes en la leyenda («Llegada, diciembre y enero», calculado con las fechas) y márcalo también en el primer día y en cada día 1.",
+    "Entre #habitaciones y #ventana queda más de media pantalla negra, con solo una línea fina (escritorio, scroll 9.600 a 10.300 aprox.). Adelanta la apertura de #marco o reduce ese tramo para que la foto ocupe al menos un tercio de la pantalla cuando el botón «Reservar la 19» salga por arriba.",
+    "app.js, reserva: si tras confirmar se cambia habitación o noches, poner() actualiza el botón pero #resumen conserva la confirmación anterior. Al cambiar cualquier opción, incluida la fecha, quita la clase «ok» y devuelve el resumen a «Pagas al llegar. Cancelas gratis hasta el día antes.».",
+    "Habitaciones: «Los medimos cada noche con la habitación vacía» no cuadra con un hotel que tiene huéspedes ni con el medidor de la mesilla. Cámbialo por «Es lo que medimos dentro, de madrugada y con la ventana cerrada. Cuanto más bajo, más silencio.».",
+    "Añade text-wrap: pretty a los párrafos para que «mañana.» (#f-texto) y «voz.» (#noche .relato) no queden solas en la última línea a 1440 px.",
+    "Dial: pasa el degradado de marcas de .dial a un .dial::before de 14 px de alto. Se ve igual y desaparece el falso aviso de contraste del detector en la página servida."
+  ]
+}

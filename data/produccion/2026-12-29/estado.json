@@ -1,0 +1,139 @@
+{
+ "dia": "2026-12-29",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2026-12-28T11:43:37.303Z",
+   "dato": {
+    "dia": "2026-12-29",
+    "web": {
+     "id": "2026-12-29-a",
+     "carpeta": "sites/2026-12-29-a",
+     "sector": "Hotel boutique",
+     "sector_id": "hotel-boutique",
+     "grupo": "turismo",
+     "ciudad": "Madrid",
+     "estilo": "Retrofuturo técnico"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2026-12-29-A",
+      "formato": "sector",
+      "gancho_tipo": "llamada-al-publico",
+      "gancho_intensidad": "media",
+      "intensidad": "media",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-pop-track-03-729",
+      "precio_en_voz": false
+     },
+     {
+      "franja": "B",
+      "id": "2026-12-29-B",
+      "formato": "detalle",
+      "gancho_tipo": "interrupcion",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-before-the-dawn-619",
+      "precio_en_voz": true
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2026-12-28T11:43:40.516Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-pop-track-03-729.mp3",
+     "desde": 6.66,
+     "bpm": 109,
+     "mixkit": "mixkit-pop-track-03-729"
+    },
+    "B": {
+     "archivo": "music/mixkit-before-the-dawn-619.mp3",
+     "desde": 2.11,
+     "bpm": 115,
+     "mixkit": "mixkit-before-the-dawn-619"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-28T13:02:00.434Z",
+   "dato": {
+    "carpeta": "sites/2026-12-29-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-28T13:21:07.054Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8.5
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-28T13:24:37.643Z",
+   "dato": {
+    "ids": [
+     "2026-12-29-A",
+     "2026-12-29-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-28T13:25:41.286Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-28T13:01:59.144Z",
+   "turnos": 68,
+   "coste_usd": 4.229064800000001,
+   "entrada": 74,
+   "salida": 86293,
+   "cache": 4077424
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-28T13:21:05.844Z",
+   "turnos": 37,
+   "coste_usd": 1.0176906000000001,
+   "entrada": 22,
+   "salida": 8544,
+   "cache": 512293
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-28T13:24:36.296Z",
+   "turnos": 20,
+   "coste_usd": 0.43647339999999996,
+   "entrada": 18,
+   "salida": 8464,
+   "cache": 397214
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-28T13:25:40.107Z",
+   "turnos": 20,
+   "coste_usd": 0.3305999,
+   "entrada": 7,
+   "salida": 10920,
+   "cache": 70419
+  }
+ ]
+}

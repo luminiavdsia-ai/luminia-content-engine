@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-29",
+ "web": {
+  "id": "2026-12-29-a",
+  "carpeta": "sites/2026-12-29-a",
+  "sector": "Hotel boutique",
+  "sector_id": "hotel-boutique",
+  "grupo": "turismo",
+  "ciudad": "Madrid",
+  "estilo": "Retrofuturo técnico"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-29-A",
+   "formato": "sector",
+   "gancho_tipo": "llamada-al-publico",
+   "gancho_intensidad": "media",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-pop-track-03-729",
+   "precio_en_voz": false
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-29-B",
+   "formato": "detalle",
+   "gancho_tipo": "interrupcion",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-before-the-dawn-619",
+   "precio_en_voz": true
+  }
+ ]
+}

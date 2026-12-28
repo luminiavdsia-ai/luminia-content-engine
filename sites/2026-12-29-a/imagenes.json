@@ -1,0 +1,11 @@
+{
+  "proveedor": "Pixabay (node scripts/stock.mjs) y dibujo propio con código",
+  "busquedas": [
+    { "q": "dark hotel room bed", "uso": "vistas; ninguna usada" },
+    { "q": "hotel bedroom night lamp", "uso": "descartadas: estilos distintos entre sí" },
+    { "q": "white bed linen pillow", "uso": "descartadas: ropa de cama genérica" },
+    { "q": "bedside lamp dark", "uso": "descartadas; la 10593495 parece generada con IA" },
+    { "q": "boutique hotel interior", "uso": "elegida la 5225640; el resto tiene rótulos o marcas" }
+  ],
+  "motivo": "El silencio no se fotografía. La ciudad, las camas, el muro y el disco se dibujan con código; la única foto enseña la habitación con sus ventanas."
+}

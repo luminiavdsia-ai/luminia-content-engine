@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quedria · Hotel en Madrid donde se duerme de verdad</title>
+<meta name="description" content="Nueve habitaciones en Malasaña, apoyadas en muelles y aisladas de la calle. La noche que pase de 25 decibelios no se paga.">
+<meta name="theme-color" content="#0B1A1A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,300..600&family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#reserva">Ir a la reserva</a>
+
+<header id="cabecera">
+  <a class="marca" href="#inicio">Quedria</a>
+  <nav aria-label="Principal">
+    <a href="#muro">El muro</a>
+    <a href="#habitaciones">Habitaciones</a>
+    <a href="#noche">Tu noche</a>
+    <a class="nav-reserva" href="#reserva">Reservar</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio">
+  <div class="fijo">
+    <canvas id="relieve" role="img" aria-label="Los tejados de Madrid dibujados con líneas que vibran por el ruido y que, al bajar, se calman hasta formar una cama"></canvas>
+    <div class="titular" id="titular">
+      <h1>Madrid hace ruido. <span>Tu cama, no.</span></h1>
+      <div class="entrada">
+        <p>Nueve habitaciones en Malasaña que no tocan el edificio. La noche que pase de 25 decibelios no se paga.</p>
+        <div class="acciones">
+          <a class="boton" href="#reserva">Reservar una noche</a>
+          <a class="enlace" href="#habitaciones">Ver habitaciones</a>
+        </div>
+      </div>
+    </div>
+    <div class="dentro" id="dentro">
+      <h2>La misma calle, desde&nbsp;dentro</h2>
+      <p>Sábado, 1:40. El bar de abajo está cerrando y tú no te enteras.</p>
+    </div>
+    <div class="medidor" id="medidor" aria-hidden="true">
+      <p class="cifra"><b id="db">71</b><span>dB</span></p>
+      <div class="aguja" id="barra"></div>
+      <p class="donde"><span id="d-calle">En la calle</span><span id="d-cama">En tu cama</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="muro">
+  <div class="fijo">
+    <div class="pista" id="pista">
+      <svg id="corte" aria-hidden="true"></svg>
+      <div class="capa c-intro"><h2>Lo que hay entre la calle y tu almohada</h2><p>Construimos cada habitación como el estudio de una emisora: una caja dentro de otra. Sigue el ruido de izquierda a derecha.</p></div>
+      <div class="capa c-calle"><b>71 dB</b><div><h3>La calle</h3><p>Un sábado de madrugada, con las terrazas recogiendo.</p></div></div>
+      <div class="capa c-ladrillo"><b>48 dB</b><div><h3>Ladrillo de 1911</h3><p>Sesenta centímetros de fachada. Ya estaban aquí.</p></div></div>
+      <div class="capa c-aire"><b>39 dB</b><div><h3>Nada</h3><p>Doce centímetros de aire. Ningún tabique los cruza.</p></div></div>
+      <div class="capa c-muelle"><b>28 dB</b><div><h3>Veinticuatro muelles</h3><p>La habitación entera se apoya en ellos. Cuando pasa el metro, tiemblan ellos y no tú.</p></div></div>
+      <div class="capa c-lana"><b>22 dB</b><div><h3>Lana de oveja</h3><p>Veinte centímetros, detrás de un panel de roble.</p></div></div>
+      <div class="capa c-cama"><b>19 dB</b><div><h3>Tu almohada</h3><p>Lo que queda es tu respiración.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="habitaciones">
+  <div class="cabeza">
+    <h2>El número de la puerta son sus decibelios</h2>
+    <p>Los medimos cada noche con la habitación vacía. Cuanto más bajo, más silencio.</p>
+  </div>
+  <div class="escena">
+    <canvas id="cuarto" role="img" aria-label="Relieve de la habitación elegida"></canvas>
+    <p class="puerta" id="puerta" aria-hidden="true">24</p>
+  </div>
+  <div class="sintonia">
+    <fieldset class="dial" id="dial"><legend class="oculto">Elige habitación por sus decibelios</legend><i class="aguja-dial" id="aguja-dial"></i></fieldset>
+    <div class="ficha" aria-live="polite">
+      <h3 id="f-nombre"></h3>
+      <p id="f-texto"></p>
+      <p class="precio"><b id="f-precio"></b> por noche, desayuno incluido</p>
+      <a class="boton" id="f-boton" href="#reserva">Reservar la 24</a>
+    </div>
+  </div>
+</section>
+
+<section id="ventana">
+  <div class="fijo">
+    <div class="marco" id="marco">
+      <picture>
+        <source media="(max-width: 760px)" srcset="img/ventana-movil.webp">
+        <img src="img/ventana.webp" width="1920" height="1080" alt="Habitación con tres ventanales, cortinas grises, butaca de madera y una cama ancha con cabecero tapizado">
+      </picture>
+    </div>
+    <div class="frase" id="frase">
+      <h2>¿Echas de menos Madrid? Abre la&nbsp;ventana</h2>
+      <p>Se abren todas. El medidor se para hasta que cierras.</p>
+    </div>
+  </div>
+</section>
+
+<section id="noche">
+  <div class="fijo">
+    <canvas id="disco" role="img" aria-label="Disco oscuro con el surco de una noche: cada vuelta es un cuarto de hora y las ondas naranjas son los ruidos de la calle"></canvas>
+    <div class="relato">
+      <h2>Te llevas la noche en un disco</h2>
+      <p>Cada vuelta del surco es un cuarto de hora de tu calle. Medimos el volumen, nunca la voz.</p>
+      <div class="hora">
+        <p class="reloj" id="reloj">23:00</p>
+        <p class="suceso" id="suceso">Terrazas llenas</p>
+        <dl><div><dt>Calle</dt><dd id="n-calle">66 dB</dd></div><div><dt>Tu cama</dt><dd id="n-cama">19 dB</dd></div></dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reserva">
+  <form id="formulario" novalidate>
+    <div class="lado">
+      <h2>Duerme en la <span id="r-num">19</span></h2>
+      <p id="r-tipo"></p>
+      <p class="garantia">Si el medidor pasa de 25 dB con la ventana cerrada, esa noche no se paga. Lo ves tú en la mesilla, no hace falta reclamar.</p>
+      <dl class="practico">
+        <div><dt>Entrada</dt><dd>De 15:00 a medianoche</dd></div>
+        <div><dt>Salida</dt><dd>Hasta las 13:00, sin que nadie llame</dd></div>
+        <div><dt>Desayuno</dt><dd>En el hueco de tu puerta, a tu hora</dd></div>
+      </dl>
+    </div>
+    <div class="campos">
+      <fieldset><legend>Habitación</legend><div class="nueve" id="nueve"></div></fieldset>
+      <fieldset><legend>Llegada</legend><div class="dias" id="dias"></div></fieldset>
+      <fieldset><legend>Noches</legend><div class="noches" id="noches"></div></fieldset>
+      <div class="dos">
+        <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="given-name"><p class="aviso" role="alert"></p></div>
+        <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel"><p class="aviso" role="alert"></p></div>
+      </div>
+      <button class="boton oscuro" id="enviar" type="submit">Reservar</button>
+      <p class="resumen" id="resumen" aria-live="polite">Pagas al llegar. Cancelas gratis hasta el día antes.</p>
+    </div>
+  </form>
+</section>
+</main>
+
+<footer id="pie">
+  <canvas id="fuera" aria-hidden="true"></canvas>
+  <div class="cierre">
+    <h2>Madrid sigue ahí&nbsp;fuera</h2>
+    <div class="contacto">
+      <p>Malasaña, a dos calles de Gran Vía<br>Metro Tribunal y Noviciado</p>
+      <p><a href="tel:+34910000000">910 000 000</a><a href="mailto:hola@quedria.es">hola@quedria.es</a></p>
+    </div>
+  </div>
+  <p class="legal"><span class="marca">Quedria</span><span>Concepto de diseño. Hotel ficticio.</span></p>
+</footer>
+
+<div id="barra-movil"><a class="llamar" href="tel:+34910000000">Llamar</a><a class="res" href="#reserva">Reservar una noche</a></div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
