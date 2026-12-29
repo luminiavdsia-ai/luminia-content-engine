@@ -70,9 +70,10 @@ $("#formulario").addEventListener("submit", (e) => {
   if (mn || mt) return (mn ? n : t).focus();
   $("#hecho-t").textContent = `${n.value.trim()}, te esperamos en la puerta. ${frase()}. Llevamos la lista impresa.`;
   $("#formulario").style.display = "none"; $("#hecho").hidden = false; $("#hecho").focus({ preventScroll: true });
-  window.scrollTo({ top: $("#reserva").offsetTop, behavior: "instant" });
   if (!quieto) gsap.fromTo("#hecho img", { rotation: -24, y: -80 }, { rotation: 0, y: 0, duration: 1.4, ease: "elastic.out(1,.5)" });
   ScrollTrigger.refresh();
+  const arriba = $("#reserva").getBoundingClientRect().top + scrollY + 1;
+  if (lenis) { lenis.resize(); lenis.scrollTo(arriba, { immediate: true }); } else window.scrollTo({ top: arriba, behavior: "instant" });
 });
 $$(".datos input").forEach((i) => i.addEventListener("input", () => { i.removeAttribute("aria-invalid"); $("#aviso").textContent = ""; }));
 $("#cambiar").addEventListener("click", () => { $("#hecho").hidden = true; $("#formulario").style.display = ""; ScrollTrigger.refresh(); });
@@ -124,7 +125,7 @@ function escena(p) { // p: 0..1 del recorrido; los fotogramas acaban en .88, ant
   gsap.set(suma, { autoAlpha: Math.min(tramo(q, .145, .17), 1 - tramo(q, .555, .585)) });
   const b = Math.min(suave(tramo(q, .63, .7)), 1 - tramo(q, .79, .83));
   gsap.set(bueno, { autoAlpha: b, scaleY: 1.3 - .3 * b, transformOrigin: "0 0" });
-  gsap.set(velo, { opacity: tramo(p, .85, .886) });
+  gsap.set(velo, { opacity: tramo(p, .826, .85) });
   objetivo = f;
 }
 if (!quieto) ScrollTrigger.create({ trigger: "#inicio", start: "top top", end: "bottom bottom", onUpdate: (s) => escena(s.progress), onRefresh: (s) => { barro.medir(); sucio = true; escena(s.progress); } });

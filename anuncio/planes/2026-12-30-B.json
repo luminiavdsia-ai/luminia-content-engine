@@ -1,0 +1,252 @@
+{
+ "id": "2026-12-30-B",
+ "formato": "errores",
+ "negocio": "Abolla",
+ "url": "concepto-abolla.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "intensa",
+ "tema": "claro",
+ "voz": {
+  "id": "Nh2zY9kknu6z4pZy6FhD",
+  "nombre": "David Martín",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.3,
+   "style": 0.6
+  },
+  "etiqueta": "excited"
+ },
+ "musica": {
+  "archivo": "music/mixkit-better-times-are-coming-173.mp3",
+  "desde": 2.13,
+  "bpm": 120,
+  "titulo": "Better Times are Coming",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/abolla/hero-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-30-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 250,
+      "curva": "suave"
+     },
+     {
+      "t": 0.5,
+      "y": 350,
+      "curva": "suave"
+     },
+     {
+      "t": 5,
+      "y": 1500,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 1900,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/abolla/lista-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-30-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 5177,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/abolla/precio-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-30-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 9950,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 10150,
+      "curva": "suave"
+     },
+     {
+      "t": 4.6,
+      "y": 12450,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 12520,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/abolla/reserva-movil-c.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-30-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 9,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 14876,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.4,
+      "tipo": "click",
+      "selector": "#op-casa label:has([value=\"atico\"])"
+     },
+     {
+      "t": 3.4,
+      "tipo": "click",
+      "selector": "#op-dia label:has([value=\"2\"])"
+     },
+     {
+      "t": 4.4,
+      "tipo": "click",
+      "selector": "#op-hora label:has([value=\"17:00\"])"
+     }
+    ],
+    "fecha": "2027-01-08T10:00:00+01:00"
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "clip": "clips/abolla/hero-movil-b.mp4",
+   "recorte": 0.7,
+   "frase": {
+    "id": "b1",
+    "tono": "gancho",
+    "etiqueta": "excited",
+    "texto": "Tu web presume mucho y no aclara nada.",
+    "pantalla": "Tu web presume mucho \n y no aclara nada.",
+    "grad": [
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "clip": "clips/abolla/lista-movil-b.mp4",
+   "recorte": 0.5,
+   "numero": "1",
+   "frase": {
+    "id": "b2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Uno: callas las pegas. Dilas y ganas confianza.",
+    "pantalla": "Uno: callas las pegas. \n Dilas y ganas confianza.",
+    "grad": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/abolla/precio-b.mp4",
+   "recorte": 0.6,
+   "numero": "2",
+   "frase": {
+    "id": "b3",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Dos: dar medio precio. Entero, evitas llamadas inútiles.",
+    "pantalla": "Dos: dar medio precio. \n Entero, evitas llamadas inútiles.",
+    "grad": [
+     4
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "clip": "clips/abolla/reserva-movil-c.mp4",
+   "recorte": 0.8,
+   "numero": "3",
+   "frase": {
+    "id": "b4",
+    "tono": "cuerpo",
+    "etiqueta": "excited",
+    "texto": "Y tres: «pide información». Que reserven la visita.",
+    "pantalla": "Y tres: «pide información». \n Que reserven la visita.",
+    "grad": [
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "b5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Cuántos de estos comete tu web?",
+    "pantalla": "¿Cuántos de estos \n comete tu web?",
+    "grad": [
+     4,
+     5
+    ]
+   },
+   "cta": {
+    "id": "b6",
+    "tono": "cierre",
+    "etiqueta": "excited",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

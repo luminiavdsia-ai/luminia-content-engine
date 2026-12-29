@@ -65,7 +65,7 @@ h1{font-size:clamp(72px,8.2vw,150px);line-height:.86;letter-spacing:-.02em}
 .velo{position:absolute;inset:0;background:var(--rubor);opacity:0;pointer-events:none}
 
 /* casas: capas de masa que se apilan */
-#casas{background:var(--rubor);position:relative;z-index:1;margin-top:-60vh}
+#casas{background:var(--rubor);position:relative;z-index:1;margin-top:-88vh}
 .cabeza{display:grid;grid-template-columns:7fr 4fr;gap:32px 8%;align-items:end;padding:96px var(--mx) 40px}
 .cabeza p{font-size:20px;font-weight:500;max-width:34ch}
 .casa{position:sticky;top:0;min-height:100vh;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:0 4%;align-items:center;padding:56px var(--mx);background:var(--c);transform-origin:50% 100%;overflow:hidden}
@@ -120,7 +120,7 @@ h1{font-size:clamp(72px,8.2vw,150px);line-height:.86;letter-spacing:-.02em}
 .canica i{position:absolute;left:6%;right:-10%;bottom:-6%;height:20%;border-radius:50%;background:rgb(60 40 0/.3);filter:blur(6px)}
 
 /* reserva */
-#reserva{background:var(--cielo);position:relative;z-index:3;padding:112px var(--mx) 96px}
+#reserva{background:var(--cielo);overflow-x:clip;position:relative;z-index:3;padding:112px var(--mx) 96px}
 #formulario{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 7%}
 .cab-form{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:end}
 .cab-form p{font-size:20px;font-weight:500}
@@ -138,7 +138,7 @@ legend{margin-bottom:12px}
 .op input:focus-visible+span{outline:3px solid var(--tinta);outline-offset:3px}
 .g-casa .op span{height:100%;padding:12px 8px 18px;font-size:16px;border-radius:32px 36px 30px 38px;justify-content:flex-start}
 .g-casa img{width:min(100%,150px);height:auto;margin-bottom:4px}
-.datos{grid-column:2;grid-row:2/5;display:grid;gap:20px;align-content:start;background:var(--crema);padding:32px;border-radius:44px 52px 42px 56px}
+.datos{grid-column:2;grid-row:2/5;align-self:start;display:grid;gap:20px;align-content:start;background:var(--crema);padding:32px;border-radius:44px 52px 42px 56px}
 .datos label{display:grid;gap:8px}
 .datos input{height:60px;border:2px solid rgb(27 42 23/.5);border-radius:18px 20px 17px 21px;background:#fff;padding:0 20px;font:500 18px var(--txt);color:var(--tinta);caret-color:var(--tomate)}
 .datos input[aria-invalid=true]{border-color:#A82B0E}
@@ -171,6 +171,7 @@ legend{margin-bottom:12px}
   #cabecera nav .boton{display:none}
   .marca{font-size:30px}
   #inicio{height:600vh}
+  #casas{margin-top:-72vh}
   .titular{top:76px;bottom:24px;width:auto;right:20px;transform:none;display:flex;flex-direction:column;justify-content:space-between}
   h1{font-size:min(23.5vw,13svh);line-height:.86}
   .entrada{margin:0;max-width:none}
@@ -197,7 +198,7 @@ legend{margin-bottom:12px}
   .total>span{margin-top:6px;font-size:18px}
   .mesa{--g:min(56vw,28svh)}
   .bola{bottom:25svh}.mesa::after{height:28svh}
-  .b1{left:5%}.b2{left:70%}.b3{left:6%;bottom:14.5svh;z-index:2}.b4{left:51%;bottom:14.5svh;z-index:2}
+  .b1{left:5%}.b2{left:70%}.b3{left:6%;bottom:14.5svh;z-index:2}.b4{left:46%;bottom:14.5svh;z-index:2}
   .bola figcaption{font-size:16px}.bola figcaption b{font-size:22px}
   .b3 figcaption,.b4 figcaption{bottom:50%;left:calc(100% + 12px);transform:translateY(50%);text-align:left}
   .b1 figcaption b{font-size:34px}

@@ -495,6 +495,46 @@
    "duracion": null,
    "precio_en_voz": true,
    "web_estilo": "Retrofuturo técnico"
+  },
+  {
+   "id": "2026-12-30-A",
+   "estado": "publicado",
+   "publicado": "2026-12-30",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Abolla",
+   "gancho_tipo": "dato",
+   "gancho": "Tu comprador conoce tu web antes que a ti.",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": "Álex",
+   "musica": "mixkit-tauro-596",
+   "mixkit": "mixkit-tauro-596",
+   "bpm": 120,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Orgánico táctil"
+  },
+  {
+   "id": "2026-12-30-B",
+   "estado": "publicado",
+   "publicado": "2026-12-30",
+   "franja": "B",
+   "metricas": null,
+   "formato": "errores",
+   "negocio": "Abolla",
+   "gancho_tipo": "provocacion",
+   "gancho": "Tu web presume mucho y no aclara nada.",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": "David Martín",
+   "musica": "mixkit-better-times-are-coming-173",
+   "mixkit": "mixkit-better-times-are-coming-173",
+   "bpm": 120,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Orgánico táctil"
   }
  ]
 }

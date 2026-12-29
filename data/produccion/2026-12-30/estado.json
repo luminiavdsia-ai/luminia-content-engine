@@ -66,6 +66,86 @@
      "mixkit": "mixkit-better-times-are-coming-173"
     }
    }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2026-12-29T11:45:51.077Z",
+   "dato": {
+    "carpeta": "sites/2026-12-30-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2026-12-29T11:49:57.314Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8.7
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2026-12-29T11:52:05.568Z",
+   "dato": {
+    "ids": [
+     "2026-12-30-A",
+     "2026-12-30-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2026-12-29T11:53:11.862Z",
+   "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2026-12-29T12:31:56.855Z",
+   "dato": {
+    "2026-12-30-A": {
+     "publicar": true,
+     "motivos": [
+      "El informe técnico está aprobado: 24,1 s, 1080x1920, sin negros ni tramos congelados de 2 s, -14,2 LUFS y voz completa.",
+      "La web se ve grande durante unos 16 de los 24,1 s (66 %), con la etiqueta «Concepto de diseño · Abolla» en los cuatro fotogramas en los que aparece.",
+      "El cierre tiene la llamada a la acción, luminiadesign.com escrita en el botón y «Desde 600 € + IVA».",
+      "No se ven faltas de ortografía, marcas ni personas reales, ni promesas medibles. Los pies indican que Abolla es un negocio ficticio.",
+      "Temblores: solo hay un fotograma por cada plano de la web, así que no se han podido comprobar con fotogramas seguidos. No hay planos macro y en las imágenes no se aprecia ningún defecto."
+     ],
+     "arreglos": [
+      "No bloquea: en el primer plano, «Tu comprador conoce tu web» queda a menos de 30 px de cada borde. Conviene dejar unos 60 px en próximos vídeos.",
+      "No bloquea: en el plano de móvil, la etiqueta de concepto tapa el borde inferior de la bola del precio. Conviene colocarla fuera del teléfono."
+     ]
+    },
+    "2026-12-30-B": {
+     "publicar": true,
+     "motivos": [
+      "El informe técnico no tiene errores: 29,5 s, 1080x1920, sin negros ni congelados, -14,3 LUFS y voz completa.",
+      "La web se ve grande durante unos 22 de los 29,5 s, con la etiqueta «Concepto de diseño · Abolla» en los fotogramas revisados de la web.",
+      "El cierre lleva luminiadesign.com en el botón, «Escríbenos WEB», «Desde 600 € + IVA» y la primera llamada gratis.",
+      "No se ven faltas en pantalla ni en los pies, ni clientes, cifras reales o marcas inventadas como respaldo. Los pies declaran que Abolla es ficticio.",
+      "Observación menor, no bloqueante: en el plano 1 de los errores la etiqueta de concepto pisa el borde inferior del botón «Pedir visita» de la web. El texto del botón se lee entero.",
+      "Temblores: el plan no tiene tomas macro. Solo hay un fotograma por plano de web, así que la vibración no se ha podido comprobar con fotogramas seguidos."
+     ],
+     "arreglos": []
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2026-12-29T12:31:58.081Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2026-12-29T12:32:41.586Z",
+   "dato": {
+    "A": "programado",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2026-12-29T12:32:43.039Z",
+   "dato": true
   }
  },
  "uso": [
@@ -73,6 +153,78 @@
    "agente": "disenador-web",
    "cuando": "2026-12-29T00:54:32.861Z",
    "error": ""
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2026-12-29T11:45:49.956Z",
+   "turnos": 43,
+   "coste_usd": 1.5431446000000004,
+   "entrada": 42,
+   "salida": 11540,
+   "cache": 1511603
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2026-12-29T11:49:56.076Z",
+   "turnos": 40,
+   "coste_usd": 0.976112,
+   "entrada": 24,
+   "salida": 9010,
+   "cache": 451400
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-29T11:52:04.428Z",
+   "turnos": 17,
+   "coste_usd": 0.5037993000000001,
+   "entrada": 20,
+   "salida": 12184,
+   "cache": 461313
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2026-12-29T11:53:10.750Z",
+   "turnos": 25,
+   "coste_usd": 0.3663225,
+   "entrada": 9,
+   "salida": 11662,
+   "cache": 122525
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-29T12:07:47.196Z",
+   "turnos": 16,
+   "coste_usd": 0.10964470000000001,
+   "entrada": 8,
+   "salida": 3499,
+   "cache": 28227
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-29T12:23:38.008Z",
+   "turnos": 19,
+   "coste_usd": 0.1653604,
+   "entrada": 12,
+   "salida": 4773,
+   "cache": 76344
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-29T12:26:58.230Z",
+   "turnos": 14,
+   "coste_usd": 0.28849440000000004,
+   "entrada": 20,
+   "salida": 8180,
+   "cache": 280824
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-29T12:31:53.128Z",
+   "turnos": 16,
+   "coste_usd": 0.0970347,
+   "entrada": 8,
+   "salida": 3276,
+   "cache": 30747
   }
  ]
 }

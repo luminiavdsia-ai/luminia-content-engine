@@ -8,7 +8,7 @@ Concepto de inmobiliaria ficticia en Logroño. Estilo: orgánico táctil. Efecto
 | Hero | 0 | «Primero, lo malo» y la casa con sus abolladuras |
 | Defectos | 950, 1.450, 1.960, 2.340 | Gotera, humedad, ventana y grieta señaladas; la suma sube a 2.190 € |
 | **Guau** | 2.500 a 3.500 | Se levanta el tejado, se abre la fachada y crecen los muebles |
-| Entrada | 3.600 a 4.650 | La vista entra recta en el salón y la pared se convierte en la sección siguiente |
+| Entrada | 3.600 a 4.500 | La vista entra recta en el salón y la pared se convierte en la sección siguiente |
 | Casas | `#casa`, `#bloque`, `#atico`, `#bajo` | Cada casa cae, se aplasta y tapa a la anterior |
 | **Precio** | `#precio` + 0 a 2.000 | Caen cuatro bolas con volumen proporcional al importe; el total llega a 202.860 € |
 | Revisión | `#revision` | La canica rueda por el suelo torcido en horizontal |
@@ -31,6 +31,6 @@ Concepto de inmobiliaria ficticia en Logroño. Estilo: orgánico táctil. Efecto
 - Sin Lenis si `navigator.webdriver`.
 - El hero es una secuencia de imágenes pintada con un sombreador ligero: admite escala 1,5.
 - `capturar.mjs` oculta los elementos pegajosos: para hero, casas, precio y revisión, usar la grabación.
-- Toma de ejemplo: `taller/toma-escritorio.json`. Para rehacer los renders: `taller/casa.py`, `taller/objetos.py` y `taller/exportar.sh`.
+- Tomas de ejemplo: `taller/toma-escritorio.json` y `taller/toma-movil.json`. En móvil la secuencia tiene 72 fotogramas y la casa también se abre. Para rehacer los renders: `taller/casa.py`, `taller/objetos.py` y `taller/exportar.sh`.
 - Los impuestos usan el 7 % (tipo general para vivienda usada en La Rioja); conviene confirmarlo si el vídeo lo menciona.
 - El nombre no se ha buscado en registros de marcas. abolla.es no resolvía y abolla.com respondía con una página genérica el 28-12-2026.

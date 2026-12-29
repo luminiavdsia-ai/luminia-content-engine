@@ -1,0 +1,259 @@
+{
+ "id": "2026-12-30-A",
+ "formato": "sector",
+ "negocio": "Abolla",
+ "url": "concepto-abolla.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "suave",
+ "tema": "oscuro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.45,
+   "style": 0.3
+  },
+  "etiqueta": "warmly"
+ },
+ "musica": {
+  "archivo": "music/mixkit-tauro-596.mp3",
+  "desde": 0,
+  "bpm": 120,
+  "titulo": "Tauro",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/abolla/defectos-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-30-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 300,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 450,
+      "curva": "suave"
+     },
+     {
+      "t": 5.5,
+      "y": 2000,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 2350,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/abolla/abre-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-30-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 2450,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 2550,
+      "curva": "suave"
+     },
+     {
+      "t": 4.6,
+      "y": 3750,
+      "curva": "lineal"
+     },
+     {
+      "t": 7,
+      "y": 4350,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/abolla/precio-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-30-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 8650,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 8800,
+      "curva": "suave"
+     },
+     {
+      "t": 5,
+      "y": 10850,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 10930,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/abolla/revision-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-30-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 13900,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 14100,
+      "curva": "suave"
+     },
+     {
+      "t": 7,
+      "y": 17200,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 17400,
+      "curva": "suave"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/abolla/defectos-a.mp4",
+   "recorte": 0.8,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "curious",
+    "texto": "Tu comprador conoce tu web antes que a ti.",
+    "pantalla": "Tu comprador conoce tu web \n antes que a ti.",
+    "grad": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/abolla/abre-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Cuenta lo malo y te creerá lo bueno.",
+    "pantalla": "Cuenta lo malo \n y te creerá lo bueno.",
+    "grad": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "clip": "clips/abolla/precio-movil-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Sabe cuánto paga en total antes de llamarte.",
+    "pantalla": "Sabe cuánto paga en total \n antes de llamarte.",
+    "grad": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/abolla/revision-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Y te ahorras explicarle cómo revisas cada casa.",
+    "pantalla": "Y te ahorras explicarle \n cómo revisas cada casa.",
+    "grad": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Tu web da motivos para fiarse de ti?",
+    "pantalla": "¿Tu web da motivos \n para fiarse de ti?",
+    "grad": [
+     5
+    ]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

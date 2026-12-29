@@ -1,0 +1,46 @@
+{
+  "ronda": 1,
+  "aprobada": true,
+  "media": 8.7,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 8.5,
+    "color_y_contraste": 8.5,
+    "espaciado": 7.5,
+    "coherencia_imagenes": 9.5,
+    "version_movil": 8,
+    "factor_quiero_esto": 9,
+    "nivel_premium_en_movimiento": 9.5
+  },
+  "veredicto": "Aprobada. «Primero, lo malo» es una idea de negocio, no un adorno: ordena el hero, las fichas, el precio y la reserva. La casa de arcilla que enseña sus defectos y luego se abre es un momento «guau» de verdad, y las maquetas, las bolas, la canica y el rótulo parecen hechos por la misma mano. El fallo más visible es el final de la revisión: el texto y el botón quedan pegados al borde izquierdo en escritorio y en móvil. Conviene corregirlo antes de grabar. Los cambios no condicionan la aprobación.",
+  "movimiento": {
+    "estilo": "Orgánico táctil",
+    "tecnicas_comprobadas": [
+      "Secuencia de imágenes en escena fija: la casa gira, se marcan cuatro defectos con su suma, se levanta el tejado, se abre la fachada y la cámara entra en el salón",
+      "Casas apiladas: cada maqueta cae, se aplasta y tapa a la anterior (en móvil se suceden sin apilarse)",
+      "Bolas que caen con la suma sincronizada hasta 202.860 €",
+      "Desplazamiento horizontal fijado: la canica rueda siguiendo la pendiente del suelo"
+    ],
+    "temblores": "No se aprecia ninguno en los fotogramas revisados, incluida la canica en 15 fotogramas consecutivos.",
+    "comprobacion": "Dos grabaciones completas a 30 fps y escala 1: 40 s a 1440 px y 30 s a 390 px, revisadas en hojas de fotogramas. No se ha probado la escala 1,5 ni la deformación de la arcilla con el ratón."
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "Análisis de la carpeta y de la página servida: 0 errores y 0 avisos."
+  ],
+  "comprobaciones": {
+    "parecido_con_conceptos_luminia": "No coincide en 3 o más ejes con ninguno.",
+    "marcas_personas_o_relleno": "No se ven marcas, personas ni texto de relleno. El pie indica «Concepto de diseño. Inmobiliaria, casas y precios ficticios.». El nombre no se ha buscado en registros de marcas.",
+    "reserva": "Probada a 1440 y 390 px: vacía muestra el aviso y completa muestra la confirmación con casa, día y hora.",
+    "desbordamiento_horizontal": "Ninguno a 1440 ni a 390 px.",
+    "capturas": "En las capturas de página completa y por secciones, los tramos fijos salen vacíos o cortados. Es una limitación de la captura; esas secciones se han juzgado con las grabaciones."
+  },
+  "cambios": [
+    "app.js, montar(): el último paso, «Si se nos escapa algo, lo pagamos», termina en x = 0, con titular, texto y botón pegados al borde de la pantalla. Baja A de V * 4.84 a V * 4.79 en escritorio y de V * 6.75 a V * 6.70 en móvil. Al final del recorrido debe quedar un margen izquierdo de un 5 % del ancho.",
+    "Barra móvil: al llegar a la reserva tapa el titular «Ven a verle los defectos», y en las fichas se superpone a «Pedir visita». En sitio(), ocúltala en cuanto #reserva asome (rr.top > v en lugar de rr.top > v * .75) y también mientras un botón «Pedir visita» o el del último paso esté en la franja inferior que ocupa la barra.",
+    "Fondo del hero: en el verde liso se ven bloques y bandas de compresión (visibles en capturas/escritorio-seccion-01.png), y el vídeo los ampliará. Reexporta img/hero con más calidad o añade un grano fino al fondo antes de comprimir. A escala 1,5 el degradado debe verse continuo.",
+    "Paso del hero a las casas: tras entrar en la pared rosa hay unos 200 px de scroll sin nada en pantalla y otros 200 con el titular apenas asomando. Reduce el relleno superior de .cabeza de 96 a 48 px y ajusta el velo para que el titular empiece a verse en cuanto la pantalla quede rosa.",
+    "Precio en móvil: «La casa» mide 16 px sobre la bola roja, con un contraste de entre 3,6:1 y 4,4:1 según la zona. Súbelo a 24 px, como en escritorio, o aclara la bola hasta llegar a 4,5:1.",
+    "Fichas: «Todo incluido. Precio de venta» casi toca la cifra del total. Añade margin-bottom: 8px a .cuenta strong. Y como «Todo incluido» no dice qué incluye, cámbialo por «Con impuestos, notaría y arreglos.»."
+  ]
+}
