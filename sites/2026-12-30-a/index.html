@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abolla · Inmobiliaria en Logroño que empieza por los defectos</title>
+<meta name="description" content="Vendemos casas en Logroño. Nuestra aparejadora las revisa antes de anunciarlas y publicamos primero sus defectos, lo que cuesta arreglarlos y el total que vas a pagar.">
+<meta name="theme-color" content="#C3CB55">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Reddit+Sans:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#reserva">Ir a reservar visita</a>
+<header id="cabecera">
+  <a class="marca" href="#inicio">Abolla</a>
+  <nav aria-label="Principal">
+    <a href="#casas">Casas</a>
+    <a href="#precio">Precio entero</a>
+    <a href="#revision">La revisión</a>
+    <a class="boton menor" href="#reserva">Reservar visita</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio">
+  <div class="fijo">
+    <picture class="cartel"><source media="(max-width: 760px)" srcset="img/hero-movil/000.webp"><img src="img/hero/000.webp" alt=""></picture>
+    <canvas id="arcilla" role="img" aria-label="Casa roja de arcilla con una gotera en el tejado, una ventana torcida, una grieta y una humedad. Al bajar gira, se levanta el tejado y la fachada se abre"></canvas>
+    <div class="titular" id="titular">
+      <h1>Primero, lo&nbsp;malo</h1>
+      <div class="entrada">
+        <p>Vendemos casas en Logroño y te enseñamos sus defectos antes que el salón. Con lo que cuesta arreglarlos.</p>
+        <div class="acciones"><a class="boton" href="#casas">Ver las cuatro casas</a><a class="enlace" href="#revision">Cómo las revisamos</a></div>
+      </div>
+    </div>
+    <div id="marcas" aria-hidden="true"></div>
+    <ul class="oculto"><li>Gotera sobre el pasillo: 640 €</li><li>Ventana que no cierra: 310 €</li><li>Grieta sin movimiento desde 2011: 90 €</li><li>Humedad en el zócalo: 1.150 €</li></ul>
+    <p class="suma" id="suma" aria-hidden="true"><span>Arreglar lo malo</span><b class="cifras" id="suma-n"></b></p>
+    <h2 class="bueno" id="bueno">Y ahora, lo&nbsp;bueno</h2>
+    <div class="velo" id="velo"></div>
+  </div>
+</section>
+
+<section id="casas">
+  <div class="cabeza">
+    <h2>Cuatro casas y todo lo que les&nbsp;pasa</h2>
+    <p>Solo vendemos las que hemos revisado. Por eso hay cuatro y no cuatrocientas.</p>
+  </div>
+  <div id="fichas"></div>
+</section>
+
+<section id="precio">
+  <div class="fijo">
+    <div class="texto">
+      <h2>El precio, entero</h2>
+      <p>La casa de Varea cuesta 186.000 €, pero no es lo que vas a pagar. Cada bola tiene el tamaño de lo que cuesta.</p>
+      <p class="total"><b class="cifras" id="total-n"></b><span>con las llaves en la mano</span></p>
+    </div>
+    <div class="mesa" id="mesa">
+      <figure class="bola b1"><i></i><img src="img/bola-precio.webp" width="900" height="900" alt=""><figcaption>La casa<b>186.000 €</b></figcaption></figure>
+      <figure class="bola b2"><i></i><img src="img/bola-impuestos.webp" width="460" height="460" alt=""><figcaption>Impuestos<b>13.020 €</b></figcaption></figure>
+      <figure class="bola b3"><i></i><img src="img/bola-arreglos.webp" width="320" height="320" alt=""><figcaption>Arreglos<b>2.190 €</b></figcaption></figure>
+      <figure class="bola b4"><i></i><img src="img/bola-notaria.webp" width="320" height="320" alt=""><figcaption>Notaría y registro<b>1.650 €</b></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="revision">
+  <div class="fijo">
+    <div class="pista" id="pista">
+      <svg id="suelo" aria-hidden="true"><path/></svg>
+      <div class="paso intro"><h2>Dos horas y una&nbsp;canica</h2><p>Así revisa cada casa nuestra aparejadora antes de que la anunciemos.</p></div>
+      <div class="paso"><h3>La soltamos</h3><p>Una canica en cada habitación. Si rueda sola, el suelo está vencido y se apunta cuánto.</p></div>
+      <div class="paso con"><img src="img/grifo.webp" width="640" height="640" alt=""><div><h3>Abrimos todos los grifos</h3><p>Diez minutos, a la vez. Después medimos la humedad detrás de los azulejos.</p></div></div>
+      <div class="paso con"><img src="img/enchufe.webp" width="640" height="640" alt=""><div><h3>Forzamos la luz</h3><p>Horno, secador y lavadora en marcha. Si salta el cuadro, sale en la lista.</p></div></div>
+      <div class="paso con"><img src="img/luna.webp" width="640" height="640" alt=""><div><h3>Volvemos de noche</h3><p>Un viernes a las once, callados en el dormitorio. Hay ruidos que solo salen a esa hora.</p></div></div>
+      <div class="paso con"><img src="img/actas.webp" width="640" height="640" alt=""><div><h3>Leemos las actas</h3><p>Cinco años de reuniones de la comunidad. Ahí es donde aparecen las derramas.</p></div></div>
+      <div class="paso fin"><h2>Si se nos escapa algo, lo&nbsp;pagamos</h2><p>Hasta 3.000 € el primer año, por cualquier defecto que debía estar en la lista y no estaba. Lo firmas con las llaves.</p><a class="boton claro" href="#reserva">Reservar visita</a></div>
+    </div>
+    <div class="canica" id="canica" aria-hidden="true"><i></i><b></b></div>
+  </div>
+</section>
+
+<section id="reserva">
+  <form id="formulario" novalidate>
+    <div class="cab-form">
+      <h2>Ven a verle los&nbsp;defectos</h2>
+      <p>Te damos la lista en papel y vas comprobándola con la aparejadora. Cuarenta minutos, sin compromiso.</p>
+    </div>
+    <fieldset class="g-casa"><legend>Qué casa</legend><div id="op-casa"></div></fieldset>
+    <fieldset class="g-dia"><legend>Qué día</legend><div id="op-dia"></div></fieldset>
+    <fieldset class="g-hora"><legend>A qué hora</legend><div id="op-hora"></div></fieldset>
+    <div class="datos">
+      <label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name"></label>
+      <label for="telefono">Tu teléfono<input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel"></label>
+      <p class="aviso" id="aviso" role="alert"></p>
+      <button class="boton" id="enviar" type="submit">Reservar la visita</button>
+      <p class="resumen" id="resumen"></p>
+    </div>
+  </form>
+  <div class="hecho" id="hecho" hidden tabindex="-1">
+    <img src="img/llave.webp" width="900" height="700" alt="Llave de arcilla amarilla con una etiqueta roja">
+    <div><h2>Visita reservada</h2><p id="hecho-t"></p><button class="enlace" type="button" id="cambiar">Cambiar la visita</button></div>
+  </div>
+  <div class="vender">
+    <h3>¿Vendes la tuya?</h3>
+    <p>Te decimos en dos horas qué le pasa y cuánto pedir. Cobramos el 3 % cuando se vende, y al comprador nada.</p>
+    <a class="enlace" href="mailto:hola@abolla.example">hola@abolla.example</a>
+  </div>
+</section>
+</main>
+
+<footer id="pie">
+  <canvas id="rotulo" role="img" aria-label="Abolla, escrito con letras de arcilla abolladas"></canvas>
+  <div class="datos-pie">
+    <p>Toda casa tiene alguna abolladura.<br>De ahí el nombre.</p>
+    <p>Calle Portales, Logroño<br>De lunes a sábado, de 10:00 a 19:30</p>
+    <p><a href="tel:+34941000000">941 000 000</a><br><a href="mailto:hola@abolla.example">hola@abolla.example</a></p>
+    <p class="nota">Concepto de diseño. Inmobiliaria, casas y precios ficticios.</p>
+  </div>
+</footer>
+
+<div id="barra-movil"><a class="llamar boton claro" href="tel:+34941000000">Llamar</a><a class="res boton" href="#reserva">Reservar visita</a></div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

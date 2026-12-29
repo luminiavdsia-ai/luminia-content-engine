@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-30-a",
+ "carpeta": "sites/2026-12-30-a",
+ "sector": "Inmobiliaria",
+ "ciudad": "Logroño",
+ "negocio": {
+  "nombre": "elige tú un nombre corto y propio (ficticio, que no exista como marca)",
+  "ciudad": "Logroño",
+  "propuesta": "Un negocio de inmobiliaria en Logroño con un servicio diferencial concreto que tú defines y que la web hace evidente."
+ },
+ "estilo": "Orgánico táctil (references/estilos-web-avanzados.md)",
+ "formatos_video": [
+  "sector",
+  "errores"
+ ],
+ "momentos_video": [
+  "un momento «guau» en el hero que se vea al hacer scroll",
+  "la acción principal del negocio (reservar, pedir, llamar) en móvil con botones reales",
+  "tres decisiones de diseño que corrigen errores típicos de las webs del sector"
+ ],
+ "huellas_recientes": [
+  "Raxenta: pantalla-partida, bruma-ria-pizarra-mandarina, Mona Sans expandida, hero butaca en una habitación tras un cristal acanalado que se co",
+  "Renglo: tipografica, papel-termico-tinta-rosa-fin-de-rollo, Special Gothic Condensed One, hero ticket de la compra en papel térmico que sube impreso desde ",
+  "Perpalo: tarjetas, cielo-poniente-berenjena-tomate-melon, Boldonse, hero barra olímpica suspendida con cinco discos de colores separa",
+  "Trujaz: otra, hormigon-garnacha-rosado-macabeo-vermut, Dela Gothic One, hero interior de un depósito de hormigón lleno de garnacha; el sc",
+  "Pisalba: foto-a-sangre, arena-humeda-cal-fria-verde-sargazo, Libre Caslon Display, hero arena recién rastrillada vista desde arriba, con los surcos ",
+  "Quedria: otra, petroleo-noche-celadon-naranja-vumetro, Michroma, hero tejados de Madrid trazados con líneas de barrido que vibran "
+ ],
+ "nota": "Web de demostración para los vídeos de Luminia: carísima, futurista y de estudio premiado, nada que parezca hecho con IA. Respeta el modo grabación (sin Lenis si navigator.webdriver). Escenas WebGL: que funcionen grabadas a escala 1,5."
+}

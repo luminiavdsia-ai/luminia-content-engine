@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-30-a",
+  "nombre": "Abolla",
+  "sector": "inmobiliaria",
+  "ciudad": "Logroño",
+  "funcion": "reservar una visita con la lista de defectos en la mano: una aparejadora revisa cada casa antes de anunciarla, se publica primero lo malo con lo que cuesta arreglarlo y el total a pagar con impuestos y notaría",
+  "estilo": "organico-tactil",
+  "estructura": "foto-a-sangre",
+  "paleta": { "familia": "pera-tomate-tinta-verde-rubor", "modo": "claro", "colores": ["#CBD65A", "#E8532F", "#1B2A17", "#F7C9C4"] },
+  "tipografias": { "titulos": "Bagel Fat One", "texto": "Reddit Sans" },
+  "imagen": "3d",
+  "hero": "casa de arcilla con abolladuras de pulgar que gira al hacer scroll mientras se señalan sus cuatro defectos; después el tejado se levanta, la fachada se abre en dos hojas como una casa de muñecas y la vista entra recta en el salón",
+  "movimiento": "alta",
+  "efecto": "casa-de-arcilla-que-se-abre"
+}

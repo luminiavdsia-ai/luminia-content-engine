@@ -1,0 +1,12 @@
+{
+  "proveedor": "Maquetas propias modeladas y renderizadas con Blender (taller/*.py)",
+  "busquedas": [
+    { "q": "empty apartment living room", "uso": "vistas; ninguna usada" },
+    { "q": "apartment balcony light", "uso": "vistas; ninguna usada" },
+    { "q": "old wooden floor room window", "uso": "vistas; ninguna usada" },
+    { "q": "modern kitchen window light", "uso": "vistas; ninguna usada" },
+    { "q": "clay house model", "uso": "vistas; ninguna usada" },
+    { "q": "plasticine texture", "uso": "descargada para comprobar; ninguna usada" }
+  ],
+  "motivo": "Los interiores de stock no se parecían entre sí ni a un piso de Logroño, y ninguno enseñaba un defecto. La dirección no depende de fotos."
+}

@@ -1,0 +1,14 @@
+{
+  "imagenes": [
+    { "archivo": "img/hero/*, img/hero-movil/*, img/*.webp", "fuente": "Propia, modelada y renderizada con Blender 5.3.1 (taller/arcilla.py, casa.py, objetos.py)", "licencia": "Obra propia de Luminia. Blender es GPL y no limita el uso de los renders", "nota": "Sin personas, marcas ni modelos de terceros" }
+  ],
+  "tipografias": [
+    { "nombre": "Bagel Fat One", "licencia": "SIL OFL 1.1", "fuente": "Google Fonts", "uso": "títulos, cifras y rótulo de arcilla" },
+    { "nombre": "Reddit Sans", "licencia": "SIL OFL 1.1", "fuente": "Google Fonts", "uso": "texto" }
+  ],
+  "iconos": [],
+  "librerias": [
+    { "nombre": "GSAP y ScrollTrigger", "licencia": "GSAP Standard License (gratuita)" },
+    { "nombre": "Lenis", "licencia": "MIT" }
+  ]
+}

@@ -1,0 +1,2 @@
+{ "carpeta":"sites/2026-12-30-a","dispositivo":"movil","escala":1,"fps":30,"duracion":30,"inicio":1,
+ "scroll":[{"t":0,"y":0},{"t":0.6,"y":0},{"t":11,"y":"#casas","curva":"lineal"},{"t":18,"y":"#precio","curva":"lineal"},{"t":21,"y":"#revision","curva":"lineal"},{"t":27,"y":"#reserva","curva":"lineal"},{"t":30,"y":99999,"curva":"lineal"}] }

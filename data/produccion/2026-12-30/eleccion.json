@@ -1,0 +1,44 @@
+{
+ "dia": "2026-12-30",
+ "web": {
+  "id": "2026-12-30-a",
+  "carpeta": "sites/2026-12-30-a",
+  "sector": "Inmobiliaria",
+  "sector_id": "inmobiliaria",
+  "grupo": "inmobiliario",
+  "ciudad": "Logroño",
+  "estilo": "Orgánico táctil"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2026-12-30-A",
+   "formato": "sector",
+   "gancho_tipo": "dato",
+   "gancho_intensidad": "media",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-tauro-596",
+   "precio_en_voz": false
+  },
+  {
+   "franja": "B",
+   "id": "2026-12-30-B",
+   "formato": "errores",
+   "gancho_tipo": "provocacion",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-better-times-are-coming-173",
+   "precio_en_voz": false
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+{ "carpeta":"sites/2026-12-30-a","dispositivo":"escritorio","escala":1,"fps":30,"duracion":40,"inicio":1,
+ "scroll":[{"t":0,"y":0},{"t":0.8,"y":0},{"t":15,"y":"#casas","curva":"lineal"},{"t":17,"y":"#casa"},{"t":18,"y":"#bloque"},{"t":19.4,"y":"#bloque","desfase":300},{"t":20.6,"y":"#atico"},{"t":21.6,"y":"#atico","desfase":300},{"t":22.8,"y":"#bajo"},{"t":23.6,"y":"#bajo"},{"t":29,"y":"#revision","curva":"lineal"},{"t":36.5,"y":"#reserva","curva":"lineal"},{"t":37.6,"y":"#reserva"},{"t":39.2,"y":99999},{"t":40,"y":99999}] }
