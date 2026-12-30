@@ -187,6 +187,7 @@
   },
   {
    "tipo": "macro",
+   "etiquetaTop": 500,
    "compases": 2,
    "pieza": {
     "w": 226,
@@ -210,6 +211,7 @@
   },
   {
    "tipo": "movil",
+   "etiquetaTop": 525,
    "compases": 2,
    "clip": "clips/amengua/noche-movil-a.mp4",
    "recorte": 0.6,
@@ -226,6 +228,7 @@
   },
   {
    "tipo": "cierre",
+   "luz": true,
    "compases": 3,
    "pregunta": {
     "id": "a5",
