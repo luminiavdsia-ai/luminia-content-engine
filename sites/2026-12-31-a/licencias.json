@@ -1,0 +1,16 @@
+{
+  "imagenes": [
+    { "archivo": "modelos/*.bin", "fuente": "Propia, modelada con Blender 5.3.1 (taller/modelos.py)", "licencia": "Obra propia de Luminia", "nota": "Sin personas, marcas ni modelos de terceros" },
+    { "archivo": "icono.svg", "fuente": "Propia", "licencia": "Obra propia de Luminia" }
+  ],
+  "tipografias": [
+    { "nombre": "Besley", "licencia": "SIL OFL 1.1", "fuente": "Google Fonts", "uso": "títulos, reloj y cifras" },
+    { "nombre": "Gantari", "licencia": "SIL OFL 1.1", "fuente": "Google Fonts", "uso": "texto e interfaz" }
+  ],
+  "iconos": [ { "nombre": "phone (Lucide)", "licencia": "ISC" } ],
+  "librerias": [
+    { "nombre": "Three.js", "licencia": "MIT" },
+    { "nombre": "GSAP, ScrollTrigger y SplitText", "licencia": "GSAP Standard License (gratuita)" },
+    { "nombre": "Lenis", "licencia": "MIT" }
+  ]
+}

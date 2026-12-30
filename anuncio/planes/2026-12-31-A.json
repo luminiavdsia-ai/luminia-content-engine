@@ -1,0 +1,253 @@
+{
+ "id": "2026-12-31-A",
+ "formato": "antes-despues",
+ "negocio": "Amengua",
+ "url": "concepto-amengua.luminiadesign.com",
+ "webOscura": true,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "media",
+ "tema": "oscuro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.4,
+   "style": 0.4
+  },
+  "etiqueta": "confident"
+ },
+ "musica": {
+  "archivo": "music/mixkit-deep-urban-623.mp3",
+  "desde": 15.96,
+  "bpm": 124,
+  "titulo": "Deep Urban",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/amengua/hero-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-31-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 6.5,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 1.2,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 6.5,
+      "y": 900,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/amengua/guau-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-31-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 900,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 900,
+      "curva": "suave"
+     },
+     {
+      "t": 4.6,
+      "y": 3000,
+      "curva": "suave"
+     },
+     {
+      "t": 8,
+      "y": 3250,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/amengua/ventana-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-31-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 4,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 17914,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 3.35,
+      "tipo": "click",
+      "selector": ".libre[data-c=\"2\"][data-h=\"23:00\"]"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/amengua/noche-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-31-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 5450,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 5550,
+      "curva": "suave"
+     },
+     {
+      "t": 5,
+      "y": 7300,
+      "curva": "lineal"
+     },
+     {
+      "t": 7,
+      "y": 7700,
+      "curva": "suave"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "antes-despues",
+   "compases": 2,
+   "antes": "clips/antes/amengua-2012.png",
+   "clip": "clips/amengua/hero-a.mp4",
+   "recorte": 0.5,
+   "cambio": 1.2,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "confident",
+    "texto": "Tu trabajo es bueno. Tu web debe parecerlo.",
+    "pantalla": "Tu trabajo es bueno. \n Tu web debe parecerlo.",
+    "grad": [
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/amengua/guau-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "curious",
+    "texto": "Así tu cliente se queda y quiere saber más.",
+    "pantalla": "Así tu cliente se queda \n y quiere saber más.",
+    "grad": [
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "macro",
+   "compases": 2,
+   "pieza": {
+    "w": 226,
+    "h": 176,
+    "x": 0.726,
+    "y": 0.519
+   },
+   "toque": 6,
+   "clip": "clips/amengua/ventana-a.mp4",
+   "recorte": 1.5,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Y elige hora sin tener que llamarte.",
+    "pantalla": "Y elige hora \n sin tener que llamarte.",
+    "grad": [
+     6
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "clip": "clips/amengua/noche-movil-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Y en su móvil te ves igual de bien.",
+    "pantalla": "Y en su móvil \n te ves igual de bien.",
+    "grad": [
+     3
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Tu web está a tu altura?",
+    "pantalla": "¿Tu web está \n a tu altura?",
+    "grad": [
+     4,
+     5
+    ]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "confident",
+    "texto": "Escríbenos «web». Webs desde seiscientos euros más IVA.",
+    "pantalla": "Escríbenos «WEB». \n Webs desde 600 € + IVA",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

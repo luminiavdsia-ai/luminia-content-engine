@@ -1,0 +1,12 @@
+{
+  "proveedor": "Modelos 3D propios (taller/modelos.py) dibujados en directo con Three.js",
+  "busquedas": [
+    { "q": "chair clothes night", "uso": "consultada; ninguna usada" },
+    { "q": "bedside lamp night", "uso": "consultada; ninguna usada" },
+    { "q": "shadow wall plaster", "uso": "consultada; ninguna usada" },
+    { "q": "santander spain night", "uso": "consultada; ninguna usada" },
+    { "q": "dark empty room lamp", "uso": "consultada; ninguna usada" },
+    { "q": "wood floor texture dark", "uso": "consultada; ninguna usada" }
+  ],
+  "motivo": "Los resultados no mostraban la idea de la web (una sombra que resulta ser una silla con ropa) ni Santander de noche. La dirección no depende de fotos."
+}

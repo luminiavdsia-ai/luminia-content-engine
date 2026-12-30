@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amengua · Consulta de psicología de noche en Santander</title>
+<meta name="description" content="Consulta de psicología en Santander que abre de 21:00 a 3:00. En persona o por videollamada, 64 € la sesión. Mira qué horas quedan libres esta semana.">
+<meta name="theme-color" content="#13110D">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:wght@400;500&family=Gantari:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#reserva">Ir a las horas libres</a>
+<canvas id="lienzo" aria-hidden="true"></canvas>
+
+<header id="cabecera">
+  <a class="logo" href="#hero" aria-label="Amengua, inicio">Amengua</a>
+  <nav aria-label="Principal"><a href="#noche">La noche</a><a href="#repisa">Lo que llega</a><a href="#precio">Precio</a></nav>
+  <a class="boton chico" href="#reserva">Ver horas libres</a>
+</header>
+
+<main>
+<section id="hero" aria-label="Presentación">
+  <div class="fijo">
+    <h1 id="titular">De noche<br>todo parece<br>más grande</h1>
+    <div class="pie-hero" id="pie-hero">
+      <p>Consulta de psicología en Santander. Abrimos de 21:00 a&nbsp;3:00.</p>
+      <a class="boton" href="#reserva">Ver horas libres</a>
+    </div>
+    <div class="revelado" id="revelado">
+      <h2>Era la ropa de&nbsp;ayer</h2>
+      <p>En Amengua hacemos esto con lo que no te deja dormir: encender una luz, acercarnos y ver qué tamaño tiene.</p>
+    </div>
+  </div>
+</section>
+
+<section id="noche" aria-label="Una noche en la consulta">
+  <div class="fijo" id="noche-fijo">
+    <div class="capa dia"><div class="reloj" aria-hidden="true"></div><div class="horas"></div></div>
+    <div class="capa oscura" aria-hidden="true"><div class="reloj"></div><div class="horas"></div></div>
+  </div>
+</section>
+
+<section id="repisa" aria-label="Lo que llega de madrugada">
+  <div class="fijo">
+    <div class="pared" data-i="0"><p class="idea">Me van a&nbsp;echar</p><p class="cosa">Un sobre del trabajo, sin abrir desde el martes</p></div>
+    <div class="pared" data-i="1"><p class="idea">Ya no me quiere nadie</p><p class="cosa">Un mensaje leído a las 23:10 y sin contestar</p></div>
+    <div class="pared" data-i="2"><p class="idea">Voy a estar solo siempre</p><p class="cosa">Un vaso en el que antes había dos cepillos</p></div>
+    <div class="pared" data-i="3"><p class="idea">No voy a saber hacerlo</p><p class="cosa">Un chupete a las 3:40, otra vez</p></div>
+    <p class="cierre" id="cierre-repisa">No decimos que sea poco. Decimos que con luz se puede mirar.</p>
+  </div>
+</section>
+
+<section id="precio">
+  <div class="cab">
+    <h2>De noche no cobramos&nbsp;más</h2>
+    <p>Te atiende siempre la misma persona, con título de psicología sanitaria y sin cambiarte de cara cada semana.</p>
+  </div>
+  <dl class="tarifas">
+    <div><dt>Primera llamada<span>15 minutos, para contarnos qué pasa y decidir si encajamos</span></dt><dd>0 €</dd></div>
+    <div><dt>Sesión en la consulta<span>50 minutos junto a Puertochico, con infusión y el portal encendido</span></dt><dd>64 €</dd></div>
+    <div><dt>Sesión por videollamada<span>50 minutos desde la cocina, en voz baja si hace falta</span></dt><dd>64 €</dd></div>
+    <div class="guardia"><dt>La hora de la una<span>Cada noche dejamos la 1:00 sin dar hasta las 22:00, para quien la necesite ese mismo día</span></dt><dd>64 €</dd></div>
+  </dl>
+  <div class="dudas">
+    <details><summary>¿Tengo que tener insomnio para ir?</summary><p>No. Viene gente que duerme mal, gente que sale tarde de trabajar y gente que solo tiene un rato cuando los niños se acuestan. Si duermes bien y prefieres la noche, también.</p></details>
+    <details><summary>¿Y si a esa hora me quedo dormido?</summary><p>Buena noticia. Si es la primera vez que faltas a una sesión, no la cobramos. Desde la segunda, avísanos cuatro horas antes.</p></details>
+    <details><summary>¿Qué hacéis si no soy para vosotros?</summary><p>Te lo decimos en la primera llamada, que no se paga, y te explicamos qué tipo de profesional te puede ayudar mejor.</p></details>
+  </div>
+</section>
+
+<section id="reserva">
+  <div class="lado">
+    <div id="paso-elegir">
+      <h2>Las ventanas con luz están&nbsp;libres</h2>
+      <p class="intro">Elige noche y hora. Te confirmamos por mensaje, sin llamadas de comprobación.</p>
+      <form id="formulario" novalidate>
+        <p class="elegida" id="elegida" aria-live="polite">Toca una ventana encendida</p>
+        <fieldset class="modo"><legend>¿Dónde?</legend>
+          <label><input type="radio" name="modo" value="en la consulta" checked><span>En la consulta</span></label>
+          <label><input type="radio" name="modo" value="por videollamada"><span>Por videollamada</span></label>
+        </fieldset>
+        <div class="campos">
+          <label for="nombre">Cómo te llamas<input id="nombre" name="nombre" autocomplete="given-name"></label>
+          <label for="telefono">Tu móvil<input id="telefono" name="telefono" inputmode="tel" autocomplete="tel" placeholder="600 000 000"></label>
+        </div>
+        <p class="aviso" id="aviso" role="alert"></p>
+        <button class="boton ancho" id="enviar" type="submit">Reservar</button>
+      </form>
+    </div>
+    <div id="paso-hecho" hidden tabindex="-1">
+      <h2 id="hecho-titulo"></h2>
+      <p class="intro" id="hecho-texto"></p>
+      <button class="enlace" id="cambiar" type="button">Cambiar la hora</button>
+    </div>
+  </div>
+  <div class="edificio">
+    <div class="cornisa"></div>
+    <div class="fachada" id="fachada" role="group" aria-label="Horas de los próximos cinco días"></div>
+    <div class="bajo"><span class="portal"></span><span class="rotulo">Amengua</span></div>
+  </div>
+</section>
+
+<section id="alba" aria-label="Contacto">
+  <div class="fijo">
+    <h2>Ya es de día y la silla sigue&nbsp;ahí</h2>
+    <footer>
+      <address>
+        <a class="tel" href="tel:+34942000000">942 000 000</a>
+        <a href="mailto:hola@amengua.example">hola@amengua.example</a>
+        <span>Puertochico, Santander. De lunes a sábado, de 21:00 a 3:00</span>
+      </address>
+      <p class="urgencia">No somos un servicio de urgencias. Si corres peligro o piensas en hacerte daño, llama al <a href="tel:112">112</a> o al <a href="tel:024">024</a>, a cualquier hora.</p>
+      <p class="concepto">Concepto de diseño. Amengua es una consulta ficticia.</p>
+    </footer>
+  </div>
+</section>
+</main>
+
+<div id="barra" aria-label="Acciones rápidas" role="group">
+  <a class="llamar" href="tel:+34942000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Llamar</a>
+  <a class="res" href="#reserva">Ver horas libres</a>
+</div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="web.js"></script>
+</body>
+</html>

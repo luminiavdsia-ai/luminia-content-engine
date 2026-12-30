@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-31-a",
+  "nombre": "Amengua",
+  "sector": "psicologia",
+  "ciudad": "Santander",
+  "funcion": "reservar una hora de noche: consulta de psicología que solo abre de 21:00 a 3:00, para quien no puede dormir, con las horas libres de la semana encendidas como ventanas de un edificio",
+  "estilo": "inmersivo-3d",
+  "estructura": "tipografica",
+  "paleta": { "familia": "sombra-luz-de-mesilla-azul-madrugada", "modo": "oscuro", "colores": ["#13110D", "#F3C34E", "#FBE9B4", "#A9BFD3"] },
+  "tipografias": { "titulos": "Besley", "texto": "Gantari" },
+  "imagen": "3d",
+  "hero": "sombra enorme de alguien encapuchado en la pared de un dormitorio a oscuras; al hacer scroll la lámpara sube, la sombra mengua y resulta ser una silla con la ropa de ayer",
+  "movimiento": "alta",
+  "efecto": "sombra-que-mengua"
+}

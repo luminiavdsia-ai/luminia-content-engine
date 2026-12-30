@@ -1,0 +1,59 @@
+{
+ "carpeta": "sites/2026-12-31-a",
+ "dispositivo": "escritorio",
+ "escala": 1,
+ "fps": 30,
+ "duracion": 18,
+ "inicio": 2,
+ "scroll": [
+  {
+   "t": 0,
+   "y": 0
+  },
+  {
+   "t": 0.62,
+   "y": 0
+  },
+  {
+   "t": 4.16,
+   "y": 4140,
+   "curva": "lineal"
+  },
+  {
+   "t": 7.28,
+   "y": 8800,
+   "curva": "lineal"
+  },
+  {
+   "t": 12.48,
+   "y": "#precio",
+   "desfase": -900,
+   "curva": "lineal"
+  },
+  {
+   "t": 13.52,
+   "y": "#precio"
+  },
+  {
+   "t": 14.56,
+   "y": "#reserva"
+  },
+  {
+   "t": 15.86,
+   "y": "#reserva"
+  },
+  {
+   "t": 17.42,
+   "y": "#alba",
+   "desfase": 1170,
+   "curva": "suave"
+  }
+ ],
+ "acciones": [
+  {
+   "t": 15.2,
+   "tipo": "click",
+   "selector": ".libre[data-c='1'][data-h='23:00'],.libre[data-c='2'][data-h='23:00']"
+  }
+ ]
+}

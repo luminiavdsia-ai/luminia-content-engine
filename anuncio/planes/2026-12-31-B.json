@@ -1,0 +1,265 @@
+{
+ "id": "2026-12-31-B",
+ "formato": "errores",
+ "negocio": "Amengua",
+ "url": "concepto-amengua.luminiadesign.com",
+ "webOscura": true,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "suave",
+ "tema": "claro",
+ "voz": {
+  "id": "Nh2zY9kknu6z4pZy6FhD",
+  "nombre": "David Martín",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.5,
+   "style": 0.25
+  },
+  "etiqueta": "warmly"
+ },
+ "musica": {
+  "archivo": "music/mixkit-silver-lining-1191.mp3",
+  "desde": 12,
+  "bpm": 100,
+  "titulo": "Silver Lining",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/amengua/hero-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-31-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 150,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 250,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 1100,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/amengua/guau-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-31-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8.5,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 1500,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 1650,
+      "curva": "suave"
+     },
+     {
+      "t": 5,
+      "y": 3100,
+      "curva": "suave"
+     },
+     {
+      "t": 8.5,
+      "y": 3300,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/amengua/precio-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-31-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 15560,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 15650,
+      "curva": "suave"
+     },
+     {
+      "t": 4.5,
+      "y": 16100,
+      "curva": "suave"
+     },
+     {
+      "t": 8,
+      "y": 16180,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/amengua/reserva-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2026-12-31-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 8.5,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 17340,
+      "curva": "suave"
+     },
+     {
+      "t": 2.6,
+      "y": 17340,
+      "curva": "suave"
+     },
+     {
+      "t": 3.8,
+      "y": 17620,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.8,
+      "tipo": "click",
+      "selector": ".libre[data-c=\"2\"][data-h=\"23:00\"]"
+     },
+     {
+      "t": 4.4,
+      "tipo": "click",
+      "selector": ".modo label:nth-of-type(2)"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "clip": "clips/amengua/hero-movil-b.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "b1",
+    "tono": "gancho",
+    "etiqueta": "curious",
+    "texto": "Tres piedras que tu web pone al cliente.",
+    "pantalla": "Tres piedras que tu web \n pone al cliente.",
+    "grad": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "numero": "1",
+   "clip": "clips/amengua/guau-b.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "b2",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Uno: una foto de relleno. Que tu cliente se reconozca.",
+    "pantalla": "Uno: una foto de relleno. \n Que tu cliente se reconozca.",
+    "grad": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "numero": "2",
+   "clip": "clips/amengua/precio-movil-b.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "b3",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Dos: esconder el precio. Si lo ve, llama tranquilo.",
+    "pantalla": "Dos: esconder el precio. \n Si lo ve, llama tranquilo.",
+    "grad": [
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "numero": "3",
+   "clip": "clips/amengua/reserva-movil-b.mp4",
+   "recorte": 0.8,
+   "frase": {
+    "id": "b4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Y tres: un formulario sin fecha. Que elija hora.",
+    "pantalla": "Y tres: un formulario sin fecha. \n Que elija hora.",
+    "grad": [
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "b5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Cuántas de esas pone tu web?",
+    "pantalla": "¿Cuántas de esas \n pone tu web?",
+    "grad": [
+     4,
+     5
+    ]
+   },
+   "cta": {
+    "id": "b6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada \n es gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

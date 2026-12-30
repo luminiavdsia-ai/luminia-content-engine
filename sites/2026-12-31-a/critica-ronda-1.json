@@ -1,0 +1,57 @@
+{
+  "ronda": 1,
+  "aprobada": true,
+  "media": 8.75,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 9,
+    "color_contraste": 8,
+    "espaciado": 8.5,
+    "coherencia_imagenes": 9,
+    "version_movil": 8.5,
+    "factor_quiero_esto": 9,
+    "nivel_premium_movimiento": 9
+  },
+  "veredicto": "Aprobada. La sombra que mengua cuenta el servicio sin explicarlo y el edificio de ventanas convierte la reserva en parte de la idea. Los cambios son retoques; conviene aplicar los tres primeros antes de grabar los vídeos.",
+  "errores_detector": [],
+  "avisos_detector": [
+    {
+      "regla": "border-accent-on-rounded",
+      "gravedad": "warning",
+      "donde": "estilos.css:85 (.cornisa)",
+      "valoracion": "No bloquea: es la cornisa dibujada del edificio, no una tarjeta. Se quita con el cambio 6."
+    },
+    {
+      "regla": "repeating-stripes-gradient",
+      "gravedad": "advisory",
+      "donde": "persiana de la ventana elegida (.v .p)",
+      "valoracion": "Falso positivo: representa las lamas de una persiana."
+    }
+  ],
+  "movimiento": {
+    "estilo": "Inmersivo 3D",
+    "tecnicas_comprobadas": [
+      "Escena 3D fija con cámara y luz ligadas al scroll (hero, cómoda y amanecer)",
+      "Pantalla partida por una sombra diagonal con reloj de 21:00 a 3:00",
+      "Recorrido lateral por la cómoda, con luz que se acerca y se aparta"
+    ],
+    "temblores": "No se aprecian en las hojas de fotogramas revisadas."
+  },
+  "comprobaciones": {
+    "grabacion": "grabar-web.mjs, escritorio, 18 s a 30 fps y escala 0,6 (540 fotogramas). Revisada en hojas de fotogramas: toda a 2 por segundo y dos tramos (hero y cómoda) a 15 por segundo.",
+    "movil": "20 momentos del scroll a 390 px en capturas fijas; no se ha grabado vídeo en móvil.",
+    "reserva": "Aviso de formulario vacío y reserva completa probados en escritorio y móvil.",
+    "desborde_horizontal": "0 px al cargar en 1440 y 390.",
+    "parecido_conceptos_luminia": "Ninguno coincide en 3 o más ejes de huella.",
+    "marcas_personas_relleno": "No se han visto marcas, personas reales ni textos de relleno. El nombre no se ha buscado en registros de marcas.",
+    "no_probado": "Escala 1,5, movimiento reducido y carga sin WebGL (el cambio 4 sale de leer el código)."
+  },
+  "cambios": [
+    "Cabecera en #noche (web.js, tono()): hacia la 1:55 la sombra ya cubre el menú, pero sigue en tinta oscura y los enlaces desaparecen sobre negro. Cambia el umbral pr('noche') < .8 para que pase a claro cuando la diagonal alcance la cabecera. Verificar: grabar #noche del 60 al 85 % y que logotipo y enlaces se lean en todo momento, salvo el cruce de la diagonal.",
+    "Reserva, hora de la una: el precio dice que la 1:00 no se da hasta las 22:00 de ese mismo día, pero el edificio deja reservarla las cinco noches. Muestra la 1:00 de las noches siguientes como guardada (no pulsable, con estilo propio y una nota corta tipo «Se abre a las 22:00») o cambia el texto de la tarifa. Verificar: tarifa, frase del reloj y edificio dicen lo mismo.",
+    "Reserva, horas tras la medianoche: «El viernes 1 a las 0:00» no aclara si es la madrugada del viernes o la del sábado. Usa «La noche del viernes 1, a las 0:00» en el texto elegido, el botón, la confirmación y los aria-label. Verificar con 0:00, 1:00 y 2:00.",
+    "Carga sin WebGL (clase sin3d): si falla crear(), nadie pinta la cómoda y #repisa queda como 760vh casi vacíos; en el hero, el titular no se retira y puede pisar «Era la ropa de ayer». Con .sin3d, reduce la altura de #hero y #repisa y muestra sus textos en flujo normal. Verificar forzando un error en crear().",
+    "Hero en 1440: la punta del pompón asoma en el borde inferior (x≈727, y≈887) y parece una mota de suciedad. Ajusta la cámara de los dos primeros fotogramas clave para que no se vea. De paso, oscurece la pared tras el texto de abajo a la izquierda: junto a él, el contraste baja a unos 3,3:1. Verificar: sin mota en el primer fotograma y 4,5:1 en todo el párrafo.",
+    "Cornisa del edificio (estilos.css:85): sustituye border-bottom por un elemento o pseudoelemento propio, sin combinarlo con border-radius. Verificar: el detector ya no da border-accent-on-rounded y la cornisa se ve igual."
+  ]
+}
