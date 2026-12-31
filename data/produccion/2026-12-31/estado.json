@@ -215,6 +215,33 @@
    "entrada": 14,
    "salida": 3912,
    "cache": 69648
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-31T23:20:31.603Z",
+   "turnos": 22,
+   "coste_usd": 0.20293560000000002,
+   "entrada": 18,
+   "salida": 4531,
+   "cache": 147896
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2026-12-31T23:26:19.244Z",
+   "turnos": 11,
+   "coste_usd": 0.25192539999999997,
+   "entrada": 20,
+   "salida": 3966,
+   "cache": 231094
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2026-12-31T23:32:07.345Z",
+   "turnos": 16,
+   "coste_usd": 0.09153800000000001,
+   "entrada": 8,
+   "salida": 2893,
+   "cache": 30720
   }
  ]
 }
