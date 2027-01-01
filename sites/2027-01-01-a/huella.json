@@ -1,0 +1,15 @@
+{
+  "id": "2027-01-01-a",
+  "nombre": "Briñón",
+  "sector": "centro-estetica",
+  "ciudad": "Pamplona",
+  "funcion": "reservar depilación láser que se paga por el pelo que queda: antes de cada sesión se cuenta el pelo de un cuadrado de dos centímetros y el importe baja en la misma proporción",
+  "estilo": "galeria-cinetica",
+  "estructura": "bento",
+  "paleta": { "familia": "malva-nectarina-lima-ciruela", "modo": "claro", "colores": ["#C9B5EA", "#2E0B26", "#F0895F", "#C3D94A", "#F7A3BD"] },
+  "tipografias": { "titulos": "Rozha One", "texto": "Anek Latin" },
+  "imagen": "3d",
+  "hero": "melocotón peludo gigante que pasa seis veces por un aro de luz al hacer scroll; en cada pasada se le cae parte del pelo y baja el importe, hasta quedar liso como una nectarina, y la vista entra recta en su piel",
+  "movimiento": "alta",
+  "efecto": "melocoton-que-se-depila"
+}

@@ -1,0 +1,16 @@
+{
+  "imagenes": [
+    { "archivo": "img/*.webp", "fuente": "Propia, generada con fruta.js y taller/piezas.sh", "licencia": "Obra propia de Luminia", "nota": "Sin personas, marcas ni modelos de terceros" },
+    { "archivo": "icono.svg", "fuente": "Propia", "licencia": "Obra propia de Luminia" }
+  ],
+  "tipografias": [
+    { "nombre": "Rozha One", "licencia": "SIL OFL 1.1", "fuente": "Google Fonts", "uso": "títulos, importes y logotipo" },
+    { "nombre": "Anek Latin", "licencia": "SIL OFL 1.1", "fuente": "Google Fonts", "uso": "texto e interfaz" }
+  ],
+  "iconos": [ { "nombre": "phone (Lucide)", "licencia": "ISC" } ],
+  "librerias": [
+    { "nombre": "Three.js", "licencia": "MIT" },
+    { "nombre": "GSAP y ScrollTrigger", "licencia": "GSAP Standard License (gratuita)" },
+    { "nombre": "Lenis", "licencia": "MIT" }
+  ]
+}

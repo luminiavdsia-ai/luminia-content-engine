@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briñón · Depilación láser en Pamplona que se paga por el pelo que queda</title>
+<meta name="description" content="Depilación láser en Pamplona. Contamos el pelo antes de cada sesión y el importe baja con él. El primer recuento no cuesta nada.">
+<meta name="theme-color" content="#C9B5EA">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<a class="salto" href="#reserva">Ir a la reserva</a>
+
+<header class="cab" id="cab">
+  <a class="logo" href="#hero">Briñón</a>
+  <nav aria-label="Principal">
+    <a class="en" href="#cuenta">Cómo contamos</a>
+    <a class="en" href="#zonas">Zonas y precios</a>
+    <a class="en" href="#noes">Cuándo decimos no</a>
+    <a class="boton chico" href="#reserva">Reservar</a>
+  </nav>
+</header>
+
+<main>
+<section id="hero" aria-label="Briñón, depilación láser en Pamplona">
+  <div class="fijo">
+    <p class="palabron" id="palabron" aria-hidden="true"><span><i>B</i><i>r</i><i>i</i><i>ñ</i></span><span id="hueco"></span><span><i>n</i></span></p>
+    <h1 id="titular"><span>Pagas </span><span>por el pelo </span><span>que queda</span></h1>
+    <canvas id="lienzo-hero" aria-hidden="true"></canvas>
+    <img class="foto-quieta" src="img/melocoton.webp" alt="Melocotón cubierto de pelo largo" width="1000" height="1000">
+    <div class="entrada" id="entrada">
+      <p>Depilación láser en Pamplona. Antes de cada sesión contamos el pelo que te queda, y el importe baja con él.</p>
+      <a class="boton" href="#reserva">Reservar mi recuento</a>
+    </div>
+    <div class="marcador" id="marcador" aria-hidden="true">
+      <div class="m-izq"><p class="m-ses" id="m-ses">Sesión 1</p><p class="m-pie" id="m-queda">Te queda el 100 % del pelo</p></div>
+      <div class="m-der"><p class="m-pre"><span id="m-eur">60</span> €</p><p class="m-pie">por medias piernas</p></div>
+    </div>
+    <div class="definicion" id="definicion">
+      <p>En Navarra, a la nectarina se la llama briñón. Es un melocotón sin un solo pelo.</p>
+    </div>
+  </div>
+</section>
+
+<section id="cuenta" aria-labelledby="t-cuenta">
+  <div class="fijo">
+    <canvas id="lienzo-piel" aria-hidden="true"></canvas>
+    <div class="c-texto">
+      <h2 id="t-cuenta">Contamos pelo a&nbsp;pelo</h2>
+      <div class="c-pasos">
+        <p id="c-uno">Apoyamos una plantilla de dos centímetros sobre tu piel, la ampliamos en pantalla y contamos contigo delante. Lo que salga el primer día es tu cien por cien.</p>
+        <p id="c-dos">Seis semanas después volvemos al mismo cuadrado. Si quedan 54 pelos de 75, pagas el 72 %: de 60 € bajas a 43 €.</p>
+      </div>
+    </div>
+    <p class="c-cifra"><span id="c-num">75</span> <small>pelos</small></p>
+  </div>
+</section>
+
+<section id="zonas" aria-labelledby="t-zonas">
+  <div class="fijo">
+    <div class="pista" id="pista">
+      <div class="sala intro" style="--f:var(--lima)"><h2 id="t-zonas">Aquí todo pasa por&nbsp;el&nbsp;aro</h2></div>
+      <article class="sala" data-sala style="--f:var(--lima)">
+        <h3 class="gigante">Axilas</h3><img class="foto-quieta" src="img/kiwi.webp" alt="Kiwi a medio depilar" loading="lazy" width="800" height="800">
+        <div class="ficha"><p>Un cuarto de hora. De 35 € en la primera sesión a 3 € en la sexta.</p><a class="boton" href="#reserva" data-zona="axilas">Reservar axilas</a></div>
+      </article>
+      <article class="sala" data-sala style="--f:var(--pulpa)">
+        <h3 class="gigante">Espalda</h3><img class="foto-quieta" src="img/coco.webp" alt="Coco a medio depilar" loading="lazy" width="800" height="800">
+        <div class="ficha"><p>Tres cuartos de hora boca abajo. De 80 € en la primera sesión a 7 € en la sexta.</p><a class="boton" href="#reserva" data-zona="espalda">Reservar espalda</a></div>
+      </article>
+      <article class="sala" data-sala style="--f:var(--rosa)">
+        <h3 class="gigante">Ingles</h3><img class="foto-quieta" src="img/rambutan.webp" alt="Rambután a medio depilar" loading="lazy" width="800" height="800">
+        <div class="ficha"><p>Veinte minutos. Hasta donde tú digas. De 45 € en la primera sesión a 4 € en la sexta.</p><a class="boton" href="#reserva" data-zona="ingles">Reservar ingles</a></div>
+      </article>
+      <article class="sala osc" data-sala style="--f:var(--ciruela)">
+        <h3 class="gigante">Labio</h3><img class="foto-quieta" src="img/membrillo.webp" alt="Membrillo a medio depilar" loading="lazy" width="800" height="800">
+        <div class="ficha"><p>Cinco minutos, lo que dura un café. De 25 € en la primera sesión a 2 € en la sexta.</p><a class="boton" href="#reserva" data-zona="labio">Reservar labio</a></div>
+      </article>
+    </div>
+    <div class="caja" id="caja">
+      <div class="rejilla" id="rejilla">
+        <div class="tit"><h3>Zonas y precios</h3><p>La primera sesión y la sexta, si el pelo baja como suele.</p></div>
+        <a class="c-mem" href="#reserva" data-zona="labio"><b>Labio superior</b><i>de 25 € a 2 €</i><img class="foto-quieta" src="img/membrillo.webp" alt="" loading="lazy" width="800" height="800"></a>
+        <a class="c-coc" href="#reserva" data-zona="espalda"><b>Espalda</b><i>de 80 € a 7 €</i><img src="img/coco.webp" alt="" width="800" height="800"></a>
+        <a class="c-pie" href="#reserva" data-zona="medias"><b>Medias piernas</b><i>de 60 € a 5 €</i><img src="img/melocoton-medio.webp" alt="" width="1000" height="1000"></a>
+        <a class="c-rin" href="#reserva" data-zona="ingles"><b>Ingles</b><i>de 45 € a 4 €</i><img src="img/rambutan.webp" alt="" width="800" height="800"></a>
+        <a class="c-kiw" href="#reserva" data-zona="axilas"><b>Axilas</b><i>de 35 € a 3 €</i><img src="img/kiwi.webp" alt="" width="800" height="800"></a>
+        <a class="c-ent" href="#reserva" data-zona="enteras"><b>Piernas enteras</b><i>de 95 € a 9 €</i><img src="img/melocoton.webp" alt="" width="1000" height="1000"></a>
+        <a class="c-bra" href="#reserva" data-zona="brazos"><b>Brazos</b><i>de 50 € a 5 €</i><img src="img/membrillo.webp" alt="" width="800" height="800"></a>
+        <a class="c-car" href="#reserva" data-zona="cara"><b>Cara completa</b><i>de 55 € a 5 €</i><img src="img/brinon.webp" alt="" width="1400" height="1400"></a>
+      </div>
+    </div>
+    <canvas id="lienzo-zonas" aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<section id="noes" aria-labelledby="t-noes">
+  <h2 id="t-noes">A veces te decimos que no</h2>
+  <ul class="lista">
+    <li><h3>Tienes el pelo blanco</h3><p>El láser busca el color del pelo. En canas y rubios muy claros no lo encuentra, así que no te lo vendemos.</p></li>
+    <li><h3>Vienes de la playa</h3><p>Con la piel recién bronceada esperamos cuatro semanas. Te guardamos el recuento y la hora.</p></li>
+    <li><h3>Hay un tatuaje debajo</h3><p>Nunca disparamos sobre tinta. Lo rodeamos con un centímetro de margen y te lo enseñamos antes.</p></li>
+    <li><h3>Estás embarazada</h3><p>Lo dejamos para después. Lo que ya habías bajado sigue contando cuando vuelvas.</p></li>
+  </ul>
+</section>
+
+<section id="reserva" aria-labelledby="t-reserva">
+  <div class="r-cab"><h2 id="t-reserva">El primer recuento es gratis</h2>
+    <p>Contamos, te decimos el importe y decides si empiezas ese mismo día.</p></div>
+  <form id="formulario" novalidate>
+    <div class="r-campos">
+      <fieldset id="f-zona"><legend>Zona</legend><div class="chips" id="zonas-chips"></div></fieldset>
+      <fieldset id="f-dia"><legend>Día</legend><div class="chips dias" id="dias"></div><p class="error" hidden>Elige un día</p></fieldset>
+      <fieldset id="f-hora"><legend>Hora</legend><div class="chips" id="horas"></div><p class="error" hidden>Elige una hora</p></fieldset>
+      <div class="dos">
+        <div class="campo" id="f-nombre"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="given-name"><p class="error" hidden>Dinos cómo te llamas</p></div>
+        <div class="campo" id="f-tel"><label for="telefono">Móvil</label><input id="telefono" name="telefono" inputmode="tel" autocomplete="tel" placeholder="600 000 000"><p class="error" hidden>Escribe un móvil de nueve cifras</p></div>
+      </div>
+      <button class="boton grande" id="enviar" type="submit">Reservar medias piernas</button>
+    </div>
+    <div class="prevision" aria-live="polite">
+      <div id="prev">
+        <h3 id="p-zona">Medias piernas</h3>
+        <div class="matas" id="matas"></div>
+        <p class="p-total">Las seis sesiones, <strong id="p-total">165 €</strong></p>
+        <p class="p-nota">Es una previsión. Cada día pagas lo que salga en el recuento, nunca más que la primera vez.</p>
+      </div>
+      <div id="hecho" hidden>
+        <h3 id="h-tit" tabindex="-1">Te esperamos</h3>
+        <p id="h-texto"></p>
+        <p>Ven con la zona rasurada del día anterior, sin cera ni pinzas en las últimas cuatro semanas.</p>
+        <button class="enlace" type="button" id="cambiar">Cambiar la reserva</button>
+      </div>
+    </div>
+  </form>
+</section>
+</main>
+
+<footer id="pie">
+  <div class="p-datos">
+    <p class="p-frase">Ven melocotón.<br>Vete briñón.</p>
+    <div class="p-col"><p>Calle Olite, Pamplona<br>Segundo Ensanche</p><p>De lunes a viernes, de 9:30 a 20:30<br>Sábados, de 10:00 a 14:00</p></div>
+    <div class="p-col"><p><a href="tel:948000000">948 000 000</a><br><a href="mailto:hola@brinon-laser.es">hola@brinon-laser.es</a></p><p>Concepto de diseño. Centro, precios y recuentos ficticios.</p></div>
+  </div>
+  <div class="p-fruta"><img id="rueda" src="img/brinon.webp" alt="Nectarina lisa y brillante" loading="lazy" width="1400" height="1400"></div>
+</footer>
+
+<div class="barra" id="barra">
+  <a class="llamar" href="tel:948000000"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Llamar</a>
+  <a class="res" href="#reserva">Reservar recuento</a>
+</div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="web.js"></script>
+</body>
+</html>

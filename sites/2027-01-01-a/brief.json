@@ -1,0 +1,30 @@
+{
+ "id": "2027-01-01-a",
+ "carpeta": "sites/2027-01-01-a",
+ "sector": "Centro de estética",
+ "ciudad": "Pamplona",
+ "negocio": {
+  "nombre": "elige tú un nombre corto y propio (ficticio, que no exista como marca)",
+  "ciudad": "Pamplona",
+  "propuesta": "Un negocio de centro de estética en Pamplona con un servicio diferencial concreto que tú defines y que la web hace evidente."
+ },
+ "estilo": "Galería cinética (references/estilos-web-avanzados.md)",
+ "formatos_video": [
+  "antes-despues",
+  "errores"
+ ],
+ "momentos_video": [
+  "un momento «guau» en el hero que se vea al hacer scroll",
+  "la acción principal del negocio (reservar, pedir, llamar) en móvil con botones reales",
+  "tres decisiones de diseño que corrigen errores típicos de las webs del sector"
+ ],
+ "huellas_recientes": [
+  "Perpalo: tarjetas, cielo-poniente-berenjena-tomate-melon, Boldonse, hero barra olímpica suspendida con cinco discos de colores separa",
+  "Trujaz: otra, hormigon-garnacha-rosado-macabeo-vermut, Dela Gothic One, hero interior de un depósito de hormigón lleno de garnacha; el sc",
+  "Pisalba: foto-a-sangre, arena-humeda-cal-fria-verde-sargazo, Libre Caslon Display, hero arena recién rastrillada vista desde arriba, con los surcos ",
+  "Quedria: otra, petroleo-noche-celadon-naranja-vumetro, Michroma, hero tejados de Madrid trazados con líneas de barrido que vibran ",
+  "Abolla: foto-a-sangre, pera-tomate-tinta-verde-rubor, Bagel Fat One, hero casa de arcilla con abolladuras de pulgar que gira al hacer ",
+  "Amengua: tipografica, sombra-luz-de-mesilla-azul-madrugada, Besley, hero sombra enorme de alguien encapuchado en la pared de un dormi"
+ ],
+ "nota": "Web de demostración para los vídeos de Luminia: carísima, futurista y de estudio premiado, nada que parezca hecho con IA. Respeta el modo grabación (sin Lenis si navigator.webdriver). Escenas WebGL: que funcionen grabadas a escala 1,5."
+}

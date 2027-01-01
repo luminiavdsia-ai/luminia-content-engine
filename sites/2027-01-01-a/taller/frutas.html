@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Taller de fruta</title><body style="margin:0;background:transparent"><canvas id="c" style="display:block;width:100vw;height:100vh"></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+// Banco de pruebas: ?f=melocoton&paso=2.5 | &corte=0.2 | &rx&ry&rz | &aro=1
+import { THREE, crearFruta, crearAro, crearRender, estudio } from '../fruta.js';
+const q=new URLSearchParams(location.search), n=(k,d)=>q.has(k)?+q.get(k):d;
+if(q.get('bg'))document.body.style.background='#'+q.get('bg');
+const r=crearRender(document.getElementById('c'),3); r.setSize(innerWidth,innerHeight,false);
+const e=new THREE.Scene(), cam=new THREE.PerspectiveCamera(20,innerWidth/innerHeight,.1,100); cam.position.z=n('z',9); estudio(r,e);
+const f=crearFruta(q.get('f')||'melocoton',{modo:q.has('corte')?1:0}); e.add(f.grupo); f.giro.rotation.set(n('rx',.35),n('ry',0),n('rz',0)); f.U.uEje.value.set(0,Math.cos(n('rx',.35)),Math.sin(n('rx',.35)));
+if(q.has('corte')){f.U.uEje.value.set(1,0,0);f.U.uCorte.value=n('corte',-9);f.U.uAro.value=f.U.uCorte.value;} else f.U.uPaso.value=n('paso',0);
+const a=crearAro(); if(q.has('aro')){a.rotation.x=n('rx',.35);a.position.copy(f.U.uEje.value).multiplyScalar(n('aro',0));e.add(a);f.U.uAro.value=n('aro',0);f.U.uLuz.value=1;}
+f.sincronizar(cam,innerHeight*r.getPixelRatio()); const t0=performance.now(); r.render(e,cam); r.getContext().finish(); window.listo=performance.now()-t0;
+</script></body></html>

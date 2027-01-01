@@ -1,0 +1,2 @@
+{ "carpeta": "sites/2027-01-01-a", "dispositivo": "escritorio", "escala": 1, "fps": 30, "duracion": 32, "inicio": 2.5,
+  "scroll": [ {"t":0,"y":0},{"t":0.8,"y":0},{"t":11,"y":"#cuenta","curva":"lineal"},{"t":15,"y":"#zonas","curva":"lineal"},{"t":26,"y":"#noes","desfase":-900,"curva":"lineal"},{"t":27.5,"y":"#noes"},{"t":29,"y":"#reserva"},{"t":30,"y":"#reserva"},{"t":31.6,"y":"#pie","curva":"suave"} ] }

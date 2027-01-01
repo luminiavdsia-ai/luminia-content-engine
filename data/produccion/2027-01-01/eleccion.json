@@ -1,0 +1,44 @@
+{
+ "dia": "2027-01-01",
+ "web": {
+  "id": "2027-01-01-a",
+  "carpeta": "sites/2027-01-01-a",
+  "sector": "Centro de estética",
+  "sector_id": "centro-estetica",
+  "grupo": "belleza",
+  "ciudad": "Pamplona",
+  "estilo": "Galería cinética"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2027-01-01-A",
+   "formato": "antes-despues",
+   "gancho_tipo": "afirmacion",
+   "gancho_intensidad": "media",
+   "intensidad": "media",
+   "tema": "oscuro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-dub-techno-groove-133",
+   "precio_en_voz": true
+  },
+  {
+   "franja": "B",
+   "id": "2027-01-01-B",
+   "formato": "errores",
+   "gancho_tipo": "lista",
+   "gancho_intensidad": "media",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-minimal-emotion-160",
+   "precio_en_voz": false
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "dia": "2027-01-01",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2027-01-01T11:16:29.261Z",
+   "dato": {
+    "dia": "2027-01-01",
+    "web": {
+     "id": "2027-01-01-a",
+     "carpeta": "sites/2027-01-01-a",
+     "sector": "Centro de estética",
+     "sector_id": "centro-estetica",
+     "grupo": "belleza",
+     "ciudad": "Pamplona",
+     "estilo": "Galería cinética"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2027-01-01-A",
+      "formato": "antes-despues",
+      "gancho_tipo": "afirmacion",
+      "gancho_intensidad": "media",
+      "intensidad": "media",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-dub-techno-groove-133",
+      "precio_en_voz": true
+     },
+     {
+      "franja": "B",
+      "id": "2027-01-01-B",
+      "formato": "errores",
+      "gancho_tipo": "lista",
+      "gancho_intensidad": "media",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-minimal-emotion-160",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2027-01-01T11:16:31.843Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-dub-techno-groove-133.mp3",
+     "desde": 2.04,
+     "bpm": 123,
+     "mixkit": "mixkit-dub-techno-groove-133"
+    },
+    "B": {
+     "archivo": "music/mixkit-minimal-emotion-160.mp3",
+     "desde": 2.29,
+     "bpm": 128,
+     "mixkit": "mixkit-minimal-emotion-160"
+    }
+   }
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2027-01-01T12:46:34.328Z",
+   "error": ""
+  }
+ ]
+}

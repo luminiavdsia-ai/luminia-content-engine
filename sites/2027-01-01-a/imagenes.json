@@ -1,0 +1,12 @@
+{
+  "proveedor": "Modelos propios en Three.js (fruta.js); las imágenes fijas de img/ salen de esos mismos modelos (taller/piezas.sh)",
+  "busquedas": [
+    { "q": "peach fuzz macro", "uso": "consultada; ninguna usada" },
+    { "q": "nectarine fruit", "uso": "sin resultados válidos" },
+    { "q": "beauty salon interior", "uso": "consultada; ninguna usada" },
+    { "q": "laser hair removal", "uso": "sin resultados válidos" },
+    { "q": "kiwi fruit skin", "uso": "consultada; ninguna usada" },
+    { "q": "rambutan", "uso": "sin resultados válidos" }
+  ],
+  "motivo": "No hay fotos que cuenten el servicio (pagar por el pelo que queda) sin personas. La dirección usa fruta modelada con pelo real en geometría."
+}
