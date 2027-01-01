@@ -1,0 +1,148 @@
+{
+ "dia": "2027-01-02",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:03:23.387Z",
+   "dato": {
+    "dia": "2027-01-02",
+    "web": {
+     "id": "2027-01-02-a",
+     "carpeta": "sites/2027-01-02-a",
+     "sector": "Óptica",
+     "sector_id": "optica",
+     "grupo": "salud",
+     "ciudad": "Palma",
+     "estilo": "Editorial cinético"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2027-01-02-A",
+      "formato": "sector",
+      "gancho_tipo": "problema-solucion",
+      "gancho_intensidad": "media",
+      "intensidad": "suave",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-pop-track-03-729",
+      "precio_en_voz": false
+     },
+     {
+      "franja": "B",
+      "id": "2027-01-02-B",
+      "formato": "detalle",
+      "gancho_tipo": "reto",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-before-the-dawn-619",
+      "precio_en_voz": true
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:03:26.023Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-pop-track-03-729.mp3",
+     "desde": 6.66,
+     "bpm": 109,
+     "mixkit": "mixkit-pop-track-03-729"
+    },
+    "B": {
+     "archivo": "music/mixkit-before-the-dawn-619.mp3",
+     "desde": 2.11,
+     "bpm": 115,
+     "mixkit": "mixkit-before-the-dawn-619"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:28:46.029Z",
+   "dato": {
+    "carpeta": "sites/2027-01-02-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:36:51.661Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8.56
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:38:43.535Z",
+   "dato": {
+    "ids": [
+     "2027-01-02-A",
+     "2027-01-02-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:39:50.477Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2027-01-01T18:28:44.986Z",
+   "turnos": 62,
+   "coste_usd": 3.6000000000000005,
+   "entrada": 46,
+   "salida": 76942,
+   "cache": 2197440
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2027-01-01T18:36:50.704Z",
+   "turnos": 38,
+   "coste_usd": 0.9865162000000002,
+   "entrada": 26,
+   "salida": 8273,
+   "cache": 468881
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2027-01-01T18:38:42.216Z",
+   "turnos": 18,
+   "coste_usd": 0.46312830000000005,
+   "entrada": 18,
+   "salida": 11570,
+   "cache": 378963
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2027-01-01T18:39:49.465Z",
+   "turnos": 22,
+   "coste_usd": 0.3532249,
+   "entrada": 7,
+   "salida": 11943,
+   "cache": 73809
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-01T19:06:33.228Z",
+   "turnos": 21,
+   "coste_usd": 0.20908729999999998,
+   "entrada": 12,
+   "salida": 3949,
+   "cache": 86453
+  }
+ ]
+}

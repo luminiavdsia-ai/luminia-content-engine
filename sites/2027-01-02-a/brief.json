@@ -1,0 +1,30 @@
+{
+ "id": "2027-01-02-a",
+ "carpeta": "sites/2027-01-02-a",
+ "sector": "Óptica",
+ "ciudad": "Palma",
+ "negocio": {
+  "nombre": "elige tú un nombre corto y propio (ficticio, que no exista como marca)",
+  "ciudad": "Palma",
+  "propuesta": "Un negocio de óptica en Palma con un servicio diferencial concreto que tú defines y que la web hace evidente."
+ },
+ "estilo": "Editorial cinético (references/estilos-web-avanzados.md)",
+ "formatos_video": [
+  "sector",
+  "detalle"
+ ],
+ "momentos_video": [
+  "un momento «guau» en el hero que se vea al hacer scroll",
+  "la acción principal del negocio (reservar, pedir, llamar) en móvil con botones reales",
+  "un detalle de diseño que vende, que se pueda enseñar en primer plano"
+ ],
+ "huellas_recientes": [
+  "Trujaz: otra, hormigon-garnacha-rosado-macabeo-vermut, Dela Gothic One, hero interior de un depósito de hormigón lleno de garnacha; el sc",
+  "Pisalba: foto-a-sangre, arena-humeda-cal-fria-verde-sargazo, Libre Caslon Display, hero arena recién rastrillada vista desde arriba, con los surcos ",
+  "Quedria: otra, petroleo-noche-celadon-naranja-vumetro, Michroma, hero tejados de Madrid trazados con líneas de barrido que vibran ",
+  "Abolla: foto-a-sangre, pera-tomate-tinta-verde-rubor, Bagel Fat One, hero casa de arcilla con abolladuras de pulgar que gira al hacer ",
+  "Amengua: tipografica, sombra-luz-de-mesilla-azul-madrugada, Besley, hero sombra enorme de alguien encapuchado en la pared de un dormi",
+  "Briñón: bento, malva-nectarina-lima-ciruela, Rozha One, hero melocotón peludo gigante que pasa seis veces por un aro de l"
+ ],
+ "nota": "Web de demostración para los vídeos de Luminia: carísima, futurista y de estudio premiado, nada que parezca hecho con IA. Respeta el modo grabación (sin Lenis si navigator.webdriver). Escenas WebGL: que funcionen grabadas a escala 1,5."
+}

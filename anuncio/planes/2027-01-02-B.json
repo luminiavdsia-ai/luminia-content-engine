@@ -1,0 +1,279 @@
+{
+ "id": "2027-01-02-B",
+ "formato": "detalle",
+ "negocio": "Dospams",
+ "url": "concepto-dospams.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "intensa",
+ "tema": "claro",
+ "voz": {
+  "id": "7ilYbYb99yBZGMUUKSaf",
+  "nombre": "Álex",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.3,
+   "style": 0.6
+  },
+  "etiqueta": "excited"
+ },
+ "musica": {
+  "archivo": "music/mixkit-before-the-dawn-619.mp3",
+  "desde": 2.11,
+  "bpm": 115,
+  "titulo": "Before the Dawn",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/dospams/aqui-b.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-02-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 7,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 8300,
+      "curva": "suave"
+     },
+     {
+      "t": 0.4,
+      "y": 8300,
+      "curva": "suave"
+     },
+     {
+      "t": 4.2,
+      "y": 9900,
+      "curva": "lineal"
+     },
+     {
+      "t": 7,
+      "y": 9950,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/macro/dospams-aro-4x.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-02-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 4,
+    "duracion": 9,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 18990,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.6,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 1.92,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 2.24,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 2.56,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 2.88,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 3.2,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 3.52,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 3.84,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 4.16,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 4.48,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 4.8,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 5.12,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 5.44,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 5.76,
+      "tipo": "click",
+      "selector": "#mas"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/dospams/cita-movil-b.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-02-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 9,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 16300,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1.5,
+      "tipo": "click",
+      "selector": "#donde label:has([value=\"en tu sitio\"])"
+     },
+     {
+      "t": 2.8,
+      "tipo": "click",
+      "selector": "#dia label:has([value=\"lunes 11\"])"
+     },
+     {
+      "t": 4.1,
+      "tipo": "click",
+      "selector": "#hora label:has([value=\"17:00\"])"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/dospams/aqui-b.mp4",
+   "recorte": 0.3,
+   "frase": {
+    "id": "b1",
+    "tono": "gancho",
+    "etiqueta": "excited",
+    "texto": "Apuesto a que en tu web solo se lee.",
+    "pantalla": "Apuesto a que \n en tu web \n solo se lee.",
+    "grad": [
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "macro",
+   "compases": 3,
+   "clip": "clips/macro/dospams-aro-4x.mp4",
+   "recorte": 0.5,
+   "pieza": {
+    "w": 760,
+    "h": 500,
+    "x": 0.5,
+    "y": 0.329
+   },
+   "toque": 3,
+   "frase": {
+    "id": "b2",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Aquí tu cliente mueve la cinta y lo entiende solo.",
+    "pantalla": "Aquí tu cliente mueve la cinta \n y lo entiende solo.",
+    "grad": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/dospams/cita-movil-b.mp4",
+   "recorte": 0.7,
+   "frase": {
+    "id": "b3",
+    "tono": "cuerpo",
+    "etiqueta": "excited",
+    "texto": "Luego elige sitio, día y hora sin tener que llamarte.",
+    "pantalla": "Luego elige \n sitio, día y hora \n sin tener que llamarte.",
+    "grad": [
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "b4",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Tu web deja probar algo?",
+    "pantalla": "¿Tu web deja \n probar algo?",
+    "grad": [
+     3,
+     4
+    ]
+   },
+   "cta": {
+    "id": "b5",
+    "tono": "cierre",
+    "etiqueta": "confident",
+    "texto": "Escríbenos «web». Webs desde seiscientos euros más IVA.",
+    "pantalla": "Escríbenos «WEB». \n Webs desde 600 € + IVA.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

@@ -96,6 +96,65 @@
    "hecho": true,
    "cuando": "2027-01-01T14:53:15.022Z",
    "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:02:59.567Z",
+   "dato": {
+    "2027-01-01-A": {
+     "publicar": true,
+     "motivos": [
+      "El informe técnico no tiene errores: 27,8 s, 1080x1920, -14,1 LUFS, sin negros ni congelados y cierre con llamada.",
+      "La web aparece hasta el segundo 19,5 (un 70 % del vídeo) y la etiqueta «Concepto de diseño · Briñón» se ve en los fotogramas en los que sale la web.",
+      "La llamada se dice («Escríbenos web») y el cierre muestra luminiadesign.com en el botón, con «Desde 600 € + IVA».",
+      "No se ven faltas en pantalla ni en los pies, ni marcas o personas reales. Los pies aclaran que Briñón es un negocio ficticio.",
+      "Los textos cortados en los planos de escritorio («ue queda», «xilas») parecen parte del desplazamiento horizontal de la web, no un fallo de maquetación del vídeo.",
+      "Temblores: los 8 fotogramas están separados en el tiempo, así que no permiten comprobar vibraciones entre fotogramas seguidos. El plan no incluye planos macro y en las imágenes no se aprecian defectos."
+     ],
+     "arreglos": []
+    },
+    "2027-01-01-B": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico sin errores: 28 s, 1080x1920, sin negros ni congelados, -14,3 LUFS, voz completa.",
+      "La web ocupa cerca del 74 % del tiempo (hasta el segundo 20,6), con la etiqueta «Concepto de diseño · Briñón» en los fotogramas en que se ve.",
+      "No se ven faltas de ortografía ni texto del vídeo cortado en los fotogramas ni en los pies. El cierre lleva «Escríbenos «WEB»», luminiadesign.com en el botón y «Desde 600 € + IVA».",
+      "No aparecen marcas ni personas reales, y los pies dicen que el negocio es ficticio.",
+      "Temblores sin comprobar: solo hay un fotograma por plano de la web, así que no se ha podido juzgar la vibración, tampoco en el pelo del melocotón del primer plano."
+     ],
+     "arreglos": [
+      "No bloquean la publicación. Para próximos vídeos: la reserva muestra fechas de diciembre (16 a 21) en un vídeo del 1 de enero; grabar con fechas posteriores a la publicación.",
+      "No bloquea: en los planos de móvil el teléfono ocupa en torno al 39 % del ancho y el texto pequeño de la web cuesta de leer; ampliarlo.",
+      "No bloquea: hay tres planos de móvil seguidos con el mismo encuadre; variar alguno.",
+      "No bloquea: el botón «Reservar medias piernas, jueves 17» deja el «17» solo en la segunda línea."
+     ],
+     "decision": "publicar",
+     "bloqueantes": [],
+     "calidad": {
+      "fallos": [
+       "Ritmo: tres planos de móvil seguidos con el mismo encuadre."
+      ]
+     }
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:03:00.525Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:03:19.822Z",
+   "dato": {
+    "A": "error: 2027-01-01 A: su hora pasó hace más de 3 h; no se publica\n",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2027-01-01T18:03:20.796Z",
+   "dato": true
   }
  },
  "uso": [
@@ -166,6 +225,60 @@
    "entrada": 8,
    "salida": 2933,
    "cache": 29985
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-01T17:22:08.479Z",
+   "turnos": 16,
+   "coste_usd": 0.0996425,
+   "entrada": 8,
+   "salida": 2911,
+   "cache": 27525
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2027-01-01T17:22:52.119Z",
+   "turnos": 8,
+   "coste_usd": 0.2026584,
+   "entrada": 14,
+   "salida": 2770,
+   "cache": 120504
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-01T17:28:43.928Z",
+   "turnos": 17,
+   "coste_usd": 0.0971981,
+   "entrada": 8,
+   "salida": 3276,
+   "cache": 30501
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-01T17:56:52.945Z",
+   "turnos": 18,
+   "coste_usd": 0.1127679,
+   "entrada": 8,
+   "salida": 4345,
+   "cache": 26779
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2027-01-01T17:57:47.859Z",
+   "turnos": 14,
+   "coste_usd": 0.1855077,
+   "entrada": 24,
+   "salida": 4866,
+   "cache": 234357
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-01T18:02:55.979Z",
+   "turnos": 18,
+   "coste_usd": 0.17877510000000002,
+   "entrada": 12,
+   "salida": 4596,
+   "cache": 79511
   }
  ]
 }

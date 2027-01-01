@@ -1,0 +1,49 @@
+{
+  "ronda": 1,
+  "aprobada": true,
+  "media": 8.56,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 8,
+    "color_y_contraste": 9,
+    "espaciado": 8.5,
+    "coherencia_imagenes": 8.5,
+    "version_movil": 7.5,
+    "factor_quiero_esto": 9,
+    "nivel_premium_en_movimiento": 9
+  },
+  "veredicto": "Aprobada en diseño. La cinta que sale de las gafas explica el servicio y vuelve en la reserva, donde se elige la distancia. Hay que corregir dos recortes de texto antes de grabar: la «s» final del logotipo del pie y «Cuadrada» en móvil. Además, la huella declara «textura» cuando la imagen es 3D; con el dato correcto, el control de variedad falla. La aprobación no cubre esa excepción: debe decidirla quien lleva la producción.",
+  "movimiento": {
+    "estilo": "Editorial cinético",
+    "tecnicas_comprobadas": [
+      "escena 3D fija con scrub: la cinta para en 25, 33, 40, 62 y 80 cm",
+      "latigazo de vuelta de la cinta y giro de las gafas",
+      "«aquí» crece de 600 a 40 cm con el scroll",
+      "montura que pasa por cuatro formas con sus medidas",
+      "cotas que se extienden y cinta de la reserva ligada al scroll"
+    ],
+    "comprobacion": "Grabación completa a 1440 y 390 px (24 s, 30 fps, escala 1) y otra del latigazo, revisadas en hojas de fotogramas.",
+    "temblores": "No se aprecian en las hojas de fotogramas."
+  },
+  "parecido": {
+    "conceptos_luminia": "Sin choques, también con imagen «3d».",
+    "registro": "Con «textura», variedad.mjs da ok. Con «3d», choca en 3 ejes con 2026-12-17-a (Clarea: sector, imagen, movimiento) y con 2026-12-23-a (estructura, imagen, movimiento). Clarea también es una óptica con gafas 3D en el hero, aunque su paleta, tipografía y efecto son distintos."
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "cramped-padding en index.html, líneas 72 y 108: falsos positivos, el margen está en los elementos interiores"
+  ],
+  "sin_comprobar": [
+    "Lenis en navegación normal",
+    "arrastre de la cinta y envío del formulario, revisados solo en el código",
+    "que el nombre Dospams no exista como marca"
+  ],
+  "cambios": [
+    "huella.json: cambiar imagen de «textura» a «3d», que es lo que se ve. Ejecutar variedad.mjs comprobar y, antes de registrar o publicar, pedir una decisión expresa sobre los dos choques. No dejar «textura» para pasar el control.",
+    "Logotipo del pie (.gigante span): la «s» final sale cortada en vertical a 1440 y 390 px, porque el clip-path termina en inset(0 0% 0 0) y el interletrado negativo saca la letra de la caja. Terminar en inset(0 -10% -20% 0) o añadir padding-right. Comprobar que la curva de la «s» se ve entera al final del scroll.",
+    "Monturas en móvil (.nombres li, 20vw): «Cuadrada» no cabe a 390 px y se corta por los bordes cuando está parada. Bajar su cuerpo a unos 18vw y comprobar que queda al menos 12 px de margen a cada lado en reposo.",
+    "Monturas en móvil: la sombra de las gafas pasa por detrás de .usos y ensucia la lectura. Acortarla, aclararla o subir la montura. Comprobar que en las cuatro formas ningún texto pisa la sombra.",
+    "Movimiento reducido (.quieto): el CSS deja visibles solo «Redonda» y su texto; las otras tres monturas desaparecen. Mostrar los cuatro nombres con su uso en una lista estática y comprobarlo con prefers-reduced-motion: reduce.",
+    "Título de la reserva: en «¿A cuántos» el signo toca la «A» a 1440 px. Reducir el interletrado negativo del h2 a -0.035em o separar el signo 0.04em. Comprobar que hay aire entre ambos."
+  ]
+}

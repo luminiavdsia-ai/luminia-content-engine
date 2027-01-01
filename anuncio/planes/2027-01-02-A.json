@@ -1,0 +1,306 @@
+{
+ "id": "2027-01-02-A",
+ "formato": "sector",
+ "negocio": "Dospams",
+ "url": "concepto-dospams.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "suave",
+ "tema": "oscuro",
+ "voz": {
+  "id": "Nh2zY9kknu6z4pZy6FhD",
+  "nombre": "David Martín",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.5,
+   "style": 0.25
+  },
+  "etiqueta": "confident"
+ },
+ "musica": {
+  "archivo": "music/mixkit-pop-track-03-729.mp3",
+  "desde": 6.66,
+  "bpm": 109,
+  "titulo": "Pop Track 03",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/dospams/cinta-a.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-02-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 6.5,
+      "y": 2550,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 2700,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/dospams/latigazo-a.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-02-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 4900,
+      "curva": "suave"
+     },
+     {
+      "t": 0.8,
+      "y": 4950,
+      "curva": "suave"
+     },
+     {
+      "t": 5.2,
+      "y": 6750,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 6850,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/dospams/monturas-a.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-02-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 12750,
+      "curva": "suave"
+     },
+     {
+      "t": 0.5,
+      "y": 12800,
+      "curva": "suave"
+     },
+     {
+      "t": 6,
+      "y": 15400,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 15500,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/dospams/reserva-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-02-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 9,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 15700,
+      "curva": "suave"
+     },
+     {
+      "t": 3,
+      "y": 15700,
+      "curva": "suave"
+     },
+     {
+      "t": 4.6,
+      "y": 16300,
+      "curva": "suave"
+     },
+     {
+      "t": 9,
+      "y": 16300,
+      "curva": "suave"
+     }
+    ],
+    "acciones": [
+     {
+      "t": 1,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 1.3,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 1.6,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 1.9,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 2.2,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 2.5,
+      "tipo": "click",
+      "selector": "#mas"
+     },
+     {
+      "t": 5.2,
+      "tipo": "click",
+      "selector": "#donde label:has([value=\"en tu sitio\"])"
+     },
+     {
+      "t": 6.4,
+      "tipo": "click",
+      "selector": "#hora label:has([value=\"17:00\"])"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/dospams/cinta-a.mp4",
+   "recorte": 0.3,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "confident",
+    "texto": "Preguntan tu precio y desaparecen. Tu web debe defenderte.",
+    "pantalla": "Preguntan tu precio \n y desaparecen. \n Tu web debe defenderte.",
+    "grad": [
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/dospams/latigazo-a.mp4",
+   "recorte": 0.7,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "curious",
+    "texto": "Esta óptica usa una cinta métrica para que la elijan.",
+    "pantalla": "Esta óptica usa una cinta métrica \n para que la elijan.",
+    "grad": [
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 2,
+   "clip": "clips/dospams/monturas-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Las monturas cambian mientras bajas, y apetece seguir mirando.",
+    "pantalla": "Las monturas cambian mientras bajas, \n y apetece seguir mirando.",
+    "grad": [
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 3,
+   "clip": "clips/dospams/reserva-movil-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "confident",
+    "texto": "Y al pedir cita, ya sabes qué mira cada cliente.",
+    "pantalla": "Y al pedir cita, \n ya sabes qué mira cada cliente.",
+    "grad": [
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Tu web da motivos para elegirte?",
+    "pantalla": "¿Tu web da motivos \n para elegirte?",
+    "grad": [
+     3,
+     4,
+     5
+    ]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "warmly",
+    "texto": "Escríbenos «web». La primera llamada es gratis.",
+    "pantalla": "Escríbenos «WEB». \n La primera llamada es gratis.",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

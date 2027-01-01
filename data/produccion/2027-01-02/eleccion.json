@@ -1,0 +1,44 @@
+{
+ "dia": "2027-01-02",
+ "web": {
+  "id": "2027-01-02-a",
+  "carpeta": "sites/2027-01-02-a",
+  "sector": "Óptica",
+  "sector_id": "optica",
+  "grupo": "salud",
+  "ciudad": "Palma",
+  "estilo": "Editorial cinético"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2027-01-02-A",
+   "formato": "sector",
+   "gancho_tipo": "problema-solucion",
+   "gancho_intensidad": "media",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-pop-track-03-729",
+   "precio_en_voz": false
+  },
+  {
+   "franja": "B",
+   "id": "2027-01-02-B",
+   "formato": "detalle",
+   "gancho_tipo": "reto",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-before-the-dawn-619",
+   "precio_en_voz": true
+  }
+ ]
+}

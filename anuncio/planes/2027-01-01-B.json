@@ -119,11 +119,11 @@
   {
    "tipo": "movil",
    "compases": 3,
-   "numero": "1",
    "clip": "clips/brinon/recuento-movil-b.mp4",
    "recorte": 0.6,
    "frase": {
     "id": "b2",
+    "tam": 68,
     "tono": "cuerpo",
     "etiqueta": "confident",
     "texto": "Uno: esconder cómo trabajas. Enséñalo y dudarán menos.",
@@ -134,11 +134,11 @@
   {
    "tipo": "movil",
    "compases": 3,
-   "numero": "2",
    "clip": "clips/brinon/noes-movil-b.mp4",
    "recorte": 0.8,
    "frase": {
     "id": "b3",
+    "tam": 68,
     "tono": "cuerpo",
     "etiqueta": "confident",
     "texto": "Dos: prometer de todo. Di cuándo no y te creerán.",
@@ -149,11 +149,11 @@
   {
    "tipo": "movil",
    "compases": 3,
-   "numero": "3",
    "clip": "clips/brinon/reserva-movil-b.mp4",
    "recorte": 0.8,
    "frase": {
     "id": "b4",
+    "tam": 57,
     "tono": "cuerpo",
     "etiqueta": "excited",
     "texto": "Y tres: obligar a llamar. Que reserven aunque estés cerrado.",

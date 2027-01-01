@@ -1,0 +1,12 @@
+{
+  "proveedor": "Modelos propios en Three.js (gafas.js, cinta.js, monturas.js). No se usa ninguna foto.",
+  "busquedas": [
+    { "q": "eyeglasses table", "uso": "consultada; ninguna usada" },
+    { "q": "optical lens", "uso": "consultada; ninguna usada" },
+    { "q": "optician workshop", "uso": "consultada; ninguna usada" },
+    { "q": "glasses sunlight shadow", "uso": "consultada; ninguna usada" },
+    { "q": "palma mallorca street", "uso": "consultada; ninguna usada" },
+    { "q": "eyeglasses macro", "uso": "consultada; ninguna usada" }
+  ],
+  "motivo": "Ninguna de las fotos revisadas cuenta la medición de la distancia, y en varias hay marcas. El objeto del hero se modeló a propósito."
+}

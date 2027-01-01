@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pathway+Extreme:opsz,wdth,wght@8..144,75..100,400..900&display=swap">
+<style>body{margin:0;background:#C9CDCE}canvas{width:100vw;height:100vh;display:block}</style><canvas></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">import {crearCinta} from '../cinta.js';const q=new URLSearchParams(location.search);
+await document.fonts.load('800 100px "Pathway Extreme"');await document.fonts.load('600 100px "Pathway Extreme"');
+const e={L:16,G:16,roll:.95,comba:0,ola:0,fase:0,foco:10,dist:27,yaw:.62,pitch:.06,ox:0,oy:-.3,gira:0,centro:0,intro:1};for(const[k,v]of q)e[k]=+v;if(!q.has('G'))e.G=e.L;
+const c=crearCinta(document.querySelector('canvas'),e,innerWidth<700);c.dibujar();</script>

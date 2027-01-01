@@ -1,0 +1,6 @@
+{
+  "imagenes": [ { "archivo": "gafas.js, cinta.js, monturas.js, icono.svg", "fuente": "Propia", "licencia": "Obra propia de Luminia" } ],
+  "tipografias": [ { "nombre": "Pathway Extreme", "licencia": "SIL OFL 1.1", "fuente": "Google Fonts", "uso": "toda la web y la cinta impresa" } ],
+  "iconos": [ { "nombre": "phone, plus, minus (Lucide)", "licencia": "ISC" } ],
+  "librerias": [ { "nombre": "Three.js", "licencia": "MIT" }, { "nombre": "GSAP y ScrollTrigger", "licencia": "GSAP Standard License (gratuita)" }, { "nombre": "Lenis", "licencia": "MIT" } ]
+}

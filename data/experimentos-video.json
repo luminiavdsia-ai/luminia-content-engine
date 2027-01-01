@@ -535,6 +535,46 @@
    "duracion": null,
    "precio_en_voz": false,
    "web_estilo": "Orgánico táctil"
+  },
+  {
+   "id": "2027-01-01-A",
+   "estado": "publicado",
+   "publicado": "2027-01-01",
+   "franja": "A",
+   "metricas": null,
+   "formato": "antes-despues",
+   "negocio": "Briñón",
+   "gancho_tipo": "afirmacion",
+   "gancho": "Tu web debe convencer antes de que llamen.",
+   "intensidad": "media",
+   "tema": "oscuro",
+   "voz": "David Martín",
+   "musica": "mixkit-dub-techno-groove-133",
+   "mixkit": "mixkit-dub-techno-groove-133",
+   "bpm": 123,
+   "duracion": null,
+   "precio_en_voz": true,
+   "web_estilo": "Galería cinética"
+  },
+  {
+   "id": "2027-01-01-B",
+   "estado": "publicado",
+   "publicado": "2027-01-01",
+   "franja": "B",
+   "metricas": null,
+   "formato": "errores",
+   "negocio": "Briñón",
+   "gancho_tipo": "lista",
+   "gancho": "Tres cosas de tu web que espantan citas.",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": "Álex",
+   "musica": "mixkit-minimal-emotion-160",
+   "mixkit": "mixkit-minimal-emotion-160",
+   "bpm": 128,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Galería cinética"
   }
  ]
 }

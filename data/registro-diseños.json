@@ -553,5 +553,33 @@
     "movimiento": "alta",
     "efecto": "melocoton-que-se-depila",
     "registrada": "2027-01-01T14:26:17.051Z"
+  },
+  {
+    "id": "2027-01-02-a",
+    "nombre": "Dospams",
+    "sector": "optica",
+    "ciudad": "Palma",
+    "funcion": "reservar una medición: la óptica mide con cinta la distancia exacta a la que cada persona lee o trabaja, en el taller o en su propia mesa, y gradúa las gafas para esos centímetros",
+    "estilo": "editorial-cinetico",
+    "estructura": "rejilla-asimetrica",
+    "paleta": {
+      "familia": "cinc-amarillo-de-cinta-negro-de-escala",
+      "modo": "claro",
+      "colores": [
+        "#C9CDCE",
+        "#FFCB05",
+        "#111212",
+        "#F4F5F4"
+      ]
+    },
+    "tipografias": {
+      "titulos": "Pathway Extreme",
+      "texto": "Pathway Extreme"
+    },
+    "imagen": "textura",
+    "hero": "gafas negras de las que sale una cinta métrica amarilla; al hacer scroll se alejan, la cinta impresa con palabras enormes pasa por 25, 33, 40, 62 y 80 centímetros y al final se suelta y vuelve de un latigazo",
+    "movimiento": "alta",
+    "efecto": "cinta-metrica",
+    "registrada": "2027-01-01T18:28:40.823Z"
   }
 ]
