@@ -118,5 +118,13 @@
   "ciudad": "Pamplona",
   "estilo": "Galería cinética",
   "web": "sites/2027-01-01-a"
+ },
+ {
+  "dia": "2027-01-02",
+  "sector": "optica",
+  "grupo": "salud",
+  "ciudad": "Palma",
+  "estilo": "Editorial cinético",
+  "web": "sites/2027-01-02-a"
  }
 ]

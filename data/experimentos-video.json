@@ -575,6 +575,46 @@
    "duracion": null,
    "precio_en_voz": false,
    "web_estilo": "Galería cinética"
+  },
+  {
+   "id": "2027-01-02-A",
+   "estado": "publicado",
+   "publicado": "2027-01-02",
+   "franja": "A",
+   "metricas": null,
+   "formato": "sector",
+   "negocio": "Dospams",
+   "gancho_tipo": "problema-solucion",
+   "gancho": "Preguntan tu precio y desaparecen. Tu web debe defenderte.",
+   "intensidad": "suave",
+   "tema": "oscuro",
+   "voz": "David Martín",
+   "musica": "mixkit-pop-track-03-729",
+   "mixkit": "mixkit-pop-track-03-729",
+   "bpm": 109,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Editorial cinético"
+  },
+  {
+   "id": "2027-01-02-B",
+   "estado": "publicado",
+   "publicado": "2027-01-02",
+   "franja": "B",
+   "metricas": null,
+   "formato": "detalle",
+   "negocio": "Dospams",
+   "gancho_tipo": "reto",
+   "gancho": "Apuesto a que en tu web solo se lee.",
+   "intensidad": "intensa",
+   "tema": "claro",
+   "voz": "Álex",
+   "musica": "mixkit-before-the-dawn-619",
+   "mixkit": "mixkit-before-the-dawn-619",
+   "bpm": 115,
+   "duracion": null,
+   "precio_en_voz": true,
+   "web_estilo": "Editorial cinético"
   }
  ]
 }

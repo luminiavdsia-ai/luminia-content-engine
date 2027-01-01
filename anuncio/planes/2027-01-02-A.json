@@ -45,12 +45,12 @@
       "curva": "suave"
      },
      {
-      "t": 0.6,
+      "t": 1.9,
       "y": 0,
       "curva": "suave"
      },
      {
-      "t": 6.5,
+      "t": 6.8,
       "y": 2550,
       "curva": "lineal"
      },
@@ -267,7 +267,8 @@
     "tono": "cuerpo",
     "etiqueta": "confident",
     "texto": "Y al pedir cita, ya sabes qué mira cada cliente.",
-    "pantalla": "Y al pedir cita, \n ya sabes qué mira cada cliente.",
+    "pantalla": "Y al pedir cita, ya sabes \n qué mira cada cliente.",
+    "tam": 74,
     "grad": [
      6,
      7,

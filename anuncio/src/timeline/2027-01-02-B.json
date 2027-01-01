@@ -1,5 +1,5 @@
 {
- "total": 24.896,
+ "total": 24.816,
  "bpm": 115,
  "music": "music/mixkit-before-the-dawn-619.mp3",
  "musicFrom": 2.11,
@@ -35,7 +35,7 @@
   {
    "id": "b5",
    "file": "2027-01-02-B-b5",
-   "at": 18.996000000000002,
+   "at": 19.076,
    "from": 0,
    "to": 99
   }

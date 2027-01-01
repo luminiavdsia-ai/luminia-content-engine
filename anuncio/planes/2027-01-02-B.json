@@ -3,7 +3,7 @@
  "formato": "detalle",
  "negocio": "Dospams",
  "url": "concepto-dospams.luminiadesign.com",
- "webOscura": false,
+ "webOscura": true,
  "etiquetas": [
   "Diseño a medida",
   "Desde 600 € + IVA",
@@ -149,6 +149,12 @@
       "tipo": "click",
       "selector": "#mas"
      }
+    ],
+    "ocultar": [
+     "#reserva h2",
+     "#reserva .ayuda",
+     "#reserva .campos",
+     "#reserva .campos *"
     ]
    }
   },
@@ -213,10 +219,10 @@
    "clip": "clips/macro/dospams-aro-4x.mp4",
    "recorte": 0.5,
    "pieza": {
-    "w": 760,
-    "h": 500,
+    "w": 840,
+    "h": 660,
     "x": 0.5,
-    "y": 0.329
+    "y": 0.375
    },
    "toque": 3,
    "frase": {
@@ -224,7 +230,7 @@
     "tono": "cuerpo",
     "etiqueta": "confident",
     "texto": "Aquí tu cliente mueve la cinta y lo entiende solo.",
-    "pantalla": "Aquí tu cliente mueve la cinta \n y lo entiende solo.",
+    "pantalla": "Aquí tu cliente \n mueve la cinta \n y lo entiende solo.",
     "grad": [
      8,
      9
