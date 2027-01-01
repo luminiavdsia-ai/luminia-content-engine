@@ -1,0 +1,46 @@
+{
+  "ronda": 1,
+  "aprobada": true,
+  "media": 8.69,
+  "puntuaciones": {
+    "jerarquia": 8.5,
+    "tipografia": 9,
+    "color_y_contraste": 9,
+    "espaciado": 8,
+    "coherencia_imagenes": 9,
+    "version_movil": 8,
+    "factor_quiero_esto": 9,
+    "nivel_premium_en_movimiento": 9
+  },
+  "veredicto": "Aprobada. La fruta que pierde el pelo al pasar por el aro explica el servicio sin enseñar cuerpos, y solo puede ser de este negocio. El movimiento cuenta la oferta: cae el pelo y baja el importe. Hay un fallo de contenido que conviene corregir antes de grabar el vídeo: el hero y la previsión de la reserva dan importes distintos para la misma sesión.",
+  "movimiento": {
+    "estilo": "Galería cinética",
+    "tecnicas_comprobadas": [
+      "escena 3D fija con scrub (seis pasadas del aro)",
+      "entrada recta en la piel de la nectarina",
+      "recuento de pelos ligado al scroll",
+      "galería horizontal fijada",
+      "zoom de salida hasta la caja de precios"
+    ],
+    "temblores": "No se aprecian en las hojas de fotogramas de escritorio y móvil."
+  },
+  "errores_detector": [],
+  "avisos_detector": [
+    "straggler (aviso, no error), a 390 px: «ficticios.» queda sola en la última línea del pie"
+  ],
+  "cambios": [
+    "Importes del hero (web.js, hero(), eur y #m-eur): al acabar la pasada 1 pone «Sesión 1, 43 €» y en la 6 «0 €», pero la previsión dice 1.ª 60 € y 6.ª 5 €. Mantener durante cada pasada el importe de esa sesión (60, 43, 29, 18, 10, 5) y cambiarlo al empezar la siguiente; el final sin pelo va sin número de sesión. Comprobar que las seis cifras coinciden con #matas.",
+    "Salida de #cuenta: el contenido sube por debajo de la cabecera transparente y se monta con el logo (en escritorio, el párrafo de los 54 pelos; en móvil, «Contamos» y el «54»). Fundir .c-texto y .c-cifra antes de soltar la sección, o dar fondo #F0895F a la cabecera en ese tramo. Comprobar a 1440 y 390 px que nunca hay texto bajo el logo.",
+    "Paso de #hero a #cuenta: la pantalla se queda en naranja liso, sin contenido, hasta que asoma el título. Solapar las secciones (por ejemplo, margin-top: -100vh en #cuenta con su capa debajo) o hacer brotar los pelos durante el final del zoom. Comprobar que ningún fotograma queda solo con la cabecera.",
+    "Galería en escritorio: la fruta tapa el centro de .gigante y se lee «Ax…as», «Es…da», «In…es». Subir el título por encima de la fruta, como ya ocurre en móvil, o aumentar su parallax para que se lea entero en algún momento de cada sala.",
+    "Coco liso (fruta.js): con el brillo y los tres agujeros oscuros parece una bola de bolos. Bajar el brillo, marcar la fibra y las costuras de la cáscara, y juntar los tres poros en un extremo, más pequeños.",
+    "Formulario: los errores se ven, pero #nombre no recibe aria-invalid ni aria-describedby al fallar. Añadir ambos a #nombre y #telefono, con id en cada .error, asociar los avisos de día y hora a su fieldset y retirar aria-invalid al corregir."
+  ],
+  "comprobaciones": {
+    "conceptos_luminia": "No coincide en tres o más ejes con ningún concepto.",
+    "marcas_personas_relleno": "Sin logotipos ajenos, personas ni texto de relleno. Lleva «Concepto de diseño» en el pie. Según notas.md, el nombre no se ha buscado en registros de marcas.",
+    "formulario": "Probado a 1440 y 390 px: vacío lleva el foco al día; completo confirma la reserva.",
+    "desbordamiento_horizontal": "Ninguno a 1440 ni 390 px."
+  },
+  "limites": "Grabado de arriba abajo a 30 fps, 16 s por dispositivo, a escala 0,5 en escritorio y 1 en móvil. No se ha probado la escala 1,5 que pide el brief. Revisión en un solo contexto, sin subagentes."
+}

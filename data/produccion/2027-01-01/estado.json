@@ -66,6 +66,36 @@
      "mixkit": "mixkit-minimal-emotion-160"
     }
    }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2027-01-01T14:35:52.830Z",
+   "dato": {
+    "carpeta": "sites/2027-01-01-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2027-01-01T14:48:08.373Z",
+   "dato": {
+    "ronda": 1,
+    "media": 8.69
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2027-01-01T14:52:14.830Z",
+   "dato": {
+    "ids": [
+     "2027-01-01-A",
+     "2027-01-01-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2027-01-01T14:53:15.022Z",
+   "dato": true
   }
  },
  "uso": [
@@ -73,6 +103,69 @@
    "agente": "disenador-web",
    "cuando": "2027-01-01T12:46:34.328Z",
    "error": ""
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2027-01-01T14:35:51.590Z",
+   "turnos": 39,
+   "coste_usd": 1.2670597999999997,
+   "entrada": 38,
+   "salida": 10787,
+   "cache": 1095879
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2027-01-01T14:48:06.799Z",
+   "turnos": 36,
+   "coste_usd": 1.1490538000000001,
+   "entrada": 24,
+   "salida": 8887,
+   "cache": 656009
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2027-01-01T14:52:13.762Z",
+   "turnos": 19,
+   "coste_usd": 0.6161190000000001,
+   "entrada": 22,
+   "salida": 15736,
+   "cache": 649710
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2027-01-01T14:53:13.955Z",
+   "turnos": 23,
+   "coste_usd": 0.3373314,
+   "entrada": 9,
+   "salida": 10421,
+   "cache": 116434
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-01T15:47:37.615Z",
+   "turnos": 21,
+   "coste_usd": 0.2036194,
+   "entrada": 16,
+   "salida": 4691,
+   "cache": 131894
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2027-01-01T16:01:19.191Z",
+   "turnos": 3,
+   "coste_usd": 0.3263979,
+   "entrada": 6,
+   "salida": 650,
+   "cache": 110418
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-01T16:07:33.318Z",
+   "turnos": 16,
+   "coste_usd": 0.09050050000000001,
+   "entrada": 8,
+   "salida": 2933,
+   "cache": 29985
   }
  ]
 }

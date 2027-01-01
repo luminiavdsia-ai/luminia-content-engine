@@ -1,0 +1,219 @@
+{
+ "id": "2027-01-01-A",
+ "formato": "antes-despues",
+ "negocio": "Briñón",
+ "url": "concepto-brinon.luminiadesign.com",
+ "webOscura": false,
+ "etiquetas": [
+  "Diseño a medida",
+  "Desde 600 € + IVA",
+  "Primera llamada gratis"
+ ],
+ "intensidad": "media",
+ "tema": "claro",
+ "voz": {
+  "id": "Nh2zY9kknu6z4pZy6FhD",
+  "nombre": "David Martín",
+  "modelo": "eleven_v3",
+  "ajustes": {
+   "stability": 0.4,
+   "style": 0.4
+  },
+  "etiqueta": "confident"
+ },
+ "musica": {
+  "archivo": "music/mixkit-dub-techno-groove-133.mp3",
+  "desde": 2.04,
+  "bpm": 123,
+  "titulo": "Dub Techno Groove",
+  "licencia": "Mixkit Free License"
+ },
+ "tomas": [
+  {
+   "archivo": "clips/brinon/hero-a.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-01-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 9,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 1.4,
+      "y": 0,
+      "curva": "suave"
+     },
+     {
+      "t": 8.5,
+      "y": 4700,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/brinon/galeria-a.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-01-a",
+    "fps": 60,
+    "dispositivo": "escritorio",
+    "escala": 2,
+    "duracion": 8,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 11200,
+      "curva": "suave"
+     },
+     {
+      "t": 0.6,
+      "y": 11350,
+      "curva": "suave"
+     },
+     {
+      "t": 6.5,
+      "y": 15200,
+      "curva": "lineal"
+     },
+     {
+      "t": 8,
+      "y": 15600,
+      "curva": "suave"
+     }
+    ]
+   }
+  },
+  {
+   "archivo": "clips/brinon/precios-movil-a.mp4",
+   "toma": {
+    "carpeta": "sites/2027-01-01-a",
+    "fps": 60,
+    "dispositivo": "movil",
+    "escala": 3,
+    "duracion": 7,
+    "inicio": 2.5,
+    "scroll": [
+     {
+      "t": 0,
+      "y": 13250,
+      "curva": "suave"
+     },
+     {
+      "t": 1.4,
+      "y": 13700,
+      "curva": "suave"
+     },
+     {
+      "t": 7,
+      "y": 13950,
+      "curva": "suave"
+     }
+    ]
+   }
+  }
+ ],
+ "planos": [
+  {
+   "tipo": "antes-despues",
+   "compases": 2,
+   "antes": "clips/antes/brinon-2012.png",
+   "cambio": 1.2,
+   "clip": "clips/brinon/hero-a.mp4",
+   "recorte": 0.5,
+   "frase": {
+    "id": "a1",
+    "tono": "gancho",
+    "etiqueta": "confident",
+    "texto": "Tu web debe convencer antes de que llamen.",
+    "pantalla": "Tu web debe convencer \n antes de que llamen.",
+    "grad": [
+     3
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/brinon/hero-a.mp4",
+   "recorte": 2.0,
+   "frase": {
+    "id": "a2",
+    "tono": "cuerpo",
+    "etiqueta": "curious",
+    "texto": "Enseñas tu método y se entiende al momento.",
+    "pantalla": "Enseñas tu método \n y se entiende al momento.",
+    "grad": [
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "tipo": "navegador",
+   "compases": 3,
+   "clip": "clips/brinon/galeria-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a3",
+    "tono": "cuerpo",
+    "etiqueta": "excited",
+    "texto": "Tus servicios entran por los ojos, uno a uno.",
+    "pantalla": "Tus servicios entran por los ojos, \n uno a uno.",
+    "grad": [
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "tipo": "movil",
+   "compases": 2,
+   "clip": "clips/brinon/precios-movil-a.mp4",
+   "recorte": 0.6,
+   "frase": {
+    "id": "a4",
+    "tono": "cuerpo",
+    "etiqueta": "warmly",
+    "texto": "Y llegan sabiendo cuánto van a pagar.",
+    "pantalla": "Y llegan sabiendo \n cuánto van a pagar.",
+    "grad": [
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "tipo": "cierre",
+   "compases": 3,
+   "pregunta": {
+    "id": "a5",
+    "tono": "pregunta",
+    "etiqueta": "curious",
+    "texto": "¿Tu web convence así de rápido?",
+    "pantalla": "¿Tu web convence \n así de rápido?",
+    "grad": [
+     3,
+     4,
+     5
+    ]
+   },
+   "cta": {
+    "id": "a6",
+    "tono": "cierre",
+    "etiqueta": "confident",
+    "texto": "Escríbenos «web». Webs desde seiscientos euros más IVA.",
+    "pantalla": "Escríbenos «WEB». \n Webs desde 600 € + IVA",
+    "grad": [
+     1
+    ]
+   }
+  }
+ ]
+}

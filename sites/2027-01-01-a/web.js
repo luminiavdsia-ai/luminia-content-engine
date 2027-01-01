@@ -185,15 +185,19 @@ $('#cambiar').addEventListener('click', () => { volver(); $('#f-zona').scrollInt
 prevision(); ScrollTrigger.create({ trigger: '.prevision', start: 'top 80%', once: true, onEnter: crecer }); if (quieto) crecer();
 
 /* ======================= cabecera, barra y pie ======================= */
-const clon = $('#cab').cloneNode(true); clon.removeAttribute('id'); clon.classList.add('izq-clara', 'der-clara'); clon.style.visibility = 'hidden'; $('#cab').after(clon); let corteAntes = -1, yAntes = 0;
+const clon = $('#cab').cloneNode(true); clon.removeAttribute('id'); clon.classList.add('izq-clara', 'der-clara'); clon.style.visibility = 'hidden'; clon.style.transition = 'none'; $('#cab').after(clon); let corteAntes = -1, yAntes = 0;
 $$('a[href^="#"]', clon).forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); irA($(a.getAttribute('href'))); }));
 function cabecera() {
   const c = $('#cab'), rz = $('#zonas').getBoundingClientRect(), v = innerHeight; const en = !quieto && rz.top <= 40 && rz.bottom > 40; const ox = gal.caja > 0 ? -1 : gal.salaOsc;
-  const corte = en ? lim(ox, 0, innerWidth) : innerWidth; if (corte !== corteAntes) { corteAntes = corte; c.style.clipPath = `inset(0 ${innerWidth - corte}px 0 0)`; clon.style.clipPath = `inset(0 0 0 ${corte}px)`; clon.style.visibility = corte < innerWidth ? 'visible' : 'hidden'; }
+  const y = scrollY, tras = !quieto ? rz.bottom < v - 1 : rz.bottom <= 40, mueve = Math.abs(y - yAntes) > 4, baja = y > yAntes;
+  // al irse la caja de precios, la cabecera clara sube con ella; si se vuelve hacia arriba, entra la otra con fondo
+  const corte = !en ? innerWidth : !tras ? lim(ox, 0, innerWidth) : mueve && !baja ? innerWidth : corteAntes < 0 ? 0 : corteAntes;
+  clon.style.transform = `translateY(${Math.min(0, rz.bottom - v)}px)`; clon.style.opacity = gal.caja > 0 ? Math.max(1 - tramo(gal.caja, 0, 0.12), tramo(gal.caja, 0.88, 1)) : 1;
+  if (corte !== corteAntes) { corteAntes = corte; c.style.clipPath = `inset(0 ${innerWidth - corte}px 0 0)`; clon.style.clipPath = `inset(0 0 0 ${corte}px)`; clon.style.visibility = corte < innerWidth ? 'visible' : 'hidden'; }
   const h = $('#hero').getBoundingClientRect(), b = $('#reserva').getBoundingClientRect();
   $('#barra').classList.toggle('si', h.top < -v * 0.5 && b.top > v * 0.85 && !(en && gal.caja === 0 && movil()));
   // después de la galería la cabecera se aparta al bajar y vuelve, con fondo, al subir
-  const y = scrollY, tras = rz.bottom <= 40; if (Math.abs(y - yAntes) > 4 || !tras) { c.classList.toggle('fuera', tras && y > yAntes); yAntes = y; }
+  if (mueve || !tras) { c.classList.toggle('fuera', tras && baja); yAntes = y; }
   c.style.backgroundColor = tras ? getComputedStyle([...$$('#noes,#reserva,#pie')].reverse().find((q) => q.getBoundingClientRect().top <= 40) || $('#noes')).backgroundColor : '';
 }
 

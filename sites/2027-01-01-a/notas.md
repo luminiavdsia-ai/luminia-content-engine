@@ -31,6 +31,7 @@ El porcentaje es el avance dentro de la sección: `y = offsetTop + (alto − 900
 - Sin Lenis si `navigator.webdriver`. Los lienzos se limitan a escala 1,5.
 - Toma completa de ejemplo: `taller/toma-escritorio.json` (960 fotogramas a escala 1, 12 minutos sin tarjeta gráfica). En grabación el scroll va sin suavizado para dibujar una vez por fotograma.
 - No se ha grabado a escala 1,5 ni en móvil; el móvil se ha revisado en capturas.
+- Grabación revisada el 01-01-2027: `out/2027-01-01-a/web-escritorio.mp4` (fuera de git). Tras verla se corrigió la cabecera, que se montaba sobre la caja de precios al irse: ahora se funde mientras la caja encoge y sube con ella.
 - `capturar.mjs` oculta los elementos pegajosos: hero, recuento y galería se ven mejor en la grabación.
 
 ## Por confirmar
