@@ -126,5 +126,13 @@
   "ciudad": "Palma",
   "estilo": "Editorial cinético",
   "web": "sites/2027-01-02-a"
+ },
+ {
+  "dia": "2027-01-03",
+  "sector": "marisqueria",
+  "grupo": "restauracion",
+  "ciudad": "Valencia",
+  "estilo": "Retrofuturo técnico",
+  "web": "sites/2027-01-03-a"
  }
 ]

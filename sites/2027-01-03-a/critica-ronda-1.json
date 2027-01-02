@@ -1,0 +1,44 @@
+{
+  "aprobada": false,
+  "ronda": 1,
+  "media": 8.4,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 8.5,
+    "color_y_contraste": 9,
+    "espaciado": 7.5,
+    "coherencia_imagenes": 9,
+    "version_movil": 6,
+    "factor_quiero_esto": 9,
+    "nivel_premium_movimiento": 9
+  },
+  "veredicto": "Web con idea propia y nivel de estudio: la ecosonda, la subasta a la baja y el total máximo venden el negocio sin explicaciones. No se aprueba por dos motivos: en móvil la línea del plomo tacha el final del texto en tres de las cuatro piezas (version_movil, 6) y el detector deja dos avisos. Son arreglos pequeños: no hay que tocar el concepto, la paleta ni el movimiento.",
+  "errores_detector": [
+    "cramped-padding, index.html línea 74 (#lonja): en la grabación el texto respeta el margen de 56 px; parece un falso positivo, pero el aviso sigue saliendo",
+    "cramped-padding, index.html línea 94 (#cocina): el texto tiene margen y la foto llega al borde derecho a propósito; parece un falso positivo, pero el aviso sigue saliendo"
+  ],
+  "movimiento": {
+    "estilo": "Retrofuturo técnico",
+    "tecnicas_comprobadas": [
+      "escena fija con scrub en #subida, #lonja y #cocina",
+      "piezas 3D tramadas que giran con el scroll y se afinan al paso del haz",
+      "contador de precio de 96,00 a 61,40 €/kg",
+      "barrido de imagen tramada a foto en #cocina"
+    ],
+    "temblores": "No se aprecian en los fotogramas revisados: el vaivén de las piezas es lento y amplio."
+  },
+  "comprobaciones": {
+    "grabacion": "Escritorio 34 s a 30 fps y móvil 26 s a 15 fps, a escala 1, revisadas en hojas de fotogramas. No se ha comprobado la escala 1,5 ni la navegación con Lenis.",
+    "reserva": "Probada en 1440 y 390 px: cambia el total, enseña los avisos de error y confirma.",
+    "conceptos_luminia": "No se parece a ninguno a la vista. En la huella, las piezas son modelos 3D que giran: «ilustracion» no es exacto. Con «3d» y «editorial» coincidiría en tres ejes con Vértice; la estructura real son escenas fijas a pantalla completa, no una página editorial.",
+    "honestidad": "Sin textos de relleno, personas reales ni marcas reconocibles. El pie avisa de que es un concepto ficticio. El nombre no se ha buscado en registros de marcas."
+  },
+  "cambios": [
+    "Móvil, #subida: la línea blanca del plomo pasa por encima del final de los párrafos («excava en el», «solo asoma», «en las bateas»). Reserva unos 48 px a la derecha en `.bloque p` dentro del @media de 820 px. Comprobación: a 390 px, ninguna letra toca la línea en las cuatro piezas ni en el hero.",
+    "Móvil, #subida: al pasar de una pieza a otra, la etiqueta de metros tapa el párrafo (se ve a 515 m y a 5 m). Cambia su recorrido o recorta el texto antes del cruce. Comprobación: en la toma móvil, ningún fotograma enseña la etiqueta sobre texto.",
+    "Detector: mueve el margen lateral a los contenedores de #lonja y #cocina sin cambiar el aspecto, con la foto de #cocina hasta el borde derecho. Comprobación: `npx impeccable detect sites/2027-01-03-a/index.html` termina sin avisos.",
+    "Escritorio, cigala: las antenas cruzan «La cuenta», «La cocina» y «Tu tarde» mientras la pieza está en reposo. Baja la pieza o inclínala. Comprobación: a 1440 × 900 y 380 m, ninguna antena toca el menú.",
+    "Escritorio, cigala y langostino: la pinza roza el párrafo y la antena del langostino toca la «o» del título. Desplaza las piezas a la derecha o redúcelas. Comprobación: al menos 24 px libres entre texto y pieza en reposo.",
+    "huella.json: pon `imagen` en «3d» y `estructura` en «otra», que es lo que se ve, y pasa de nuevo la comprobación de variedad. Comprobación: menos de tres ejes en común con cada concepto de Luminia."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "imagenes": [
+    {
+      "archivo": "img/gambas.jpg",
+      "fuente": "Pixabay",
+      "id": 1502724,
+      "autor": "photo-graphe",
+      "pagina": "https://pixabay.com/photos/shrimp-oyster-seafood-sea-food-1502724/",
+      "licencia": "Pixabay Content License",
+      "busqueda": "fresh prawns ice",
+      "ancho": 2662,
+      "alto": 1641,
+      "fecha": "2027-01-02",
+      "nota": "Sin personas, marcas ni logotipos. Descargada a 1280 x 789 px"
+    },
+    {
+      "archivo": "img/gamba.png, img/cigala.png, img/langostino.png, icono.svg",
+      "fuente": "Propia, generada con mariscos.js",
+      "licencia": "Obra propia de Luminia"
+    }
+  ],
+  "tipografias": [
+    {
+      "nombre": "Handjet",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "títulos y cifras"
+    },
+    {
+      "nombre": "Chivo",
+      "licencia": "SIL OFL 1.1",
+      "fuente": "Google Fonts",
+      "uso": "texto e interfaz"
+    }
+  ],
+  "iconos": [
+    {
+      "nombre": "phone (Lucide)",
+      "licencia": "ISC"
+    }
+  ],
+  "librerias": [
+    {
+      "nombre": "Three.js",
+      "licencia": "MIT"
+    },
+    {
+      "nombre": "GSAP y ScrollTrigger",
+      "licencia": "GSAP Standard License (gratuita)"
+    },
+    {
+      "nombre": "Lenis",
+      "licencia": "MIT"
+    }
+  ]
+}

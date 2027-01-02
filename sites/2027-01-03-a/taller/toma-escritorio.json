@@ -1,0 +1,2 @@
+{ "carpeta": "sites/2027-01-03-a", "dispositivo": "escritorio", "escala": 1, "fps": 30, "duracion": 34, "inicio": 0,
+  "scroll": [ {"t":0,"y":0},{"t":2.8,"y":0},{"t":17,"y":"#lonja","curva":"lineal"},{"t":23,"y":"#cocina","desfase":-900,"curva":"lineal"},{"t":24,"y":"#cocina","curva":"lineal"},{"t":28,"y":"#tarde","desfase":-900,"curva":"lineal"},{"t":29.5,"y":"#tarde"},{"t":30.2,"y":"#tarde"},{"t":31.4,"y":"#reserva"},{"t":32.4,"y":"#reserva"},{"t":33.6,"y":"#pie"} ] }

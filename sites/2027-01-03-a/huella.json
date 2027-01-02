@@ -1,0 +1,15 @@
+{
+  "id": "2027-01-03-a",
+  "nombre": "Pujamar",
+  "sector": "marisqueria",
+  "ciudad": "Valencia",
+  "funcion": "apartar antes de las cuatro el marisco que se comprará a tu nombre en la subasta de las cinco y cenarlo esa noche, al precio de lonja más una tarifa fija de cocina",
+  "estilo": "retrofuturo-tecnico",
+  "estructura": "otra",
+  "paleta": { "familia": "azul-de-sonda-amarillo-rojo-gamba", "modo": "oscuro", "colores": ["#0A1A8F", "#FFD02B", "#E3260F", "#F4F1E4", "#0A0F3D"] },
+  "tipografias": { "titulos": "Handjet", "texto": "Chivo" },
+  "imagen": "3d",
+  "hero": "gamba roja enorme vista en la pantalla de una ecosonda, hecha de eco pixelado en colores de intensidad; al hacer scroll sube de 600 metros a la superficie y pasan cigala, langostino y clóchina",
+  "movimiento": "alta",
+  "efecto": "ecosonda"
+}

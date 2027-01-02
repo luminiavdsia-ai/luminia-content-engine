@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pujamar · Marisquería en el Grau de Valencia que compra tu cena en la subasta de las cinco</title>
+<meta name="description" content="Apartas tu marisco antes de las cuatro, lo compramos en la subasta de las cinco y lo cenas a las nueve. Pagas el precio de lonja más 24 € por cocinarlo y servirlo.">
+<meta name="theme-color" content="#0B1A8C">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;600&family=Handjet:ELGR,ELSH,wght@1..2,0..16,300..800&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<a class="salto" href="#reserva">Ir a la reserva</a>
+
+<header class="cab" id="cab">
+  <a class="logo" href="#subida">Pujamar</a>
+  <nav aria-label="Principal">
+    <a class="en" href="#lonja">La cuenta</a>
+    <a class="en" href="#cocina">La cocina</a>
+    <a class="en" href="#tarde">Tu tarde</a>
+    <a class="boton" href="#reserva">Apartar mi cena</a>
+  </nav>
+</header>
+
+<main>
+<section id="subida" data-tono="claro" aria-label="De 600 metros de profundidad a la mesa">
+  <div class="fijo">
+    <canvas id="sonda" aria-hidden="true"></canvas>
+
+    <div class="bloque b-hero" data-e="0">
+      <h1><span>Tu cena </span><span>está ahora </span><span>a&nbsp;600&nbsp;metros</span></h1>
+      <p>Apártala antes de las cuatro. La compramos en la subasta de las cinco y la cenas a las nueve, en el Grau de Valencia.</p>
+      <a class="boton" href="#reserva">Apartar mi cena</a>
+    </div>
+
+    <article class="bloque" data-e="1">
+      <h2>Gamba roja</h2>
+      <p>Vive a oscuras, en los cañones del fondo. Por eso puede ser tan roja: a 600 metros ese color no se ve.</p>
+      <p class="dato">Esta semana en lonja, hasta 68 €/kg</p>
+    </article>
+    <article class="bloque" data-e="2">
+      <h2>Cigala</h2>
+      <p>Pasa el día en una galería que excava en el barro. Sale a comer con poca luz, y entonces pasa la red.</p>
+      <p class="dato">Esta semana en lonja, hasta 42 €/kg</p>
+    </article>
+    <article class="bloque" data-e="3">
+      <h2>Langostino</h2>
+      <p>De día se entierra en la arena y solo asoma los ojos. Se pesca de noche, a 40 metros.</p>
+      <p class="dato">Esta semana en lonja, hasta 38 €/kg</p>
+    </article>
+    <article class="bloque" data-e="4">
+      <h2>Clóchina</h2>
+      <p>Crece colgada de una cuerda en las bateas del puerto. En enero está flaca, así que no la vendemos.</p>
+      <p class="dato">Vuelve en mayo</p>
+    </article>
+
+    <div class="aire" id="aire">
+      <p class="palabra" aria-hidden="true">Pujamar</p>
+      <p class="acep">En valenciano, pujar es subir. En la lonja, ofrecer dinero por un lote. Cada tarde hacemos las dos cosas.</p>
+    </div>
+
+    <div class="plomo" id="plomo" aria-hidden="true">
+      <i></i>
+      <svg viewBox="0 0 28 84" width="28" height="84"><path d="M14 0v10" stroke="currentColor" stroke-width="2"/><path d="M10 10h8l6 52-4 20H8L4 62z" fill="currentColor"/></svg>
+      <p><span id="metros">600</span> m</p>
+    </div>
+  </div>
+</section>
+
+<section id="lonja" data-tono="tinta" aria-labelledby="t-lonja">
+  <div class="fijo">
+    <div class="l-texto">
+      <h2 id="t-lonja">En la lonja el precio baja hasta que alguien pulsa</h2>
+      <p>Cada caja sale cara y va cayendo en la pantalla. Quien pulsa antes se la lleva. A las cinco, ahí estamos nosotros con tu lista.</p>
+    </div>
+    <div class="lote" aria-hidden="true"><span>Lote 14</span><span>Gamba roja</span><span>2,4 kg</span></div>
+    <p class="precio" id="precio" aria-label="61,40 euros el kilo"><span aria-hidden="true" id="cifras"></span><small aria-hidden="true">€/kg</small></p>
+    <div class="cuenta" id="cuenta">
+      <h3>Pulsado. Y esta es tu cuenta</h3>
+      <div class="filas"><dl>
+        <div><dt>300 g de gamba roja a&nbsp;61,40&nbsp;€/kg</dt><dd>18,42 €</dd></div>
+        <div><dt>Cocina, pan, ensalada y mesa</dt><dd>24,00 €</dd></div>
+        <div class="tot"><dt>Por persona, IVA incluido</dt><dd>42,42 €</dd></div>
+      </dl>
+      <p>Los 24 € son los mismos para todos. En el marisco no ganamos nada: pagas lo que marcó la pantalla.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cocina" data-tono="tinta" aria-labelledby="t-cocina">
+  <div class="fijo">
+    <div class="c-texto">
+      <h2 id="t-cocina">Agua de mar, hielo y&nbsp;poco&nbsp;más</h2>
+      <ol id="pasos">
+        <li><b>Hervida</b> Un minuto en agua de mar y directa al hielo. Así se para la cocción y la cabeza queda jugosa.</li>
+        <li><b>A la plancha</b> Con sal gorda y vuelta y vuelta. Sin ajo ni perejil que la tapen.</li>
+        <li><b>En arroz</b> Para dos o más. Las cabezas van al caldo y los cuerpos, encima y casi crudos.</li>
+      </ol>
+    </div>
+    <figure id="marco">
+      <img id="foto" src="img/gambas.jpg" width="1280" height="789" alt="Gambas rojas hervidas en una fuente de cristal azul, con limón y ostras detrás">
+      <canvas id="eco" aria-hidden="true"></canvas>
+    </figure>
+  </div>
+</section>
+
+<section id="tarde" data-tono="tinta" aria-labelledby="t-tarde">
+  <h2 id="t-tarde">Tu tarde, de cuatro a nueve</h2>
+  <ol class="horas">
+    <li style="--u:1"><time>16:00</time><p>Cerramos la lista. Si no has apartado, hoy no cenas aquí: no tenemos cámara de reserva.</p></li>
+    <li style="--u:1"><time>17:00</time><p>Los barcos descargan y empieza la subasta.</p></li>
+    <li style="--u:3"><time>18:00</time><p>Te escribimos con lo que ha costado tu pieza. Si no ha salido o se pasa del tope, eliges otra o lo dejas sin pagar nada.</p></li>
+    <li style="--u:1.25"><time>21:00</time><p>Te sientas y la ves llegar entera antes de cocinarla.</p></li>
+  </ol>
+</section>
+
+<section id="reserva" data-tono="claro" aria-labelledby="t-reserva">
+  <div class="r-izq">
+    <h2 id="t-reserva">Di cuánto y&nbsp;nosotros pujamos</h2>
+    <p class="r-max"><span id="total">89</span> €</p>
+    <p class="r-pie" id="detalle">Como mucho, para 2 personas. Si en la subasta sale más barato, pagas menos.</p>
+  </div>
+  <form id="form" novalidate>
+    <fieldset>
+      <legend>Qué te apartamos</legend>
+      <div class="piezas">
+        <label><input type="radio" name="pieza" value="gamba" data-kg="68" data-n="gamba roja" checked><img src="img/gamba.png" alt="" width="200" height="120"><span>Gamba roja</span><small>Tope 68 €/kg</small></label>
+        <label><input type="radio" name="pieza" value="cigala" data-kg="42" data-n="cigala"><img src="img/cigala.png" alt="" width="200" height="120"><span>Cigala</span><small>Tope 42 €/kg</small></label>
+        <label><input type="radio" name="pieza" value="langostino" data-kg="38" data-n="langostino"><img src="img/langostino.png" alt="" width="200" height="120"><span>Langostino</span><small>Tope 38 €/kg</small></label>
+      </div>
+    </fieldset>
+    <div class="dos">
+      <div class="paso" role="group" aria-label="Personas"><span>Personas</span><button type="button" data-c="personas" data-d="-1" aria-label="Una persona menos">−</button><output id="personas">2</output><button type="button" data-c="personas" data-d="1" aria-label="Una persona más">+</button></div>
+      <div class="paso" role="group" aria-label="Gramos por persona"><span>Gramos por persona</span><button type="button" data-c="gramos" data-d="-50" aria-label="50 gramos menos">−</button><output id="gramos">300</output><button type="button" data-c="gramos" data-d="50" aria-label="50 gramos más">+</button></div>
+    </div>
+    <fieldset>
+      <legend>Qué noche</legend>
+      <div class="ops dias" id="dias">
+        <label><input type="radio" name="dia" value="lunes 11" checked><span>Lun 11</span></label>
+        <label><input type="radio" name="dia" value="martes 12"><span>Mar 12</span></label>
+        <label><input type="radio" name="dia" value="miércoles 13"><span>Mié 13</span></label>
+        <label><input type="radio" name="dia" value="jueves 14"><span>Jue 14</span></label>
+        <label><input type="radio" name="dia" value="viernes 15"><span>Vie 15</span></label>
+      </div>
+    </fieldset>
+    <div class="dos">
+      <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" aria-describedby="e-nombre"><p class="error" id="e-nombre" hidden>Dinos a nombre de quién pujamos</p></div>
+      <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="e-telefono"><p class="error" id="e-telefono" hidden>Escribe nueve cifras para avisarte a las seis</p></div>
+    </div>
+    <button class="boton grande" id="enviar" type="submit">Apartar para el lunes 11</button>
+  </form>
+  <div class="hecho" id="hecho" tabindex="-1" hidden>
+    <h3 id="h-tit">Apuntado para el lunes 11</h3>
+    <p id="h-txt"></p>
+    <button class="boton" type="button" id="cambiar">Cambiar algo</button>
+  </div>
+</section>
+</main>
+
+<footer id="pie" data-tono="tinta">
+  <div class="p-arriba">
+    <h2 class="p-frase">Sábados y domingos no hay subasta. Nosotros tampoco abrimos</h2>
+    <address>
+      <p>Cenas de lunes a viernes, a las 21:00<br>Junto a la dársena, en el Grau<br>46024 Valencia</p>
+      <p><a href="tel:+34960000000">960 000 000</a><br><a href="mailto:hola@pujamar.es">hola@pujamar.es</a></p>
+    </address>
+  </div>
+  <p class="p-nombre" aria-hidden="true">Pujamar</p>
+  <p class="p-nota">Concepto de diseño. Pujamar es un negocio ficticio, y sus precios y fechas son un ejemplo.</p>
+</footer>
+
+<div class="barra" id="barra">
+  <a class="llamar" href="tel:+34960000000"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Llamar</a>
+  <a class="boton" href="#reserva">Apartar mi cena</a>
+</div>
+
+<script src="/node_modules/gsap/dist/gsap.min.js"></script>
+<script src="/node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="/node_modules/lenis/dist/lenis.min.js"></script>
+<script type="module" src="web.js"></script>
+</body>
+</html>

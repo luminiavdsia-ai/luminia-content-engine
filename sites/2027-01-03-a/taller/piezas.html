@@ -1,0 +1,5 @@
+<!doctype html><style>body{margin:0;background:#0B1A8C;overflow:hidden}canvas{image-rendering:pixelated;display:block}</style><canvas id=c></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">import {crearSonda} from '../sonda.js'; const q=new URLSearchParams(location.search),n=(k,d)=>+(q.get(k)??d);
+const s=crearSonda(c,{celda:n('celda',3)}); s.medida(innerWidth,innerHeight); s.u.solo.value=n('solo',0); s.u.prof.value=n('prof',1); s.u.fondo.value=n('fondo',9999); s.u.grueso.value=n('g',1); if(q.has('g'))s.u.haz.value=-5; if(n('solo',0)) document.body.style.background='none';
+s.pon(q.get('p')||'gamba',n('x',0),n('y',0),n('l',820),n('rx',.15),n('ry',.4),n('rz',0)); s.pinta(n('t',1)); window.listo=1;</script>

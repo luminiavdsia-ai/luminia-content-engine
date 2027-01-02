@@ -1,0 +1,1 @@
+{ "carpeta": "sites/2027-01-03-a", "dispositivo": "escritorio", "escala": 1.5, "fps": 30, "duracion": 2, "scroll": [ {"t":0,"y":2000},{"t":2,"y":2700,"curva":"lineal"} ] }

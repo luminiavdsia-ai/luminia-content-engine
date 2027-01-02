@@ -1,0 +1,2 @@
+{ "carpeta": "sites/2027-01-03-a", "dispositivo": "movil", "escala": 1, "fps": 15, "duracion": 26, "inicio": 0,
+  "scroll": [ {"t":0,"y":0},{"t":2.4,"y":0},{"t":13,"y":"#lonja","curva":"lineal"},{"t":18,"y":"#cocina","curva":"lineal"},{"t":21,"y":"#tarde","curva":"lineal"},{"t":23,"y":"#reserva"},{"t":25.5,"y":"#pie"} ] }

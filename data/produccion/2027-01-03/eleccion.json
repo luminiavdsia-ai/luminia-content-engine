@@ -1,0 +1,44 @@
+{
+ "dia": "2027-01-03",
+ "web": {
+  "id": "2027-01-03-a",
+  "carpeta": "sites/2027-01-03-a",
+  "sector": "Marisquería",
+  "sector_id": "marisqueria",
+  "grupo": "restauracion",
+  "ciudad": "Valencia",
+  "estilo": "Retrofuturo técnico"
+ },
+ "videos": [
+  {
+   "franja": "A",
+   "id": "2027-01-03-A",
+   "formato": "antes-despues",
+   "gancho_tipo": "contraste",
+   "gancho_intensidad": "intensa",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": {
+    "id": "Nh2zY9kknu6z4pZy6FhD",
+    "nombre": "David Martín"
+   },
+   "mixkit": "mixkit-better-times-are-coming-173",
+   "precio_en_voz": false
+  },
+  {
+   "franja": "B",
+   "id": "2027-01-03-B",
+   "formato": "detalle",
+   "gancho_tipo": "opinion-impopular",
+   "gancho_intensidad": "intensa",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": {
+    "id": "7ilYbYb99yBZGMUUKSaf",
+    "nombre": "Álex"
+   },
+   "mixkit": "mixkit-deep-urban-623",
+   "precio_en_voz": false
+  }
+ ]
+}

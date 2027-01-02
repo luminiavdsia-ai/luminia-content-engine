@@ -1,0 +1,14 @@
+{
+  "proveedor": "Pixabay (una foto) y piezas propias generadas con código (mariscos.js)",
+  "busquedas": [
+    { "q": "fresh prawns ice", "uso": "img/gambas.jpg en #cocina" },
+    { "q": "red shrimp seafood", "uso": "consultada; ninguna usada" },
+    { "q": "lobster dark background", "uso": "consultada; ninguna usada" },
+    { "q": "oysters plate", "uso": "consultada; ninguna usada" },
+    { "q": "lobster isolated, blue lobster, langoustine, crayfish", "uso": "consultadas; ninguna usada" },
+    { "q": "prawn macro, shrimp isolated", "uso": "consultadas; ninguna usada" },
+    { "q": "mussels dark, clams, raw oyster black", "uso": "consultadas; ninguna usada" },
+    { "q": "crab isolated white, spider crab", "uso": "sin resultados válidos" }
+  ],
+  "motivo": "No hay fotos de las cuatro especies con la misma luz, y el banco las entrega a 1280 px. El hero usa piezas propias y la foto aparece a su tamaño."
+}

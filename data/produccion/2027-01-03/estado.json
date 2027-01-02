@@ -1,0 +1,241 @@
+{
+ "dia": "2027-01-03",
+ "pasos": {
+  "eleccion": {
+   "hecho": true,
+   "cuando": "2027-01-02T10:31:34.210Z",
+   "dato": {
+    "dia": "2027-01-03",
+    "web": {
+     "id": "2027-01-03-a",
+     "carpeta": "sites/2027-01-03-a",
+     "sector": "Marisquería",
+     "sector_id": "marisqueria",
+     "grupo": "restauracion",
+     "ciudad": "Valencia",
+     "estilo": "Retrofuturo técnico"
+    },
+    "videos": [
+     {
+      "franja": "A",
+      "id": "2027-01-03-A",
+      "formato": "antes-despues",
+      "gancho_tipo": "contraste",
+      "gancho_intensidad": "intensa",
+      "intensidad": "intensa",
+      "tema": "oscuro",
+      "voz": {
+       "id": "Nh2zY9kknu6z4pZy6FhD",
+       "nombre": "David Martín"
+      },
+      "mixkit": "mixkit-better-times-are-coming-173",
+      "precio_en_voz": false
+     },
+     {
+      "franja": "B",
+      "id": "2027-01-03-B",
+      "formato": "detalle",
+      "gancho_tipo": "opinion-impopular",
+      "gancho_intensidad": "intensa",
+      "intensidad": "media",
+      "tema": "claro",
+      "voz": {
+       "id": "7ilYbYb99yBZGMUUKSaf",
+       "nombre": "Álex"
+      },
+      "mixkit": "mixkit-deep-urban-623",
+      "precio_en_voz": false
+     }
+    ]
+   }
+  },
+  "musica": {
+   "hecho": true,
+   "cuando": "2027-01-02T10:31:36.608Z",
+   "dato": {
+    "A": {
+     "archivo": "music/mixkit-better-times-are-coming-173.mp3",
+     "desde": 2.13,
+     "bpm": 120,
+     "mixkit": "mixkit-better-times-are-coming-173"
+    },
+    "B": {
+     "archivo": "music/mixkit-deep-urban-623.mp3",
+     "desde": 15.96,
+     "bpm": 124,
+     "mixkit": "mixkit-deep-urban-623"
+    }
+   }
+  },
+  "web": {
+   "hecho": true,
+   "cuando": "2027-01-02T10:59:46.736Z",
+   "dato": {
+    "carpeta": "sites/2027-01-03-a"
+   }
+  },
+  "critica": {
+   "hecho": true,
+   "cuando": "2027-01-02T11:31:22.224Z",
+   "dato": {
+    "ronda": 2,
+    "media": 8.8
+   }
+  },
+  "planes": {
+   "hecho": true,
+   "cuando": "2027-01-02T11:34:50.556Z",
+   "dato": {
+    "ids": [
+     "2027-01-03-A",
+     "2027-01-03-B"
+    ]
+   }
+  },
+  "guion": {
+   "hecho": true,
+   "cuando": "2027-01-02T11:35:51.688Z",
+   "dato": true
+  },
+  "revision": {
+   "hecho": true,
+   "cuando": "2027-01-02T12:17:27.723Z",
+   "dato": {
+    "2027-01-03-A": {
+     "publicar": true,
+     "motivos": [
+      "El informe técnico no da errores: 29,4 s, 1080x1920 a 60 fps, sin negros ni congelados, -14,1 LUFS y voz completa.",
+      "La web se ve grande y legible hasta el segundo 22 (cerca del 75 % del vídeo), con la etiqueta «Concepto de diseño · Pujamar» en los fotogramas de la web.",
+      "El gancho antes/después se entiende al momento, los planos alternan ecosonda, subasta y móvil, y la paleta sale de la web.",
+      "Los 178 € del móvil cuadran con la web: 4 personas x (300 g a 68 €/kg + 24 € de cocina y mesa), redondeado al alza.",
+      "El cierre lleva la pregunta, «Escríbenos WEB», luminiadesign.com en el botón y «Desde 600 € + IVA». No se ven faltas en pantalla ni en los pies, ni marcas o personas reales.",
+      "En los 8 fotogramas no hay indicios de temblor. Son fotogramas sueltos, no seguidos, así que la fluidez del movimiento no se ha podido comprobar."
+     ],
+     "arreglos": []
+    },
+    "2027-01-03-B": {
+     "publicar": true,
+     "motivos": [
+      "Informe técnico sin errores: 25,4 s, 1080x1920, sin negros ni congelados, -14,3 LUFS y cierre con llamada.",
+      "La web ocupa unos 17,4 de los 25,4 s (en torno al 69 %), se lee bien y lleva «Concepto de diseño · Pujamar» en los planos vistos.",
+      "Cierre correcto: «Escríbenos «WEB»», luminiadesign.com en el botón, «Desde 600 € + IVA» y «Primera llamada gratis».",
+      "Sin faltas en los fotogramas ni en los pies, y los tres pies aclaran que Pujamar es un negocio ficticio.",
+      "En el fotograma 780, «Gamba roja» y «68 €/kg» salen cortados por la derecha porque es la entrada en barrido de la web (web.js, recorte progresivo del primer bloque), no un fallo de maquetación.",
+      "Temblores: solo hay un fotograma por plano de web, así que no se ha podido comprobar el movimiento entre fotogramas seguidos. En los disponibles y en los recorridos del plan no se ve indicio de vibración."
+     ],
+     "arreglos": []
+    }
+   }
+  },
+  "render": {
+   "hecho": true,
+   "cuando": "2027-01-02T12:17:28.794Z",
+   "dato": true
+  },
+  "publicar": {
+   "hecho": true,
+   "cuando": "2027-01-02T12:18:01.753Z",
+   "dato": {
+    "A": "programado",
+    "B": "programado"
+   }
+  },
+  "registro": {
+   "hecho": true,
+   "cuando": "2027-01-02T12:18:02.856Z",
+   "dato": true
+  }
+ },
+ "uso": [
+  {
+   "agente": "disenador-web",
+   "cuando": "2027-01-02T10:59:45.650Z",
+   "turnos": 61,
+   "coste_usd": 3.809467399999999,
+   "entrada": 58,
+   "salida": 81351,
+   "cache": 2564117
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2027-01-02T11:03:46.096Z",
+   "turnos": 34,
+   "coste_usd": 1.0757218000000002,
+   "entrada": 18,
+   "salida": 8221,
+   "cache": 466629
+  },
+  {
+   "agente": "disenador-web",
+   "cuando": "2027-01-02T11:25:56.653Z",
+   "turnos": 36,
+   "coste_usd": 1.100637,
+   "entrada": 30,
+   "salida": 15277,
+   "cache": 804165
+  },
+  {
+   "agente": "critico-diseno",
+   "cuando": "2027-01-02T11:31:21.032Z",
+   "turnos": 36,
+   "coste_usd": 1.1370362,
+   "entrada": 22,
+   "salida": 6732,
+   "cache": 518021
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2027-01-02T11:34:49.614Z",
+   "turnos": 23,
+   "coste_usd": 0.5380475,
+   "entrada": 24,
+   "salida": 15287,
+   "cache": 480855
+  },
+  {
+   "agente": "guionista",
+   "cuando": "2027-01-02T11:35:50.696Z",
+   "turnos": 23,
+   "coste_usd": 0.3649548,
+   "entrada": 7,
+   "salida": 10839,
+   "cache": 79948
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-02T11:50:09.330Z",
+   "turnos": 16,
+   "coste_usd": 0.1072567,
+   "entrada": 8,
+   "salida": 3289,
+   "cache": 28507
+  },
+  {
+   "agente": "director-video",
+   "cuando": "2027-01-02T11:51:30.645Z",
+   "turnos": 12,
+   "coste_usd": 0.2004826,
+   "entrada": 16,
+   "salida": 4750,
+   "cache": 153826
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-02T11:58:04.000Z",
+   "turnos": 19,
+   "coste_usd": 0.1630816,
+   "entrada": 12,
+   "salida": 3813,
+   "cache": 77956
+  },
+  {
+   "agente": "revisor-final",
+   "cuando": "2027-01-02T12:17:23.915Z",
+   "turnos": 21,
+   "coste_usd": 0.2044618,
+   "entrada": 12,
+   "salida": 4747,
+   "cache": 84238
+  }
+ ]
+}

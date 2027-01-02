@@ -615,6 +615,46 @@
    "duracion": null,
    "precio_en_voz": true,
    "web_estilo": "Editorial cinético"
+  },
+  {
+   "id": "2027-01-03-A",
+   "estado": "publicado",
+   "publicado": "2027-01-03",
+   "franja": "A",
+   "metricas": null,
+   "formato": "antes-despues",
+   "negocio": "Pujamar",
+   "gancho_tipo": "contraste",
+   "gancho": "Tu producto, fresco. Tu web, caducada.",
+   "intensidad": "intensa",
+   "tema": "oscuro",
+   "voz": "David Martín",
+   "musica": "mixkit-better-times-are-coming-173",
+   "mixkit": "mixkit-better-times-are-coming-173",
+   "bpm": 120,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Retrofuturo técnico"
+  },
+  {
+   "id": "2027-01-03-B",
+   "estado": "publicado",
+   "publicado": "2027-01-03",
+   "franja": "B",
+   "metricas": null,
+   "formato": "detalle",
+   "negocio": "Pujamar",
+   "gancho_tipo": "opinion-impopular",
+   "gancho": "Opinión impopular: «consultar precio» espanta a tus clientes.",
+   "intensidad": "media",
+   "tema": "claro",
+   "voz": "Álex",
+   "musica": "mixkit-deep-urban-623",
+   "mixkit": "mixkit-deep-urban-623",
+   "bpm": 124,
+   "duracion": null,
+   "precio_en_voz": false,
+   "web_estilo": "Retrofuturo técnico"
   }
  ]
 }

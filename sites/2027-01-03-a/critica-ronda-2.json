@@ -1,0 +1,50 @@
+{
+  "aprobada": true,
+  "ronda": 2,
+  "media": 8.8,
+  "puntuaciones": {
+    "jerarquia": 9,
+    "tipografia": 8.5,
+    "color_y_contraste": 9,
+    "espaciado": 8.5,
+    "coherencia_imagenes": 9,
+    "version_movil": 8,
+    "factor_quiero_esto": 9,
+    "nivel_premium_movimiento": 9
+  },
+  "veredicto": "Aprobada en diseño. Los dos motivos del suspenso están resueltos: en móvil la línea del plomo ya no tacha los párrafos y el detector termina sin avisos. La ecosonda, la subasta a la baja y el total máximo explican el negocio solos y dan buenos planos para el vídeo. Quedan retoques que no bloquean. Aparte, la comprobación de variedad sigue fallando y hay que decidirla antes de registrar la web.",
+  "errores_detector": [],
+  "ronda_1": {
+    "linea_sobre_texto_movil": "resuelto en los fotogramas revisados",
+    "etiqueta_sobre_texto_movil": "resuelto en los fotogramas revisados: el texto se recorta antes del cruce",
+    "detector": "resuelto: cero avisos",
+    "cigala_y_menu": "resuelto en reposo; ahora las antenas pasan por detrás de la etiqueta de metros",
+    "aire_entre_texto_y_pieza": "resuelto a la vista en reposo; los 47 px que dan las notas no se han vuelto a medir",
+    "huella": "corregida en huella.json, pero la comprobación de variedad falla y el registro conserva los valores antiguos"
+  },
+  "movimiento": {
+    "estilo": "Retrofuturo técnico",
+    "tecnicas_comprobadas": [
+      "escenas fijas con scrub en #subida, #lonja y #cocina",
+      "piezas 3D tramadas que giran con el scroll y se afinan al paso del haz",
+      "contador de precio de 96,00 a 61,40 €/kg, con cambio a rojo al pulsar",
+      "barrido de imagen tramada a foto en #cocina",
+      "horario que se descubre con el scroll en escritorio"
+    ],
+    "temblores": "No se aprecian en los fotogramas revisados: el vaivén de las piezas es lento y amplio."
+  },
+  "comprobaciones": {
+    "grabacion": "Escritorio 34 s y móvil 26 s, los dos a 30 fps y escala 1, revisados en hojas de fotogramas (2 y 2,5 por segundo), no fotograma a fotograma. A escala 1,5 solo se han grabado 2 s del paso de gamba a cigala, y salen bien. No se ha probado la navegación con Lenis.",
+    "reserva": "Probada en 1440 y 390 px: cambia el total, enseña los avisos de error y lleva el foco al primer campo. Confirmación vista en móvil.",
+    "conceptos_luminia": "No se parece a ninguno a la vista, y la comprobación de variedad no marca choque con ellos.",
+    "variedad": "FALLA: coincide con Clarea (2026-12-17-a) en estructura «otra», imagen «3d» y movimiento «alta». A la vista no se parecen: cambian el sector, la paleta, la tipografía, el hero y el efecto. Esta aprobación es de diseño y no anula esa regla.",
+    "honestidad": "Sin textos de relleno, personas reales ni marcas reconocibles. El pie avisa de que es un concepto ficticio. El nombre no se ha buscado en registros de marcas."
+  },
+  "cambios": [
+    "Variedad (antes de registrar): quien lleve la producción debe aceptar el choque con Clarea como excepción o pedir otra solución. No vuelvas a poner «editorial» e «ilustracion» para que pase. Comprobación: la entrada de 2027-01-03-a en data/registro-diseños.json coincide con huella.json y la decisión consta en notas.md.",
+    "Transiciones de #subida: el título que entra se monta sobre el logotipo («Langostino» en móvil; «Cigala» y «Clóchina» en escritorio), y en escritorio la pieza pixelada pasa por detrás del menú. Recorta texto y pieza por debajo de la cabecera. Comprobación: ningún fotograma enseña letras o piezas cruzando la cabecera.",
+    "Cigala en reposo, a 380 m: la etiqueta amarilla tapa parte de las antenas en escritorio y móvil. Mueve la etiqueta o la pieza. Comprobación: a 1440 × 900 y 390 × 844, las antenas no pasan por detrás de la etiqueta.",
+    "Escritorio, gamba: durante el giro, una antena cruza «La cuenta» en el menú. Baja la pieza o ajusta el giro entre el 10 y el 20 % de #subida. Comprobación: ninguna antena toca los enlaces del menú en ese tramo.",
+    "Móvil, confirmación: al enviar, el total de arriba queda cortado bajo la cabecera. Alinea el scroll para que se vea entero o no se vea. Comprobación: a 390 × 844, no asoman cifras cortadas sobre «Apuntado para el…»."
+  ]
+}
